@@ -5,7 +5,7 @@ import json
 import html
 import hashlib
 import re
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from email.utils import format_datetime
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
@@ -69,6 +69,31 @@ security_meta = '\n'.join(line.strip() for line in shell.splitlines()
                           if 'http-equiv="Content-Security-Policy"' in line or 'name="referrer"' in line)
 esc = lambda value: html.escape(str(value or ''), quote=True)
 
+release_dates = json.loads((ROOT / 'content/release-dates.json').read_text())
+assert set(release_dates) <= {m['id'] for m in mixes}, 'Unknown ID in release dates'
+for record in release_dates.values():
+    value = record.get('date')
+    if value is None:
+        assert isinstance(record.get('year'), int) and 1900 <= record['year'] <= 2100, record
+    else:
+        assert re.fullmatch(r'\d{4}-\d{2}(?:-\d{2})?', value), value
+        date.fromisoformat(value if len(value) == 10 else value + '-01')
+    assert urlsplit(record['source']).scheme == 'https' and record['edition']
+
+def release_date(mix):
+    return release_dates.get(mix['id'], {}).get('date', '')
+
+def release_key(mix):
+    year = release_dates.get(mix['id'], {}).get('year', mix.get('releaseYear'))
+    return release_date(mix) or (str(year) if isinstance(year, int) else '')
+
+def release_time(mix):
+    value = release_date(mix)
+    return '<time datetime="' + esc(value) + '">' + esc(value[:7].replace('-', '.')) + '</time>' if value else ''
+
+by_release = sorted(mixes, key=release_key, reverse=True)
+
+
 ids = [m['id'] for m in mixes]
 assert len(ids) == len(set(ids)), 'Duplicate page identifiers'
 source_mixes = [m for m in mixes if m.get('sourceAlbumLabel')]
@@ -99,9 +124,12 @@ json_options = {'ensure_ascii': False, 'separators': (',', ':')}
 # Acquisition paths stay in the source catalog, outside the public data bundle.
 public_mixes = [{key: value for key, value in mix.items() if key != 'localImagePath'} for mix in base_mixes]
 (DIST / 'data.js').write_text('window.KIYO_DATA=' + json.dumps(public_mixes, **json_options) + ';\nwindow.KIYO_STATS=' + json.dumps(stats, **json_options) + ';\n')
+(DIST / 'release-dates.js').write_text('window.KIYO_RELEASE_DATES=' + json.dumps(release_dates, **json_options) + ';\n')
+shell = shell.replace('<script src="/app.js" defer></script>', '<script src="/release-dates.js" defer></script>\n<script src="/app.js" defer></script>')
+assert '/release-dates.js' in shell
 
 # Revision-specific asset URLs prevent an old stylesheet/script from mixing with a new page.
-for asset in ('data.js', 'artwork-hires.js', 'app.js', 'gallery.js', 'styles.css', 'gallery.css', 'analytics.js'):
+for asset in ('data.js', 'artwork-hires.js', 'release-dates.js', 'app.js', 'gallery.js', 'styles.css', 'gallery.css', 'analytics.js'):
     revision = hashlib.sha256((DIST / asset).read_bytes()).hexdigest()[:12]
     shell = shell.replace('/' + asset + '"', '/' + asset + '?v=' + revision + '"')
 
@@ -161,14 +189,15 @@ for path, (title, description) in routes.items():
             # A reconstruction is not an archival image in structured discovery.
             work['image'] = ORIGIN + (render_image['cover'] if render_image and render_image['kind'] != 'reconstruction' else mix['cover'])
         # Catalog dates and source rows are not asserted as release dates or track counts.
-        if mix.get('releaseDate') and re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(mix['releaseDate'])):
-            work['datePublished'] = mix['releaseDate']
+        if release_date(mix):
+            work['datePublished'] = release_date(mix)
         graph.append(work)
         webpage['mainEntity'] = {'@id':canonical+'#work'}
     elif path in ('', 'archive'):
-        webpage['mainEntity'] = {'@type':'ItemList','numberOfItems':len(mixes),'itemListElement':[
+        visible_mixes = by_release
+        webpage['mainEntity'] = {'@type':'ItemList','numberOfItems':len(visible_mixes),'itemListElement':[
             {'@type':'ListItem','position':i+1,'name':m['title'],'url':ORIGIN+'/mixes/'+m['id']+'/'}
-            for i,m in enumerate(mixes)]}
+            for i,m in enumerate(visible_mixes)]}
     head += '<script type="application/ld+json">' + json.dumps({'@context':'https://schema.org','@graph':graph}, **json_options).replace('</','<\\/') + '</script>\n'
     if mix:
         breadcrumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -178,6 +207,8 @@ for path, (title, description) in routes.items():
         ]}
         head += '<script type="application/ld+json">' + json.dumps(breadcrumbs, **json_options).replace('</', '<\\/') + '</script>\n'
         fallback = '<main class="wrap static-fallback"><nav><a href="/archive/">作品一覧</a> › ' + esc(mix['title']) + '</nav><h1>' + esc(mix['title']) + '</h1><p>' + esc(mix['synopsis']) + '</p>'
+        if release_date(mix):
+            fallback += '<p>' + release_time(mix) + ' <a href="' + esc(release_dates[mix['id']]['source']) + '">発売日の出典</a></p>'
         variant = next((m for m in mixes if m['id'] == mix.get('catalogVariantOf') or m.get('catalogVariantOf') == mix['id']), None)
         if variant:
             kind = 'テープ版' if 'Cassette' in variant.get('formats', []) else 'CD版'
@@ -216,7 +247,7 @@ for path, (title, description) in routes.items():
             fallback += '<h2>出典</h2><p>DJ Naoyaman 所蔵リスト「Book1.xlsx」 ／ 元のアルバム名 ' + esc(mix['sourceAlbumLabel']) + '</p>'
         fallback += '<p><a href="/archive/">作品一覧へ戻る</a></p></main>'
     else:
-        fallback = '<main class="wrap static-fallback"><h1>' + esc(title.split(' — ')[0]) + '</h1><p>' + esc(description) + '</p><ul>' + ''.join('<li><a href="/mixes/' + m['id'] + '/">' + esc(m['title']) + '</a></li>' for m in mixes) + '</ul></main>'
+        fallback = '<main class="wrap static-fallback"><h1>' + esc(title.split(' — ')[0]) + '</h1><p>' + esc(description) + '</p><ul>' + ''.join('<li><a href="/mixes/' + m['id'] + '/">' + esc(m['title']) + '</a>' + (' ' + release_time(m) if release_date(m) else '') + '</li>' for m in (visible_mixes if path in ('', 'archive') else mixes)) + '</ul></main>'
         if path == 'about':
             fallback = fallback.replace('</main>', '<section id="keep-this-archive"><h2>このアーカイブを手元に</h2><p>ブラウザのブックマークに保存すると、気になった作品へいつでも戻れます。スマートフォンでは、共有メニューやブラウザのメニューに「ホーム画面に追加」が表示される場合、その項目からアイコンを追加できます。</p></section></main>')
     fallback = fallback.replace('</main>', '<p><a href="' + esc(CONFIG['parent_url']) + '">DJ Naoyaman / MINA</a></p></main>')

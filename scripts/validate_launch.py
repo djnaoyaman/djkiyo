@@ -9,7 +9,7 @@ if any assertion fails. This is a local artifact audit, not a deployment test.
 from __future__ import annotations
 
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from html.parser import HTMLParser
 import json
 import hashlib
@@ -144,6 +144,23 @@ def main():
     cassette = json.loads((DOCS / "cassette-editions.json").read_text(encoding="utf-8"))
     supplemental = [entry['work'] for entry in (*cassette.values(), *editions.values()) if entry.get('work')]
     mixes = base_mixes + supplemental
+    release_dates = json.loads((ROOT / 'content/release-dates.json').read_text())
+    public_release_dates = (DOCS / 'release-dates.js').read_text().strip()
+    audit.equal('release_dates', json.loads(public_release_dates.removeprefix('window.KIYO_RELEASE_DATES=').removesuffix(';')), release_dates, 'docs/release-dates.js', 'One verified date catalog')
+    audit.check('release_dates', set(release_dates) <= {m['id'] for m in mixes}, 'content/release-dates.json', 'All dates have known work IDs')
+    for key, entry in release_dates.items():
+        val = entry.get('date')
+        if val:
+            audit.check('release_dates', bool(re.fullmatch(r'[0-9]{4}-[0-9]{2}(?:-[0-9]{2})?', val)), key, 'ISO date with evidence precision')
+            date.fromisoformat(val if len(val) == 10 else val + '-01')
+        audit.check('release_dates', urlsplit(entry['source']).scheme == 'https' and bool(entry['edition']), key, 'Edition and HTTPS source required')
+
+    def release_key(m):
+        entry = release_dates.get(m['id'], {})
+        year = entry.get('year', m.get('releaseYear'))
+        return entry.get('date', '') or (str(year) if isinstance(year, int) else '')
+
+    newest = sorted(mixes, key=release_key, reverse=True)
     data = (DOCS / "artwork-hires.js").read_text(encoding="utf-8").strip()
     hi = json.loads(data.removeprefix("window.KIYO_ARTWORK=").removesuffix(";"))
     for name, art in hi.items():
@@ -349,8 +366,8 @@ def main():
                     items = item_list.get("itemListElement", [])
                     audit.equal("json_ld", item_list.get("numberOfItems"), len(mixes), relative, "Collection item count")
                     audit.equal("json_ld", [(item.get("position"), item.get("name"), item.get("url")) for item in items],
-                                [(i + 1, m["title"], site_url + "mixes/" + m["id"] + "/") for i, m in enumerate(mixes)],
-                                relative, "Collection JSON-LD must preserve every catalog record")
+                                [(i + 1, m["title"], site_url + "mixes/" + m["id"] + "/") for i, m in enumerate(newest)],
+                                relative, "Collection JSON-LD must preserve every record in release date order")
         else:
             audit.check("not_found", not json_documents, relative, "Standalone 404 has no catalog JSON-LD")
             audit.check("not_found", not any(key.startswith(("og:", "twitter:")) for key in page.meta), relative,

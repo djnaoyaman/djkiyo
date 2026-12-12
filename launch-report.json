@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T03:37:45.971148+00:00",
+  "generated_at": "2026-12-12T03:44:36.836056+00:00",
   "status": "passed",
   "scope": {
     "mode": "local_generated_artifacts",
@@ -11,14 +11,14 @@
     "network_checks": false
   },
   "summary": {
-    "assertions_passed": 34900,
+    "assertions_passed": 35873,
     "assertions_failed": 0,
     "pages_checked": 202,
-    "internal_references_checked": 5866,
-    "distinct_referenced_files": 586,
+    "internal_references_checked": 6067,
+    "distinct_referenced_files": 587,
     "raster_images_inspected": 204,
     "social_images_expected": 201,
-    "text_files_scanned_for_legacy_hosts": 227
+    "text_files_scanned_for_legacy_hosts": 228
   },
   "checks": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "name": "asset_revisions",
-      "passed": 1407,
+      "passed": 1608,
       "failed": 0
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "name": "internal_references",
-      "passed": 17598,
+      "passed": 18201,
       "failed": 0
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "name": "legacy_urls",
-      "passed": 227,
+      "passed": 228,
       "failed": 0
     },
     {
@@ -99,6 +99,11 @@
     {
       "name": "not_found",
       "passed": 3,
+      "failed": 0
+    },
+    {
+      "name": "release_dates",
+      "passed": 168,
       "failed": 0
     },
     {

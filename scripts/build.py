@@ -201,6 +201,8 @@ for path, (title, description) in routes.items():
         owned = collection_editions.get(mix['id'])
         if owned:
             fallback += '<h2>トラックリスト</h2><p>所蔵データの' + str(owned['entryCount']) + '項目を掲載。' + ('提供表の上からの掲載順です。' if owned.get('orderBasis') == 'listed' else '所蔵AACの番号順です。') + '盤面の公式トラック番号・曲順と同一とは確認していません。</p>'
+            if owned.get('formatLabel'):
+                fallback += '<p>製品情報：<a href="' + esc(owned['formatSource']) + '">' + esc(owned['formatLabel']) + '</a></p>'
             fallback += '<ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + ' (' + esc(t['duration']) + ')</li>' for t in owned['tracks']) + '</ol>'
         elif edition:
             fallback += '<h2>トラックリスト ★</h2><p><a href="' + esc(edition['source']) + '">Discogs — 掲載カセット版の収録曲</a></p>'

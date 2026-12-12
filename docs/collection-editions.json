@@ -419,5 +419,178 @@
         "duration": "2:35"
       }
     ]
+  },
+  "mix-6b92bb98": {
+    "source": "DJ Naoyaman提供の所蔵トラック表",
+    "formatSource": "https://royalcollective.stores.jp/items/689459159ecd349d33bc6d11",
+    "formatLabel": "Royal Collectiveの2周年カセット",
+    "entryCount": 21,
+    "orderBasis": "listed",
+    "tracklistNote": "A面・B面の境界と製品版の全曲順は未確認です。",
+    "release": {
+      "formats": [
+        "Cassette"
+      ],
+      "yearDisplay": "2025",
+      "yearBasis": "verified",
+      "releaseYear": 2025,
+      "releaseNote": "Royal Collectiveとシシュウブギウギの公式商品ページで、2周年記念のカセットを確認。曲順の出典は別です。",
+      "sources": [
+        {
+          "label": "Royal Collective — 公式カセット商品情報と収録アーティスト",
+          "url": "https://royalcollective.stores.jp/items/689459159ecd349d33bc6d11"
+        },
+        {
+          "label": "シシュウブギウギ — 2nd Anniversary Mixtape",
+          "url": "https://www.s-boogiewoogie.com/items/115286225"
+        }
+      ]
+    },
+    "tracks": [
+      {
+        "number": 1,
+        "title": "A Night In Tunisia",
+        "artist": "Charlie Parker",
+        "duration": "0:39"
+      },
+      {
+        "number": 2,
+        "title": "Words I Manifest (Remix)",
+        "artist": "Gang Starr",
+        "duration": "3:54",
+        "creditUrl": "https://www.beatport.com/track/words-i-manifest/1717893",
+        "providedArtist": "Gangstarr",
+        "providedTitle": "Words I Manifest Remix"
+      },
+      {
+        "number": 3,
+        "title": "Sunday",
+        "artist": "DJ Day",
+        "duration": "2:19",
+        "creditUrl": "https://royalcollective.stores.jp/items/689459159ecd349d33bc6d11",
+        "providedArtist": "DJ DAY"
+      },
+      {
+        "number": 4,
+        "title": "Push It Along",
+        "artist": "A Tribe Called Quest",
+        "duration": "2:39",
+        "creditUrl": "https://vinyl.sonymusic.com/products/a-tribe-called-quest-peoples-instinctive-travels-the-paths-of-rhythm-2lp",
+        "providedTitle": "Pushu It Along"
+      },
+      {
+        "number": 5,
+        "title": "Watch Out feat. Jose \"Perico\" Hernandez",
+        "artist": "De La Soul",
+        "duration": "3:00"
+      },
+      {
+        "number": 6,
+        "title": "I Can [ Instrumental ]",
+        "artist": "Nas",
+        "duration": "1:39"
+      },
+      {
+        "number": 7,
+        "title": "Rico Suave Bossa Nova",
+        "artist": "J Dilla",
+        "duration": "1:24"
+      },
+      {
+        "number": 8,
+        "title": "Let's Ride",
+        "artist": "Q-Tip",
+        "duration": "3:11"
+      },
+      {
+        "number": 9,
+        "title": "Wax",
+        "artist": "Da Bush Babees",
+        "duration": "2:29",
+        "creditUrl": "https://royalcollective.stores.jp/items/689459159ecd349d33bc6d11",
+        "providedArtist": "Bush Babees"
+      },
+      {
+        "number": 10,
+        "title": "All Out",
+        "artist": "Mass Influence",
+        "duration": "3:12",
+        "creditUrl": "https://royalcollective.stores.jp/items/689459159ecd349d33bc6d11",
+        "providedArtist": "Massinfluence"
+      },
+      {
+        "number": 11,
+        "title": "Cant Stop",
+        "artist": "Constant Deviants",
+        "duration": "3:45"
+      },
+      {
+        "number": 12,
+        "title": "Get Restarted",
+        "artist": "Canibus",
+        "duration": "2:57",
+        "creditUrl": "https://royalcollective.stores.jp/items/689459159ecd349d33bc6d11",
+        "providedArtist": "Cannius",
+        "entryNote": "名義は公式の収録アーティスト一覧に合わせています。曲名「Get Restarted」は提供表の表記で、別資料での確認は取れていません。"
+      },
+      {
+        "number": 13,
+        "title": "Me or the Papes",
+        "artist": "Jeru the Damaja",
+        "duration": "2:33"
+      },
+      {
+        "number": 14,
+        "title": "Coolie High",
+        "artist": "Camp Lo",
+        "duration": "3:07"
+      },
+      {
+        "number": 15,
+        "title": "I Juswanna Chill",
+        "artist": "Large Professor",
+        "duration": "3:11"
+      },
+      {
+        "number": 16,
+        "title": "Up Against the Wall (Getaway Car Mix)",
+        "artist": "Group Home",
+        "duration": "3:38",
+        "providedTitle": "Up Against the Wall [ Gateway Car Mix ]",
+        "creditUrl": "https://www.youtube.com/watch?v=4WH0Yhkma1E"
+      },
+      {
+        "number": 17,
+        "title": "Step Up",
+        "artist": "Pete Rock & InI",
+        "duration": "2:23",
+        "creditUrl": "https://pete-rock.bandcamp.com/track/step-up",
+        "providedArtist": "Pete rock & Inl"
+      },
+      {
+        "number": 18,
+        "title": "Resurrection",
+        "artist": "Common",
+        "duration": "2:34"
+      },
+      {
+        "number": 19,
+        "title": "I Got a Love",
+        "artist": "Pete Rock & C.L. Smooth",
+        "duration": "2:30"
+      },
+      {
+        "number": 20,
+        "title": "Keep It Rollin' [ feat. Large Professor ]",
+        "artist": "A Tribe Called Quest",
+        "duration": "3:00"
+      },
+      {
+        "number": 21,
+        "title": "She Said (feat. J Dilla) [Jay Dee Remix]",
+        "artist": "The Pharcyde",
+        "duration": "3:06"
+      }
+    ]
   }
 }

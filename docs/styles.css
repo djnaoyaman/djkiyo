@@ -47,3 +47,6 @@
   body:not(.gallery-mode) .site-header .search-link{width:28px;min-width:28px;min-height:44px;padding:10px 2px;justify-content:center;flex-shrink:0}
 }
 @media(max-width:360px){.brand-logo{width:180px}}
+
+.mobile-nav.open{max-height:calc(100svh - 100px - var(--safe-top) - var(--safe-bottom));overflow-y:auto;overscroll-behavior:contain}
+.mobile-nav .creator-link{display:flex;align-items:center;gap:10px}.mobile-nav .creator-link span{font:12px var(--mono);opacity:.7}

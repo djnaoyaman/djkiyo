@@ -63,9 +63,13 @@ Validation completed for 192/192 source album labels and 3,862/3,862 rows, all 1
 
 ## Launch package
 
-Prepared target: https://djnaoyaman.github.io/djkiyo/
+Published site: https://djnaoyaman.github.io/djkiyo/
 
-GitHub Pages uses `main` / `docs`; `.nojekyll` keeps the committed pages and files intact. The repository remains private until the owner approves public source visibility. A private Pages deployment is not supported by the current account plan.
+GitHub Pages uses `main` / `docs`; `.nojekyll` keeps the committed pages and files intact. The owner approved public source visibility on 2026-12-12, and the repository and site are public. The initial deployment completed successfully at commit `0ab4292537c340e3a529e8906ff2c7077e9c49a7`.
+
+The live launch audit checked 578 URLs against the committed source with no mismatches: 199 indexable HTML pages, the custom 404 page, 199 social images, 178 referenced assets and one intentionally missing URL. The missing URL returned a real HTTP 404 with the custom page. Search-to-track navigation was also checked in the live browser. This verifies the archive and its own assets; external search indexing and analytics receipt are separate checks.
+
+The header's DJ Naoyaman credit, the homepage and mobile menus, reading-page footers and no-JavaScript content link back to MINA. The MINA project listing is recorded in [integration PR #32](https://github.com/djnaoyaman/djnaoyaman.github.io/pull/32). The original preparation patch under `integration/mina/` is retained as a historical record and must not be reapplied to the current MINA source.
 
 - Every indexable page has a unique title, description, canonical URL, OGP/X Card and JSON-LD.
 - All 199 social cards are 1200×630 JPEGs. Recreate them with `python scripts/generate_og.py`; this optional asset task uses Pillow, Inkscape, Inter and Noto Sans CJK JP.

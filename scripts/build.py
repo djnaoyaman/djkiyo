@@ -140,6 +140,7 @@ for path, (title, description) in routes.items():
         fallback = '<main class="wrap static-fallback"><h1>' + esc(title.split(' — ')[0]) + '</h1><p>' + esc(description) + '</p><ul>' + ''.join('<li><a href="/mixes/' + m['id'] + '/">' + esc(m['title']) + '</a></li>' for m in mixes) + '</ul></main>'
         if path == 'about':
             fallback = fallback.replace('</main>', '<section id="keep-this-archive"><h2>このアーカイブを手元に</h2><p>ブラウザのブックマークに保存すると、気になった作品へいつでも戻れます。スマートフォンでは、共有メニューやブラウザのメニューに「ホーム画面に追加」が表示される場合、その項目からアイコンを追加できます。</p></section></main>')
+    fallback = fallback.replace('</main>', '<p><a href="' + esc(CONFIG['parent_url']) + '">DJ Naoyaman / MINA</a></p></main>')
     page = page.replace('</head>', head + '</head>')
     page = page.replace('<noscript>作品一覧の表示にはJavaScriptを有効にしてください。</noscript>', '<noscript><style>#app{display:none}</style>' + fallback + '</noscript>')
     page = re.sub(r'((?:href|src)=")/(?!/)', lambda m: m.group(1) + BASE, page)

@@ -179,5 +179,245 @@
     "formatSource": "https://royalcollective.stores.jp/items/6ab2339d95d929204f686e54",
     "reviewedOn": "2026-12-12",
     "entryCount": 27
+  },
+  "clutter-pack-vol-2-26-summer-edition": {
+    "source": "DJ Naoyaman提供の所蔵トラック表",
+    "orderBasis": "listed",
+    "formatSource": "https://royalcollective.stores.jp/items/6a7ca62d3626e470217d5060",
+    "reviewedOn": "2026-12-12",
+    "entryCount": 27,
+    "work": {
+      "id": "clutter-pack-vol-2-26-summer-edition",
+      "slug": "clutter-pack-vol-2-26-summer-edition",
+      "title": "CLUTTER PACK Vol.2 '26 Summer Edition",
+      "artist": "DJ KIYO",
+      "label": "ROYALTY PRODUCTION",
+      "catalogNumber": "RYTMC-087",
+      "formats": [
+        "MIX CD",
+        "Digital"
+      ],
+      "series": "CLUTTER PACK",
+      "yearBasis": "verified",
+      "yearDisplay": "2026",
+      "sortYear": 2026,
+      "decade": "2020s",
+      "releaseYear": 2026,
+      "releaseDate": null,
+      "releaseNote": "製品CDはRYTMC-087、公式デジタル版はRCMD-075。所蔵表と、各製品版の境界・曲順が同一かは未確認です。",
+      "recordType": "mix",
+      "editorialKind": "release_info",
+      "synopsis": "夏のドライブをテーマにしたCLUTTER PACK第2作。ヒップホップ、R&B、ビート作品をつなぐミックスを、提供された所蔵表の順番でたどります。",
+      "tracks": [],
+      "recordings": [],
+      "tags": [
+        "HIP HOP",
+        "R&B",
+        "BEATS"
+      ],
+      "sourceAlbumLabel": null,
+      "sourceRows": [],
+      "sourceRowCount": 0,
+      "sourceYears": [],
+      "sources": [
+        {
+          "label": "Royal Collective — 製品MIX CD（RYTMC-087）",
+          "url": "https://royalcollective.stores.jp/items/6a7ca62d3626e470217d5060"
+        },
+        {
+          "label": "Royal Collective — デジタル版（RCMD-075）",
+          "url": "https://royalcollective.stores.jp/items/6ab23421ffc6be4ff3ce4058"
+        }
+      ],
+      "editions": [
+        {
+          "name": "公式CD",
+          "year": 2026,
+          "format": "MIX CD · RYTMC-087",
+          "sourceUrl": "https://royalcollective.stores.jp/items/6a7ca62d3626e470217d5060"
+        },
+        {
+          "name": "公式デジタル版",
+          "year": 2026,
+          "format": "デジタル · RCMD-075",
+          "sourceUrl": "https://royalcollective.stores.jp/items/6ab23421ffc6be4ff3ce4058"
+        }
+      ],
+      "editorNotes": [
+        {
+          "title": "CLUTTER PACKの夏仕様",
+          "text": "シリーズ第2作。所蔵表ではSeafood Samが冒頭と最後に登場します。その間にLike、NxWorries、LE$らの曲が並びます。"
+        }
+      ]
+    },
+    "tracks": [
+      {
+        "number": 1,
+        "title": "Water Gun Drive-Bys",
+        "artist": "Seafood Sam",
+        "duration": "1:56"
+      },
+      {
+        "number": 2,
+        "title": "Nothin' To Say",
+        "artist": "Jaywalk And The Cadillacs (Ash Walker & Illa J)",
+        "duration": "2:33"
+      },
+      {
+        "number": 3,
+        "title": "Kane In The Drive Thru",
+        "artist": "A$AP ANT & Lord Fubu",
+        "duration": "1:53"
+      },
+      {
+        "number": 4,
+        "title": "Bender 2 (Featuring Ovrkast)",
+        "artist": "DavidTheTragic",
+        "duration": "0:42"
+      },
+      {
+        "number": 5,
+        "title": "Partywitcha (feat.Phonte & Terrace Martin)",
+        "artist": "Like",
+        "duration": "3:02"
+      },
+      {
+        "number": 6,
+        "title": "Let Me Know (Featuring 3dm. & Emily Lucille)",
+        "artist": "Shiggy",
+        "duration": "2:32"
+      },
+      {
+        "number": 7,
+        "title": "Ride It Out",
+        "artist": "Onra",
+        "duration": "1:26"
+      },
+      {
+        "number": 8,
+        "title": "Cruise (Featuring OLD Orleans)",
+        "artist": "Remey Williams",
+        "duration": "1:37"
+      },
+      {
+        "number": 9,
+        "title": "Washed Gang (Featuring Phonte)",
+        "artist": "Like",
+        "duration": "1:47"
+      },
+      {
+        "number": 10,
+        "title": "The Chase",
+        "artist": "Oriiginelle & Fylta",
+        "duration": "2:29"
+      },
+      {
+        "number": 11,
+        "title": "Midrange God",
+        "artist": "$Hvn",
+        "duration": "1:39"
+      },
+      {
+        "number": 12,
+        "title": "No Other Way (Featuring 2 Chainz)",
+        "artist": "Dave East",
+        "duration": "1:52"
+      },
+      {
+        "number": 13,
+        "title": "Smooth Criminal (Featuring Jalisa)",
+        "artist": "The Musalini & 9th Wonder",
+        "duration": "1:28"
+      },
+      {
+        "number": 14,
+        "title": "Forth & Back (Featuring MoRuf & Ayun Bassa)",
+        "artist": "Like",
+        "duration": "3:52"
+      },
+      {
+        "number": 15,
+        "title": "Distractions",
+        "artist": "NxWorries",
+        "duration": "1:32"
+      },
+      {
+        "number": 16,
+        "title": "Heaven",
+        "artist": "Masego",
+        "duration": "2:29"
+      },
+      {
+        "number": 17,
+        "title": "The Tides Of Time",
+        "artist": "LE$",
+        "duration": "1:01"
+      },
+      {
+        "number": 18,
+        "title": "Coconut Beach",
+        "artist": "LE$",
+        "duration": "3:19",
+        "entryNote": "提供された所蔵表では「Coconut Beach」。別のCD目録では17番と同じ曲名が記載されているため、盤の曲順とは区別しています。",
+        "comparisonUrl": "https://musicbase.net/clutter-pack-vol-2-26-summer-edition-0jcksbx",
+        "creditUrl": "https://www.youtube.com/watch?v=B6no4SiuGUM"
+      },
+      {
+        "number": 19,
+        "title": "Miami Vices",
+        "artist": "3dm.",
+        "duration": "2:13"
+      },
+      {
+        "number": 20,
+        "title": "Don't Tell",
+        "artist": "Snoop Dogg, Warren G, Mauseburg & Nate Dogg",
+        "duration": "1:22",
+        "providedArtist": "Snoop Dogg & Warren G,Mauseburg, Nate Dogg",
+        "creditUrl": "https://www.youtube.com/watch?v=jbg1ilO_lRs"
+      },
+      {
+        "number": 21,
+        "title": "21 Questions",
+        "artist": "Unwrapped",
+        "duration": "2:53"
+      },
+      {
+        "number": 22,
+        "title": "I Wahnt You",
+        "artist": "Jermaine Holmes & Tall Black Guy",
+        "duration": "1:52"
+      },
+      {
+        "number": 23,
+        "title": "A Lovely Day (First Take Remix)",
+        "artist": "Raheem DeVaughn & Bee Boy$Oul",
+        "duration": "5:43"
+      },
+      {
+        "number": 24,
+        "title": "Don't Check Me",
+        "artist": "Larry June",
+        "duration": "2:21"
+      },
+      {
+        "number": 25,
+        "title": "Droogs",
+        "artist": "NxWorries",
+        "duration": "2:54"
+      },
+      {
+        "number": 26,
+        "title": "Move Freely",
+        "artist": "Sweatson Klank",
+        "duration": "2:22"
+      },
+      {
+        "number": 27,
+        "title": "Luv Baby Soft",
+        "artist": "Seafood Sam",
+        "duration": "2:35"
+      }
+    ]
   }
 }

@@ -16,7 +16,8 @@ CONFIG = json.loads((ROOT / 'launch-config.json').read_text())
 ORIGIN = CONFIG['site_url'].rstrip('/')
 BASE = urlsplit(CONFIG['site_url']).path.rstrip('/') + '/'
 UPDATED = CONFIG['updated_date']
-mixes = json.loads((ROOT / 'content/mixes.json').read_text())
+base_mixes = json.loads((ROOT / 'content/mixes.json').read_text())
+mixes = list(base_mixes)
 artwork_hires_raw = (DIST / 'artwork-hires.js').read_text().strip()
 assert artwork_hires_raw.startswith('window.KIYO_ARTWORK=') and artwork_hires_raw.endswith(';')
 artwork_hires = json.loads(artwork_hires_raw[len('window.KIYO_ARTWORK='):-1])
@@ -43,11 +44,19 @@ for mix_id, edition in editions.items():
     assert all(t['artist'].strip() and t['title'].strip() for t in edition['tracks']), mix_id
 collection_editions = json.loads((DIST / 'collection-editions.json').read_text())
 for mix_id, edition in collection_editions.items():
+    work = edition.get('work')
+    if work:
+        assert work['id'] == mix_id and work['recordType'] == 'mix', mix_id
+        assert not any(m['id'] == mix_id for m in mixes), mix_id
+        assert work['sourceAlbumLabel'] is None and work['sourceRowCount'] == 0, mix_id
+        mixes.append(work)
     assert any(m['id'] == mix_id and m['recordType'] == 'mix' for m in mixes), mix_id
     assert mix_id not in editions, mix_id
     ts = edition['tracks']
     assert [t['number'] for t in ts] == list(range(1, edition['entryCount'] + 1)), mix_id
     assert all(t['artist'].strip() and t['title'].strip() and re.fullmatch(r'\d+:[0-5]\d',t['duration']) for t in ts), mix_id
+    public_track_keys = {'number','title','artist','duration','entryNote','providedArtist','providedTitle','comparisonUrl','creditUrl'}
+    assert all(set(t) <= public_track_keys for t in ts), 'Only public editorial metadata may appear in the published tracks'
 shell = (ROOT / 'src/shell.html').read_text().replace('{{APP_BASE}}', BASE)
 security_meta = '\n'.join(line.strip() for line in shell.splitlines()
                           if 'http-equiv="Content-Security-Policy"' in line or 'name="referrer"' in line)
@@ -71,17 +80,17 @@ for m in mixes:
         assert (DIST / m['cover'].lstrip('/')).is_file(), f"Missing artwork: {m['cover']}"
 
 stats = {
-    'catalogPages': len(mixes),
+    'catalogPages': len(base_mixes),
     'sourceAlbums': len(source_mixes),
     'sourceRows': len(source_rows),
-    'relatedWorks': sum(m.get('recordType') == 'related' for m in mixes),
-    'trackEntries': sum(len(m['tracks']) for m in mixes),
-    'recordingFiles': sum(len(m.get('recordings', [])) for m in mixes),
-    'artworkPages': sum(bool(m.get('cover')) for m in mixes),
+    'relatedWorks': sum(m.get('recordType') == 'related' for m in base_mixes),
+    'trackEntries': sum(len(m['tracks']) for m in base_mixes),
+    'recordingFiles': sum(len(m.get('recordings', [])) for m in base_mixes),
+    'artworkPages': sum(bool(m.get('cover')) for m in base_mixes),
 }
 json_options = {'ensure_ascii': False, 'separators': (',', ':')}
 # Acquisition paths stay in the source catalog, outside the public data bundle.
-public_mixes = [{key: value for key, value in mix.items() if key != 'localImagePath'} for mix in mixes]
+public_mixes = [{key: value for key, value in mix.items() if key != 'localImagePath'} for mix in base_mixes]
 (DIST / 'data.js').write_text('window.KIYO_DATA=' + json.dumps(public_mixes, **json_options) + ';\nwindow.KIYO_STATS=' + json.dumps(stats, **json_options) + ';\n')
 
 # Revision-specific asset URLs prevent an old stylesheet/script from mixing with a new page.
@@ -177,7 +186,7 @@ for path, (title, description) in routes.items():
         edition = editions.get(mix['id'])
         owned = collection_editions.get(mix['id'])
         if owned:
-            fallback += '<h2>トラックリスト</h2><p>所蔵データの' + str(owned['entryCount']) + '項目確認。盤面の公式トラック番号・曲順と同一とは確認していません。</p>'
+            fallback += '<h2>トラックリスト</h2><p>所蔵データの' + str(owned['entryCount']) + '項目を掲載。' + ('提供表の上からの掲載順です。' if owned.get('orderBasis') == 'listed' else '所蔵AACの番号順です。') + '盤面の公式トラック番号・曲順と同一とは確認していません。</p>'
             fallback += '<ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + ' (' + esc(t['duration']) + ')</li>' for t in owned['tracks']) + '</ol>'
         elif edition:
             fallback += '<h2>トラックリスト ★</h2><p><a href="' + esc(edition['source']) + '">Discogs — 掲載カセット版の収録曲</a></p>'

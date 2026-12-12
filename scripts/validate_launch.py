@@ -139,7 +139,10 @@ def raster_info(path):
 def main():
     audit = Audit()
     config = json.loads((ROOT / "launch-config.json").read_text(encoding="utf-8"))
-    mixes = json.loads((ROOT / "content/mixes.json").read_text(encoding="utf-8"))
+    base_mixes = json.loads((ROOT / "content/mixes.json").read_text(encoding="utf-8"))
+    editions = json.loads((DOCS / "collection-editions.json").read_text(encoding="utf-8"))
+    supplemental = [entry['work'] for entry in editions.values() if entry.get('work')]
+    mixes = base_mixes + supplemental
     data = (DOCS / "artwork-hires.js").read_text(encoding="utf-8").strip()
     hi = json.loads(data.removeprefix("window.KIYO_ARTWORK=").removesuffix(";"))
     for name, art in hi.items():
@@ -164,9 +167,10 @@ def main():
     expected_images = {str(Path("assets/og") / ((mix["slug"] if mix else route or "home") + ".jpg"))
                        for route in routes for mix in [by_route.get(route)]}
 
-    audit.equal("inventory", len(mixes), 194, "content/mixes.json", "Catalog record count")
-    audit.equal("inventory", len(routes), 199, "docs", "Indexable route count")
-    audit.equal("inventory", len(expected_urls), 199, "docs", "Distinct canonical routes")
+    audit.equal("inventory", len(base_mixes), 194, "content/mixes.json", "Original record count")
+    audit.equal("inventory", len({m['id'] for m in mixes}), len(mixes), "docs/collection-editions.json", "All work IDs must be distinct")
+    audit.equal("inventory", len(routes), 199 + len(supplemental), "docs", "Indexable route count")
+    audit.equal("inventory", len(expected_urls), 199 + len(supplemental), "docs", "Distinct canonical routes")
     audit.equal("inventory", sorted(str(path.relative_to(DOCS)) for path in DOCS.rglob("*.html")),
                 sorted(expected_files), "docs", "HTML output must contain exactly the expected routes and 404")
     audit.check("configuration", site_parts.scheme == "https" and base == "/djkiyo/",
@@ -354,8 +358,8 @@ def main():
                             "analytics_bundles": len(analytics),
                             "status": "passed" if before == len(audit.failures) else "failed"})
 
-    audit.equal("canonical", len(set(canonical_values)), 199, "docs", "Canonical URLs must be unique")
-    audit.equal("metadata", len(set(title_values)), 199, "docs", "Indexable page titles must be unique")
+    audit.equal("canonical", len(set(canonical_values)), len(routes), "docs", "Canonical URLs must be unique")
+    audit.equal("metadata", len(set(title_values)), len(routes), "docs", "Indexable page titles must be unique")
     audit.equal("images", sorted(str(path.relative_to(DOCS)) for path in (DOCS / "assets/og").glob("*.jpg")),
                 sorted(expected_images), "docs/assets/og", "One social image per expected page")
 
@@ -370,7 +374,7 @@ def main():
         locations = [node.findtext(namespace + "loc") for node in sitemap.findall(namespace + "url")]
         audit.equal("sitemap", sitemap.tag, namespace + "urlset", "sitemap.xml", "Sitemap namespace")
         audit.equal("sitemap", Counter(locations), Counter(expected_urls), "sitemap.xml",
-                    "Sitemap must exactly match all 199 canonical routes, without duplicates or 404")
+                    "Sitemap must exactly match all canonical routes, without duplicates or 404")
         for node in sitemap.findall(namespace + "url"):
             audit.equal("sitemap", node.findtext(namespace + "lastmod"), config["updated_date"],
                         node.findtext(namespace + "loc"), "Sitemap lastmod")
@@ -470,7 +474,7 @@ process.stdout.write(JSON.stringify({singlePageViewAfterTwoLoads:true,canonicalL
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "status": "passed" if failed == 0 else "failed",
         "scope": {"mode": "local_generated_artifacts", "site_url": site_url, "output_directory": "docs",
-                  "expected_indexable_pages": 199, "expected_total_html_pages": 200, "network_checks": False},
+                  "expected_indexable_pages": len(routes), "expected_total_html_pages": len(routes) + 1, "network_checks": False},
         "summary": {"assertions_passed": passed, "assertions_failed": failed,
                     "pages_checked": len(audit.pages), "internal_references_checked": audit.internal_references,
                     "distinct_referenced_files": len(audit.assets), "raster_images_inspected": len(audit.images),

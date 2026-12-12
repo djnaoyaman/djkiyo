@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T03:23:16.664211+00:00",
+  "generated_at": "2026-12-12T03:25:23.319812+00:00",
   "status": "passed",
   "scope": {
     "mode": "local_generated_artifacts",
     "site_url": "https://djnaoyaman.github.io/djkiyo/",
     "output_directory": "docs",
-    "expected_indexable_pages": 199,
-    "expected_total_html_pages": 200,
+    "expected_indexable_pages": 200,
+    "expected_total_html_pages": 201,
     "network_checks": false
   },
   "summary": {
-    "assertions_passed": 34554,
+    "assertions_passed": 34721,
     "assertions_failed": 0,
-    "pages_checked": 200,
-    "internal_references_checked": 5808,
-    "distinct_referenced_files": 581,
-    "raster_images_inspected": 202,
-    "social_images_expected": 199,
-    "text_files_scanned_for_legacy_hosts": 225
+    "pages_checked": 201,
+    "internal_references_checked": 5835,
+    "distinct_referenced_files": 583,
+    "raster_images_inspected": 203,
+    "social_images_expected": 200,
+    "text_files_scanned_for_legacy_hosts": 226
   },
   "checks": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "name": "analytics_tags",
-      "passed": 1400,
+      "passed": 1407,
       "failed": 0
     },
     {
@@ -38,12 +38,12 @@
     },
     {
       "name": "asset_revisions",
-      "passed": 1393,
+      "passed": 1400,
       "failed": 0
     },
     {
       "name": "canonical",
-      "passed": 201,
+      "passed": 202,
       "failed": 0
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "name": "image_dimensions",
-      "passed": 404,
+      "passed": 406,
       "failed": 0
     },
     {
@@ -68,22 +68,22 @@
     },
     {
       "name": "internal_references",
-      "passed": 17424,
+      "passed": 17505,
       "failed": 0
     },
     {
       "name": "inventory",
-      "passed": 4,
+      "passed": 5,
       "failed": 0
     },
     {
       "name": "json_ld",
-      "passed": 4889,
+      "passed": 4913,
       "failed": 0
     },
     {
       "name": "legacy_urls",
-      "passed": 225,
+      "passed": 226,
       "failed": 0
     },
     {
@@ -93,7 +93,7 @@
     },
     {
       "name": "metadata",
-      "passed": 4981,
+      "passed": 5006,
       "failed": 0
     },
     {
@@ -103,12 +103,12 @@
     },
     {
       "name": "sitemap",
-      "passed": 201,
+      "passed": 202,
       "failed": 0
     },
     {
       "name": "social_metadata",
-      "passed": 3383,
+      "passed": 3400,
       "failed": 0
     }
   ],
@@ -1898,6 +1898,15 @@
     {
       "file": "mixes/onsen-mix-2-cded8db3/index.html",
       "url": "https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/clutter-pack-vol-2-26-summer-edition/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-vol-2-26-summer-edition/",
       "indexable": true,
       "json_ld_documents": 2,
       "ga_loaders": 1,

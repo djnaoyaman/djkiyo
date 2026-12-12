@@ -12,6 +12,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 import json
+import hashlib
 from pathlib import Path
 import re
 import shutil
@@ -139,6 +140,17 @@ def main():
     audit = Audit()
     config = json.loads((ROOT / "launch-config.json").read_text(encoding="utf-8"))
     mixes = json.loads((ROOT / "content/mixes.json").read_text(encoding="utf-8"))
+    data = (DOCS / "artwork-hires.js").read_text(encoding="utf-8").strip()
+    hi = json.loads(data.removeprefix("window.KIYO_ARTWORK=").removesuffix(";"))
+    for name, art in hi.items():
+        f = DOCS / art['cover'].lstrip('/')
+        audit.equal("artwork_hires", hashlib.sha256(f.read_bytes()).hexdigest(), art["sha256"], name, "Published master hash")
+        audit.check("artwork_hires", art["width"] >= art["previousPixels"][0] and art["height"] >= art["previousPixels"][1], name, "Better resolution on both axes")
+        html = (DOCS / "mixes" / name / "index.html").read_text()
+        if art['kind'] == 'reconstruction':
+            audit.check("artwork_hires", '写真をもとにAIで再現' in html and art['referencePhoto'] in html, name, "No-JavaScript reconstruction caption and source photo")
+        else:
+            audit.check("artwork_hires", art['sourceUrl'] in html, name, "No-JavaScript source credit")
     site_url = config["site_url"].rstrip("/") + "/"
     site_parts = urlsplit(site_url)
     site_origin = (site_parts.scheme, site_parts.netloc)
@@ -315,7 +327,9 @@ def main():
                     audit.equal("json_ld", webpage.get("mainEntity"), {"@id": canonical + "#work"},
                                 relative, "Page must reference its work")
                     if mix.get("cover"):
-                        cover_url = site_url + mix["cover"].lstrip("/")
+                        upgrade = hi.get(mix["id"])
+                        cover = upgrade["cover"] if upgrade and upgrade["kind"] != "reconstruction" else mix["cover"]
+                        cover_url = site_url + cover.lstrip("/")
                         audit.equal("json_ld", work.get("image"), cover_url, relative, "Work image must match local jacket")
                         internal(cover_url, canonical, relative + " JSON-LD jacket")
                     breadcrumb = next((doc for doc in json_documents if doc.get("@type") == "BreadcrumbList"), {})

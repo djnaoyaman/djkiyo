@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T03:19:17.828834+00:00",
+  "generated_at": "2026-12-12T03:23:16.664211+00:00",
   "status": "passed",
   "scope": {
     "mode": "local_generated_artifacts",
@@ -11,14 +11,14 @@
     "network_checks": false
   },
   "summary": {
-    "assertions_passed": 32809,
+    "assertions_passed": 34554,
     "assertions_failed": 0,
     "pages_checked": 200,
-    "internal_references_checked": 5302,
-    "distinct_referenced_files": 569,
+    "internal_references_checked": 5808,
+    "distinct_referenced_files": 581,
     "raster_images_inspected": 202,
     "social_images_expected": 199,
-    "text_files_scanned_for_legacy_hosts": 224
+    "text_files_scanned_for_legacy_hosts": 225
   },
   "checks": [
     {
@@ -32,8 +32,13 @@
       "failed": 0
     },
     {
+      "name": "artwork_hires",
+      "passed": 27,
+      "failed": 0
+    },
+    {
       "name": "asset_revisions",
-      "passed": 1194,
+      "passed": 1393,
       "failed": 0
     },
     {
@@ -63,7 +68,7 @@
     },
     {
       "name": "internal_references",
-      "passed": 15906,
+      "passed": 17424,
       "failed": 0
     },
     {
@@ -78,7 +83,7 @@
     },
     {
       "name": "legacy_urls",
-      "passed": 224,
+      "passed": 225,
       "failed": 0
     },
     {

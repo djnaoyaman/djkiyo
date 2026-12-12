@@ -91,3 +91,7 @@ The header's DJ Naoyaman credit, the homepage and mobile menus, reading-page foo
 ### Owned digital tracklist records
 
 `docs/collection-editions.json` keeps owner-provided numbered tracklists separate from the Discogs cassette lane. Completeness of provided item numbering does not justify a star when release tracklists differ. NEO COMFORT 14 has 27 entries (26 and 27 share a title, with differing durations). No private library timestamps, upload state or audio is published.
+
+### High-resolution artwork
+
+Original, edition-matched labels or publisher photographs take priority. The high-resolution source and edition metadata are recorded separately in `docs/artwork-hires.js`. Originals are kept at source pixel dimensions (WebP copies where appropriate); smaller displays may load a 640-pixel rendition. Each detail page offers its full-size version. Two photo-based reconstructions are explicitly marked wherever shown, with the source photo still accessible. They are not used as original jackets in structured metadata. The previous files and the track and recording data are preserved.

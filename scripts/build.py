@@ -17,6 +17,21 @@ ORIGIN = CONFIG['site_url'].rstrip('/')
 BASE = urlsplit(CONFIG['site_url']).path.rstrip('/') + '/'
 UPDATED = CONFIG['updated_date']
 mixes = json.loads((ROOT / 'content/mixes.json').read_text())
+artwork_hires_raw = (DIST / 'artwork-hires.js').read_text().strip()
+assert artwork_hires_raw.startswith('window.KIYO_ARTWORK=') and artwork_hires_raw.endswith(';')
+artwork_hires = json.loads(artwork_hires_raw[len('window.KIYO_ARTWORK='):-1])
+mix_by_id = {m['id']: m for m in mixes}
+for name, image in artwork_hires.items():
+    mix = mix_by_id[name]
+    assert image['kind'] in {'original','detail','reconstruction'}
+    assert image['previous'] == mix['cover']
+    for key in ['cover','previous','referencePhoto','preview']:
+        if image.get(key):
+            assert image[key].startswith('/assets/') and '..' not in image[key]
+            assert (DIST / image[key].lstrip('/')).is_file(), image[key]
+    assert image['width'] > 0 and image['height'] > 0
+    assert image['sourceUrl'].startswith('https://') and image['sourceName'] and image.get('edition')
+    assert image['kind'] != 'reconstruction' or image.get('referencePhoto')
 editions = json.loads((DIST / 'cassette-editions.json').read_text())
 for mix_id, edition in editions.items():
     assert any(m['id'] == mix_id and m['recordType'] == 'mix' for m in mixes), mix_id
@@ -70,7 +85,7 @@ public_mixes = [{key: value for key, value in mix.items() if key != 'localImageP
 (DIST / 'data.js').write_text('window.KIYO_DATA=' + json.dumps(public_mixes, **json_options) + ';\nwindow.KIYO_STATS=' + json.dumps(stats, **json_options) + ';\n')
 
 # Revision-specific asset URLs prevent an old stylesheet/script from mixing with a new page.
-for asset in ('data.js', 'app.js', 'gallery.js', 'styles.css', 'gallery.css', 'analytics.js'):
+for asset in ('data.js', 'artwork-hires.js', 'app.js', 'gallery.js', 'styles.css', 'gallery.css', 'analytics.js'):
     revision = hashlib.sha256((DIST / asset).read_bytes()).hexdigest()[:12]
     shell = shell.replace('/' + asset + '"', '/' + asset + '?v=' + revision + '"')
 
@@ -125,7 +140,9 @@ for path, (title, description) in routes.items():
         work = {'@type':'CreativeWork' if mix.get('recordType') == 'related' else 'MusicPlaylist',
             '@id':canonical+'#work','name':mix['title'],'url':canonical,'description':mix['synopsis']}
         if mix.get('cover'):
-            work['image'] = ORIGIN + mix['cover']
+            render_image = artwork_hires.get(mix['id'])
+            # A reconstruction is not an archival image in structured discovery.
+            work['image'] = ORIGIN + (render_image['cover'] if render_image and render_image['kind'] != 'reconstruction' else mix['cover'])
         # Catalog dates and source rows are not asserted as release dates or track counts.
         if mix.get('releaseDate') and re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(mix['releaseDate'])):
             work['datePublished'] = mix['releaseDate']
@@ -145,6 +162,18 @@ for path, (title, description) in routes.items():
         head += '<script type="application/ld+json">' + json.dumps(breadcrumbs, **json_options).replace('</', '<\\/') + '</script>\n'
         fallback = '<main class="wrap static-fallback"><nav><a href="/archive/">作品一覧</a> › ' + esc(mix['title']) + '</nav><h1>' + esc(mix['title']) + '</h1><p>' + esc(mix['synopsis']) + '</p>'
         fallback += '<h2>基本情報</h2><p>' + esc(mix['yearDisplay']) + ('（所蔵リストの登録年）' if mix.get('yearBasis') == 'catalog' else '') + ' ／ ' + esc(' / '.join(mix.get('formats', [])) or 'フォーマット未確認') + '</p>'
+        hi = artwork_hires.get(mix['id'])
+        cover = hi['cover'] if hi else mix.get('cover')
+        if cover:
+            status = {'reconstruction':'写真をもとにAIで再現（原画像ではありません）','detail':'実物写真のジャケット部分','original':'高解像度の掲載画像'}.get(hi['kind'],'') if hi else ''
+            fallback += '<figure class="artwork-fallback"><img src="' + esc(cover) + '" alt="' + esc(mix['title'] + 'のジャケット' + ('（' + status + '）' if status else '')) + '" loading="lazy"><figcaption>'
+            if status:
+                fallback += '<strong>' + esc(status) + '</strong>　'
+            fallback += '<a href="' + esc(cover) + '">画像を原寸で開く</a>'
+            if hi:
+                original = hi.get('referencePhoto') or hi['previous']
+                fallback += '　<a href="' + esc(original) + '">元画像</a>　<a href="' + esc(hi['sourceUrl']) + '">画像出典</a>'
+            fallback += '</figcaption></figure>'
         edition = editions.get(mix['id'])
         owned = collection_editions.get(mix['id'])
         if owned:

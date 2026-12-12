@@ -55,9 +55,8 @@
 .tracklist-complete{display:inline-block;margin-inline-start:.45em;color:#976605;font-size:.72em;vertical-align:middle;white-space:nowrap}
 .gallery-title .tracklist-complete{color:#ffcf66;text-shadow:0 1px 5px #000}
 
-/* Preserve archival aspect ratios; disclose a re-created cover wherever it is featured. */
+/* Preserve archival aspect ratios and access to full-size cover references. */
 .series-covers .series-art {position:relative}
-.artwork-reconstruction {position:absolute;top:.45rem;right:.45rem;padding:.25rem .42rem;background:#191916;color:#fff;font-size:.72rem;line-height:1.25;z-index:1}
 .artwork-zoom {display:inline-block;margin-block:.35rem;font-weight:700;text-underline-offset:.17em}
 .artwork-fallback {margin:1.2rem 0}
 .artwork-fallback img {display:block;width:min(100%, 40rem);height:auto;object-fit:contain;margin-bottom:.45rem}

@@ -74,20 +74,18 @@
   const external = (url,label,cls='small-link') => url ? `<a class="${cls}" href="${e(url)}" target="_blank" rel="noopener noreferrer">${label}<span class="visually-hidden">（別のタブで開く）</span></a>` : `<span>${label}</span>`;
   const icon = name => ({search:'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>',grid:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>',list:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></svg>',menu:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>'})[name] || '';
   const highArtwork = m => window.KIYO_ARTWORK?.[m.id];
-  const reconstructionLabel = m => highArtwork(m)?.kind === 'reconstruction'
-    ? '<span class="artwork-reconstruction">AI再現</span>' : '';
   function artwork(m,opts={}) {
     const hi = highArtwork(m);
     const widths=hi?.preview && !opts.priority
       ? ` srcset="${e(appUrl(hi.preview))} 640w, ${e(appUrl(hi.cover))} ${Number(hi.width)}w" sizes="${opts.decorative?'(max-width: 600px) 59vw, (max-width: 900px) 43vw, (min-width: 1500px) 500px, 33vw':'(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 25vw'}"`
       : '';
-    if(hi) return `<img src="${e(appUrl(hi.cover))}"${widths} alt="${opts.decorative?'':e(m.title+'のジャケット'+(hi.kind==='reconstruction'?'（写真をもとにAIで再現）':''))}" width="${Number(hi.width)}" height="${Number(hi.height)}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
+    if(hi) return `<img src="${e(appUrl(hi.cover))}"${widths} alt="${opts.decorative?'':e(m.title+(hi.kind==='reconstruction'?'のジャケット参考画像':'のジャケット'))}" width="${Number(hi.width)}" height="${Number(hi.height)}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
     if(m.cover) return `<img src="${e(appUrl(m.cover))}" alt="${opts.decorative?'':e(m.imageAlt || m.title+'のジャケット')}" width="${m.imageWidth || 600}" height="${m.imageHeight || 600}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
     const hue = [...m.id].reduce((n,c)=>n+c.charCodeAt(0),0) % 75 + 20;
     return `<div class="catalog-sleeve" style="--sleeve-hue:${hue}" ${opts.decorative?'aria-hidden="true"':'role="img" aria-label="'+e(m.title)+' — ジャケット未確認"'}><span class="sleeve-top">DJ KIYO / COLLECTION</span><strong>${e(m.title)}</strong><span class="sleeve-bottom"><span>NO. ${String(m.sourceAlbumOrdinal || MIXES.indexOf(m)+1).padStart(3,'0')}</span><span>ジャケット未確認</span></span></div>`;
   }
   window.KIYO_GALLERY=GALLERY;
-  window.KIYO_UI={artwork,formatLabel,caption,mixUrl,appUrl,highArtwork};
+  window.KIYO_UI={artwork,formatLabel,caption,mixUrl,appUrl};
   const navLinks=[['/archive/','ARCHIVE'],['/series/','SERIES'],['/tracks/','TRACKS'],['/about/','ABOUT']];
   const active=PATH.startsWith('/mixes/')?'/archive':PATH;
   const nav=()=>navLinks.map(([url,label])=>`<a href="${e(appUrl(url))}" ${active===url.slice(0,-1)?'aria-current="page"':''}>${label}</a>`).join('');
@@ -100,7 +98,7 @@
   const crumbs=items=>`<nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="${appUrl('/')}">ホーム</a></li>${items.map(it=>`<li>${it.url?`<a href="${e(appUrl(it.url))}">${e(it.title)}</a>`:`<span aria-current="page">${e(it.title)}</span>`}</li>`).join('')}</ol></nav>`;
   function card(m) {
     const status=completeTracklistLabel(m)?'':m.recordType==='related'?'関連作品':m.editorialKind==='original_notes'?'TRACKLIST + NOTES':m.tracks.length?'TRACKLIST':m.recordings?.length?'RECORDING LOG':'';
-    return `<article class="mix-card"><a href="${mixUrl(m)}" aria-label="${e(m.title+(m.subtitle?' '+m.subtitle:''))}の作品情報"><div class="cover-wrap">${artwork(m)}${status?`<span class="cover-state">${status}</span>`:''}${reconstructionLabel(m)}</div><div class="card-meta"><span>${e(formatLabel(m))}</span></div><h3>${e(m.title)}${completeTracklistMark(m)}</h3>${m.subtitle?`<p class="subtitle">${e(m.subtitle)}</p>`:''}<p class="card-foot">${e(m.series)}${m.tracks.length?' · 曲目'+m.tracks.length+'項目':''}${m.recordings?.length?' · 音源記録'+m.recordings.length+'件':''}</p></a></article>`;
+    return `<article class="mix-card"><a href="${mixUrl(m)}" aria-label="${e(m.title+(m.subtitle?' '+m.subtitle:''))}の作品情報"><div class="cover-wrap">${artwork(m)}${status?`<span class="cover-state">${status}</span>`:''}</div><div class="card-meta"><span>${e(formatLabel(m))}</span></div><h3>${e(m.title)}${completeTracklistMark(m)}</h3>${m.subtitle?`<p class="subtitle">${e(m.subtitle)}</p>`:''}<p class="card-foot">${e(m.series)}${m.tracks.length?' · 曲目'+m.tracks.length+'項目':''}${m.recordings?.length?' · 音源記録'+m.recordings.length+'件':''}</p></a></article>`;
   }
   const options=(values,first)=>`<option value="">${first}</option>${values.map(v=>`<option value="${e(v)}">${e(v)}</option>`).join('')}`;
   const decades=[...new Set(MIXES.map(m=>m.decade).filter(Boolean))].sort();
@@ -116,12 +114,12 @@
         return `<li class="gallery-title-row ${i===initialIndex?'is-active':''}" data-mix-index="${i}"><a href="${mixUrl(m)}" class="gallery-title-link" data-gallery-link="${i}" title="${e(fullTitle)}" aria-label="${e(fullTitle+(completeTracklistLabel(m)?'、'+completeTracklistLabel(m):'')+'。作品を読む')}" ${i===initialIndex?'aria-current="true"':''}><span class="gallery-title">${e(fullTitle)}${completeTracklistMark(m)}</span></a></li>`;
       }).join('')}</ol></div>
       <div class="gallery-scroll-cue" aria-hidden="true">Swipe to explore</div>
-      <div class="gallery-bottom"><div class="gallery-current"><div class="gallery-count"><span id="gallery-number">${String(initialIndex+1).padStart(3,'0')}</span><span class="gallery-divider">/</span><span>${GALLERY.length}</span></div><p class="visually-hidden" id="gallery-current-caption">${caption(first)}</p><p id="gallery-artwork-note" class="gallery-artwork-note" ${highArtwork(first)?.kind==='reconstruction'?'':'hidden'}>ジャケットはAI再現</p></div><div class="gallery-controls"><button id="gallery-prev" aria-label="前の作品" ${initialIndex===0?'disabled':''}>Prev</button><button id="gallery-next" aria-label="次の作品">Next</button><button id="gallery-motion" aria-pressed="false">動きを止める</button></div><a class="gallery-open" id="gallery-open" href="${mixUrl(first)}">作品を読む</a></div>
+      <div class="gallery-bottom"><div class="gallery-current"><div class="gallery-count"><span id="gallery-number">${String(initialIndex+1).padStart(3,'0')}</span><span class="gallery-divider">/</span><span>${GALLERY.length}</span></div><p class="visually-hidden" id="gallery-current-caption">${caption(first)}</p></div><div class="gallery-controls"><button id="gallery-prev" aria-label="前の作品" ${initialIndex===0?'disabled':''}>Prev</button><button id="gallery-next" aria-label="次の作品">Next</button><button id="gallery-motion" aria-pressed="false">動きを止める</button></div><a class="gallery-open" id="gallery-open" href="${mixUrl(first)}">作品を読む</a></div>
       <p class="visually-hidden" id="gallery-live" aria-live="polite"></p>
     </section></main>`;
   }
   function archive(){return `<main id="main" class="archive-page wrap">${crumbs([{title:'作品一覧'}])}<section class="page-heading"><p class="eyebrow">THE COLLECTION</p><h1 class="display">MIX ARCHIVE</h1><p>一枚ずつ、聴き直すための棚。<br>DJ Naoyamanの所蔵リスト${sourceCount}件と、調査で加えた${MIXES.length-sourceCount}作品を掲載しています。</p><div class="archive-stats"><span><strong>${num(MIXES.length)}</strong> 掲載ページ</span><span><strong>${num(sourceRows)}</strong> 元リストの収録情報</span><a href="${appUrl('/archive/?type=related')}">うち${relatedCount}件は関連作品の記録</a></div></section><section class="section" aria-label="作品一覧">${catalog()}</section></main>`;}
-  function seriesPage(){const names=[...new Set(MIXES.map(m=>m.series))];return `<main id="main" class="wrap">${crumbs([{title:'シリーズ・レーベル一覧'}])}<section class="page-heading"><p class="eyebrow">ANOTHER WAY INTO THE COLLECTION</p><h1 class="display">SERIES & LABEL</h1><p>同じ名前のもとに集まったミックスを、並べて眺める。<br>作品名のシリーズ表記と、確認済みのレーベルを入口にまとめました。</p></section><div class="series-grid">${names.map(name=>{const ms=MIXES.filter(m=>m.series===name),art=[...ms].sort((a,b)=>Boolean(b.cover)-Boolean(a.cover)).slice(0,2);return `<section class="series-card"><h2>${e(name)}</h2><p>掲載 ${ms.length} 件</p><a href="${appUrl('/archive/')}?series=${encodeURIComponent(name)}" aria-label="${e(name)}の作品一覧"><div class="series-covers">${art.map(m=>`<div class="series-art">${artwork(m)}${reconstructionLabel(m)}</div>`).join('')}</div><span class="text-link">このシリーズを見る</span></a></section>`}).join('')}</div></main>`;}
+  function seriesPage(){const names=[...new Set(MIXES.map(m=>m.series))];return `<main id="main" class="wrap">${crumbs([{title:'シリーズ・レーベル一覧'}])}<section class="page-heading"><p class="eyebrow">ANOTHER WAY INTO THE COLLECTION</p><h1 class="display">SERIES & LABEL</h1><p>同じ名前のもとに集まったミックスを、並べて眺める。<br>作品名のシリーズ表記と、確認済みのレーベルを入口にまとめました。</p></section><div class="series-grid">${names.map(name=>{const ms=MIXES.filter(m=>m.series===name),art=[...ms].sort((a,b)=>Boolean(b.cover)-Boolean(a.cover)).slice(0,2);return `<section class="series-card"><h2>${e(name)}</h2><p>掲載 ${ms.length} 件</p><a href="${appUrl('/archive/')}?series=${encodeURIComponent(name)}" aria-label="${e(name)}の作品一覧"><div class="series-covers">${art.map(m=>`<div class="series-art">${artwork(m)}</div>`).join('')}</div><span class="text-link">このシリーズを見る</span></a></section>`}).join('')}</div></main>`;}
   function tracksPage(){return `<main id="main" class="wrap">${crumbs([{title:'収録曲索引'}])}<section class="page-heading"><p class="eyebrow">FROM A TRACK TO A MIX</p><h1 class="display">TRACK INDEX</h1><p>曲名やアーティスト名から、その曲が入った一枚へ。<br>曲名とアーティストを記載した${num(namedTracks.length)}項目を索引化しています。同じ表記の曲はまとめて表示します。</p><p class="catalog-caveat">曲名未確認の項目と、A面・全編などの音源ファイルは各作品ページに掲載しています。</p></section><label class="search-field block-search"><span class="visually-hidden">曲名またはアーティスト名を検索</span>${icon('search')}<input id="track-index-search" type="search" placeholder="例　Common、Gang Starr、Resurrection" autocomplete="off"></label><p class="result-count index-count" id="index-count" aria-live="polite"></p><div id="track-index-results" class="track-index-results"></div><nav class="pagination" id="track-pages" aria-label="収録曲索引のページ"></nav></main>`;}
   function trackRow(t,m){
     const search='https://www.whosampled.com/search/?q='+encodeURIComponent(t.artist+' '+t.title);
@@ -150,11 +148,11 @@
     const hi=highArtwork(m), enlarged=hi?.cover || m.cover;
     const zoom=external(appUrl(enlarged), '画像を原寸で開く','artwork-zoom');
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;
-    const edition=e(hi.edition);
+    const edition=hi.kind==='reconstruction'?'':e(hi.edition)+'<br>';
     const original=external(appUrl(hi.referencePhoto || hi.previous), hi.referencePhoto?'元の写真を見る':'従来の画像を見る','artwork-zoom');
     const credit=e(hi.credit || m.artworkCredit || "");
-    const status=hi.kind==='reconstruction'?'<strong>写真をもとにAIで再現</strong>（原画像ではありません）<br>':hi.kind==='detail'?'実物写真からジャケット部分を抜粋。<br>':'';
-    return `${status}${edition}<br>画像出典　${external(hi.sourceUrl,e(hi.sourceName),'')}${credit?' ／ Artwork by '+credit:''}<br>${zoom}　${original}`;
+    const status=hi.kind==='detail'?'実物写真からジャケット部分を抜粋。<br>':'';
+    return `${status}${edition}${hi.kind==='reconstruction'?'参照写真':'画像出典'}　${external(hi.sourceUrl,e(hi.sourceName),'')}${credit?' ／ Artwork by '+credit:''}<br>${zoom}　${original}`;
   }
   function mixPage(m){
     const related=MIXES.filter(x=>x.id!==m.id && x.recordType===m.recordType).sort((a,b)=>(b.series===m.series)-(a.series===m.series) || Boolean(b.cover)-Boolean(a.cover)).slice(0,4);

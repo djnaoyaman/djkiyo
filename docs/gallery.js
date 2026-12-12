@@ -21,7 +21,6 @@
     const openLink = document.getElementById('gallery-open');
     const number = document.getElementById('gallery-number');
     const caption = document.getElementById('gallery-current-caption');
-    const artworkNote = document.getElementById('gallery-artwork-note');
     const live = document.getElementById('gallery-live');
     const media = window.matchMedia('(prefers-reduced-motion: reduce)');
     const clamp = (value,low,high) => Math.min(high,Math.max(low,value));
@@ -98,7 +97,6 @@
       if (link) { link.tabIndex = 0; link.setAttribute('aria-current','true'); }
       if (number) number.textContent = String(index + 1).padStart(String(mixes.length).length,'0');
       if (caption) caption.textContent = ui.formatLabel ? ui.formatLabel(mix) : (mix.formats || []).join(' / ');
-      if (artworkNote) artworkNote.hidden = ui.highArtwork?.(mix)?.kind !== 'reconstruction';
       if (openLink) openLink.href = ui.mixUrl ? ui.mixUrl(mix) : link?.href || openLink.href;
       if (previousButton) previousButton.disabled = index === 0;
       if (nextButton) nextButton.disabled = index === mixes.length - 1;

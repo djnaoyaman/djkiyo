@@ -174,14 +174,14 @@ for path, (title, description) in routes.items():
         hi = artwork_hires.get(mix['id'])
         cover = hi['cover'] if hi else mix.get('cover')
         if cover:
-            status = {'reconstruction':'写真をもとにAIで再現（原画像ではありません）','detail':'実物写真のジャケット部分','original':'高解像度の掲載画像'}.get(hi['kind'],'') if hi else ''
-            fallback += '<figure class="artwork-fallback"><img src="' + esc(cover) + '" alt="' + esc(mix['title'] + 'のジャケット' + ('（' + status + '）' if status else '')) + '" loading="lazy"><figcaption>'
+            status = {'detail':'実物写真のジャケット部分','original':'高解像度の掲載画像'}.get(hi['kind'],'') if hi else ''
+            fallback += '<figure class="artwork-fallback"><img src="' + esc(cover) + '" alt="' + esc(mix['title'] + ('のジャケット参考画像' if hi and hi['kind'] == 'reconstruction' else 'のジャケット')) + '" loading="lazy"><figcaption>'
             if status:
                 fallback += '<strong>' + esc(status) + '</strong>　'
             fallback += '<a href="' + esc(cover) + '">画像を原寸で開く</a>'
             if hi:
                 original = hi.get('referencePhoto') or hi['previous']
-                fallback += '　<a href="' + esc(original) + '">元画像</a>　<a href="' + esc(hi['sourceUrl']) + '">画像出典</a>'
+                fallback += '　<a href="' + esc(original) + '">' + ('元の写真を見る' if hi.get('referencePhoto') else '従来の画像を見る') + '</a>　<a href="' + esc(hi['sourceUrl']) + '">画像出典</a>'
             fallback += '</figcaption></figure>'
         edition = editions.get(mix['id'])
         owned = collection_editions.get(mix['id'])

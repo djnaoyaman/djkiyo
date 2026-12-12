@@ -151,7 +151,7 @@ def main():
         audit.check("artwork_hires", art["width"] >= art["previousPixels"][0] and art["height"] >= art["previousPixels"][1], name, "Better resolution on both axes")
         html = (DOCS / "mixes" / name / "index.html").read_text()
         if art['kind'] == 'reconstruction':
-            audit.check("artwork_hires", '写真をもとにAIで再現' in html and art['referencePhoto'] in html, name, "No-JavaScript reconstruction caption and source photo")
+            audit.check("artwork_hires", 'AIで再現' not in html and 'AI再現' not in html and '元の写真を見る' in html and art['referencePhoto'] in html, name, "No visible treatment label; source photo preserved")
         else:
             audit.check("artwork_hires", art['sourceUrl'] in html, name, "No-JavaScript source credit")
     site_url = config["site_url"].rstrip("/") + "/"

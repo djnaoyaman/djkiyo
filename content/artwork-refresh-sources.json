@@ -1,0 +1,4327 @@
+{
+  "checkedAt": "2026-12-12",
+  "catalogPages": 194,
+  "replacedImages": 67,
+  "newImages": 73,
+  "updatedImages": 140,
+  "artworkPages": 149,
+  "missingImages": 45,
+  "sources": {
+    "ディスクユニオン": 55,
+    "WENOD": 64,
+    "桑澤良治 / eightgraphics（foriio）": 1,
+    "maniax キドアイラク（所蔵品の写真）": 13,
+    "EBBTIDE RECORDS": 1,
+    "maniax キドアイラク": 2,
+    "Honey Records": 1,
+    "Royal Collective / Bandcamp": 2,
+    "Apple Music": 1
+  },
+  "policy": "作品・巻数・掲載版を照合した原画像をそのまま掲載。撮影用の余白がないジャケットを優先し、図案に含まれる白地を保持。",
+  "items": [
+    {
+      "id": "unbelievable",
+      "title": "UNBELIEVABLE",
+      "productTitle": "ＵＮＢＥＬＩＥＶＡＢＬＥ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001225176",
+      "imageUrl": "https://diskunion.net/product/1001225176/jacket/1001225176.webp",
+      "artworkEdition": "MONEYMAKER presentsのCD復刻版ジャケット",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＵＮＢＥＬＩＥＶＡＢＬＥ」と所蔵作品「UNBELIEVABLE」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 16526,
+      "sha256": "8c176e02b2f35fb1a052c6342c94dafce7b87a92e8bf45adaa4a6644c4ea494c",
+      "cover": "/assets/artwork/unbelievable-8c176e02b2f3.webp",
+      "previousCover": "/assets/unbelievable-note.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 1.0,
+        "whiteBorderPixelsTRBL": [
+          13,
+          26,
+          13,
+          29
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "neo-comfort-14",
+      "title": "NEO COMFORT 14",
+      "productTitle": "DJ KIYO - NEO COMFORT 14 -NEW DAWN- [MIX CD] ROYALTY PRODUCTION (2026)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=193630238",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/193630238.png?cmsp_timestamp=20260923083130",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 304766,
+      "sha256": "bb1fe413c604c327fc47b0e9a29a3d5d44caea02b2699b20303429665b7f0d0a",
+      "cover": "/assets/artwork/neo-comfort-14-bb1fe413c604.png",
+      "previousCover": "/assets/neo-comfort-14.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "unstoppable",
+      "title": "UNSTOPPABLE",
+      "productTitle": "UNSTOPPABLE",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001240838",
+      "imageUrl": "https://diskunion.net/product/1001240838/jacket/1001240838.webp",
+      "artworkEdition": "MONEYMAKER presentsのCD復刻版ジャケット",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「UNSTOPPABLE」と所蔵作品「UNSTOPPABLE」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 13460,
+      "sha256": "c1213eb74e8def65c1af2d046c796a94e08af1b17894464726c32c6b747a02bf",
+      "cover": "/assets/artwork/unstoppable-c1213eb74e8d.webp",
+      "previousCover": "/assets/unstoppable-note.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0044,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "royalty-30th-anniv",
+      "title": "ROYALTY 30TH ANNIV. MIX",
+      "productTitle": "DJ KIYO - ROYALTY 30th ANNIV. MIX [MIX CD] ROYALTY PRODUCTION (2026)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=191728237",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/191728237.png?cmsp_timestamp=20260505084057",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。 ROYALTYの青いロゴと白地が元のジャケット図案。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 45279,
+      "sha256": "b7c2d6240f4fc45ff9f6c92fce26f01c980ab9226db3ef139f932bcd3b4380d1",
+      "cover": "/assets/artwork/royalty-30th-anniv-b7c2d6240f4f.png",
+      "previousCover": "/assets/royalty-30th-anniv.png",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-13-8",
+      "title": "NEO COMFORT 13.8",
+      "productTitle": "DJ KIYO - NEO COMFORT 13.8 \"CHRISTMAS EDITION\" [MIX CD] ROYALTY PRODUCTION (2025)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=189433249",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/189433249.png?cmsp_timestamp=20251119223029",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。 13.8は赤い額縁・薄いベージュ背景を含む元のジャケット図案。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 344068,
+      "sha256": "c7e301994a73b9059fc6ebaa4b3868e30a19346a832cec71cf52bed15426b9c0",
+      "cover": "/assets/artwork/neo-comfort-13-8-c7e301994a73.png",
+      "previousCover": "/assets/neo-comfort-13-8.png",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "summer-madness-6",
+      "title": "SUMMER MADNESS VOL.6",
+      "productTitle": "DJ KIYO - SUMMER MADNESS Vol.6 [MIX CD] ROYALTY PRODUCTION (2025)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=187468928",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/187468928.jpg?cmsp_timestamp=20250707081811",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 634,
+        "height": 640
+      },
+      "bytes": 53363,
+      "sha256": "1e2e0fd88dc542b27147b56f3611b62c6d16dbb7969ddee651e00d4aba883d90",
+      "cover": "/assets/artwork/summer-madness-6-1e2e0fd88dc5.jpg",
+      "previousCover": "/assets/summer-madness-6.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "tms07-pete-rock",
+      "title": "TRADEMARKSOUND VOL.7",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.7 \"PETE ROCK\" [MIX CD] ROYALTY PRODUCTION (2023)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=172335508",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/172335508.png?cmsp_timestamp=20230111140150",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 290847,
+      "sha256": "8d98aa671d5f5d91ac7fa43dba19ee4b8f10ed0dd8a819d5034ae034f7d93903",
+      "cover": "/assets/artwork/tms07-pete-rock-8d98aa671d5f.png",
+      "previousCover": "/assets/tms07-pete-rock.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "steps-3",
+      "title": "STEPS 3",
+      "productTitle": "DJ KIYO - STEPS Vol.3 [MIX CD] ROYALTY PRODUCTION (2025)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=186036428",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/186036428.png?cmsp_timestamp=20250410141110",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 832476,
+      "sha256": "b9b6f85de1fc1aceece1f51438e4f9f7eb3aa906860ac800a6b6fa195123caa5",
+      "cover": "/assets/artwork/steps-3-b9b6f85de1fc.png",
+      "previousCover": "/assets/steps-3.png",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "blend-source-cb5a9802",
+      "title": "BLEND SOURCE",
+      "productTitle": "BLEND SOURCE",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1005432812",
+      "imageUrl": "https://diskunion.net/product/1005432812/jacket/1005432812.webp",
+      "artworkEdition": "ディスクユニオン掲載のCASSETTE TAPE版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「BLEND SOURCE」と所蔵作品「BLEND SOURCE」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 26412,
+      "sha256": "f3d7f9a53554db598379f2e41297ff188ce747fdbdbe3bd615c6bcf772235c9a",
+      "cover": "/assets/artwork/blend-source-cb5a9802-f3d7f9a53554.webp",
+      "previousCover": "/assets/catalog/blend-source-cb5a9802.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.3967,
+        "whiteBorderPixelsTRBL": [
+          0,
+          88,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "r-b-joint-day-night-5a79df08",
+      "title": "R&B Joint Day & Night",
+      "productTitle": "Ｒ＆Ｂジョイントデイ＆ナイト",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001470781",
+      "imageUrl": "https://diskunion.net/product/1001470781/jacket/1001470781.webp",
+      "artworkEdition": "ディスクユニオン掲載のCASSETTE TAPE版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「Ｒ＆Ｂジョイントデイ＆ナイト」と所蔵作品「R&B Joint Day & Night」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 25566,
+      "sha256": "a81c328d97468fd41a391d4fc95c347f05ebb38af421f9e2ee162416421cfbb4",
+      "cover": "/assets/artwork/r-b-joint-day-night-5a79df08-a81c328d9746.webp",
+      "previousCover": "/assets/catalog/r-b-joint-day-night-5a79df08.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5,
+        "whiteBorderPixelsTRBL": [
+          0,
+          69,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "urban-eskimo-79aa306c",
+      "title": "Urban-Eskimo",
+      "productTitle": "ＵＲＢＡＮ　ＥＳＫＩＭＯ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001262127",
+      "imageUrl": "https://diskunion.net/product/1001262127/jacket/1001262127.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＵＲＢＡＮ　ＥＳＫＩＭＯ」と所蔵作品「Urban-Eskimo」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 198
+      },
+      "bytes": 21008,
+      "sha256": "4bf62753110dcd7923647803a35f286a513649367c6b6e0247398a4c5762f12e",
+      "cover": "/assets/artwork/urban-eskimo-79aa306c-4bf62753110d.webp",
+      "previousCover": "/assets/catalog/urban-eskimo-79aa306c.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.2356,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4",
+      "title": "END OF SUMMER 1999 (RAW RIP FROM ORIGINAL CASSETTE TAPE)",
+      "productTitle": "エンドオブサマ-'99",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1002803749",
+      "imageUrl": "https://diskunion.net/product/1002803749/jacket/1002803749.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「エンドオブサマ-'99」と所蔵作品「END OF SUMMER 1999 (RAW RIP FROM ORIGINAL CASSETTE TAPE)」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 30936,
+      "sha256": "b37f289f00dba4617860ccf95e9d390699991e6367546007b5344c9b3d7c4b45",
+      "cover": "/assets/artwork/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-b37f289f00db.webp",
+      "previousCover": "/assets/catalog/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5327,
+        "whiteBorderPixelsTRBL": [
+          0,
+          9,
+          0,
+          10
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "freshmode-ed26ab1b",
+      "title": "FRESHMODE",
+      "productTitle": "Fresh Mode / DJ KIYO",
+      "sourceName": "桑澤良治 / eightgraphics（foriio）",
+      "sourceUrl": "https://www.foriio.com/works/206461",
+      "imageUrl": "https://img.foriio.com/images/r/im_Abvboy__bRYISCKJPmPjNlksg7_lWcHbzB0uOZiyp3vta3qpcow?w=2184",
+      "artworkEdition": "デザイナー公開のミックステープ・アートワーク",
+      "confirmationEvidence": "デザイナーポートフォリオの作品名DJ KIYO Fresh Modeおよびミックステープ表記を確認。",
+      "qualityNotes": "余白のないオリジナルデザイン。1148×1280の縦長。正方形化・切り抜きは未実施。",
+      "dimensions": {
+        "width": 1148,
+        "height": 1280
+      },
+      "bytes": 132182,
+      "sha256": "c44bc4983a6707ea504c3caa8249db4f9982e3f4035b7f6478b2c7a79979613d",
+      "cover": "/assets/artwork/freshmode-ed26ab1b-c44bc4983a67.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "full-bleed-artwork"
+    },
+    {
+      "id": "substream-8400a912",
+      "title": "SUBSTREAM",
+      "productTitle": "ＳＵＢＳＴＲＥＡＭ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001192122",
+      "imageUrl": "https://diskunion.net/product/1001192122/jacket/1001192122.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＳＵＢＳＴＲＥＡＭ」と所蔵作品「SUBSTREAM」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 150,
+        "height": 150
+      },
+      "bytes": 15018,
+      "sha256": "3d243fc749de71b70ef2730c0d7627966c50f30a9da2683975bc5f69118beb9b",
+      "cover": "/assets/artwork/substream-8400a912-3d243fc749de.webp",
+      "previousCover": "/assets/catalog/substream-8400a912.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.055,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "towa-tei-megamix-9d621805",
+      "title": "Towa Tei Megamix",
+      "productTitle": "Towa Tei MEGAMIX / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20230219/17/kmdepmd/f2/c3/j/o0598090915245206990.jpg",
+      "artworkEdition": "TOWA TEI MEGAMIX ミックステープ・ジャケット",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "598×909の縦長のカセットインサート。余白なし。",
+      "dimensions": {
+        "width": 598,
+        "height": 909
+      },
+      "bytes": 175499,
+      "sha256": "deaec0bbb885f035767adabbca98fe05ae8b41b5569d206d7e824c76d0f97021",
+      "cover": "/assets/artwork/towa-tei-megamix-9d621805-deaec0bbb885.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-cover-photo"
+    },
+    {
+      "id": "four-mat-studio-03252003-39ec13b4",
+      "title": "FOUR-MAT STUDIO 03252003",
+      "productTitle": "ＦＯＵＲ－ＭＡＴ　ＳＴＵＤＩＯ03252003",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001257618",
+      "imageUrl": "https://diskunion.net/product/1001257618/jacket/1001257618.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＦＯＵＲ－ＭＡＴ　ＳＴＵＤＩＯ03252003」と所蔵作品「FOUR-MAT STUDIO 03252003」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 14370,
+      "sha256": "f5b39c451c3f994b20e3d66f892ac82d58fbafb29c05f36684d8511dfaa6bdba",
+      "cover": "/assets/artwork/four-mat-studio-03252003-39ec13b4-f5b39c451c3f.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.3684,
+        "whiteBorderPixelsTRBL": [
+          2,
+          0,
+          3,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "four-mat-studio-05152003-feeb778a",
+      "title": "FOUR-MAT STUDIO 05152003",
+      "productTitle": "ＦＯＵＲ－ＭＡＴ　ＳＴＵＤＩＯ05152003",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001257612",
+      "imageUrl": "https://diskunion.net/product/1001257612/jacket/1001257612.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＦＯＵＲ－ＭＡＴ　ＳＴＵＤＩＯ05152003」と所蔵作品「FOUR-MAT STUDIO 05152003」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 10174,
+      "sha256": "0d8845c8a0ef2591d4a673e11fef77f37d8a26218ebd4230c683733193bb6bed",
+      "cover": "/assets/artwork/four-mat-studio-05152003-feeb778a-0d8845c8a0ef.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "maintain-the-focus-104638e9",
+      "title": "Maintain The Focus",
+      "productTitle": "ＭＡＩＮＴＡＩＮ　ＴＨＥ　ＦＯＣＵＳ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001257606",
+      "imageUrl": "https://diskunion.net/product/1001257606/jacket/1001257606.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＭＡＩＮＴＡＩＮ　ＴＨＥ　ＦＯＣＵＳ」と所蔵作品「Maintain The Focus」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 21700,
+      "sha256": "535c177a29186d970c9bc8baffab2a244a9569f317d081dd863473d039b40fff",
+      "cover": "/assets/artwork/maintain-the-focus-104638e9-535c177a2918.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.53,
+        "whiteBorderPixelsTRBL": [
+          6,
+          0,
+          6,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "the-boot-conductor-blend-exclusive-1994-2004-0fe1f157",
+      "title": "The Boot Conductor-BLEND EXCLUSIVE 1994-2004",
+      "productTitle": "THE BOOT CONDUCTOR - BLEND EXCLUSIVE : 1994-2004 [CD] ROYALTY PRODUCTION (2019)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=141337190",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/141337190.jpg?cmsp_timestamp=20190312185033",
+      "artworkEdition": "2019年CD再発版のジャケット",
+      "confirmationEvidence": "WENOD掲載のTHE BOOT CONDUCTOR / BLEND EXCLUSIVE : 1994-2004で作品名・対象年を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 352,
+        "height": 352
+      },
+      "bytes": 46611,
+      "sha256": "18ce4ea9033dcb6eb74a2146c43566aea2892d08301d556e621b8cb3ac745e52",
+      "cover": "/assets/artwork/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157-18ce4ea9033d.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29",
+      "title": "The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004",
+      "productTitle": "BOOT CONDUCTOR/BOOTLEG EXCLUSIVE [1994-2004]",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1007433140",
+      "imageUrl": "https://diskunion.net/product/1007433140/jacket/1007433140.webp",
+      "artworkEdition": "2017年CD復刻版",
+      "confirmationEvidence": "商品ページは2004年作の2017年CD復刻と明記。BOOTLEG EXCLUSIVEとBLEND EXCLUSIVEを別作品として照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 88542,
+      "sha256": "dca46662935469a09996fe9287e72384d9bc6c73ad63d558dfa9127edf3b3247",
+      "cover": "/assets/artwork/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29-dca466629354.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "four-mat-studio-04302004-fb87c02d",
+      "title": "FOUR-MAT STUDIO 04302004",
+      "productTitle": "ＦＯＵＲ－ＭＡＴ　ＳＴＵＤＩＯ04302004",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001257613",
+      "imageUrl": "https://diskunion.net/product/1001257613/jacket/1001257613.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＦＯＵＲ－ＭＡＴ　ＳＴＵＤＩＯ04302004」と所蔵作品「FOUR-MAT STUDIO 04302004」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 17900,
+      "sha256": "0044c9b4cfbc9537c330a2c6ae15cc07a44ff38fdaf893a5cc07efaf79b0089d",
+      "cover": "/assets/artwork/four-mat-studio-04302004-fb87c02d-0044c9b4cfbc.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.4556,
+        "whiteBorderPixelsTRBL": [
+          3,
+          0,
+          4,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "healing-basics-46ed1093",
+      "title": "Healing Basics",
+      "productTitle": "ＨＥＡＬＩＮＧ　ＢＡＳＩＣＳ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000433994",
+      "imageUrl": "https://diskunion.net/product/1000433994/jacket/1000433994.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＨＥＡＬＩＮＧ　ＢＡＳＩＣＳ」と所蔵作品「Healing Basics」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 25398,
+      "sha256": "d1499a5839652e5e2ceb465229ef27d5bf2df54b8166220809ae7886345b0156",
+      "cover": "/assets/artwork/healing-basics-46ed1093-d1499a583965.webp",
+      "previousCover": "/assets/catalog/healing-basics-46ed1093.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.855,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "healing-basics-2-fbcbbf85",
+      "title": "Healing Basics 2",
+      "productTitle": "HEALING BASICS 2",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000434694",
+      "imageUrl": "https://diskunion.net/product/1000434694/jacket/1000434694.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「HEALING BASICS 2」と所蔵作品「Healing Basics 2」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 120,
+        "height": 120
+      },
+      "bytes": 13202,
+      "sha256": "38c4b0176586bb40a24fd2497c5a411b12b461709cd63abe95ed1e946c2b9777",
+      "cover": "/assets/artwork/healing-basics-2-fbcbbf85-38c4b0176586.webp",
+      "previousCover": "/assets/catalog/healing-basics-2-fbcbbf85.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "healing-basics-2-5-aae11b59",
+      "title": "Healing Basics 2.5",
+      "productTitle": "HEALING BASIC 2.5",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001242750",
+      "imageUrl": "https://diskunion.net/product/1001242750/jacket/1001242750.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「HEALING BASIC 2.5」と所蔵作品「Healing Basics 2.5」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 50586,
+      "sha256": "275f0e87f2c05936a8b103f9a535691067adeb4f10e52c316c6665b6508849d9",
+      "cover": "/assets/artwork/healing-basics-2-5-aae11b59-275f0e87f2c0.webp",
+      "previousCover": "/assets/catalog/healing-basics-2-5-aae11b59.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "it-s-a-new-standard-of-the-underground-a6fb755f",
+      "title": "It's A New Standard Of The Underground",
+      "productTitle": "UP ABOVE RECORDS PRESENTS IT'S A NEW STAND",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000632137",
+      "imageUrl": "https://diskunion.net/product/1000632137/jacket/1000632137.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「UP ABOVE RECORDS PRESENTS IT'S A NEW STAND」と所蔵作品「It's A New Standard Of The Underground」の主題名・シリーズ巻数を照合。商品名に省略・表記ゆれがあるため元の表記を保持。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 130,
+        "height": 130
+      },
+      "bytes": 13104,
+      "sha256": "e02a01e2da633357dbfaacab0d4cc757d6636b917aab54d1f426cb0288c4d5c0",
+      "cover": "/assets/artwork/it-s-a-new-standard-of-the-underground-a6fb755f-e02a01e2da63.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0014,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "no-school-rules-9b99c6ec",
+      "title": "No School Rules",
+      "productTitle": "ＮＯ　ＳＣＨＯＯＬ　ＲＵＬＥＳ　PT.1&2",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000434177",
+      "imageUrl": "https://diskunion.net/product/1000434177/jacket/1000434177.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＮＯ　ＳＣＨＯＯＬ　ＲＵＬＥＳ　PT.1&2」と所蔵作品「No School Rules」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 33482,
+      "sha256": "f45480c78649ca9067eadfd94d360db8c4cec1413f844db3d1b3a74f6e566283",
+      "cover": "/assets/artwork/no-school-rules-9b99c6ec-f45480c78649.webp",
+      "previousCover": "/assets/catalog/no-school-rules-9b99c6ec.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "part-time-rockers-9b25991f",
+      "title": "Part Time Rockers",
+      "productTitle": "ＰＡＲＴ　ＴＩＭＥ　ＲＯＣＫＥＲＳ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000442479",
+      "imageUrl": "https://diskunion.net/product/1000442479/jacket/1000442479.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＰＡＲＴ　ＴＩＭＥ　ＲＯＣＫＥＲＳ」と所蔵作品「Part Time Rockers」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 190,
+        "height": 189
+      },
+      "bytes": 32698,
+      "sha256": "fb0adc442b5c8926f2b1e6c874b7f8e4d2f1cde97e2e4392aed517e64a2df413",
+      "cover": "/assets/artwork/part-time-rockers-9b25991f-fb0adc442b5c.webp",
+      "previousCover": "/assets/catalog/part-time-rockers-9b25991f.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "sal-95ee0d3a",
+      "title": "SAL",
+      "productTitle": "SAL / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12032262845.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20150528/22/kmdepmd/80/0c/j/o0797080013320816143.jpg",
+      "artworkEdition": "SAL 表ジャケット",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "797×800の原寸写真。全面の青い魚眼風都市画像と SAL の印字。外側の余白なし。",
+      "dimensions": {
+        "width": 797,
+        "height": 800
+      },
+      "bytes": 139345,
+      "sha256": "7526504b44f8485692e41a6d358f81e38f6207f37a803533ad43a2f4b7c1d83d",
+      "cover": "/assets/artwork/sal-95ee0d3a-7526504b44f8.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-cover-photo"
+    },
+    {
+      "id": "tight-vol-12-dj-kiyo-1d28e086",
+      "title": "Tight Vol.12 / DJ KIYO",
+      "productTitle": "DJ KIYO - TIGHT12 [MIX CD] KEMURI PRODUCTIONS (2006)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=37717738",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/37717738.jpeg?20111210184925",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。 WENOD元画像自体が約150px。より高解像度の同版画像があれば優先。",
+      "dimensions": {
+        "width": 150,
+        "height": 150
+      },
+      "bytes": 31111,
+      "sha256": "bfdef3e30308ee59694205facb70f6a4968e30d255b8700f2d7411fc0fa7f294",
+      "cover": "/assets/artwork/tight-vol-12-dj-kiyo-1d28e086-bfdef3e30308.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430",
+      "title": "Bastard Jazz Presents... \"hear no evil, see no evil, speak no evil.\"",
+      "productTitle": "ＢＡＳＴＡＲＤ　ＪＡＺＺ　ＰＲＥＳＥＮＴ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000632640",
+      "imageUrl": "https://diskunion.net/product/1000632640/jacket/1000632640.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＢＡＳＴＡＲＤ　ＪＡＺＺ　ＰＲＥＳＥＮＴ」と所蔵作品「Bastard Jazz Presents... \"hear no evil, see no evil, speak no evil.\"」の主題名・シリーズ巻数を照合。商品名に省略・表記ゆれがあるため元の表記を保持。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 130,
+        "height": 130
+      },
+      "bytes": 9304,
+      "sha256": "4c132e6d0c942f2eae0e53a84c04916a25a468fd3a42f3668aa58f415d1dd6d3",
+      "cover": "/assets/artwork/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430-4c132e6d0c94.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5615,
+        "whiteBorderPixelsTRBL": [
+          8,
+          0,
+          8,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "mighty-90-s-beatlogy-chill-773b6078",
+      "title": "Mighty 90's Beatlogy -Chill-",
+      "productTitle": "ＭＩＧＨＴＹ　９０’Ｓ　ＢＥＡＴＬＯＧＹ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000447802",
+      "imageUrl": "https://diskunion.net/product/1000447802/jacket/1000447802.webp",
+      "artworkEdition": "ILL SIDE / CHILL SIDEを収めた2CD商品の共通ジャケット",
+      "confirmationEvidence": "ディスクユニオンの商品詳細がILL SIDEとCHILL SIDEの2枚組を説明。所蔵台帳の両サイドは別IDのまま、共通の2CD外装を表示。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 120,
+        "height": 120
+      },
+      "bytes": 7638,
+      "sha256": "7efd5efacd8ca2298d5d62a261641978cb6d00c28a719e6fc63a8dea7be1979f",
+      "cover": "/assets/artwork/mighty-90-s-beatlogy-chill-773b6078-7efd5efacd8c.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5708,
+        "whiteBorderPixelsTRBL": [
+          8,
+          0,
+          9,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "mighty-90-s-beatlogy-ill-ead5c163",
+      "title": "Mighty 90's Beatlogy -ILL-",
+      "productTitle": "ＭＩＧＨＴＹ　９０’Ｓ　ＢＥＡＴＬＯＧＹ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000447802",
+      "imageUrl": "https://diskunion.net/product/1000447802/jacket/1000447802.webp",
+      "artworkEdition": "ILL SIDE / CHILL SIDEを収めた2CD商品の共通ジャケット",
+      "confirmationEvidence": "ディスクユニオンの商品詳細がILL SIDEとCHILL SIDEの2枚組を説明。所蔵台帳の両サイドは別IDのまま、共通の2CD外装を表示。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 120,
+        "height": 120
+      },
+      "bytes": 7638,
+      "sha256": "7efd5efacd8ca2298d5d62a261641978cb6d00c28a719e6fc63a8dea7be1979f",
+      "cover": "/assets/artwork/mighty-90-s-beatlogy-ill-ead5c163-7efd5efacd8c.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5708,
+        "whiteBorderPixelsTRBL": [
+          8,
+          0,
+          9,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "next-heritage-388448e3",
+      "title": "Next Heritage",
+      "productTitle": "DJ KIYO - Next Heritage",
+      "sourceName": "EBBTIDE RECORDS",
+      "sourceUrl": "https://ebbtide-records.com/?pid=79712593",
+      "imageUrl": "https://img07.shop-pro.jp/PA01259/252/product/79712593.jpg?20140823153132",
+      "artworkEdition": "CD版ジャケット",
+      "confirmationEvidence": "販売店の商品名、アーティスト名とシリーズ巻数を照合。",
+      "qualityNotes": "正面のCD紙スリーブを視認。写真の外側余白なし。中央の透明窓は外装デザインの一部。",
+      "dimensions": {
+        "width": 294,
+        "height": 300
+      },
+      "bytes": 31507,
+      "sha256": "88e40dcab30b83a3dbe40b1451af0ce5bda30ece2467ecf375927db2bdbcb387",
+      "cover": "/assets/artwork/next-heritage-388448e3-88e40dcab30b.jpg",
+      "previousCover": "/assets/catalog/next-heritage-388448e3.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked"
+    },
+    {
+      "id": "smooth-operator-ef572605",
+      "title": "Smooth Operator",
+      "productTitle": "SMOOTH OPERATOR",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001242747",
+      "imageUrl": "https://diskunion.net/product/1001242747/jacket/1001242747.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「SMOOTH OPERATOR」と所蔵作品「Smooth Operator」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 298,
+        "height": 300
+      },
+      "bytes": 46052,
+      "sha256": "e729dfd856361e4b7287ff11ffa254ef41303698b55e6d1dd6e60995d5931356",
+      "cover": "/assets/artwork/smooth-operator-ef572605-e729dfd85636.webp",
+      "previousCover": "/assets/catalog/smooth-operator-ef572605.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.7669,
+        "whiteBorderPixelsTRBL": [
+          0,
+          47,
+          0,
+          37
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "underground-railroad-4-east-coastin-0e7de963",
+      "title": "Underground Railroad 4 \"East Coastin'\"",
+      "productTitle": "Underground Railroad 4 East Castin / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12160805718.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20160516/07/kmdepmd/63/61/j/o0737073713647255327.jpg",
+      "artworkEdition": "UNDERGROUND RAILROAD 4 - EAST COASTIN' 表ジャケット",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "全面にグリーンとオレンジのジャケットが写る。外側の余白なし。",
+      "dimensions": {
+        "width": 737,
+        "height": 737
+      },
+      "bytes": 122692,
+      "sha256": "0282e283073975f311c5db20aac4f5650d4b6796fc747194d30ec95365770156",
+      "cover": "/assets/artwork/underground-railroad-4-east-coastin-0e7de963-0282e2830739.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-cover-photo"
+    },
+    {
+      "id": "90s-heritage-pt-2-217c55d6",
+      "title": "90s Heritage Pt.2",
+      "productTitle": "90'S HERITAGE PART II",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001242746",
+      "imageUrl": "https://diskunion.net/product/1001242746/jacket/1001242746.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「90'S HERITAGE PART II」と所蔵作品「90s Heritage Pt.2」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 27026,
+      "sha256": "98548a23c2467eac3df77f1666278247944ec2c1c4f76c7e6ba989308c124c01",
+      "cover": "/assets/artwork/90s-heritage-pt-2-217c55d6-98548a23c246.webp",
+      "previousCover": "/assets/catalog/90s-heritage-pt-2-217c55d6.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0015,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "the-basis-fe04a32f",
+      "title": "The BASIS",
+      "productTitle": "DJ KIYO - THE BASIS [MIX CD] OCTAVE (2009)【",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=37860399",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/37860399.jpeg?20111213222746",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。 WENOD元画像自体が約150px。より高解像度の同版画像があれば優先。",
+      "dimensions": {
+        "width": 150,
+        "height": 150
+      },
+      "bytes": 40285,
+      "sha256": "a4b4ea23bf1c2401fc1b38bac034663d9a3ade8ddda4c761e0b7490a99e07a9d",
+      "cover": "/assets/artwork/the-basis-fe04a32f-a4b4ea23bf1c.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "healing-basics-3-5-e4dad1a0",
+      "title": "Healing Basics 3.5",
+      "productTitle": "Healing Basics 3.5 / THE BOOT CONDUCTOR  DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12792183691.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20230304/22/kmdepmd/a7/10/j/o1500150015251079003.jpg",
+      "artworkEdition": "Healing Basics ver.3.5 Funky Jam Edition CD-R 紙スリーブ",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "紙スリーブを画面いっぱいに撮影。白地は元の包装で、作品名と限定ステッカーが付く。",
+      "dimensions": {
+        "width": 1500,
+        "height": 1500
+      },
+      "bytes": 321893,
+      "sha256": "ee8a3e2741db5e17ec50366bbe8b9892f3c903234b3efc74966fb404bc079b42",
+      "cover": "/assets/artwork/healing-basics-3-5-e4dad1a0-ee8a3e2741db.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-package-photo"
+    },
+    {
+      "id": "night-shift-keep-in-music-project-vol-1-d1681259",
+      "title": "Night Shift -Keep In Music Project Vol.1",
+      "productTitle": "ＮＩＧＨＴ　ＳＨＩＦＴ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1000484631",
+      "imageUrl": "https://diskunion.net/product/1000484631/jacket/1000484631.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＮＩＧＨＴ　ＳＨＩＦＴ」と所蔵作品「Night Shift -Keep In Music Project Vol.1」の主題名・シリーズ巻数を照合。商品名に省略・表記ゆれがあるため元の表記を保持。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 145,
+        "height": 145
+      },
+      "bytes": 9258,
+      "sha256": "904febee2777e39a87f574bdbf53e14fc3d29c43284af296b2811f2fa8690449",
+      "cover": "/assets/artwork/night-shift-keep-in-music-project-vol-1-d1681259-904febee2777.webp",
+      "previousCover": "/assets/catalog/night-shift-keep-in-music-project-vol-1-d1681259.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "output-studio-09112009-08536b6d",
+      "title": "OUTPUT STUDIO 09112009",
+      "productTitle": "ＯＵＴＰＵＴ　ＳＴＵＤＩＯ09112009",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001257619",
+      "imageUrl": "https://diskunion.net/product/1001257619/jacket/1001257619.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＯＵＴＰＵＴ　ＳＴＵＤＩＯ09112009」と所蔵作品「OUTPUT STUDIO 09112009」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 15020,
+      "sha256": "972b2aade8fbb1f2cf5e53ae62b1674451a3a941e9b7c8d6464f9423c8856ac6",
+      "cover": "/assets/artwork/output-studio-09112009-08536b6d-972b2aade8fb.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.455,
+        "whiteBorderPixelsTRBL": [
+          3,
+          0,
+          4,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "the-beatles-beatlogy-78463b84",
+      "title": "The Beatles Beatlogy",
+      "productTitle": "BEATLES BEATLOGY",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001243678",
+      "imageUrl": "https://diskunion.net/product/1001243678/jacket/1001243678.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「BEATLES BEATLOGY」と所蔵作品「The Beatles Beatlogy」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 26762,
+      "sha256": "a2ffba070a49871104fbc54a682ba25596cbd5f40b2252b33345e5c7b3bd09d7",
+      "cover": "/assets/artwork/the-beatles-beatlogy-78463b84-a2ffba070a49.webp",
+      "previousCover": "/assets/catalog/the-beatles-beatlogy-78463b84.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.68,
+        "whiteBorderPixelsTRBL": [
+          10,
+          0,
+          11,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "blues-blues-8e432ce8",
+      "title": "BLUES BLUES",
+      "productTitle": "ブル-スブル-ス",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1002666051",
+      "imageUrl": "https://diskunion.net/product/1002666051/jacket/1002666051.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ブル-スブル-ス」と所蔵作品「BLUES BLUES」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 39734,
+      "sha256": "c5d918067fda626c937a6237a85ad8a3dc0cdb473318b4f764d734f421121cc0",
+      "cover": "/assets/artwork/blues-blues-8e432ce8-c5d918067fda.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.136,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "september-chill-204241b1",
+      "title": "SEPTEMBER CHILL",
+      "productTitle": "ＳＥＰＴＥＭＢＥＲＣＨＩＬＬ",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001313389",
+      "imageUrl": "https://diskunion.net/product/1001313389/jacket/1001313389.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＳＥＰＴＥＭＢＥＲＣＨＩＬＬ」と所蔵作品「SEPTEMBER CHILL」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 16748,
+      "sha256": "190f8554d4701957d5541e02ab183910d28f9d23ef69e584b7cdb7fc00304aba",
+      "cover": "/assets/artwork/september-chill-204241b1-190f8554d470.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.3287,
+        "whiteBorderPixelsTRBL": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "they-comeout-from-their-space-8d340cff",
+      "title": "THEY COMEOUT FROM THEIR SPACE",
+      "productTitle": "THEY COMEOUT FROM THEIR SPACE",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001266618",
+      "imageUrl": "https://diskunion.net/product/1001266618/jacket/1001266618.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「THEY COMEOUT FROM THEIR SPACE」と所蔵作品「THEY COMEOUT FROM THEIR SPACE」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 20390,
+      "sha256": "ece55a5ecdcbd93d6ea7b3846cfaabfcb701775600140268b20b9c1bfb7b31be",
+      "cover": "/assets/artwork/they-comeout-from-their-space-8d340cff-ece55a5ecdcb.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.9819,
+        "whiteBorderPixelsTRBL": [
+          12,
+          0,
+          10,
+          12
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "the-beatles-beatlogy-2-remixes-b5301d54",
+      "title": "The Beatles Beatlogy 2 Remixes",
+      "productTitle": "BEATLES BEATLOGY 2",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001491536",
+      "imageUrl": "https://diskunion.net/product/1001491536/jacket/1001491536.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「BEATLES BEATLOGY 2」と所蔵作品「The Beatles Beatlogy 2 Remixes」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 180,
+        "height": 180
+      },
+      "bytes": 18566,
+      "sha256": "5d15a6a4f4a2ddb6aaf84de100a94ce103989a0e969f50572095191b85778363",
+      "cover": "/assets/artwork/the-beatles-beatlogy-2-remixes-b5301d54-5d15a6a4f4a2.webp",
+      "previousCover": "/assets/catalog/the-beatles-beatlogy-2-remixes-b5301d54.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5556,
+        "whiteBorderPixelsTRBL": [
+          9,
+          0,
+          9,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "ichiro-trademark-sound-mix-535ac59d",
+      "title": "ICHIRO TRADEMARK SOUND MIX",
+      "productTitle": "ICHIRO TRADEMARK SOUND MIX",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001439781",
+      "imageUrl": "https://diskunion.net/product/1001439781/jacket/1001439781.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ICHIRO TRADEMARK SOUND MIX」と所蔵作品「ICHIRO TRADEMARK SOUND MIX」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "bytes": 24378,
+      "sha256": "050d30fd03a776a29e8e765e9b36dadd72d1e49eeff8fbad933ae4281830388f",
+      "cover": "/assets/artwork/ichiro-trademark-sound-mix-535ac59d-050d30fd03a7.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.9466,
+        "whiteBorderPixelsTRBL": [
+          5,
+          0,
+          2,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "小さい原画像。より高解像度の一致画像があれば優先。",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "neo-comfort-5e58b49e",
+      "title": "Neo Comfort",
+      "productTitle": "NEO COMFORT（RE-ISSUE） / NEO COMFORT (RE-ISSUE)",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1008355219",
+      "imageUrl": "https://diskunion.net/product/1008355219/jacket/1008355219.webp",
+      "artworkEdition": "CD再発版のジャケット",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「NEO COMFORT（RE-ISSUE） / NEO COMFORT (RE-ISSUE)」と所蔵作品「Neo Comfort」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 77392,
+      "sha256": "8177bccf097775d2e7efb1743470e9e7fafaf8c7f298f496516e30d64722759e",
+      "cover": "/assets/artwork/neo-comfort-5e58b49e-8177bccf0977.webp",
+      "previousCover": "/assets/catalog/neo-comfort-5e58b49e.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 1.0,
+        "whiteBorderPixelsTRBL": [
+          14,
+          9,
+          13,
+          8
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "neo-comfort-vol-2-quiet-night-8336e4cb",
+      "title": "NEO Comfort Vol.2 Quiet Night",
+      "productTitle": "ＮＥＯ　ＣＯＭＦＯＲＯＲＴ ＰＴ．２",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001731319",
+      "imageUrl": "https://diskunion.net/product/1001731319/jacket/1001731319.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＮＥＯ　ＣＯＭＦＯＲＯＲＴ ＰＴ．２」と所蔵作品「NEO Comfort Vol.2 Quiet Night」の主題名・シリーズ巻数を照合。商品名に省略・表記ゆれがあるため元の表記を保持。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 515,
+        "height": 515
+      },
+      "bytes": 60096,
+      "sha256": "68a7c574d777bca5633260c5e5139a3f81eb50d2fd251cf206cce05a71c5228d",
+      "cover": "/assets/artwork/neo-comfort-vol-2-quiet-night-8336e4cb-68a7c574d777.webp",
+      "previousCover": "/assets/catalog/neo-comfort-vol-2-quiet-night-8336e4cb.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 1.0,
+        "whiteBorderPixelsTRBL": [
+          49,
+          19,
+          43,
+          16
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "next-heritage-pt-2-4735f42e",
+      "title": "Next Heritage Pt.2",
+      "productTitle": "ＮＥＸＴ　ＨＥＲＩＴＡＧＥ　ＰＴ．２",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001334232",
+      "imageUrl": "https://diskunion.net/product/1001334232/jacket/1001334232.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「ＮＥＸＴ　ＨＥＲＩＴＡＧＥ　ＰＴ．２」と所蔵作品「Next Heritage Pt.2」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 40784,
+      "sha256": "70a6bcdb4c3f4ad194e5408dd6ba3a5d3dbd9773d4b76c197c30598957e5a290",
+      "cover": "/assets/artwork/next-heritage-pt-2-4735f42e-70a6bcdb4c3f.webp",
+      "previousCover": "/assets/catalog/next-heritage-pt-2-4735f42e.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5494,
+        "whiteBorderPixelsTRBL": [
+          16,
+          0,
+          13,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "remix-ep-fresh-dirty-vol-1-a615e2bc",
+      "title": "Remix Ep Fresh & Dirty Vol.1",
+      "productTitle": "FRESH & DIRTY VOL.1",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001379932",
+      "imageUrl": "https://diskunion.net/product/1001379932/jacket/1001379932.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「FRESH & DIRTY VOL.1」と所蔵作品「Remix Ep Fresh & Dirty Vol.1」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 269,
+        "height": 258
+      },
+      "bytes": 16834,
+      "sha256": "6af951fb11734554331041372296a39af10d24b4b4f97cd35b53556b38d609e5",
+      "cover": "/assets/artwork/remix-ep-fresh-dirty-vol-1-a615e2bc-6af951fb1173.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.6091,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "urban-next-d24b12a5",
+      "title": "Urban Next",
+      "productTitle": "URBAN NEXT -THE NEW MODEL FOR DJS-",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001441589",
+      "imageUrl": "https://diskunion.net/product/1001441589/jacket/1001441589.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「URBAN NEXT -THE NEW MODEL FOR DJS-」と所蔵作品「Urban Next」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 43098,
+      "sha256": "87e74f4998f130585f6bbea972c65074b7b27cd5234c3adccfcf8c53fa946f0b",
+      "cover": "/assets/artwork/urban-next-d24b12a5-87e74f4998f1.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5602,
+        "whiteBorderPixelsTRBL": [
+          18,
+          0,
+          18,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "beatstrumental-contemporary-vol-1-890a4631",
+      "title": "BEATSTRUMENTAL CONTEMPORARY VOL.1",
+      "productTitle": "BEATSTRUMENTAL CONTEMPORARY VOL.1",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1001809923",
+      "imageUrl": "https://diskunion.net/product/1001809923/jacket/1001809923.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「BEATSTRUMENTAL CONTEMPORARY VOL.1」と所蔵作品「BEATSTRUMENTAL CONTEMPORARY VOL.1」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 30474,
+      "sha256": "ac617c9c65f5eb05750bd778296cd962d2792594c5e3957999d85d8fb1d4b8d6",
+      "cover": "/assets/artwork/beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.8269,
+        "whiteBorderPixelsTRBL": [
+          3,
+          15,
+          0,
+          15
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "boot-leggin-dj-kiyo-remixes-c276466d",
+      "title": "Boot Leggin' DJ Kiyo Remixes",
+      "productTitle": "DJ KIYO - BOOTLEGGIN' [CD] ROYALTY PRODUCTION (2012)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=42494066",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/42494066.jpg?20120524110721",
+      "artworkEdition": "WENOD掲載のCD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 41365,
+      "sha256": "677451b9fb42ac8f2f6e4e4bb873aca206f7d13ad31bf35c13869401c9dd2dc1",
+      "cover": "/assets/artwork/boot-leggin-dj-kiyo-remixes-c276466d-677451b9fb42.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "freak-10th-anniversary-mix-a62e4c41",
+      "title": "FREAK 10TH ANNIVERSARY MIX",
+      "productTitle": "Freaks 10th Mix / DJ KIYO 1STプレス…一年半後の2NDプレス???",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12100909131.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20151129/19/kmdepmd/c7/ca/j/o0741075013497613974.jpg",
+      "artworkEdition": "FREAK 10th ANNIVERSARY MIX 2012 初回盤",
+      "confirmationEvidence": "記事は2012年7月27日初回盤と2013年3月21日再プレスを区別。初回盤の表紙を選定。",
+      "qualityNotes": "741×750の原寸写真。2012年初回盤の淡い雲と太陽・月の表紙。2013年再プレス版とは区別。余白なし。",
+      "dimensions": {
+        "width": 741,
+        "height": 750
+      },
+      "bytes": 27018,
+      "sha256": "bfbe97344ada22d9184a22d55cdee428af626f3bc8e1d83c336f7e8a84fe7b74",
+      "cover": "/assets/artwork/freak-10th-anniversary-mix-a62e4c41-bfbe97344ada.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-cover-photo"
+    },
+    {
+      "id": "link-premiere-party-live-mix-73635c2a",
+      "title": "LINK PREMIERE PARTY LIVE MIX",
+      "productTitle": "LINK PREMIERE PARTY LIVE MIX / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12964210757.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20260426/13/kmdepmd/b0/07/j/o0706070615775431318.jpg",
+      "artworkEdition": "RECOGNIZE PRODUCTION LINK PREMIERE PARTY LIVE MIX 2012 特典 CD-R 表紙",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "白地と黒い RECOGNIZE ロゴは元の表紙。盤面別写真に LINK PREMIERE PARTY 2012.08.18 DJ KIYO a.k.a. DULO と印字。",
+      "dimensions": {
+        "width": 706,
+        "height": 706
+      },
+      "bytes": 26590,
+      "sha256": "4d452148c01feaa0cc48dbd49ba7fd7df6064dd07e3878509021c7562cea9b6e",
+      "cover": "/assets/artwork/link-premiere-party-live-mix-73635c2a-4d452148c01f.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-cover-photo"
+    },
+    {
+      "id": "melting-body-music-vol-1-336fe7c3",
+      "title": "Melting Body Music Vol.1",
+      "productTitle": "DJ KIYO - MELTING BODY MUSIC VOL.1 [MIX CD] ROYALTY PRODUCTION (2012)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=50361074",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/50361074.jpg?20121019185841",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 299,
+        "height": 285
+      },
+      "bytes": 46899,
+      "sha256": "f49d21162513656341aae1d1d4d71fc27b6b12ec20941aeea1a69aa77dfa7679",
+      "cover": "/assets/artwork/melting-body-music-vol-1-336fe7c3-f49d21162513.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "melting-body-music-vol-1-5-0e6699fa",
+      "title": "Melting Body Music Vol.1.5",
+      "productTitle": "Melting Body Music Vol.1.5 / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12672071870.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20210502/16/kmdepmd/27/03/j/o2449245814935463668.jpg",
+      "artworkEdition": "MELTING BODY MUSIC Vol.1.5 CD-R 紙スリーブ",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "クラフト紙スリーブ全体の写真。ピンクのタイトルラベルと盤面を含む元の包装。外側の余白なし。",
+      "dimensions": {
+        "width": 2449,
+        "height": 2458
+      },
+      "bytes": 841172,
+      "sha256": "9638f066b1ff88ef7157508b49898268550d0a031d830115865c7dda0eb30aca",
+      "cover": "/assets/artwork/melting-body-music-vol-1-5-0e6699fa-9638f066b1ff.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-package-photo"
+    },
+    {
+      "id": "melting-body-music-vol-2-bcb0312c",
+      "title": "Melting Body Music Vol.2",
+      "productTitle": "DJ KIYO - MELTING BODY MUSIC VOL.2 [MIX CD] ROYALTY PRODUCTION (2012)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=51390353",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/51390353.jpg?20121211191837",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 43627,
+      "sha256": "471bb04aad72b847e683330310926a75e76dd202354f39f2317c6b0124469a20",
+      "cover": "/assets/artwork/melting-body-music-vol-2-bcb0312c-471bb04aad72.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "oilworks-technics-mix-2012-9e9a12ee",
+      "title": "OILWORKS TECHNICS MIX 2012",
+      "productTitle": "DJ KIYO - OILWORKS TECHNICS MIX 2012 [MIX CD] OIL WORKS (2013)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=54264203",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/54264203.jpg?20130118115517",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 301,
+        "height": 301
+      },
+      "bytes": 75660,
+      "sha256": "a3cdbf4a19dfc71ab15611adbadde2e67c16a0be87b22a8eec5b53e45206efe2",
+      "cover": "/assets/artwork/oilworks-technics-mix-2012-9e9a12ee-a3cdbf4a19df.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "true-school-underground-contemporary-mix-vol-1-18491b4c",
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1",
+      "productTitle": "TSUC (2020), TSUC x Loose Qp (2012) / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12593525081.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20200430/14/kmdepmd/ef/11/j/o0751074114751327099.jpg",
+      "artworkEdition": "TSUC Vol.1 DJ KIYO × LOOSE QP 2012 オリジナル CD-R 紙スリーブ",
+      "confirmationEvidence": "記事タイトルに TSUC (2020), TSUC x Loose Qp (2012)。写真の緑ラベルに Vol.1 DJ KIYO × LOOSE QP と印字。",
+      "qualityNotes": "白い紙スリーブ、緑のタイトルラベル、猫のステッカーが付いた2012年版。2020年の黒白ジャケット再発版から訂正。外側の余白なし。",
+      "dimensions": {
+        "width": 751,
+        "height": 741
+      },
+      "bytes": 78886,
+      "sha256": "8cc4dfa3d03b61836084c5ecd33f1a8a0ec7ea5a4f22d7a049508f41b3cbd802",
+      "cover": "/assets/artwork/true-school-underground-contemporary-mix-vol-1-18491b4c-8cc4dfa3d03b.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-package-photo"
+    },
+    {
+      "id": "true-school-underground-contemporary-mix-vol-2-609ebdac",
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.2",
+      "productTitle": "TSUC Mix 2 DJ KIYO X MODAN",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12672352474.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20210504/00/kmdepmd/67/f0/j/o2452247114936256458.jpg",
+      "artworkEdition": "TSUC Vol.2 DJ KIYO × MODAN オリジナル CD-R 紙スリーブ",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "スリーブ全体の写真。白紙・ラベル・ステッカーは元の包装。外側の余白なし。",
+      "dimensions": {
+        "width": 2452,
+        "height": 2471
+      },
+      "bytes": 685065,
+      "sha256": "64cf3b3e0deab9e047d025e6e41ec9becbffa9c83b3e56b3f727cc0c49a00792",
+      "cover": "/assets/artwork/true-school-underground-contemporary-mix-vol-2-609ebdac-64cf3b3e0dea.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-package-photo"
+    },
+    {
+      "id": "true-school-underground-contemporary-mix-vol-3-87a28efc",
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.3",
+      "productTitle": "TSUC Mix 3 DJ KIYO X DAM",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12672353025.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20210504/00/kmdepmd/8c/e0/j/o2450245914936256438.jpg",
+      "artworkEdition": "TSUC Vol.3 DJ KIYO × DAM オリジナル CD-R 紙スリーブ",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "スリーブ全体の写真。茶色いクラフト紙・ラベル・ステッカーは元の包装。外側の余白なし。",
+      "dimensions": {
+        "width": 2450,
+        "height": 2459
+      },
+      "bytes": 938371,
+      "sha256": "60e87b407547af5e358cf815b94bef5e61f0998ca43c12da78d856298e85fb62",
+      "cover": "/assets/artwork/true-school-underground-contemporary-mix-vol-3-87a28efc-60e87b407547.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-package-photo"
+    },
+    {
+      "id": "year-of-the-dragon-1fb9efe0",
+      "title": "YEAR OF THE DRAGON",
+      "productTitle": "Year Of The Dragon 2012 / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12622972448.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20200906/16/kmdepmd/3b/a7/j/o2449244914815480385.jpg",
+      "artworkEdition": "YEAR OF THE DRAGON 2012 CD-R 紙スリーブ",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "クラフト紙スリーブ全体の写真。タイトル・ドラゴンの盤面を含む元の包装。外側の余白なし。",
+      "dimensions": {
+        "width": 2449,
+        "height": 2449
+      },
+      "bytes": 1009290,
+      "sha256": "baa7ed5aa9e2eae477128f02d83651d932835cb60d6f8dd3ee5347c69eec8fcb",
+      "cover": "/assets/artwork/year-of-the-dragon-1fb9efe0-baa7ed5aa9e2.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-package-photo"
+    },
+    {
+      "id": "belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7",
+      "title": "belyni 9th ANNIVERSARY 2013 SUMMER JAM MIX",
+      "productTitle": "BELYNI 9TH ANNIVERSARY 2013 SUMMER JAM MIX",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1005386484",
+      "imageUrl": "https://diskunion.net/product/1005386484/jacket/1005386484.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「BELYNI 9TH ANNIVERSARY 2013 SUMMER JAM MIX」と所蔵作品「belyni 9th ANNIVERSARY 2013 SUMMER JAM MIX」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 33706,
+      "sha256": "e3ea7cc42974dbda97397396a16442b66c758320e95b23eddfb68e7206227858",
+      "cover": "/assets/artwork/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7-e3ea7cc42974.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0017,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f",
+      "title": "IMA #07 Latest Hip Hop Mix Mixed by DJ KIYO",
+      "productTitle": "DJ KIYO - IMA#07 (アイマ) [MIX CD] 松竹梅レコーズ (2013)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=61056595",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/61056595.jpg?20130706203915",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 14762,
+      "sha256": "f5838b33f8a8ee3e1f144f04d8166f6a1830eda33b227acf8a8ddbc9cccb212a",
+      "cover": "/assets/artwork/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f-f5838b33f8a8.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "jipang-beats-28a42637",
+      "title": "JIPANG BEATS",
+      "productTitle": "DJ KIYO - JIPANG BEATS [MIX CD] BLACK SMOKER (2013)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=56414515",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/56414515.jpg?20130312165427",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 50938,
+      "sha256": "48f3169ab6828c8b7474932aaa58592a671015e907c62eaef1e6ca171d51c1ec",
+      "cover": "/assets/artwork/jipang-beats-28a42637-48f3169ab682.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "lazy-replay-149d5673",
+      "title": "Lazy Replay",
+      "productTitle": "VARIOUS ARTISTS - LAZY REPLAY : MIXED BY DJ KIYO [2CD] LAZY WOMAN MUSIC (2013)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=54274712",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/54274712.jpg?20130118160319",
+      "artworkEdition": "WENOD掲載の2CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 299,
+        "height": 299
+      },
+      "bytes": 32241,
+      "sha256": "f37c6c6d7766fe76a64e73ffebd6851216b6094d680dbca083656a22bf8a5d25",
+      "cover": "/assets/artwork/lazy-replay-149d5673-f37c6c6d7766.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "lazy-replay-mixed-by-dj-kiyo-b70b0755",
+      "title": "LAZY REPLAY mixed by DJ KIYO",
+      "productTitle": "VARIOUS ARTISTS - LAZY REPLAY : MIXED BY DJ KIYO [2CD] LAZY WOMAN MUSIC (2013)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=54274712",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/54274712.jpg?20130118160319",
+      "artworkEdition": "WENOD掲載の2CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 299,
+        "height": 299
+      },
+      "bytes": 32241,
+      "sha256": "f37c6c6d7766fe76a64e73ffebd6851216b6094d680dbca083656a22bf8a5d25",
+      "cover": "/assets/artwork/lazy-replay-mixed-by-dj-kiyo-b70b0755-f37c6c6d7766.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-3-moon-light-32491477",
+      "title": "NEO Comfort Vol.3 Moon Light",
+      "productTitle": "DJ KIYO - NEO COMFORT VOL.3 [MIX CD] ROYALTY PRODUCTION (2012)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=63689337",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/63689337.jpg?20130912091509",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 64905,
+      "sha256": "085015ab5473f7240a0a5f492402b1094edc4cfc5a2fbe807a35a38b1475e124",
+      "cover": "/assets/artwork/neo-comfort-vol-3-moon-light-32491477-085015ab5473.jpg",
+      "previousCover": "/assets/catalog/neo-comfort-vol-3-moon-light-32491477.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-3-5-dawn-4fc5fe44",
+      "title": "NEO Comfort Vol.3.5 Dawn",
+      "productTitle": "Neo Comfort 3.5 -Dawn- / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12672074830.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20210502/16/kmdepmd/30/5b/j/o2441244914935477454.jpg",
+      "artworkEdition": "NEO COMFORT Vol.3.5 DAWN CD-R 紙スリーブ",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "クラフト紙スリーブ全体の写真。ラベル・盤面を含む元の包装で外側の余白なし。",
+      "dimensions": {
+        "width": 2441,
+        "height": 2449
+      },
+      "bytes": 806750,
+      "sha256": "7d15c98caea9e60e21d4348c770593492d482f9d5463149ed723ff93a31e52d8",
+      "cover": "/assets/artwork/neo-comfort-vol-3-5-dawn-4fc5fe44-7d15c98caea9.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-package-photo"
+    },
+    {
+      "id": "nippon-raw-cuisine-7b76ae93",
+      "title": "NIPPON RAW CUISINE",
+      "productTitle": "DJ KIYO - NIPPON RAW CUISINE [MIX CD] ROYALTY PRODUCTION (2013)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=68319157",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/68319157.jpg?20131218112402",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 37446,
+      "sha256": "e83dcbf37179f203b06477116ed1f1a01c3993f16c5238c8037b6856fc0e0d42",
+      "cover": "/assets/artwork/nippon-raw-cuisine-7b76ae93-e83dcbf37179.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "plug-researcher-9e4ccdb7",
+      "title": "Plug Researcher",
+      "productTitle": "DJ KIYO - PLUG RESEARCHER [CD] OCTAVE/ROYALTY PRODUCTION (2013)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=53174381",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/53174381.jpg?20121225185631",
+      "artworkEdition": "WENOD掲載のCD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 297
+      },
+      "bytes": 62260,
+      "sha256": "bddfcdf2205434971793b850b7b5fa8ca8a33a385314d748f8e38e1d34eb659b",
+      "cover": "/assets/artwork/plug-researcher-9e4ccdb7-bddfcdf22054.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8",
+      "title": "WE'RE YANCEY CHILDREN DEDICATED TO J DILLA MIX Vol.1",
+      "productTitle": "WE'RE YANCEY CHILDREN",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1003234407",
+      "imageUrl": "https://diskunion.net/product/1003234407/jacket/1003234407.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「WE'RE YANCEY CHILDREN」と所蔵作品「WE'RE YANCEY CHILDREN DEDICATED TO J DILLA MIX Vol.1」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 36230,
+      "sha256": "4075982fa327674d1a4546032c48a68d234e8d242fc34d6a853a8183e5be8e64",
+      "cover": "/assets/artwork/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8-4075982fa327.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "beatstrumental-contemporary-vol-2-74acd5bd",
+      "title": "BEATSTRUMENTAL CONTEMPORARY VOL.2",
+      "productTitle": "BEATSTRUMENTAL CONTEMPORARY VOL.2",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1005276579",
+      "imageUrl": "https://diskunion.net/product/1005276579/jacket/1005276579.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「BEATSTRUMENTAL CONTEMPORARY VOL.2」と所蔵作品「BEATSTRUMENTAL CONTEMPORARY VOL.2」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 39776,
+      "sha256": "d628a369415ec59368a71ad1689cd781c5d1bbdf0cb1b6076a7fb2e9e3c66f3d",
+      "cover": "/assets/artwork/beatstrumental-contemporary-vol-2-74acd5bd-d628a369415e.webp",
+      "previousCover": "/assets/catalog/beatstrumental-contemporary-vol-2-74acd5bd.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.009,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "before-after-d17668c5",
+      "title": "BEFORE AFTER",
+      "productTitle": "BEFORE AFTER USED MIX!!",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1006900901",
+      "imageUrl": "https://diskunion.net/product/1006900901/jacket/1006900901.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD-R版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「BEFORE AFTER USED MIX!!」と所蔵作品「BEFORE AFTER」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 499
+      },
+      "bytes": 56920,
+      "sha256": "557df5365d345a79ef56ceef09f022f15bccf985e34b2f3d1de0009a24bdc2ca",
+      "cover": "/assets/artwork/before-after-d17668c5-557df5365d34.webp",
+      "previousCover": "/assets/catalog/before-after-d17668c5.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0163,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "healing-basics-4-5-9bb00519",
+      "title": "Healing Basics 4.5",
+      "productTitle": "HEALING BASICS VOL.4.5",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1006282681",
+      "imageUrl": "https://diskunion.net/product/1006282681/jacket/1006282681.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「HEALING BASICS VOL.4.5」と所蔵作品「Healing Basics 4.5」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 29266,
+      "sha256": "24fd7f523d938b83bf6a239a6f856a77962e30c9fb114477e38c725c99815a30",
+      "cover": "/assets/artwork/healing-basics-4-5-9bb00519-24fd7f523d93.webp",
+      "previousCover": "/assets/catalog/healing-basics-4-5-9bb00519.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5233,
+        "whiteBorderPixelsTRBL": [
+          7,
+          0,
+          7,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "knxwledge-mixed-by-dj-kiyo-f644c7be",
+      "title": "Knxwledge - Mixed By DJ Kiyo -",
+      "productTitle": "KNXWLEDGE - KNXWLEDGE mixed by DJ KIYO [CD] OCTAVE/BEAT LIFE (2014)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=75334396",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/75334396.jpg?20140703134723",
+      "artworkEdition": "WENOD掲載のCD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 14293,
+      "sha256": "a972b98d443ab129d7db0402fe080f4a681d3862633816f73715210a54d00836",
+      "cover": "/assets/artwork/knxwledge-mixed-by-dj-kiyo-f644c7be-a972b98d443a.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "time-files-11493c46",
+      "title": "time files",
+      "productTitle": "TIME FLIES",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1006164430",
+      "imageUrl": "https://diskunion.net/product/1006164430/jacket/1006164430.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「TIME FLIES」と所蔵作品「time files」の主題名・シリーズ巻数を照合。商品名に省略・表記ゆれがあるため元の表記を保持。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 282,
+        "height": 283
+      },
+      "bytes": 25958,
+      "sha256": "185b87368ad515405832818451188f28dccc6df8728d2d0437bcc2d9513e78ed",
+      "cover": "/assets/artwork/time-files-11493c46-185b87368ad5.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "autumn-madness-9f5ea0be",
+      "title": "AUTUMN MADNESS",
+      "productTitle": "AUTUMN MADNESS",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1006903587",
+      "imageUrl": "https://diskunion.net/product/1006903587/jacket/1006903587.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「AUTUMN MADNESS」と所蔵作品「AUTUMN MADNESS」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 483,
+        "height": 474
+      },
+      "bytes": 78260,
+      "sha256": "3476b48ae5148f5244581da4d47cd9b86b85fce7cf41d9dfad81d98dff095c0d",
+      "cover": "/assets/artwork/autumn-madness-9f5ea0be-3476b48ae514.webp",
+      "previousCover": "/assets/catalog/autumn-madness-9f5ea0be.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.0,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "fresh-dirty-2-63f469cd",
+      "title": "FRESH&DIRTY 2",
+      "productTitle": "DJ KIYO - FRESH & DIRTY VOL.2 [MIX CD] MONEYMAKER INC (2015)【限定盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=90687957",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/90687957.png?cmsp_timestamp=20210323145420",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 772871,
+      "sha256": "3020f760a759c577be5e8bc41365a53a3e507d4035bb7e6ccfff4f1743919dbd",
+      "cover": "/assets/artwork/fresh-dirty-2-63f469cd-3020f760a759.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf",
+      "title": "IMA #17 Latest Hip Hop Mix Mixed by DJ KIYO",
+      "productTitle": "IMA#17",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1006840248",
+      "imageUrl": "https://diskunion.net/product/1006840248/jacket/1006840248.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「IMA#17」と所蔵作品「IMA #17 Latest Hip Hop Mix Mixed by DJ KIYO」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 82760,
+      "sha256": "bfed7cca959a458d75083ba8d57a9e3bdb088dd1baa7bd23b48d2d7a51da2544",
+      "cover": "/assets/artwork/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf-bfed7cca959a.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 1.0,
+        "whiteBorderPixelsTRBL": [
+          12,
+          20,
+          23,
+          11
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "spring-madness-8122cbc6",
+      "title": "SPRING MADNESS",
+      "productTitle": "SPRING MADNESS",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1006686965",
+      "imageUrl": "https://diskunion.net/product/1006686965/jacket/1006686965.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「SPRING MADNESS」と所蔵作品「SPRING MADNESS」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 45274,
+      "sha256": "0404dfca01eda9a1b20448343c448d1718216a3c1d27fd343fd4d0d60bfd515d",
+      "cover": "/assets/artwork/spring-madness-8122cbc6-0404dfca01ed.webp",
+      "previousCover": "/assets/catalog/spring-madness-8122cbc6.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.51,
+        "whiteBorderPixelsTRBL": [
+          5,
+          0,
+          5,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "summer-madness-7836a55f",
+      "title": "SUMMER MADNESS",
+      "productTitle": "SUMMER MADNESS",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1006817379",
+      "imageUrl": "https://diskunion.net/product/1006817379/jacket/1006817379.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「SUMMER MADNESS」と所蔵作品「SUMMER MADNESS」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 502
+      },
+      "bytes": 74280,
+      "sha256": "5bebda53fe5d1b0109cfac6e578fefcf5e77e765c6df6c2a9b2045be50ea9fe2",
+      "cover": "/assets/artwork/summer-madness-7836a55f-5bebda53fe5d.webp",
+      "previousCover": "/assets/catalog/summer-madness-7836a55f.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.003,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "winter-madness-2c0a96d3",
+      "title": "WINTER MADNESS",
+      "productTitle": "WINTER MADNESS",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1006546211",
+      "imageUrl": "https://diskunion.net/product/1006546211/jacket/1006546211.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「WINTER MADNESS」と所蔵作品「WINTER MADNESS」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 53780,
+      "sha256": "f71fdbe00ce3bc29c2a3ce77e8bb1f25372a4ca26abdd2a50514e284e82ced90",
+      "cover": "/assets/artwork/winter-madness-2c0a96d3-f71fdbe00ce3.webp",
+      "previousCover": "/assets/catalog/winter-madness-2c0a96d3.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.548,
+        "whiteBorderPixelsTRBL": [
+          0,
+          24,
+          0,
+          24
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "headgear-b72e4a57",
+      "title": "HEADGEAR",
+      "productTitle": "DJ KIYO - HEAD GEAR [MIX CD] ROYALTY PRODUCTION (2016)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=109612270",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/109612270.jpg?cmsp_timestamp=20161125164357",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 45766,
+      "sha256": "e7f725c44c955dbad2f7ee344220ddf7d4ed13cc3726fe8bb575fbfb51c916fc",
+      "cover": "/assets/artwork/headgear-b72e4a57-e7f725c44c95.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "mighty-90-s-beatlogy-vol-3-adc19845",
+      "title": "Mighty 90's Beatlogy Vol.3",
+      "productTitle": "MIGHTY 90’S BEATLOGY 3",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1007019189",
+      "imageUrl": "https://diskunion.net/product/1007019189/jacket/1007019189.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「MIGHTY 90’S BEATLOGY 3」と所蔵作品「Mighty 90's Beatlogy Vol.3」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 300,
+        "height": 300
+      },
+      "bytes": 30914,
+      "sha256": "ff459625145f33f1128d8fe31cd80fcb32544ef29944e788b60cee18b4ef8169",
+      "cover": "/assets/artwork/mighty-90-s-beatlogy-vol-3-adc19845-ff459625145f.webp",
+      "previousCover": "/assets/catalog/mighty-90-s-beatlogy-vol-3-adc19845.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5571,
+        "whiteBorderPixelsTRBL": [
+          0,
+          16,
+          0,
+          15
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "product_photo_with_packaging",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "neo-comfort-vol-4-6deef38e",
+      "title": "NEO Comfort Vol.4",
+      "productTitle": "NEO COMFORT 4 -SLOW DRAMA-",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1007089002",
+      "imageUrl": "https://diskunion.net/product/1007089002/jacket/1007089002.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「NEO COMFORT 4 -SLOW DRAMA-」と所蔵作品「NEO Comfort Vol.4」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 495
+      },
+      "bytes": 103240,
+      "sha256": "104641ee47852b0933bd69e81a6c72773c4a6aeb60b53314c1403399db8ec68c",
+      "cover": "/assets/artwork/neo-comfort-vol-4-6deef38e-104641ee4785.webp",
+      "previousCover": "/assets/catalog/neo-comfort-vol-4-6deef38e.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.3296,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          4,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "neo-comfort-vol-5-good-morning-sunshine-cdb686ef",
+      "title": "NEO Comfort Vol.5 Good Morning Sunshine",
+      "productTitle": "NEO COMFORT 5 -GOOD MORNING SUNSHINE-",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1007117033",
+      "imageUrl": "https://diskunion.net/product/1007117033/jacket/1007117033.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「NEO COMFORT 5 -GOOD MORNING SUNSHINE-」と所蔵作品「NEO Comfort Vol.5 Good Morning Sunshine」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 489
+      },
+      "bytes": 114084,
+      "sha256": "ed10a8d4ecc89564dbb3e43096bb22c42b9a4f59755ccf928d9913d12515fa93",
+      "cover": "/assets/artwork/neo-comfort-vol-5-good-morning-sunshine-cdb686ef-ed10a8d4ecc8.webp",
+      "previousCover": "/assets/catalog/neo-comfort-vol-5-good-morning-sunshine-cdb686ef.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.6627,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "tone-and-tune-91bd923b",
+      "title": "TONE AND TUNE",
+      "productTitle": "TONE AND TUNE",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1007281397",
+      "imageUrl": "https://diskunion.net/product/1007281397/jacket/1007281397.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「TONE AND TUNE」と所蔵作品「TONE AND TUNE」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 700,
+        "height": 700
+      },
+      "bytes": 170056,
+      "sha256": "4d0f451f1c3361002e73ce262afbfe17971a6d89a9622cbca87a5d848a7e3d9d",
+      "cover": "/assets/artwork/tone-and-tune-91bd923b-4d0f451f1c33.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.5062,
+        "whiteBorderPixelsTRBL": [
+          4,
+          0,
+          4,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2",
+      "title": "BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-",
+      "productTitle": "BEATSTRUMENTAL CONTEMPORARY 3 -MIDNIGHT SPECIAL",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1007357910",
+      "imageUrl": "https://diskunion.net/product/1007357910/jacket/1007357910.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「BEATSTRUMENTAL CONTEMPORARY 3 -MIDNIGHT SPECIAL」と所蔵作品「BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 506,
+        "height": 506
+      },
+      "bytes": 82908,
+      "sha256": "6cf19ee2b0b55a408a864a3618a663fd75bdade121ee277457d46797c806deeb",
+      "cover": "/assets/artwork/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2-6cf19ee2b0b5.webp",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.4166,
+        "whiteBorderPixelsTRBL": [
+          0,
+          3,
+          0,
+          3
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "dusk-till-dawn-8d0f3fe6",
+      "title": "DUSK TILL DAWN",
+      "productTitle": "DJ KIYO - DUSK TILL DAWN [MIX CD] ROYALTY PRODUCTION (2017)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=122326698",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/122326698.jpg?cmsp_timestamp=20170926165202",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 112310,
+      "sha256": "65be7664f09d3cb9ebf2ceb83334c674b9ebfc7e97cd325cf43c8c0210a8c67e",
+      "cover": "/assets/artwork/dusk-till-dawn-8d0f3fe6-65be7664f09d.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "fresh-dirty-3-7e693e01",
+      "title": "FRESH&DIRTY 3",
+      "productTitle": "DJ KIYO - FRESH & DIRTY VOL.3 [MIX CD] MONEYMAKER INC (2017)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=125964091",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/125964091.png?cmsp_timestamp=20210322160014",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 803309,
+      "sha256": "3b4327f7c684f28761c861211470b49f9a3704a2d0946b0dcfabd91a305c54e5",
+      "cover": "/assets/artwork/fresh-dirty-3-7e693e01-3b4327f7c684.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "iwawaki-fm-18-fc3541a1",
+      "title": "IWAWAKI FM #18",
+      "productTitle": " DJ KIYO - IWAWAKI FM×DJ KIYO [MIX CD] IWAWAKI FM (2017) 【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=125054094",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/125054094.jpg?cmsp_timestamp=20171112223814",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "ジャケットに#18 DJ KIYOと明記されていることを視認。WENODの商品名IWAWAKI FM×DJ KIYOと照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 499
+      },
+      "bytes": 38095,
+      "sha256": "cef2d43b5fc9eefe606e805e062de63a72a77a509e30d820eeec54ae03b26fc5",
+      "cover": "/assets/artwork/iwawaki-fm-18-fc3541a1-cef2d43b5fc9.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-6-twilight-moon-0e093a12",
+      "title": "NEO Comfort Vol.6 Twilight Moon",
+      "productTitle": "DJ KIYO - NEO COMFORT 6 [MIX CD] ROYALTY PRODUCTION (2017)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=124573590",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/124573590.jpg?cmsp_timestamp=20171128153629",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 41836,
+      "sha256": "f8ca33413308110737f6373449b6e60d4c04e9b042de7bd800a978cb05835771",
+      "cover": "/assets/artwork/neo-comfort-vol-6-twilight-moon-0e093a12-f8ca33413308.jpg",
+      "previousCover": "/assets/catalog/neo-comfort-vol-6-twilight-moon-0e093a12.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "smooth-sailing-c4d79517",
+      "title": "Smooth Sailing",
+      "productTitle": "DJ KIYO - Smooth Sailing [MIX CD] introducing! productions (2017) ",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=121368812",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/121368812.jpg?cmsp_timestamp=20170816134548",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 32894,
+      "sha256": "0991b3f5739866b15e385dd471fc633bb61926fe42d41b794ae1a61c953de1c8",
+      "cover": "/assets/artwork/smooth-sailing-c4d79517-0991b3f57398.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "autumn-madness-2-cf56206f",
+      "title": "AUTUMN MADNESS 2",
+      "productTitle": "DJ KIYO - AUTUMN MADNESS 2 [MIX CD] ROYALTY PRODUCTION (2018)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=135735573",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/135735573.jpg?cmsp_timestamp=20181025150455",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 46109,
+      "sha256": "ebd5e13fb8b5329d7719f3346d0a93200de1ba949e4b10038332ff42c5f93cc4",
+      "cover": "/assets/artwork/autumn-madness-2-cf56206f-ebd5e13fb8b5.jpg",
+      "previousCover": "/assets/catalog/autumn-madness-2-cf56206f.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "madlib-trademarksound-series-vol-1-2fa83e59",
+      "title": "MADLIB TRADEMARKSOUND SERIES VOL.1",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.1 “MADLIB” [MIX CD] ROYALTY PRODUCTION (2018)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=129225952",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/129225952.jpg?cmsp_timestamp=20180326150635",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 35239,
+      "sha256": "7d463cb6a8fffc4261289d6314576cc7bed7948677e4074537d59988c727af62",
+      "cover": "/assets/artwork/madlib-trademarksound-series-vol-1-2fa83e59-7d463cb6a8ff.jpg",
+      "previousCover": "/assets/catalog/madlib-trademarksound-series-vol-1-2fa83e59.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "madlib-trademarksound-series-vol-2-47da718c",
+      "title": "MADLIB TRADEMARKSOUND SERIES VOL.2",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.2 \"MADLIB\" [MIX CD] ROYALTY PRODUCTION (2018)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=130335016",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/130335016.jpg?cmsp_timestamp=20180426134529",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 43054,
+      "sha256": "12df5bc9d3fdf813380556fd20901e8c53c365c0cd5ed2e0def505f56dbbf6f6",
+      "cover": "/assets/artwork/madlib-trademarksound-series-vol-2-47da718c-12df5bc9d3fd.jpg",
+      "previousCover": "/assets/catalog/madlib-trademarksound-series-vol-2-47da718c.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-7-0af31797",
+      "title": "NEO Comfort Vol.7",
+      "productTitle": "NEO COMFORT 7",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1007708194",
+      "imageUrl": "https://diskunion.net/product/1007708194/jacket/1007708194.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「NEO COMFORT 7」と所蔵作品「NEO Comfort Vol.7」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 135974,
+      "sha256": "678f6caa1b0b658bd652c7c0a07c10f83577281cc5a9a4ca3d75a47c5608c9e7",
+      "cover": "/assets/artwork/neo-comfort-vol-7-0af31797-678f6caa1b0b.webp",
+      "previousCover": "/assets/catalog/neo-comfort-vol-7-0af31797.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.1504,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "hi-tek-trademarksound-series-vol-3-df3576a4",
+      "title": "HI-TEK TRADEMARKSOUND SERIES VOL.3",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.3 \"HI-TEK\" [MIX CD] ROYALTY PRODUCTION (2019)【限定盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=139310567",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/139310567.jpg?cmsp_timestamp=20190122161948",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 54471,
+      "sha256": "b88143c81d4f8223e5ebf801f7e8f9a53f82cc57e4ec0e48206237fed5257cb7",
+      "cover": "/assets/artwork/hi-tek-trademarksound-series-vol-3-df3576a4-b88143c81d4f.jpg",
+      "previousCover": "/assets/catalog/hi-tek-trademarksound-series-vol-3-df3576a4.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-8-0049b5a6",
+      "title": "NEO Comfort Vol.8",
+      "productTitle": "DJ KIYO - NEO COMFORT 8 [MIX CD] ROYALTY PRODUCTION (2019)【限定盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=144249241",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/144249241.jpg?cmsp_timestamp=20190706165122",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 32853,
+      "sha256": "177d4493a9a1d2836e746f10003a428a8095e6c2a1e6deb1d03e83ab26a7e050",
+      "cover": "/assets/artwork/neo-comfort-vol-8-0049b5a6-177d4493a9a1.jpg",
+      "previousCover": "/assets/catalog/neo-comfort-vol-8-0049b5a6.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "summer-madness-2-d8f71b57",
+      "title": "SUMMER MADNESS 2",
+      "productTitle": "SUMMER MADNESS 2",
+      "sourceName": "ディスクユニオン",
+      "sourceUrl": "https://diskunion.net/detail/1007917112",
+      "imageUrl": "https://diskunion.net/product/1007917112/jacket/1007917112.webp",
+      "artworkEdition": "ディスクユニオン掲載のCD版",
+      "confirmationEvidence": "ディスクユニオンの DJ KIYO 商品一覧で、商品名「SUMMER MADNESS 2」と所蔵作品「SUMMER MADNESS 2」の主題名・シリーズ巻数を照合。",
+      "qualityNotes": null,
+      "dimensions": {
+        "width": 500,
+        "height": 491
+      },
+      "bytes": 134160,
+      "sha256": "394d63a4409f7818c7d033b16808a5d5c81ec3b3975ae0a57add12dc519f6d20",
+      "cover": "/assets/artwork/summer-madness-2-d8f71b57-394d63a4409f.webp",
+      "previousCover": "/assets/catalog/summer-madness-2-d8f71b57.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": {
+        "outerEdgeWhiteFraction": 0.141,
+        "whiteBorderPixelsTRBL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "originalPixelsUnmodified": true,
+        "imageKind": "jacket_artwork",
+        "paddedProductPhoto": false,
+        "resolutionNote": "原画像のまま保存",
+        "visuallyReviewed": true
+      }
+    },
+    {
+      "id": "back-on-the-trail-1990-1992-4a5b5674",
+      "title": "Back On The Trail 1990-1992",
+      "productTitle": "DJ KIYO - BACK ON THE TRAIL : 1990-1992 [MIX CD] ROYALTY PRODUCTION (2020)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=151511262",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/151511262.jpg?cmsp_timestamp=20200604145700",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 43475,
+      "sha256": "6cdd8eed466727a301006d3771ca6497f7ca4abde68de742308e5bb777e4239e",
+      "cover": "/assets/artwork/back-on-the-trail-1990-1992-4a5b5674-6cdd8eed4667.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "back-on-the-trail-1993-1995-fe179651",
+      "title": "Back On The Trail 1993-1995",
+      "productTitle": "DJ KIYO - BACK ON THE TRAIL : 1993-1995 [MIX CD] ROYALTY PRODUCTION (2020)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=154899300",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/154899300.png?cmsp_timestamp=20201016161435",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 268693,
+      "sha256": "77bb9f3c88d6e2f0a97133c852905d115d3e158285082ab0dd661dbee5c37d93",
+      "cover": "/assets/artwork/back-on-the-trail-1993-1995-fe179651-77bb9f3c88d6.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-9-a443f2fc",
+      "title": "NEO Comfort Vol.9",
+      "productTitle": "DJ KIYO - NEO COMFORT 9 -RED SUNSET- [MIX CD] ROYALTY PRODUCTION (2020)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=152791790",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/152791790.jpg?cmsp_timestamp=20200810153354",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 37801,
+      "sha256": "800c3cf27005bff8b56f971abf7b25ae4de1ba7fb3ec977487c95a0f18b82020",
+      "cover": "/assets/artwork/neo-comfort-vol-9-a443f2fc-800c3cf27005.jpg",
+      "previousCover": "/assets/catalog/neo-comfort-vol-9-a443f2fc.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "summer-madness-3-71fdb29b",
+      "title": "SUMMER MADNESS 3",
+      "productTitle": "DJ KIYO - SUMMER MADNESS 3 [MIX CD] ROYALTY PRODUCTION (2020)【限定盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=152226300",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/152226300.jpg?cmsp_timestamp=20200726124511",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 79849,
+      "sha256": "5125ca5c518f7cbb5fe2559e421b9ee17a5f79c12424379602da126d095fecef",
+      "cover": "/assets/artwork/summer-madness-3-71fdb29b-5125ca5c518f.jpg",
+      "previousCover": "/assets/catalog/summer-madness-3-71fdb29b.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "9th-wonder-trademarksound-series-vol-4-5d4f7b10",
+      "title": "9TH WONDER TRADEMARKSOUND SERIES VOL.4",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.4 \"9TH WONDER\" [MIX CD] ROYALTY PRODUCTION (2020)【限定盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=148459051",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/148459051.jpg?cmsp_timestamp=20200227174208",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "bytes": 35953,
+      "sha256": "2abebb5f6690fe252ea66f7ae684a97849323f5733b616784bb9c76947aa8c66",
+      "cover": "/assets/artwork/9th-wonder-trademarksound-series-vol-4-5d4f7b10-2abebb5f6690.jpg",
+      "previousCover": "/assets/catalog/9th-wonder-trademarksound-series-vol-4-5d4f7b10.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "the-alchemist-trademarksound-series-vol-5-aeccb965",
+      "title": "THE ALCHEMIST TRADEMARKSOUND SERIES VOL.5",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.5 \"THE ALCHEMIST\" [MIX CD] ROYALTY PRODUCTION (2021)【限定盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=156657682",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/156657682.png?cmsp_timestamp=20210108125536",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 364986,
+      "sha256": "dbb71bf0a8405b5c1fef81865f584f3369eeb636393212cd12c238cba549e5a8",
+      "cover": "/assets/artwork/the-alchemist-trademarksound-series-vol-5-aeccb965-dbb71bf0a840.png",
+      "previousCover": "/assets/catalog/the-alchemist-trademarksound-series-vol-5-aeccb965.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "barbar-shop-flavor-95b7740c",
+      "title": "BARBAR SHOP FLAVOR",
+      "productTitle": "DJ KIYO - Barbershop Flavor [MIX CD] 波の上MUSIC&BARBER (2021)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=165314350",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/165314350.png?cmsp_timestamp=20211130150514",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 326776,
+      "sha256": "92c76f6b4cee7389f8858f2fb74f1922b1a1a3bce173a66e3352beb4c34be4dd",
+      "cover": "/assets/artwork/barbar-shop-flavor-95b7740c-92c76f6b4cee.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "fresh-dirty-4-5a07af05",
+      "title": "FRESH&DIRTY 4",
+      "productTitle": "DJ KIYO - FRESH & DIRTY VOL.4 [MIX CD] MONEYMAKER (2021)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=157981682",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/157981682.png?cmsp_timestamp=20210427160009",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 367697,
+      "sha256": "da521a341dfaa4eb90eb14b2283b450eea5af0603aabf3c79c20ab6deb6c6208",
+      "cover": "/assets/artwork/fresh-dirty-4-5a07af05-da521a341dfa.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "j-dilla-dedication-mix-were-yancy-children-re-issue-45393340",
+      "title": "J DILLA DEDICATION MIX ʻWEʼRE YANCY CHILDRENʼ (RE-ISSUE)",
+      "productTitle": "DJ KIYO - J DILLA DEDICATION MIX : WE'RE YANCY CHILDREN [MIX CD] ROYALTY PRODUCTION (2021)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=157048158",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/157048158.png?cmsp_timestamp=20210126132353",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 668620,
+      "sha256": "c73dd94635bc37a314ba8289622cc78df296b3511a6d1dd338a2f61e72bb25ab",
+      "cover": "/assets/artwork/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340-c73dd94635bc.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "melting-body-music-vol-4-7f6b51d1",
+      "title": "Melting Body Music Vol.4",
+      "productTitle": "DJ KIYO - MELTING4 -HIPHOP EDITION- [MIX CD] ROYALTY PRODUCTION (2021)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=159774685",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/159774685.png?cmsp_timestamp=20210517132353",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "商品名MELTING4 -HIPHOP EDITION-、商品説明のMELTINGシリーズ第4作と、所蔵のMelting Body Music Vol.4を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 644235,
+      "sha256": "6d90b6ecf8395f4f6e7d0990e6d4869d275f7c34d8b7bceef02c74d84ef2ebed",
+      "cover": "/assets/artwork/melting-body-music-vol-4-7f6b51d1-6d90b6ecf839.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-10-8b415b05",
+      "title": "NEO Comfort Vol.10",
+      "productTitle": "DJ KIYO - NEO COMFORT 10 -Afternoon Ease- [MIX CD] ROYALTY PRODUCTION (2021)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=162437136",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/162437136.png?cmsp_timestamp=20210808095337",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 130072,
+      "sha256": "a92ed3d0e8228908d082aadb590e7b41fb115142e0a6bdc353b703f92d632987",
+      "cover": "/assets/artwork/neo-comfort-vol-10-8b415b05-a92ed3d0e822.png",
+      "previousCover": "/assets/catalog/neo-comfort-vol-10-8b415b05.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "steps2-f33812a1",
+      "title": "STEPS2",
+      "productTitle": "Steps 2 / DJ KIYO",
+      "sourceName": "maniax キドアイラク",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20210404/19/kmdepmd/f8/04/j/o1500150014921280678.jpg",
+      "artworkEdition": "Steps 2 表ジャケット",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "全面にオレンジ色のジャケットが写る。ごく薄い紙端以外の余白なし。",
+      "dimensions": {
+        "width": 1500,
+        "height": 1500
+      },
+      "bytes": 783732,
+      "sha256": "a0381019df45d93233d2c526e1b493d0c2cb9696ace7a9d67c4d2473f73fcc8e",
+      "cover": "/assets/artwork/steps2-f33812a1-a0381019df45.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-cover-photo"
+    },
+    {
+      "id": "summer-madness-4-cc892657",
+      "title": "SUMMER MADNESS 4",
+      "productTitle": "DJ KIYO - SUMMER MADNESS 4 [MIX CD] ROYALTY PRODUCTION (2021)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=161070216",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/161070216.png?cmsp_timestamp=20210619165431",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 684353,
+      "sha256": "dd72b41bd041809d70f230dbad6e48ad28b466ac1d6101c1b57ac47ef62e23c6",
+      "cover": "/assets/artwork/summer-madness-4-cc892657-dd72b41bd041.png",
+      "previousCover": "/assets/catalog/summer-madness-4-cc892657.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "autumn-madness-3-08a5f84b",
+      "title": "AUTUMN MADNESS 3",
+      "productTitle": "DJ KIYO - AUTUMN MADNESS 3 [MIX CD] ROYALTY PRODUCTION (2022)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=170911741",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/170911741.png?cmsp_timestamp=20221014192000",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 606070,
+      "sha256": "e36f4a3976bb1ad5469ac2a205b3d59ae8acd6735c39265137207d743230a618",
+      "cover": "/assets/artwork/autumn-madness-3-08a5f84b-e36f4a3976bb.png",
+      "previousCover": "/assets/catalog/autumn-madness-3-08a5f84b.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "daily-things-jazzy-sport-x-beams-t-e1f9e1ba",
+      "title": "DAILY THINGS [ jazzy sport x beams t ]",
+      "productTitle": "DJ KIYO - DAILY THINGS [MIX CD] ROYALTY PRODUCTION/Jazzy Sport (2024)【限定】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=182728553",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/182728553.jpg?cmsp_timestamp=20240923182029",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 520,
+        "height": 520
+      },
+      "bytes": 69264,
+      "sha256": "dfe53b96fe673e254f8835f695840ba6771052fb9519c4c74abbf77f45add9be",
+      "cover": "/assets/artwork/daily-things-jazzy-sport-x-beams-t-e1f9e1ba-dfe53b96fe67.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-11-91f4d013",
+      "title": "NEO Comfort Vol.11",
+      "productTitle": "DJ KIYO - NEO COMFORT 11 [MIX CD] ROYALTY PRODUCTION (2022)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=170438395",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/170438395.png?cmsp_timestamp=20220917161712",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 126957,
+      "sha256": "494610f24ea20d6f1e2afe89412244d732a43e6ab3331f30784a54b314fe0ffd",
+      "cover": "/assets/artwork/neo-comfort-vol-11-91f4d013-494610f24ea2.png",
+      "previousCover": "/assets/catalog/neo-comfort-vol-11-91f4d013.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "spring-madness-2-ae6842e8",
+      "title": "SPRING MADNESS 2",
+      "productTitle": "DJ KIYO - SPRING MADNESS 2 [MIX CD] ROYALTY PRODUCTION (2022)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=167964910",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/167964910.png?cmsp_timestamp=20220518160018",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 868814,
+      "sha256": "3928a0d43821bb72bee9be503beabf0dfee40429bf8b1d2ec1c1e2275b21f072",
+      "cover": "/assets/artwork/spring-madness-2-ae6842e8-3928a0d43821.png",
+      "previousCover": "/assets/catalog/spring-madness-2-ae6842e8.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "statik-selektah-trademarksound-series-vol-6-a81e78c6",
+      "title": "STATIK SELEKTAH TRADEMARKSOUND SERIES VOL.6",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.6 \"STATIK SELEKTAH\" [MIX CD] ROYALTY PRODUCTION (2022)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=166039544",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/166039544.png?cmsp_timestamp=20220111132452",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 224176,
+      "sha256": "d415aa120217b99cceeaf5a071bc329de460b627d28e49fcf6756acde73d2a1f",
+      "cover": "/assets/artwork/statik-selektah-trademarksound-series-vol-6-a81e78c6-d415aa120217.png",
+      "previousCover": "/assets/catalog/statik-selektah-trademarksound-series-vol-6-a81e78c6.png",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "summer-madness-5-7390dac5",
+      "title": "SUMMER MADNESS 5",
+      "productTitle": "DJ KIYO - SUMMER MADNESS 5 [MIX CD] ROYALTY PRODUCTION (2022)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=169355455",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/169355455.png?cmsp_timestamp=20220714070916",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 428656,
+      "sha256": "0aac337080ab3b75f9400261951390814bf9b770242d299c959209bfdcfb2cb6",
+      "cover": "/assets/artwork/summer-madness-5-7390dac5-0aac337080ab.png",
+      "previousCover": "/assets/catalog/summer-madness-5-7390dac5.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "autumn-madness-4-7dbfb074",
+      "title": "AUTUMN MADNESS 4",
+      "productTitle": "【デッドストック】DJ KIYO - AUTUMN MADNESS 4 [MIX CD] ROYALTY PRODUCTION (2023)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=178142487",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/178142487.png?cmsp_timestamp=20231114180917",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 500602,
+      "sha256": "2dab8059b59c3b721449c4bb77ad1a0b1416f33c7f4dcd9850891e9f1a66bc16",
+      "cover": "/assets/artwork/autumn-madness-4-7dbfb074-2dab8059b59c.png",
+      "previousCover": "/assets/catalog/autumn-madness-4-7dbfb074.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "end-of-summer-2023-2d1aa483",
+      "title": "End OF SUMMER 2023",
+      "productTitle": "DJ KIYO - END OF SUMMER '23 [MIX CD] ROYALTY PRODUCTION (2023)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=177537967",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/177537967.png?cmsp_timestamp=20231010164608",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 620048,
+      "sha256": "959ca781ba5977c18a192d81e5d5cf14266671c08ef5a1e2f76efd93d594a511",
+      "cover": "/assets/artwork/end-of-summer-2023-2d1aa483-959ca781ba59.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "honey-records-10th-anniversary-mix-ae4cef2c",
+      "title": "HONEY RECORDS 10TH ANNIVERSARY MIX",
+      "productTitle": "HONEY RECORDS 10TH ANNIVERSARY MIX mixed by DJ KIYO",
+      "sourceName": "Honey Records",
+      "sourceUrl": "https://www.honeyrecords.net/items/71936629",
+      "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/8fea22f85a2cc7b2eb5735dabc709a7a.jpg?imformat=generic",
+      "artworkEdition": "Honey Records 公式デジタル版",
+      "confirmationEvidence": "記事の作品名・巻数と掲載ジャケットを照合。",
+      "qualityNotes": "2000×2000の公式アートワーク。余白なし。",
+      "dimensions": {
+        "width": 2000,
+        "height": 2000
+      },
+      "bytes": 808318,
+      "sha256": "18818276b1c6a40653c3a4b54fa83fa2b00cceec051d5d5e02c3f720c9ae8c2a",
+      "cover": "/assets/artwork/honey-records-10th-anniversary-mix-ae4cef2c-18818276b1c6.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "full-bleed-artwork"
+    },
+    {
+      "id": "neo-comfort-vol-12-866193f5",
+      "title": "NEO Comfort Vol.12",
+      "productTitle": "DJ KIYO - NEO COMFORT 12 [MIX CD] ROYALTY PRODUCTION (2023)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=176362251",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/176362251.jpg?cmsp_timestamp=20230802144716",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 520,
+        "height": 528
+      },
+      "bytes": 22216,
+      "sha256": "2c211bc57fb5e35ee1af41c6b7c6a434ecee17bb2526324153a7fc035d65f83e",
+      "cover": "/assets/artwork/neo-comfort-vol-12-866193f5-2c211bc57fb5.jpg",
+      "previousCover": "/assets/catalog/neo-comfort-vol-12-866193f5.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "spring-madness-3-b78efaff",
+      "title": "SPRING MADNESS 3",
+      "productTitle": "DJ KIYO - SPRING MADNESS 3 [MIX CD] ROYALTY PRODUCTION (2023)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=174007680",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/174007680.png?cmsp_timestamp=20230408134144",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 584407,
+      "sha256": "f4b27c01639be12d307baf695b89f89efe13ab072d9887cdc5337afa5dfd797f",
+      "cover": "/assets/artwork/spring-madness-3-b78efaff-f4b27c01639b.png",
+      "previousCover": "/assets/catalog/spring-madness-3-b78efaff.png",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "clutter-pack-volume-one-6a73fdab",
+      "title": "CLUTTER PACK Volume One",
+      "productTitle": "DJ KIYO - CLUTTER PACK Vol.1 [MIX CD] ROYALTY PRODUCTION (2024)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=182980181",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/182980181.png?cmsp_timestamp=20241008193456",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 843468,
+      "sha256": "4d045cb508e4c0026e56e17bd33f0ab1f45cb2fbd9fbf6f824413d43a6e4f948",
+      "cover": "/assets/artwork/clutter-pack-volume-one-6a73fdab-4d045cb508e4.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "erick-sermon-trademarksound-series-vol-8-b28a75e7",
+      "title": "ERICK SERMON TRADEMARKSOUND SERIES VOL.8",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.8 \"ERICK SERMON\" [MIX CD] ROYALTY PRODUCTION (2024)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=178985638",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/178985638.png?cmsp_timestamp=20240113201851",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 389201,
+      "sha256": "b6b9b11d51bc555c7f58e060a3c24c5aa9c8e01b2af68b176663ffa71010bb15",
+      "cover": "/assets/artwork/erick-sermon-trademarksound-series-vol-8-b28a75e7-b6b9b11d51bc.png",
+      "previousCover": "/assets/catalog/erick-sermon-trademarksound-series-vol-8-b28a75e7.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "healing-basics-6-7add04b4",
+      "title": "Healing Basics 6",
+      "productTitle": "THE BOOT CONDUCTOR - HEALING BASICS 6 [MIX CDR] ROYALTY PRODUCTION (2024)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=183824530",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/183824530.png?cmsp_timestamp=20241203142703",
+      "artworkEdition": "WENOD掲載のMIX CDR版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 766883,
+      "sha256": "e3040ab7fd3412a1c0207117dd08e55f8f33369869d814ed936c24c1ad399504",
+      "cover": "/assets/artwork/healing-basics-6-7add04b4-e3040ab7fd34.png",
+      "previousCover": "/assets/catalog/healing-basics-6-7add04b4.png",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744",
+      "title": "Mighty 90's Beatlogy Vol.5 -R&B EDITION-",
+      "productTitle": "DJ KIYO - MIGHTY 90’S BEATLOGY 5 : R&B EDITION [MIX CDR] ROYALTY PRODUCTION (2024)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=183824604",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/183824604.png?cmsp_timestamp=20241203142740",
+      "artworkEdition": "WENOD掲載のMIX CDR版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 832021,
+      "sha256": "2bec0412227318b306f67fcf0d57dff6404bf9469ae41513d5488b8b955949b4",
+      "cover": "/assets/artwork/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744-2bec04122273.png",
+      "previousCover": "/assets/catalog/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744.png",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-13-3ebc66a1",
+      "title": "NEO Comfort Vol.13",
+      "productTitle": "DJ KIYO - NEO COMFORT 13 [MIX CD] ROYALTY PRODUCTION (2024)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=181729983",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/181729983.png?cmsp_timestamp=20240712150000",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 423282,
+      "sha256": "1ef2a787a38a09c52152ae157ba947e119c74fcd533db71cde4fecc995d0098b",
+      "cover": "/assets/artwork/neo-comfort-vol-13-3ebc66a1-1ef2a787a38a.png",
+      "previousCover": "/assets/catalog/neo-comfort-vol-13-3ebc66a1.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "neo-comfort-vol-13-5-49dce19f",
+      "title": "NEO Comfort Vol.13.5",
+      "productTitle": "NEO COMFORT 13.5 / DJ KIYO",
+      "sourceName": "maniax キドアイラク",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20240825/22/kmdepmd/1a/db/j/o1387144615478987479.jpg",
+      "artworkEdition": "NEO COMFORT 13.5 掲載フィジカル版",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "白地はジャケット固有のデザイン。外側の商品写真の余白はほぼない。",
+      "dimensions": {
+        "width": 1387,
+        "height": 1446
+      },
+      "bytes": 38731,
+      "sha256": "6798835877bac93510fb2bb50976a6ae89ee5cac7639ece11fc011df716f4246",
+      "cover": "/assets/artwork/neo-comfort-vol-13-5-49dce19f-6798835877ba.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-cover-photo"
+    },
+    {
+      "id": "neo-comfort-vol-13-8-1beab182",
+      "title": "NEO Comfort Vol.13.8",
+      "productTitle": "DJ KIYO - NEO COMFORT 13.8 \"CHRISTMAS EDITION\" [MIX CD] ROYALTY PRODUCTION (2025)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=189433249",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/189433249.png?cmsp_timestamp=20251119223029",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。 13.8は赤い額縁・薄いベージュ背景を含む元のジャケット図案。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 344068,
+      "sha256": "c7e301994a73b9059fc6ebaa4b3868e30a19346a832cec71cf52bed15426b9c0",
+      "cover": "/assets/artwork/neo-comfort-vol-13-8-1beab182-c7e301994a73.png",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "spring-madness-4-f77c7ca2",
+      "title": "SPRING MADNESS 4",
+      "productTitle": "【デッドストック】DJ KIYO - SPRING MADNESS 4 [MIX CD] ROYALTY PRODUCTION (2024)",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=180210990",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/180210990.png?cmsp_timestamp=20240328174433",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 924822,
+      "sha256": "72252fa160207136a677304d1d42b3f69632049d4ac15822ed4e44277183f5c8",
+      "cover": "/assets/artwork/spring-madness-4-f77c7ca2-72252fa16020.png",
+      "previousCover": "/assets/catalog/spring-madness-4-f77c7ca2.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "nottz-trademarksound-series-vol-9-d4da0337",
+      "title": "NOTTZ TRADEMARKSOUND SERIES VOL.9",
+      "productTitle": "DJ KIYO - TRADEMARKSOUND VOL.9 \"NOTTZ\" [MIX CD] ROYALTY PRODUCTION (2025)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=184372590",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/184372590.png?cmsp_timestamp=20250111151038",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 413047,
+      "sha256": "0618b064955c1121870e6e6cb8969506a11a114de8f24188fd3499d298197b07",
+      "cover": "/assets/artwork/nottz-trademarksound-series-vol-9-d4da0337-0618b064955c.png",
+      "previousCover": "/assets/catalog/nottz-trademarksound-series-vol-9-d4da0337.png",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "joey-beat-tape-7649df91",
+      "title": "JOEY BEAT TAPE",
+      "productTitle": "JOEY BEAT TAPE / Dulo Beats",
+      "sourceName": "Royal Collective / Bandcamp",
+      "sourceUrl": "https://royalcollective.bandcamp.com/album/joey-beat-tape",
+      "imageUrl": "https://f4.bcbits.com/img/a4211475053_10.jpg",
+      "artworkEdition": "Dulo Beats名義のデジタル版ジャケット",
+      "confirmationEvidence": "Royal Collectiveの公式Bandcampに作品名・Dulo Beats名義と対応するジャケットを掲載。元リストの同名関連作品として照合。",
+      "qualityNotes": "公式デジタル版の正方形アートワーク。原画像をそのまま保存。",
+      "dimensions": {
+        "width": 1200,
+        "height": 1200
+      },
+      "bytes": 187681,
+      "sha256": "87d2572f38d2604e9963fc81e289a69089a8c46ef32f2f4b7334180c303d77a2",
+      "cover": "/assets/artwork/joey-beat-tape-7649df91-87d2572f38d2.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked"
+    },
+    {
+      "id": "sv-beat-tape-bfc44d52",
+      "title": "SV BEAT TAPE",
+      "productTitle": "SV BEAT TAPE / Dulo Beats",
+      "sourceName": "Royal Collective / Bandcamp",
+      "sourceUrl": "https://royalcollective.bandcamp.com/album/sv-beat-tape",
+      "imageUrl": "https://f4.bcbits.com/img/a3875165854_10.jpg",
+      "artworkEdition": "Dulo Beats名義のデジタル版ジャケット",
+      "confirmationEvidence": "Royal Collectiveの公式Bandcampに作品名・Dulo Beats名義と対応するジャケットを掲載。元リストの同名関連作品として照合。",
+      "qualityNotes": "公式デジタル版の正方形アートワーク。原画像をそのまま保存。",
+      "dimensions": {
+        "width": 1200,
+        "height": 1200
+      },
+      "bytes": 199565,
+      "sha256": "09b46afe92f51a181620d2b090b89ce99d05facde175f4279dcbdcb63f2572cc",
+      "cover": "/assets/artwork/sv-beat-tape-bfc44d52-09b46afe92f5.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked"
+    },
+    {
+      "id": "fresh-push-breakin-693b7ddb",
+      "title": "Fresh Push Breakin'",
+      "productTitle": "Fresh Push Breakin' / HIFANA",
+      "sourceName": "Apple Music",
+      "sourceUrl": "https://music.apple.com/us/album/fresh-push-breakin/258103155",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/0b/95/b20b95b8-f502-6c7b-d047-407c5eb904e2/4538182009734_cov.jpg/600x600bf-60.jpg",
+      "artworkEdition": "2003年HIFANAアルバムのデジタル掲載用アートワーク。関連作品としての既存分類を維持。",
+      "confirmationEvidence": "Apple Music公式配信ページのアルバム名・アーティスト・2003-11-19と一致。取得ページのJSON-LD inAlbumが同一アルバムURLを指す。",
+      "qualityNotes": "画像全体がジャケット図案。外周の黄色系細枠は図案の一部。600×600。原画像未加工。",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "bytes": 101720,
+      "sha256": "1c979cf2e87cd7de61373b0bad453635eaabebf135a55dbe4da56e4cfa83667e",
+      "cover": "/assets/artwork/fresh-push-breakin-693b7ddb-1c979cf2e87c.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    },
+    {
+      "id": "30-minutes-of-slum-village-b47f6c4e",
+      "title": "30 Minutes Of Slum Village",
+      "productTitle": "30 MINUTES OF SLUM VILLAGE / DJ KIYO",
+      "sourceName": "maniax キドアイラク（所蔵品の写真）",
+      "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12898267110.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20250428/23/kmdepmd/11/ad/j/o1500150815579729150.jpg",
+      "artworkEdition": "30 MINUTES OF SLUM VILLAGE 表ジャケット",
+      "confirmationEvidence": "所蔵者の記事本文と表紙の印字を照合。収録巻・タイトルの一致を目視確認。",
+      "qualityNotes": "緑色の正しい表ジャケット。初回 OG のイベント写真から訂正。外側の余白なし。",
+      "dimensions": {
+        "width": 1500,
+        "height": 1508
+      },
+      "bytes": 656706,
+      "sha256": "5c2929e53e7e4874aa015f08ba7fefc6b770fb37a3ab26123d603519696ab985",
+      "cover": "/assets/artwork/30-minutes-of-slum-village-b47f6c4e-5c2929e53e7e.jpg",
+      "previousCover": null,
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "qualityCategory": "tight-cover-photo"
+    },
+    {
+      "id": "autumn-madness-5-a2484c84",
+      "title": "AUTUMN MADNESS 5",
+      "productTitle": "DJ KIYO - AUTUMN MADNESS VOL.5 [MIX CD] ROYALTY PRODUCTION (2025)【限定生産盤】",
+      "sourceName": "WENOD",
+      "sourceUrl": "https://www.wenod.com/?pid=188769010",
+      "imageUrl": "https://img17.shop-pro.jp/PA01153/466/product/188769010.png?cmsp_timestamp=20251006173246",
+      "artworkEdition": "WENOD掲載のMIX CD版ジャケット",
+      "confirmationEvidence": "WENODの商品名と所蔵リストの作品名・シリーズ巻数を照合。",
+      "qualityNotes": "正面ジャケット画像を視認。図案そのものの白地・額縁・ショップシールは保持。原画像を保存、編集なし。",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "bytes": 677691,
+      "sha256": "e1dade4005a6ad4a9b31351062560123de89621a259a42bf87e68d7d5b14a1ce",
+      "cover": "/assets/artwork/autumn-madness-5-a2484c84-e1dade4005a6.png",
+      "previousCover": "/assets/catalog/autumn-madness-5-a2484c84.jpg",
+      "originalPixelsUnmodified": true,
+      "checkedAt": "2026-12-12",
+      "visualReview": "checked",
+      "sourceQuality": "full_bleed_cover"
+    }
+  ],
+  "pending": [
+    {
+      "id": "cristmas-ep-9a6c1ea3",
+      "title": "Cristmas EP",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "da-cypher-a7230316",
+      "title": "Da Cypher",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "instinct-rep-d91ef3b4",
+      "title": "instinct rep.",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "94-tape-21d339cb",
+      "title": "'94 tape",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "r-b-flava-mix-95-bonus-mix-bcaf53c8",
+      "title": "R&B FLAVA MIX '95 (BONUS MIX)",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "higher-level-vol-1-4c1fc873",
+      "title": "HIGHER LEVEL VOL.1",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/higher-level-vol-1-4c1fc873.jpg"
+    },
+    {
+      "id": "once-upon-a-time-in-the-east-fbcbcf1e",
+      "title": "ONCE UPON A TIME IN THE EAST",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "slow-mood-96-bonus-mix-32066566",
+      "title": "SLOW MOOD '96 (BONUS MIX)",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "higher-level-vol-3-1cbb1e1d",
+      "title": "HIGHER LEVEL VOL.3",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/higher-level-vol-3-1cbb1e1d.jpg"
+    },
+    {
+      "id": "cisco-r-b-fair-98-760dbaaf",
+      "title": "Cisco R&B Fair '98",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "high-school-high-251cab16",
+      "title": "HIGH SCHOOL HIGH",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "give-me-a-break-7d1ad41b",
+      "title": "GIVE ME A BREAK",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "five-blunt-burning-side-a-db4863a5",
+      "title": "Five Blunt Burning side A",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "mix-mas-tape-1c8c8fa6",
+      "title": "MIX'mas Tape",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "zacro-lounge-sampler-c7449986",
+      "title": "zacro Lounge Sampler",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "breakestra-limited-edition-b1e3ba05",
+      "title": "BREAKESTRA LIMITED EDITION",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "guideline-46f62598",
+      "title": "GUIDELINE",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "multiplex-d0170485",
+      "title": "Multiplex",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "primitivism-81a059dd",
+      "title": "Primitivism",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/primitivism-81a059dd.jpg"
+    },
+    {
+      "id": "conception-460af379",
+      "title": "CONCEPTION",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/conception-460af379.jpg"
+    },
+    {
+      "id": "inspiration-box-cbff62eb",
+      "title": "Inspiration Box",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/inspiration-box-cbff62eb.jpg"
+    },
+    {
+      "id": "chill-out-jazzy-breaks-3b34fc77",
+      "title": "Chill Out Jazzy Breaks",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "deep-rooted-4ef9d6c8",
+      "title": "DEEP ROOTED",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "live-at-home-2d54a227",
+      "title": "Live at HOME",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "lougin-d9acb5a1",
+      "title": "lougin",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "rotf-return-of-the-fat-030313-1-a993ef30",
+      "title": "ROTF Return Of The Fat 030313-1",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "recd-8dc8e91f",
+      "title": "RECD",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "creation-rockers-06d8c21c",
+      "title": "Creation Rockers",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "my-keys-18d8264c",
+      "title": "My Keys",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "output-studio-03122008-7e0f15bb",
+      "title": "OUTPUT STUDIO 03122008",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "90s-heritage-pt-1-a9d5378d",
+      "title": "90s Heritage Pt.1",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/90s-heritage-pt-1-a9d5378d.jpg"
+    },
+    {
+      "id": "bootleggers-paradise-22fe6d79",
+      "title": "BOOTLEGGERS PARADISE",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "brazil-brazil-9f688eec",
+      "title": "BRAZIL BRAZIL",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "dream-match-94dcf9e2",
+      "title": "Dream Match",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "healing-basics-4-8384634f",
+      "title": "Healing Basics 4",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/healing-basics-4-8384634f.jpg"
+    },
+    {
+      "id": "heavysick-zero-10th-anniversary-live-mix-4b4ff86d",
+      "title": "HEAVYSICK ZERO 10th Anniversary Live Mix",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "live-at-the-do-over-tokyo-2013-10-13-b1faed24",
+      "title": "Live at The Do-Over Tokyo 2013.10.13",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "moriocan-bootleg-mix-9c2f712f",
+      "title": "Moriocan Bootleg Mix",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "nyc-06a1907d",
+      "title": "NYC",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "random-ep-607707a8",
+      "title": "RANDOM EP",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "3-years-anniversary-mix-72b91f7c",
+      "title": "3 YEARS ANNIVERSARY MIX",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "mighty-90-s-beatlogy-vol-4-4852e686",
+      "title": "Mighty 90's Beatlogy Vol.4",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/mighty-90-s-beatlogy-vol-4-4852e686.jpg"
+    },
+    {
+      "id": "through-the-seasons-be87a8d3",
+      "title": "Through The Seasons",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "good-vibes-only-b93684f6",
+      "title": "Good Vibes Only",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "fugumix-d4ad4f45",
+      "title": "FUGUMIX",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "matte-plants-selected-mixed-by-dj-kiyo-3982341c",
+      "title": "MATTE PLANTS Selected & Mixed by DJ KIYO",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "melting-body-music-vol-3-ea752f0b",
+      "title": "Melting Body Music Vol.3",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "steps-979cfabc",
+      "title": "STEPS",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "healing-basics-5-11819117",
+      "title": "Healing Basics 5",
+      "status": "retained-existing-image",
+      "reason": "今回、作品・掲載版を照合できる余白のない代替画像を確保できなかったため、既存画像を保持。",
+      "previousCover": "/assets/catalog/healing-basics-5-11819117.jpg"
+    },
+    {
+      "id": "mix-6b92bb98",
+      "title": "シシュウブギウギMIX",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267",
+      "title": "SLUM VILLAGE & J DILLA a.k.a. JAY DEE Mix",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd",
+      "title": "A TAKAHIRO MORITA FILM ORIGINAL MOTION PICTURE SOUNDTRACK : UNDERGROUND BROADCASTING",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "hydeout-sound-lab-11-30-sat-loop-d28ff5fe",
+      "title": "HydeOut Sound Lab. 11/30(sat) @ Loop",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    },
+    {
+      "id": "onsen-mix-2-cded8db3",
+      "title": "ONSEN MIX #2",
+      "status": "image-unconfirmed",
+      "reason": "作品・掲載版が一致し、撮影用の余白が少ない表画像は未確認。",
+      "previousCover": null
+    }
+  ]
+}

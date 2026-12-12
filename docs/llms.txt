@@ -1,0 +1,28 @@
+# DJ KIYO MIXTAPE ARCHIVE
+
+> DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。
+
+194件の掲載記録。ミックス183件、関連作品11件。所蔵リストの全3,862行を記録として扱い、楽曲数とは区別しています。
+
+## 主なページ
+
+- [DJ KIYO MIXTAPE ARCHIVE](https://djnaoyaman.github.io/djkiyo/)
+- [作品一覧](https://djnaoyaman.github.io/djkiyo/archive/)
+- [シリーズ一覧](https://djnaoyaman.github.io/djkiyo/series/)
+- [収録曲索引](https://djnaoyaman.github.io/djkiyo/tracks/)
+- [このアーカイブについて](https://djnaoyaman.github.io/djkiyo/about/)
+
+## 編集上の注意
+
+- 所蔵記録の年と、確認された発売年は区別します。
+- トラックリスト、全編音源の記録、関連作品は区別します。
+- WhoSampledの検索リンクはサンプリング関係を証明するものではありません。
+- ジャケットの出典と確認した版を各作品ページに掲載しています。
+- このサイトは音源の配信・ダウンロードを提供しません。
+- 記述の出典は各作品ページとAboutを確認してください。
+
+## 機械可読情報
+
+- [全作品案内](https://djnaoyaman.github.io/djkiyo/llms-full.txt)
+- [サイトマップ](https://djnaoyaman.github.io/djkiyo/sitemap.xml)
+- [RSS](https://djnaoyaman.github.io/djkiyo/feed.xml)

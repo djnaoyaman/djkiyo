@@ -1,0 +1,31 @@
+{
+  "name": "DJ KIYO MIXTAPE ARCHIVE",
+  "short_name": "DJ KIYO",
+  "description": "DJ NaoyamanによるDJ KIYOのミックス専門アーカイブ。作品情報とトラックリストから、次の一枚を探せます。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "assets/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

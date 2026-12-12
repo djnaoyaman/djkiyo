@@ -1,0 +1,210 @@
+(() => {
+  'use strict';
+  const MIXES = window.KIYO_DATA || [];
+  const GALLERY = MIXES.filter(m => m.recordType !== 'related');
+  const STATS = window.KIYO_STATS || {};
+  const declaredBase = document.querySelector('meta[name="app-base"]')?.content?.trim() || '/';
+  const APP_BASE = declaredBase.startsWith('/') && !declaredBase.startsWith('//') && !/[?#\\]/.test(declaredBase)
+    ? declaredBase.replace(/\/+$/, '') + '/' : '/';
+  const appUrl = value => {
+    const url = String(value ?? '');
+    if (!url || /^(?:[a-z][a-z\d+.-]*:|\/\/|#|\?)/i.test(url)) return url;
+    if (APP_BASE !== '/' && (url === APP_BASE.slice(0,-1) || url.startsWith(APP_BASE))) return url;
+    return APP_BASE + url.replace(/^\/+/, '');
+  };
+  const localPath = location.pathname === APP_BASE.slice(0,-1) ? '/'
+    : location.pathname.startsWith(APP_BASE) ? '/' + location.pathname.slice(APP_BASE.length) : location.pathname;
+  const PATH = localPath.replace(/\/index\.html$/, '/').replace(/\/+$/, '') || '/';
+  const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const normalize = s => String(s || '').normalize('NFKC').toLowerCase().replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const matches = (haystack, query) => { const h=normalize(haystack), q=normalize(query), compact=h.replace(/ /g,''); return !q || q.split(' ').every(word=>h.includes(word)||compact.includes(word)); };
+  const num = n => Number(n || 0).toLocaleString('ja-JP');
+  const mixUrl = m => appUrl(`/mixes/${encodeURIComponent(m.id)}/`);
+  const trackId = t => `track-${t.side || 'list'}-${t.number}`;
+  const formatLabel = m => m.formats?.length ? m.formats.join(' / ') : '形式未確認';
+  const releaseLabel = m => {
+    if (m.releaseDate && /\d/.test(String(m.releaseDate))) return String(m.releaseDate).replace(/-/g, '.');
+    if (m.yearBasis === 'verified') return `${m.yearDisplay} · ${String(m.releaseStatus || '').includes('相違') ? '年の資料に相違' : '発売年'}`;
+    if (m.sourceYears?.length) return `${m.sourceYears.join(' / ')} · 所蔵記録`;
+    return '発売日未確認';
+  };
+  const caption = m => m.editorialKind === 'original_notes' ? 'TRACKLIST & NAOYAMAN’S NOTES' : m.tracks.length ? 'TRACKLIST FROM THE COLLECTION' : m.recordings?.length ? 'RECORDING LOG' : 'RELEASE INFORMATION';
+  const sourceCount = MIXES.filter(m=>m.sourceAlbumLabel).length;
+  const sourceRows = MIXES.reduce((n,m)=>n+(m.sourceRowCount || 0),0);
+  const relatedCount = MIXES.length - GALLERY.length;
+  const eligibleTrack = t => t.searchEligible !== false && t.title && t.artist;
+  const namedTracks = MIXES.flatMap(m=>m.tracks.filter(eligibleTrack).map(t=>({mix:m,track:t})));
+  const trackMap = new Map();
+  namedTracks.forEach(({mix,track})=>{const key=normalize(track.artist+' '+track.title);if(!trackMap.has(key))trackMap.set(key,[]);trackMap.get(key).push({mix,track});});
+  const external = (url,label,cls='small-link') => url ? `<a class="${cls}" href="${e(url)}" target="_blank" rel="noopener noreferrer">${label}<span class="visually-hidden">（別のタブで開く）</span></a>` : `<span>${label}</span>`;
+  const icon = name => ({search:'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>',grid:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>',list:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></svg>',menu:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>'})[name] || '';
+  function artwork(m,opts={}) {
+    if(m.cover) return `<img src="${e(appUrl(m.cover))}" alt="${opts.decorative?'':e(m.imageAlt || m.title+'のジャケット')}" width="${m.imageWidth || 600}" height="${m.imageHeight || 600}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
+    const hue = [...m.id].reduce((n,c)=>n+c.charCodeAt(0),0) % 75 + 20;
+    return `<div class="catalog-sleeve" style="--sleeve-hue:${hue}" ${opts.decorative?'aria-hidden="true"':'role="img" aria-label="'+e(m.title)+' — ジャケット未確認"'}><span class="sleeve-top">DJ KIYO / COLLECTION</span><strong>${e(m.title)}</strong><span class="sleeve-bottom"><span>NO. ${String(m.sourceAlbumOrdinal || MIXES.indexOf(m)+1).padStart(3,'0')}</span><span>ジャケット未確認</span></span></div>`;
+  }
+  window.KIYO_GALLERY=GALLERY;
+  window.KIYO_UI={artwork,formatLabel,caption,releaseLabel,mixUrl,appUrl};
+  const navLinks=[['/archive/','ARCHIVE'],['/series/','SERIES'],['/tracks/','TRACKS'],['/about/','ABOUT']];
+  const active=PATH.startsWith('/mixes/')?'/archive':PATH;
+  const nav=()=>navLinks.map(([url,label])=>`<a href="${e(appUrl(url))}" ${active===url.slice(0,-1)?'aria-current="page"':''}>${label}</a>`).join('');
+  const brandLogo=(dark=false)=>{
+    const color=dark?'white':'black';
+    return `<picture class="brand-logo"><source media="(max-width: 360px)" srcset="${appUrl(`/assets/brand/kiyo-wordmark-${color}-transparent.svg`)}" width="1200" height="400"><source media="(max-width: 760px)" srcset="${appUrl(`/assets/brand/kiyo-compact-${color}-transparent.svg`)}" width="1200" height="320"><img src="${appUrl(`/assets/brand/kiyo-horizontal-${color}-transparent.svg`)}" alt="DJ KIYO MIXTAPE ARCHIVE" width="1800" height="420" decoding="async"></picture>`;
+  };
+  const header=()=>`<header class="site-header wrap"><a class="brand" href="${appUrl('/')}" aria-label="DJ KIYO MIXTAPE ARCHIVE ホーム">${brandLogo(PATH==='/')}</a><nav class="main-nav" aria-label="メインメニュー">${nav()}</nav><div class="header-credit">CURATED & WRITTEN BY<br><strong>DJ NAOYAMAN</strong></div><button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">${icon('menu')}${PATH==='/'?'<span class="gallery-menu-word">Menu</span>':''}</button><a class="search-link" href="${appUrl('/archive/?focus=search')}" aria-label="アーカイブを検索">${icon('search')}<span>検索</span></a><nav class="mobile-nav" id="mobile-nav" aria-label="モバイルメニュー">${nav()}</nav></header>`;
+  const footer=()=>`<footer class="site-footer wrap"><div><a href="${appUrl('/')}" class="footer-brand" aria-label="DJ KIYO MIXTAPE ARCHIVE ホーム">${brandLogo()}</a><p class="footer-caption">選曲の向こう側まで、聴く。</p></div><div class="footer-right"><p>Curated & Written by <a href="${appUrl('/about/')}">DJ Naoyaman</a></p><p>DJ Naoyamanによる非公式アーカイブ。<br>作品・画像の出典は各ページに掲載しています。</p><p><a href="https://djnaoyaman.github.io/">MINA</a>　／　<a href="${appUrl('/feed.xml')}">RSS</a></p><p><a href="${appUrl('/about/#editorial')}">編集方針と情報提供</a>　／　COLLECTION EDITION</p></div></footer><div class="footer-bottom wrap">INDEPENDENT MUSIC ARCHIVE · EST. 2026 · ${MIXES.length} CATALOG RECORDS</div>`;
+  const crumbs=items=>`<nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="${appUrl('/')}">ホーム</a></li>${items.map(it=>`<li>${it.url?`<a href="${e(appUrl(it.url))}">${e(it.title)}</a>`:`<span aria-current="page">${e(it.title)}</span>`}</li>`).join('')}</ol></nav>`;
+  function card(m) {
+    const status=m.recordType==='related'?'関連作品':m.editorialKind==='original_notes'?'TRACKLIST + NOTES':m.tracks.length?'TRACKLIST':m.recordings?.length?'RECORDING LOG':'';
+    return `<article class="mix-card"><a href="${mixUrl(m)}" aria-label="${e(m.title+(m.subtitle?' '+m.subtitle:''))}の作品情報"><div class="cover-wrap">${artwork(m)}${status?`<span class="cover-state">${status}</span>`:''}</div><div class="card-meta"><span class="card-year">${e(m.yearDisplay)}${m.yearBasis==='catalog'?'<small> 所蔵記録</small>':''}</span><span>${e(formatLabel(m))}</span></div><h3>${e(m.title)}</h3>${m.subtitle?`<p class="subtitle">${e(m.subtitle)}</p>`:''}<p class="card-foot">${e(m.series)}${m.tracks.length?' · 曲目'+m.tracks.length+'項目':''}${m.recordings?.length?' · 音源記録'+m.recordings.length+'件':''}</p></a></article>`;
+  }
+  const options=(values,first)=>`<option value="">${first}</option>${values.map(v=>`<option value="${e(v)}">${e(v)}</option>`).join('')}`;
+  const decades=[...new Set(MIXES.map(m=>m.decade).filter(Boolean))].sort();
+  function catalog(){return `<div class="filters"><label class="search-field"><span class="visually-hidden">作品名・アーティスト・収録曲を検索</span>${icon('search')}<input id="catalog-search" type="search" placeholder="作品名・アーティスト・収録曲で探す" autocomplete="off"></label><label class="select-wrap"><span class="visually-hidden">シリーズで絞り込み</span><select id="series-filter">${options([...new Set(MIXES.map(m=>m.series))].sort(),'シリーズ／レーベル')}</select></label><label class="select-wrap"><span class="visually-hidden">作品の種類</span><select id="type-filter"><option value="">すべての掲載記録</option value="mix">ミックスの記録</option><option value="related">関連作品</option></select></label><label class="select-wrap"><span class="visually-hidden">フォーマットで絞り込み</span><select id="format-filter"><option value="">すべての形式</option value="Cassette">カセット</option><option value="CD">CD</option><option value="Digital">デジタル</option><option value="unknown">形式未確認</option></select></label><label class="select-wrap"><span class="visually-hidden">並び順</span><select id="sort-filter"><option value="featured">アーカイブ順</option><option value="source">元リストの順番</option><option value="newest">記録年が新しい順</option><option value="oldest">記録年が古い順</option><option value="title">タイトル順</option></select></label></div><div class="catalog-toolbar"><div class="filter-chips" role="group" aria-label="年代で絞り込み"><button class="chip" data-decade="" aria-pressed="true">すべて</button>${decades.map(d=>`<button class="chip" data-decade="${e(d)}" aria-pressed="false">${e(d==='UNKNOWN'?'年未確認':d)}</button>`).join('')}</div><div class="view-switch" role="group" aria-label="一覧の表示方法"><button data-view="grid" aria-label="ジャケットで表示" aria-pressed="true">${icon('grid')}</button><button data-view="list" aria-label="リストで表示" aria-pressed="false">${icon('list')}</button></div></div><p class="catalog-caveat">「所蔵記録」の年は元リストの登録値です。公式の発売年と区別して表示しています。</p><p class="result-count" id="result-count" aria-live="polite"></p><div class="mix-grid" id="mix-grid"></div><nav class="pagination" id="catalog-pages" aria-label="作品一覧のページ"></nav>`;}
+  function home(){
+    const initialIndex=Math.max(0,GALLERY.findIndex(m=>m.id==='neo-comfort-14'));
+    const first=GALLERY[initialIndex];
+    return `<main id="main" class="gallery-home"><h1 class="visually-hidden">DJ KIYO MIXTAPE ARCHIVE</h1><section class="gallery-shell" aria-label="作品名と日付をスクロールしてミックスを探す">
+      <div class="gallery-grid" aria-hidden="true"></div>
+      <div class="gallery-stage" id="gallery-stage" aria-hidden="true"><div class="gallery-backdrop"><div class="jacket-orbit">${Array.from({length:7},(_,i)=>`<div class="orbit-sleeve" data-slot="${i}"></div>`).join('')}</div><div class="gallery-vignette"></div></div></div>
+      <div class="gallery-viewport" id="gallery-viewport" data-initial-index="${initialIndex}" tabindex="0" aria-label="作品と日付の一覧。縦スクロール、横スワイプ、方向キーで作品を選べます"><ol class="gallery-titles">${GALLERY.map((m,i)=>{
+        const fullTitle=m.title+(m.subtitle?' · '+m.subtitle:'');
+        return `<li class="gallery-title-row ${i===initialIndex?'is-active':''}" data-mix-index="${i}"><a href="${mixUrl(m)}" class="gallery-title-link" data-gallery-link="${i}" title="${e(fullTitle)}" aria-label="${e(fullTitle+'、'+releaseLabel(m)+'。作品を読む')}" ${i===initialIndex?'aria-current="true"':''}><span class="gallery-title">${e(fullTitle)}</span><span class="gallery-title-date">${e(releaseLabel(m))}</span></a></li>`;
+      }).join('')}</ol></div>
+      <div class="gallery-scroll-cue" aria-hidden="true">Swipe to explore</div>
+      <div class="gallery-bottom"><div class="gallery-current"><div class="gallery-count"><span id="gallery-number">${String(initialIndex+1).padStart(3,'0')}</span><span class="gallery-divider">/</span><span>${GALLERY.length}</span></div><p class="visually-hidden" id="gallery-current-meta">${e(releaseLabel(first))}</p><p class="visually-hidden" id="gallery-current-caption">${caption(first)}</p></div><div class="gallery-controls"><button id="gallery-prev" aria-label="前の作品" ${initialIndex===0?'disabled':''}>Prev</button><button id="gallery-next" aria-label="次の作品">Next</button><button id="gallery-motion" aria-pressed="false">動きを止める</button></div><a class="gallery-open" id="gallery-open" href="${mixUrl(first)}">作品を読む</a></div>
+      <p class="visually-hidden" id="gallery-live" aria-live="polite"></p>
+    </section></main>`;
+  }
+  function archive(){return `<main id="main" class="archive-page wrap">${crumbs([{title:'作品一覧'}])}<section class="page-heading"><p class="eyebrow">THE COLLECTION</p><h1 class="display">MIX ARCHIVE</h1><p>一枚ずつ、聴き直すための棚。<br>DJ Naoyamanの所蔵リスト${sourceCount}件と、調査で加えた${MIXES.length-sourceCount}作品を掲載しています。</p><div class="archive-stats"><span><strong>${num(MIXES.length)}</strong> 掲載ページ</span><span><strong>${num(sourceRows)}</strong> 元リストの収録情報</span><a href="${appUrl('/archive/?type=related')}">うち${relatedCount}件は関連作品の記録</a></div></section><section class="section" aria-label="作品一覧">${catalog()}</section></main>`;}
+  function seriesPage(){const names=[...new Set(MIXES.map(m=>m.series))];return `<main id="main" class="wrap">${crumbs([{title:'シリーズ・レーベル一覧'}])}<section class="page-heading"><p class="eyebrow">ANOTHER WAY INTO THE COLLECTION</p><h1 class="display">SERIES & LABEL</h1><p>同じ名前のもとに集まったミックスを、並べて眺める。<br>作品名のシリーズ表記と、確認済みのレーベルを入口にまとめました。</p></section><div class="series-grid">${names.map(name=>{const ms=MIXES.filter(m=>m.series===name),art=[...ms].sort((a,b)=>Boolean(b.cover)-Boolean(a.cover)).slice(0,2);return `<section class="series-card"><h2>${e(name)}</h2><p>掲載 ${ms.length} 件</p><a href="${appUrl('/archive/')}?series=${encodeURIComponent(name)}" aria-label="${e(name)}の作品一覧"><div class="series-covers">${art.map(m=>`<div class="series-art">${artwork(m)}</div>`).join('')}</div><span class="text-link">このシリーズを見る</span></a></section>`}).join('')}</div></main>`;}
+  function tracksPage(){return `<main id="main" class="wrap">${crumbs([{title:'収録曲索引'}])}<section class="page-heading"><p class="eyebrow">FROM A TRACK TO A MIX</p><h1 class="display">TRACK INDEX</h1><p>曲名やアーティスト名から、その曲が入った一枚へ。<br>曲名とアーティストを記載した${num(namedTracks.length)}項目を索引化しています。同じ表記の曲はまとめて表示します。</p><p class="catalog-caveat">曲名未確認の項目と、A面・全編などの音源ファイルは各作品ページに掲載しています。</p></section><label class="search-field block-search"><span class="visually-hidden">曲名またはアーティスト名を検索</span>${icon('search')}<input id="track-index-search" type="search" placeholder="例　Common、Gang Starr、Resurrection" autocomplete="off"></label><p class="result-count index-count" id="index-count" aria-live="polite"></p><div id="track-index-results" class="track-index-results"></div><nav class="pagination" id="track-pages" aria-label="収録曲索引のページ"></nav></main>`;}
+  function trackRow(t,m){
+    const search='https://www.whosampled.com/search/?q='+encodeURIComponent(t.artist+' '+t.title);
+    const related=eligibleTrack(t)?[...new Map((trackMap.get(normalize(t.artist+' '+t.title)) || []).filter(x=>x.mix.id!==m.id).map(x=>[x.mix.id,x.mix])).values()].slice(0,6):[];
+    const original=t.sourceRow?`Book1.xlsx の${t.sourceRow}行目。` : '';
+    const changed=t.sourceTitle && t.sourceTitle!==t.title || t.sourceArtist && String(t.sourceArtist)!==t.artist;
+    return `<details class="track-row" id="${trackId(t)}" data-track-search="${e(normalize(t.artist+' '+t.title))}"><summary><span class="track-num">${String(t.number).padStart(2,'0')}</span><span><span class="track-artist">${e(t.artist || 'アーティスト未確認')}</span><span class="track-title">${e(t.title || '曲名未確認')}${t.highlight?'<span class="highlight-mark" title="元記事の注目曲">✳</span>':''}</span></span><span class="track-expand"><span class="sample-label">${t.samples?.length?'SAMPLES':eligibleTrack(t)?'DIG':'INFO'}</span><span class="plus-icon" aria-hidden="true">+</span><span class="visually-hidden">曲の詳細</span></span></summary><div class="track-detail"><p>${e(t.identification || '所蔵リストの記載を収録しています。')}<br>${e(original)}使用バージョン・開始時刻は未確認です。</p>${changed?`<p class="sample-note">元リストの表記　${e(t.sourceArtist)} / ${e(t.sourceTitle)}</p>`:''}${(t.samples||[]).map(s=>`<div class="sample-reference"><span class="eyebrow">SAMPLE SOURCE</span><br><strong>${e(s.artist)} — ${e(s.title)}</strong><br>${external(s.sourceUrl,'サンプル関係の出典','text-link')}${s.whoSampledUrl?'　'+external(s.whoSampledUrl,'WhoSampledで関係を見る','text-link'):''}</div>`).join('')}<div class="sample-links">${t.whoSampledUrl?external(t.whoSampledUrl,'WhoSampledの曲ページ'):''}${eligibleTrack(t)?external(search,'WhoSampledで検索'):''}${t.sourceUrl?external(t.sourceUrl,'曲順の出典'):'<a class="small-link" href="#sources">掲載情報の出典</a>'}</div>${!eligibleTrack(t)?'<p class="sample-note">曲を特定できる情報が揃ってから、WhoSampledの検索リンクを追加します。</p>':''}${t.samples?.length?'<p class="sample-note">収録曲の元音源についての情報です。KIYOがミックス内で直接重ねた音を示すものではありません。</p>':''}${t.whoSampledUrl?'<p class="sample-note">曲ページのリンクは公開資料で確認したものです。リンク先の最新内容は未確認です。</p>':''}${related.length?`<p class="sample-note">同じ曲名・アーティスト表記のある作品　${related.map(r=>`<a class="text-link" href="${mixUrl(r)}">${e(r.title)}</a>`).join('　')}</p>`:''}</div></details>`;
+  }
+  function tracklist(m){
+    const hasSides=m.tracks.some(t=>t.side);
+    const groups=hasSides?[...new Set(m.tracks.map(t=>t.side || 'list'))]:['list'];
+    let body='';
+    if(m.tracks.length){
+      const unknown=m.tracks.filter(t=>t.titleStatus && t.titleStatus!=='source_catalog_title').length;
+      body=`<div class="section-title-line"><h2>TRACKLIST</h2><span class="track-total">${m.tracks.length} ENTRIES</span></div><p class="section-description">${m.editorialKind==='original_notes'?e(m.tracklistEdition || 'DJ Naoyamanの既存記事による曲順です。')+'<br>✳は元記事の注目曲。':'所蔵リストに記載された順番で掲載しています。番号はこのページ内の掲載順で、公式トラック番号ではありません。'}${unknown?'<br>曲名未確認の項目も、元の記録を残しています。':''}<br>各曲を開くとWhoSampledへの検索リンクと出典を表示します。${m.tracklistEditionNote?'<br>'+e(m.tracklistEditionNote):''}</p><div class="track-filter"><label class="search-field block-search"><span class="visually-hidden">この作品の収録曲を検索</span>${icon('search')}<input id="within-mix-search" type="search" placeholder="この作品の曲を探す" autocomplete="off"></label></div><p class="visually-hidden" id="within-mix-count" aria-live="polite"></p>${groups.map(side=>`<div class="side-group"><h3 class="side-heading">${side==='list'?'所蔵リストの記載順':'SIDE '+e(side)}</h3>${m.tracks.filter(t=>(t.side || 'list')===side).map(t=>trackRow(t,m)).join('')}</div>`).join('')}<p id="within-empty" class="note-banner" hidden>該当する曲がありません。別の曲名やアーティスト名で探してみてください。</p>`;
+    }else if(m.artistRoster?.length){
+      body=`<h2>FEATURED ARTISTS</h2><p class="section-description">公式商品ページで公開されている収録アーティストです。曲名・曲順は確認待ちです。</p><ul class="artist-roster">${m.artistRoster.map(a=>`<li>${e(a)}</li>`).join('')}</ul>`;
+    }else{
+      body=`<h2>TRACKLIST</h2><p class="note-banner">曲別のトラックリストは確認待ちです。${m.recordings?.length?'元リストにある音源ファイルは、下の「音源記録」に掲載しています。':'元リストの登録内容は、基本情報と出典欄に記録しています。'}</p>`;
+    }
+    return `<section class="detail-section" id="tracklist">${body}</section>`;
+  }
+  function recordings(m){if(!m.recordings?.length)return '';const labels={mix_side_recording:'面の録音',mix_part_recording:'区間の録音',full_mix_recording:'ミックス全編',unidentified_recording:'音源の区分未確認'};return `<section class="detail-section" id="recordings"><div class="section-title-line"><h2>RECORDING LOG</h2><span class="track-total">${m.recordings.length} FILES</span></div><p class="section-description">元リストにある音源ファイルの記録です。A面・B面、全編、別バージョンのファイルを個別楽曲の数に含めていません。Remasterなどの表記は元ファイル名に基づきます。</p><ol class="recording-list">${m.recordings.map(r=>`<li><span class="recording-kind">${e(labels[r.kind] || '音源記録')}</span><h3>${e(r.title)}</h3><p>${e(r.artist || '担当者未確認')}</p><small>元リスト ${r.sourceRow} 行目${r.variantLabels?.length?' · '+e(r.variantLabels.join(' / ')):''}</small></li>`).join('')}</ol></section>`;}
+  function mixPage(m){
+    const related=MIXES.filter(x=>x.id!==m.id && x.recordType===m.recordType).sort((a,b)=>(b.series===m.series)-(a.series===m.series) || Boolean(b.cover)-Boolean(a.cover)).slice(0,4);
+    const noteKind=m.editorialKind || 'catalog';
+    const noteTitle=noteKind==='original_notes'?"NAOYAMAN’S NOTES":noteKind==='release_info'?'ABOUT THIS MIX':'COLLECTION NOTES';
+    const hasSource=m.sourceAlbumLabel;
+    const verified=m.yearBasis==='verified';
+    const recordMeta=`${m.sourceYears?.length?m.sourceYears.join(' / '):'年の記載なし'}`;
+    return `<main id="main" class="wrap">${crumbs([{title:'作品一覧',url:'/archive/'},{title:m.title}])}<section class="mix-hero"><div class="detail-art"><div class="detail-cover">${artwork(m,{priority:true})}</div><p class="image-credit">${m.cover?`画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}`:'ジャケット画像は確認待ちです。作品名を使った仮の表示です。'}</p></div><div class="mix-intro"><p class="eyebrow">${m.recordType==='related'?'RELATED WORK':'DJ KIYO'} · ${e(m.yearDisplay)}${m.yearBasis==='catalog'?' / 所蔵記録':''} · ${e(m.series)}</p><h1>${e(m.title)}</h1>${m.subtitle?`<p class="detail-subtitle">${e(m.subtitle)}</p>`:''}<p class="lead">${e(m.synopsis)}</p><div class="mix-tags">${m.recordType==='related'?'<span>関連作品・暫定分類</span>':''}${(m.tags || []).map(t=>`<span>${e(t)}</span>`).join('')}</div><div class="mix-intro-actions"><a class="button" href="#${m.tracks.length || m.artistRoster?.length?'tracklist':m.recordings?.length?'recordings':'information'}">${m.tracks.length?'トラックリストを見る':m.recordings?.length?'音源記録を見る':'作品情報を見る'}</a><a class="button secondary" href="#notes">${noteKind==='original_notes'?'解説を読む':'作品について'}</a><button class="button secondary" type="button" id="share-mix" aria-describedby="share-mix-status">この作品を共有</button></div><p class="data-note" id="share-mix-status" role="status" aria-live="polite"></p></div></section><nav class="section-nav" aria-label="作品ページ内のメニュー"><a href="#information">基本情報</a><a href="#tracklist">トラックリスト</a>${m.recordings?.length?'<a href="#recordings">音源記録</a>':''}<a href="#notes">${noteKind==='original_notes'?'解説':'作品メモ'}</a><a href="#sources">出典</a><a href="#related">関連作品</a></nav><div class="detail-layout"><aside class="details-aside" id="information"><h2>RELEASE INFORMATION</h2><dl class="metadata"><div><dt>発売日</dt><dd>${e(m.releaseDate || '月日未確認')}</dd></div><div><dt>${noteKind==='original_notes'?'初出年の資料表記':'掲載版の発売年'}</dt><dd>${verified?e(m.yearDisplay):'未確認'}</dd></div>${hasSource?`<div><dt>所蔵リストの登録年</dt><dd>${e(recordMeta)}</dd></div>`:''}<div><dt>確認済みフォーマット</dt><dd>${e(m.formats?.length?m.formats.join(' / '):'未確認')}</dd></div><div><dt>レーベル</dt><dd>${e(m.label || '未確認')}</dd></div><div><dt>品番</dt><dd>${e(m.catalogNumber || '未確認')}</dd></div><div><dt>収録時間</dt><dd>${m.durationApproxMinutes?'約'+m.durationApproxMinutes+'分（手元音源）':'未確認'}</dd></div><div><dt>シリーズ／レーベル</dt><dd><a href="${appUrl('/archive/')}?series=${encodeURIComponent(m.series)}">${e(m.series)}</a></dd></div>${m.editions?.length?`<div><dt>版の情報</dt><dd>${m.editions.map(d=>`${external(d.sourceUrl,e(d.name),'')} · ${e(d.year)} · ${e(d.format)}`).join('<br>')}</dd></div>`:''}</dl><p class="data-note">${e(m.releaseNote || '発売情報は確認できた資料から順次追記します。')}</p>${hasSource?'<p class="data-note">登録年は所蔵リストの値です。発売年の確定情報とは区別しています。</p>':''}${m.durationNote?`<p class="data-note">${e(m.durationNote)}</p>`:''}${m.artworkYearNote?`<p class="data-note">${e(m.artworkYearNote)}</p>`:''}</aside><div class="detail-main">${m.recordType==='related'?`<p class="note-banner">${e(m.sourceScopeNote || '元リストの関連作品として掲載しています。作品形態は確認待ちです。')}</p>`:''}${tracklist(m)}${recordings(m)}<section class="detail-section" id="notes"><h2>${noteTitle}</h2><p class="note-byline">${noteKind==='original_notes'?'EDITED FROM DJ NAOYAMAN’S ORIGINAL NOTES':noteKind==='release_info'?'BASED ON THE RELEASE INFORMATION':'FROM DJ NAOYAMAN’S COLLECTION'}</p>${(m.editorNotes || []).map(n=>`<article class="listening-note"><h3>${e(n.title)}</h3><p>${e(n.text)}</p></article>`).join('')}${noteKind==='original_notes'?`<p class="section-description">DJ Naoyamanの既存note記事を短く再編集しています。</p>${external(m.sources.find(s=>s.url?.includes('note.com'))?.url,'元の解説をnoteで読む','text-link')}`:`<p class="section-description">${noteKind==='release_info'?'公開された作品情報に基づく紹介です。':'所蔵リストの記載に基づく作品メモです。'}聴取に基づく解説は、今後この場所に追記します。</p>`}</section><section class="detail-section" id="sources"><h2>SOURCES & UPDATES</h2><p class="section-description">作品情報・曲順・画像の出典。</p>${hasSource?`<div class="source-catalog"><p><strong>DJ Naoyaman 所蔵リスト「Book1.xlsx」</strong></p><p>元のアルバム表記　${e(m.sourceAlbumLabel)}</p><p>掲載記録 ${m.sourceRowCount} 件 ／ 元リストのアルバム ${String(m.sourceAlbumOrdinal).padStart(3,'0')}</p><p>曲目と音源ファイルを分け、元の行との対応を保持しています。</p></div>`:''}<ul class="source-list">${(m.sources || []).filter(s=>s.url).map(s=>`<li>${external(s.url,e(s.label),'')}</li>`).join('')}</ul><p class="source-updated">LAST UPDATED · 2026.12.12</p></section></div></div><section class="section" id="related"><div class="section-heading"><div><p class="eyebrow">KEEP DIGGING</p><h2>次の一枚へ。</h2></div><a class="text-link" href="${appUrl('/archive/')}">作品一覧へ</a></div><div class="mix-grid">${related.map(card).join('')}</div></section></main>`;
+  }
+  function about(){return `<main id="main" class="wrap">${crumbs([{title:'このアーカイブについて'}])}<section class="page-heading"><p class="eyebrow">CURATED & WRITTEN BY DJ NAOYAMAN</p><h1 class="display">ABOUT THE ARCHIVE</h1><p>一枚のミックスを、何度でも。</p></section><div class="about-layout"><div class="about-signature">DJ<br>NAOYAMAN<span class="accent">.</span><p>LISTEN. READ. DIG.<br>THEN LISTEN AGAIN.</p><div class="about-numbers"><strong>${MIXES.length}</strong><span>CATALOG PAGES</span><strong>${num(sourceRows)}</strong><span>ORIGINAL LIST ENTRIES</span></div></div><div class="about-copy"><section><h2>選曲の向こう側まで、聴く。</h2><p>DJ KIYO MIXTAPE ARCHIVEは、DJ NaoyamanによるDJ KIYOのミックス専門アーカイブです。作品の基本情報、トラックリスト、解説、そして楽曲の元ネタへの入口を、一つの場所にまとめています。</p><p>何が選ばれたのか。どんな順番で、どんなふうにつながるのか。好きな曲からミックスへ戻り、ミックスからまた一曲を掘る。そんな聴き方のための棚を作っています。</p></section><section id="editorial"><h2>所蔵リストを、一冊のアーカイブに。</h2><p>出発点はDJ Naoyamanの「Book1.xlsx」。アルバム欄の${sourceCount}件、全${num(sourceRows)}行を読み込み、別々に登録されていた作品は別ページとして残しました。先に調査した${MIXES.length-sourceCount}作品を加え、現在は${MIXES.length}ページを掲載しています。</p><p>このうち${relatedCount}件はEP、参加曲などを含む関連作品の記録です。元リストの表記から暫定的に分類し、ミックス一覧と切り替えて閲覧できます。</p><ul><li>所蔵リストの登録年と、資料で確認した発売年を分けて表示します。</li><li>曲目、A面・B面の全編ファイル、別バージョンの録音を区別します。元リストの全行数は楽曲数ではありません。</li><li>曲名やアーティストが未確認の項目も各作品ページに残し、検索用の曲目索引からは分けています。</li><li>既存記事のある作品にはDJ Naoyamanの解説を収録。その他は出典に基づく作品メモを掲載しています。</li><li>WhoSampledの曲ページへのリンクと、曲名で検索するリンクを区別します。検索リンク自体はサンプリング関係の確定を意味しません。</li><li>実物のジャケットを確認できた${MIXES.filter(m=>m.cover).length}ページには出典付きの画像を掲載。確認待ちの作品には、その旨を明記した仮表示を置いています。</li></ul></section><section><h2>書き手について</h2><p>DJ Naoyaman。DJ KIYOのミックスを聴き直しながら、選曲やスクラッチ、曲と曲のあいだにある面白さを書き留めています。</p>${external('https://note.com/djnaoyaman','DJ Naoyamanのnote','text-link')}</section><section><h2>訂正・情報提供</h2><p>発売年や収録曲、版の違いなど、追加情報がありましたら、関連する作品名と資料を添えてnoteの該当記事へお寄せください。</p>${external('https://note.com/djnaoyaman/n/n3012dd8ad808','UNBELIEVABLEの記事','text-link')}${external('https://note.com/djnaoyaman/n/n383c9b2f509f','UNSTOPPABLEの記事','text-link')}</section><section id="keep-this-archive"><h2>このアーカイブを手元に</h2><p>ブラウザのブックマークに保存すると、気になった作品へいつでも戻れます。スマートフォンでは、共有メニューやブラウザのメニューに「ホーム画面に追加」が表示される場合、その項目からアイコンを追加できます。</p></section><p class="muted">DJ Naoyamanが編集する非公式アーカイブです。</p></div></div></main>`;}
+  function pagination(el,page,total,onChange){
+    if(total<=1){el.innerHTML='';return;}
+    const pages=[...new Set([1,...Array.from({length:5},(_,i)=>page-2+i).filter(n=>n>1&&n<total),total])].sort((a,b)=>a-b);
+    el.innerHTML=`<button data-page="${page-1}" ${page===1?'disabled':''} aria-label="前のページ">PREV</button>${pages.map((p,i)=>`${i&&p-pages[i-1]>1?'<span aria-hidden="true">…</span>':''}<button data-page="${p}" ${p===page?'aria-current="page"':''} aria-label="${p}ページ目">${p}</button>`).join('')}<button data-page="${page+1}" ${page===total?'disabled':''} aria-label="次のページ">NEXT</button>`;
+    el.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>onChange(Number(b.dataset.page))));
+  }
+  function wireCatalog(){
+    const input=document.getElementById('catalog-search');if(!input)return;
+    const series=document.getElementById('series-filter'),format=document.getElementById('format-filter'),type=document.getElementById('type-filter'),sort=document.getElementById('sort-filter'),grid=document.getElementById('mix-grid'),qs=new URLSearchParams(location.search);
+    let decade=qs.get('decade')||'',view=qs.get('view')==='list'?'list':'grid',page=Math.max(1,Number(qs.get('page'))||1);const pageSize=40;
+    input.value=qs.get('q')||'';series.value=qs.get('series')||'';format.value=qs.get('format')||'';type.value=qs.get('type')||'';sort.value=qs.get('sort')||'featured';if(!sort.value)sort.value='featured';if(!decades.includes(decade))decade='';
+    const haystacks=new Map(MIXES.map(m=>[m.id,[m.title,m.subtitle,m.sourceAlbumLabel,m.artist,m.series,...(m.artistRoster||[]),...m.tracks.map(t=>t.artist+' '+t.title),...(m.recordings||[]).map(r=>r.artist+' '+r.title)].join(' ')]));
+    function refresh(reset=false){
+      if(reset)page=1;
+      let found=MIXES.filter(m=>matches(haystacks.get(m.id),input.value)&&(!series.value||m.series===series.value)&&(!type.value||m.recordType===type.value)&&(!decade||m.decade===decade)&&(!format.value||(format.value==='unknown'?!m.formats?.length:m.formats.some(f=>f.toLowerCase().includes(format.value.toLowerCase())))));
+      if(sort.value==='newest')found.sort((a,b)=>(b.sortYear || 0)-(a.sortYear || 0));
+      if(sort.value==='oldest')found.sort((a,b)=>(a.sortYear || 9999)-(b.sortYear || 9999));
+      if(sort.value==='title')found.sort((a,b)=>a.title.localeCompare(b.title));
+      if(sort.value==='source')found.sort((a,b)=>(a.sourceAlbumOrdinal || 9999)-(b.sourceAlbumOrdinal || 9999));
+      const totalPages=Math.max(1,Math.ceil(found.length/pageSize));page=Math.min(page,totalPages);
+      grid.innerHTML=found.length?found.slice((page-1)*pageSize,page*pageSize).map(card).join(''):'<div class="empty-state"><p>条件に合う作品がありません。<br>検索語や絞り込みを変えてみてください。</p><button class="button secondary" id="reset-filters">絞り込みを解除</button></div>';
+      grid.classList.toggle('list-view',view==='list');
+      document.getElementById('result-count').textContent=`${found.length} 件 / 全 ${MIXES.length} 件${found.length?'　·　'+((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,found.length)+' 件を表示':''}`;
+      document.querySelectorAll('[data-decade]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.decade===decade)));
+      document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+      const params=new URLSearchParams();if(input.value)params.set('q',input.value);if(series.value)params.set('series',series.value);if(format.value)params.set('format',format.value);if(type.value)params.set('type',type.value);if(decade)params.set('decade',decade);if(sort.value!=='featured')params.set('sort',sort.value);if(page>1)params.set('page',page);if(view==='list')params.set('view',view);
+      history.replaceState(null,'',location.pathname+(params.toString()?'?'+params:'')+location.hash);
+      pagination(document.getElementById('catalog-pages'),page,totalPages,p=>{page=p;refresh();document.getElementById('result-count').scrollIntoView({block:'start'});});
+      const resetButton=document.getElementById('reset-filters');if(resetButton)resetButton.onclick=()=>{input.value='';series.value='';format.value='';type.value='';sort.value='featured';decade='';refresh(true);input.focus();};
+    }
+    input.addEventListener('input',()=>refresh(true));[series,format,type,sort].forEach(el=>el.addEventListener('change',()=>refresh(true)));
+    document.querySelectorAll('[data-decade]').forEach(b=>b.addEventListener('click',()=>{decade=b.dataset.decade;refresh(true);}));
+    document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.view;refresh();}));
+    refresh();if(qs.get('focus')==='search')input.focus();
+  }
+  function wireTracks(){
+    const inp=document.getElementById('track-index-search');
+    if(inp){
+      const entries=[...trackMap.values()].map(items=>({artist:items[0].track.artist,title:items[0].track.title,items})).sort((a,b)=>a.artist.localeCompare(b.artist)||a.title.localeCompare(b.title));
+      const qs=new URLSearchParams(location.search);inp.value=qs.get('q')||'';let page=Math.max(1,Number(qs.get('page'))||1);const pageSize=60;
+      function update(reset=false){
+        if(reset)page=1;const found=entries.filter(x=>matches(x.artist+' '+x.title,inp.value));const total=Math.max(1,Math.ceil(found.length/pageSize));page=Math.min(page,total);
+        document.getElementById('index-count').textContent=`${num(found.length)} 件の曲名・アーティスト表記${found.length?'　·　'+num((page-1)*pageSize+1)+'–'+num(Math.min(page*pageSize,found.length))+' 件を表示':''}`;
+        document.getElementById('track-index-results').innerHTML=found.length?found.slice((page-1)*pageSize,page*pageSize).map(t=>`<article class="index-row"><div><p>${e(t.artist)}</p><h2>${e(t.title)}</h2>${external('https://www.whosampled.com/search/?q='+encodeURIComponent(t.artist+' '+t.title),'WhoSampledで検索','index-sample-link')}</div><div class="index-mixes">${t.items.map(({mix,track})=>`<a href="${mixUrl(mix)}#${trackId(track)}">${e(mix.title)} <span class="index-track-number">${track.side?track.side+'-':''}${String(track.number).padStart(2,'0')}</span></a>`).join('')}</div></article>`).join(''):'<div class="empty-state"><p>該当する曲がありません。別の言葉で探してみてください。</p></div>';
+        pagination(document.getElementById('track-pages'),page,total,p=>{page=p;update();document.getElementById('index-count').scrollIntoView({block:'start'});});
+        const params=new URLSearchParams();if(inp.value)params.set('q',inp.value);if(page>1)params.set('page',page);history.replaceState(null,'',location.pathname+(params.toString()?'?'+params:''));
+      }
+      inp.addEventListener('input',()=>update(true));update();
+    }
+    const within=document.getElementById('within-mix-search');
+    if(within)within.addEventListener('input',()=>{let count=0;document.querySelectorAll('.track-row').forEach(row=>{row.hidden=!matches(row.dataset.trackSearch,within.value);if(!row.hidden)count++;});document.querySelectorAll('.side-group').forEach(group=>group.hidden=![...group.querySelectorAll('.track-row')].some(t=>!t.hidden));document.getElementById('within-empty').hidden=count>0;document.getElementById('within-mix-count').textContent=count+'項目';});
+  }
+  function wireShare(){
+    const button=document.getElementById('share-mix');if(!button)return;
+    const status=document.getElementById('share-mix-status');
+    button.addEventListener('click',async()=>{
+      const url=document.querySelector('link[rel="canonical"]')?.href || new URL(appUrl(PATH+'/'),location.href).href;
+      button.disabled=true;status.textContent='';
+      try{
+        if(typeof navigator.share==='function'){
+          try{
+            await navigator.share({title:document.title,url});
+            status.textContent='共有しました。';
+            window.kiyoTrack?.('share',{method:'native',content_type:'mixtape'});
+            return;
+          }catch(error){
+            if(error?.name==='AbortError')return;
+          }
+        }
+        if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');
+        await navigator.clipboard.writeText(url);
+        status.textContent='作品ページのURLをコピーしました。';
+        window.kiyoTrack?.('share',{method:'copy',content_type:'mixtape'});
+      }catch{
+        status.textContent='URLのコピーを完了できませんでした。ブラウザのアドレス欄からコピーしてください。';
+      }finally{
+        button.disabled=false;
+      }
+    });
+  }
+  let content;
+  if(PATH==='/')content=home();
+  else if(PATH==='/archive')content=archive();
+  else if(PATH==='/series')content=seriesPage();
+  else if(PATH==='/tracks')content=tracksPage();
+  else if(PATH==='/about')content=about();
+  else if(PATH.startsWith('/mixes/')){const m=MIXES.find(x=>encodeURIComponent(x.id)===PATH.split('/')[2]);content=m?mixPage(m):null;if(m)document.title=m.title+' — DJ KIYO MIXTAPE ARCHIVE';}
+  if(!content)content=`<main id="main" class="wrap error-page"><h1>MIX NOT FOUND</h1><p>この作品ページはまだありません。</p><a class="button" href="${appUrl('/archive/')}">作品一覧へ</a></main>`;
+  document.body.classList.toggle('gallery-mode',PATH==='/');
+  document.getElementById('app').innerHTML=header()+content+(PATH==='/'?'':footer());
+  document.querySelector('.menu-toggle').addEventListener('click',function(){const open=this.getAttribute('aria-expanded')!=='true';this.setAttribute('aria-expanded',String(open));this.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');document.getElementById('mobile-nav').classList.toggle('open',open);});
+  document.addEventListener('keydown',ev=>{if(ev.key==='Escape'){const button=document.querySelector('.menu-toggle');if(button.getAttribute('aria-expanded')==='true'){button.click();button.focus();}}});
+  wireCatalog();wireTracks();wireShare();
+  if(PATH==='/' && window.initKiyoGallery)window.initKiyoGallery(GALLERY);
+  if(location.hash){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{id='';}const target=document.getElementById(id);if(target){if(target.tagName==='DETAILS')target.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));}}
+})();

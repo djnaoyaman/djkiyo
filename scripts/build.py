@@ -1,0 +1,174 @@
+"""Build the source-attributed static collection. No network or dependencies required."""
+from pathlib import Path
+from collections import Counter
+import json
+import html
+import hashlib
+import re
+from datetime import datetime, timezone
+from email.utils import format_datetime
+from urllib.parse import urlsplit
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parent.parent
+DIST = ROOT / 'docs'
+CONFIG = json.loads((ROOT / 'launch-config.json').read_text())
+ORIGIN = CONFIG['site_url'].rstrip('/')
+BASE = urlsplit(CONFIG['site_url']).path.rstrip('/') + '/'
+UPDATED = CONFIG['updated_date']
+mixes = json.loads((ROOT / 'content/mixes.json').read_text())
+shell = (ROOT / 'src/shell.html').read_text().replace('{{APP_BASE}}', BASE)
+security_meta = '\n'.join(line.strip() for line in shell.splitlines()
+                          if 'http-equiv="Content-Security-Policy"' in line or 'name="referrer"' in line)
+esc = lambda value: html.escape(str(value or ''), quote=True)
+
+ids = [m['id'] for m in mixes]
+assert len(ids) == len(set(ids)), 'Duplicate page identifiers'
+source_mixes = [m for m in mixes if m.get('sourceAlbumLabel')]
+source_rows = [r for m in source_mixes for r in m['sourceRows']]
+if source_mixes:
+    assert len(source_mixes) == 192, 'Source album coverage must remain 192/192'
+    assert len(set(m['sourceAlbumLabel'] for m in source_mixes)) == 192
+    assert sorted(source_rows) == list(range(1, 3863)), 'Every source row must appear exactly once'
+    for m in source_mixes:
+        mapped = [t['sourceRow'] for t in m['tracks'] + m.get('recordings', [])]
+        assert sorted(mapped) == sorted(m['sourceRows']), f"Unmapped source rows: {m['id']}"
+for m in mixes:
+    anchors = [str(t.get('side') or 'list') + '-' + str(t['number']) for t in m['tracks']]
+    assert len(anchors) == len(set(anchors)), f"Duplicate track anchor: {m['id']}"
+    if m.get('cover'):
+        assert (DIST / m['cover'].lstrip('/')).is_file(), f"Missing artwork: {m['cover']}"
+
+stats = {
+    'catalogPages': len(mixes),
+    'sourceAlbums': len(source_mixes),
+    'sourceRows': len(source_rows),
+    'relatedWorks': sum(m.get('recordType') == 'related' for m in mixes),
+    'trackEntries': sum(len(m['tracks']) for m in mixes),
+    'recordingFiles': sum(len(m.get('recordings', [])) for m in mixes),
+    'artworkPages': sum(bool(m.get('cover')) for m in mixes),
+}
+json_options = {'ensure_ascii': False, 'separators': (',', ':')}
+# Acquisition paths stay in the source catalog, outside the public data bundle.
+public_mixes = [{key: value for key, value in mix.items() if key != 'localImagePath'} for mix in mixes]
+(DIST / 'data.js').write_text('window.KIYO_DATA=' + json.dumps(public_mixes, **json_options) + ';\nwindow.KIYO_STATS=' + json.dumps(stats, **json_options) + ';\n')
+
+# Revision-specific asset URLs prevent an old stylesheet/script from mixing with a new page.
+for asset in ('data.js', 'app.js', 'gallery.js', 'styles.css', 'gallery.css', 'analytics.js'):
+    revision = hashlib.sha256((DIST / asset).read_bytes()).hexdigest()[:12]
+    shell = shell.replace('/' + asset + '"', '/' + asset + '?v=' + revision + '"')
+
+routes = {
+    '': ('DJ KIYO MIXTAPE ARCHIVE — DJ Naoyaman', '選曲の向こう側まで、聴く。DJ NaoyamanによるDJ KIYOのミックス専門アーカイブ。'),
+    'archive': ('作品一覧 — DJ KIYO MIXTAPE ARCHIVE', f"DJ Naoyamanの所蔵リストに基づく{len(mixes)}件の作品情報、トラックリスト、音源記録。"),
+    'series': ('シリーズ一覧 — DJ KIYO MIXTAPE ARCHIVE', 'NEO COMFORT、MADNESS、TRADEMARKSOUNDほか、シリーズからDJ KIYOのミックスを探す。'),
+    'tracks': ('収録曲索引 — DJ KIYO MIXTAPE ARCHIVE', 'アーティスト名と曲名から、その曲を収録した作品とWhoSampledへ。'),
+    'about': ('このアーカイブについて — DJ KIYO MIXTAPE ARCHIVE', 'DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。所蔵リスト、編集方針と出典。'),
+}
+lookup = {}
+for mix in mixes:
+    path = 'mixes/' + mix['id']
+    routes[path] = (mix['title'] + ' — DJ KIYO MIXTAPE ARCHIVE', mix['synopsis'])
+    lookup[path] = mix
+
+for path, (title, description) in routes.items():
+    page = shell.replace('<title>DJ KIYO MIXTAPE ARCHIVE — DJ Naoyaman</title>', '<title>' + esc(title) + '</title>')
+    start = page.index('<meta name="description"')
+    end = page.index('>', start) + 1
+    page = page[:start] + '<meta name="description" content="' + esc(description) + '">' + page[end:]
+    canonical = ORIGIN + '/' + (path + '/' if path else '')
+    mix = lookup.get(path)
+    og_key = mix['slug'] if mix else path or 'home'
+    og_image = ORIGIN + '/assets/og/' + og_key + '.jpg'
+    assert (DIST / 'assets/og' / (og_key + '.jpg')).is_file(), 'Missing social card: ' + og_key
+    meta = {
+        'og:type': 'website', 'og:title': title, 'og:description': description,
+        'og:url': canonical, 'og:locale': 'ja_JP', 'og:image': og_image,
+        'og:image:secure_url': og_image, 'og:image:type': 'image/jpeg',
+        'og:image:width': '1200', 'og:image:height': '630',
+        'og:image:alt': (mix['title'] + ' — 作品アーカイブ') if mix else 'DJ KIYO MIXTAPE ARCHIVE — DJ Naoyaman',
+    }
+    head = '<link rel="canonical" href="' + canonical + '">\n'
+    head += ''.join('<meta property="' + key + '" content="' + esc(value) + '">\n' for key, value in meta.items())
+    head += ''.join('<meta name="twitter:' + key + '" content="' + esc(value) + '">\n' for key, value in {
+        'card':'summary_large_image', 'title':title, 'description':description,
+        'image':og_image, 'image:alt':meta['og:image:alt'],
+    }.items())
+    webpage = {'@type': 'WebPage' if mix else 'CollectionPage', '@id': canonical + '#webpage',
+        'url': canonical, 'name': title, 'description': description, 'inLanguage': 'ja',
+        'dateModified': UPDATED, 'isPartOf': {'@id': ORIGIN + '/#website'},
+        'primaryImageOfPage': {'@type':'ImageObject','url':og_image,'width':1200,'height':630}}
+    graph = [
+        {'@type':'WebSite','@id':ORIGIN+'/#website','url':ORIGIN+'/',
+         'name':'DJ KIYO MIXTAPE ARCHIVE','inLanguage':'ja',
+         'description':'DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。',
+         'creator':{'@type':'Person','name':'DJ Naoyaman','url':CONFIG['parent_url']}},
+        webpage,
+    ]
+    if mix:
+        work = {'@type':'CreativeWork' if mix.get('recordType') == 'related' else 'MusicPlaylist',
+            '@id':canonical+'#work','name':mix['title'],'url':canonical,'description':mix['synopsis']}
+        if mix.get('cover'):
+            work['image'] = ORIGIN + mix['cover']
+        # Catalog dates and source rows are not asserted as release dates or track counts.
+        if mix.get('releaseDate') and re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(mix['releaseDate'])):
+            work['datePublished'] = mix['releaseDate']
+        graph.append(work)
+        webpage['mainEntity'] = {'@id':canonical+'#work'}
+    elif path in ('', 'archive'):
+        webpage['mainEntity'] = {'@type':'ItemList','numberOfItems':len(mixes),'itemListElement':[
+            {'@type':'ListItem','position':i+1,'name':m['title'],'url':ORIGIN+'/mixes/'+m['id']+'/'}
+            for i,m in enumerate(mixes)]}
+    head += '<script type="application/ld+json">' + json.dumps({'@context':'https://schema.org','@graph':graph}, **json_options).replace('</','<\\/') + '</script>\n'
+    if mix:
+        breadcrumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'ホーム', 'item': ORIGIN + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': '作品一覧', 'item': ORIGIN + '/archive/'},
+            {'@type': 'ListItem', 'position': 3, 'name': mix['title'], 'item': canonical},
+        ]}
+        head += '<script type="application/ld+json">' + json.dumps(breadcrumbs, **json_options).replace('</', '<\\/') + '</script>\n'
+        fallback = '<main class="wrap static-fallback"><nav><a href="/archive/">作品一覧</a> › ' + esc(mix['title']) + '</nav><h1>' + esc(mix['title']) + '</h1><p>' + esc(mix['synopsis']) + '</p>'
+        fallback += '<h2>基本情報</h2><p>' + esc(mix['yearDisplay']) + ('（所蔵リストの登録年）' if mix.get('yearBasis') == 'catalog' else '') + ' ／ ' + esc(' / '.join(mix.get('formats', [])) or 'フォーマット未確認') + '</p>'
+        if mix['tracks']:
+            fallback += '<h2>トラックリスト</h2><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in mix['tracks']) + '</ol>'
+        if mix.get('recordings'):
+            fallback += '<h2>音源記録</h2><ul>' + ''.join('<li>' + esc(t['title']) + '</li>' for t in mix['recordings']) + '</ul>'
+        if mix.get('sourceAlbumLabel'):
+            fallback += '<h2>出典</h2><p>DJ Naoyaman 所蔵リスト「Book1.xlsx」 ／ 元のアルバム名 ' + esc(mix['sourceAlbumLabel']) + '</p>'
+        fallback += '<p><a href="/archive/">作品一覧へ戻る</a></p></main>'
+    else:
+        fallback = '<main class="wrap static-fallback"><h1>' + esc(title.split(' — ')[0]) + '</h1><p>' + esc(description) + '</p><ul>' + ''.join('<li><a href="/mixes/' + m['id'] + '/">' + esc(m['title']) + '</a></li>' for m in mixes) + '</ul></main>'
+        if path == 'about':
+            fallback = fallback.replace('</main>', '<section id="keep-this-archive"><h2>このアーカイブを手元に</h2><p>ブラウザのブックマークに保存すると、気になった作品へいつでも戻れます。スマートフォンでは、共有メニューやブラウザのメニューに「ホーム画面に追加」が表示される場合、その項目からアイコンを追加できます。</p></section></main>')
+    page = page.replace('</head>', head + '</head>')
+    page = page.replace('<noscript>作品一覧の表示にはJavaScriptを有効にしてください。</noscript>', '<noscript><style>#app{display:none}</style>' + fallback + '</noscript>')
+    page = re.sub(r'((?:href|src)=")/(?!/)', lambda m: m.group(1) + BASE, page)
+    target = DIST / path
+    target.mkdir(parents=True, exist_ok=True)
+    (target / 'index.html').write_text(page)
+
+(DIST / '404.html').write_text('''<!doctype html><html lang="ja"><head><meta charset="utf-8">''' + security_meta + '''<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,follow"><title>ページが見つかりません — DJ KIYO MIXTAPE ARCHIVE</title><meta name="description" content="作品一覧やMINAへお戻りいただけます。"><link rel="icon" href="''' + BASE + '''assets/brand/favicon.svg" type="image/svg+xml"><link rel="mask-icon" href="''' + BASE + '''assets/brand/safari-pinned-tab.svg" color="#080808"><link rel="apple-touch-icon" href="''' + BASE + '''assets/brand/apple-touch-icon.png"><link rel="stylesheet" href="''' + BASE + '''styles.css"><link rel="canonical" href="''' + ORIGIN + '''/404.html"><script async src="https://www.googletagmanager.com/gtag/js?id=G-PT03XG7KQR" data-mina-ga></script><script src="''' + BASE + '''analytics.js" data-mina-not-found defer></script></head><body><main id="main" class="wrap error-page"><a href="''' + BASE + '''"><img src="''' + BASE + '''assets/brand/kiyo-horizontal-black-transparent.svg" width="280" height="66" alt="DJ KIYO MIXTAPE ARCHIVE"></a><h1>PAGE NOT FOUND</h1><p>お探しのページは見つかりませんでした。作品一覧からもう一度お探しください。</p><p><a class="button" href="''' + BASE + '''archive/">作品一覧へ</a> <a class="button secondary" href="''' + CONFIG['parent_url'] + '''">MINAへ</a></p></main></body></html>''')
+(DIST / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join('<url><loc>' + ORIGIN + '/' + (path + '/' if path else '') + '</loc><lastmod>' + UPDATED + '</lastmod></url>' for path in routes) + '</urlset>\n')
+(DIST / '.nojekyll').write_text('')
+(DIST / 'robots.txt').write_text('User-agent: *\nAllow: ' + BASE + '\n\nSitemap: ' + ORIGIN + '/sitemap.xml\n')
+rss = ET.Element('rss', {'version':'2.0'})
+channel = ET.SubElement(rss,'channel')
+for key,value in {'title':'DJ KIYO MIXTAPE ARCHIVE','link':ORIGIN+'/',
+        'description':'DJ NaoyamanによるDJ KIYOの作品アーカイブ。作品の発売速報ではなく、掲載ページの一覧です。',
+        'language':'ja','lastBuildDate':format_datetime(datetime.now(timezone.utc))}.items():
+    ET.SubElement(channel,key).text = value
+for m in mixes:
+    item = ET.SubElement(channel,'item')
+    for key,value in {'title':m['title'],'link':ORIGIN+'/mixes/'+m['id']+'/',
+            'guid':ORIGIN+'/mixes/'+m['id']+'/', 'description':m['synopsis']}.items():
+        ET.SubElement(item,key).text = value
+ET.indent(rss)
+(DIST / 'feed.xml').write_bytes(ET.tostring(rss,encoding='utf-8',xml_declaration=True))
+llms = '# DJ KIYO MIXTAPE ARCHIVE\n\n> DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。\n\n'
+llms += f"{len(mixes)}件の掲載記録。ミックス{len(mixes)-stats['relatedWorks']}件、関連作品{stats['relatedWorks']}件。所蔵リストの全{stats['sourceRows']:,}行を記録として扱い、楽曲数とは区別しています。\n\n"
+llms += '## 主なページ\n\n' + '\n'.join('- ['+title.split(' — ')[0]+']('+ORIGIN+'/'+(path+'/' if path else '')+')' for path,(title,_) in routes.items() if path not in lookup) + '\n\n'
+llms += '## 編集上の注意\n\n- 所蔵記録の年と、確認された発売年は区別します。\n- トラックリスト、全編音源の記録、関連作品は区別します。\n- WhoSampledの検索リンクはサンプリング関係を証明するものではありません。\n- ジャケットの出典と確認した版を各作品ページに掲載しています。\n- このサイトは音源の配信・ダウンロードを提供しません。\n- 記述の出典は各作品ページとAboutを確認してください。\n\n'
+llms += '## 機械可読情報\n\n- [全作品案内]('+ORIGIN+'/llms-full.txt)\n- [サイトマップ]('+ORIGIN+'/sitemap.xml)\n- [RSS]('+ORIGIN+'/feed.xml)\n'
+(DIST / 'llms.txt').write_text(llms)
+(DIST / 'llms-full.txt').write_text(llms+'\n## 全作品\n\n'+'\n\n'.join('### '+m['title']+'\n\n'+ORIGIN+'/mixes/'+m['id']+'/\n\n'+m['synopsis'] for m in mixes)+'\n')
+print(json.dumps({'pagesBuilt': len(routes), **stats}, ensure_ascii=False))

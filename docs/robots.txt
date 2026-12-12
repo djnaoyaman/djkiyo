@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /djkiyo/
+
+Sitemap: https://djnaoyaman.github.io/djkiyo/sitemap.xml

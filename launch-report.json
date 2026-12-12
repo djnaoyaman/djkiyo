@@ -1,0 +1,1921 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T01:37:05.335678+00:00",
+  "status": "passed",
+  "scope": {
+    "mode": "local_generated_artifacts",
+    "site_url": "https://djnaoyaman.github.io/djkiyo/",
+    "output_directory": "docs",
+    "expected_indexable_pages": 199,
+    "expected_total_html_pages": 200,
+    "network_checks": false
+  },
+  "summary": {
+    "assertions_passed": 32807,
+    "assertions_failed": 0,
+    "pages_checked": 200,
+    "internal_references_checked": 5302,
+    "distinct_referenced_files": 569,
+    "raster_images_inspected": 202,
+    "social_images_expected": 199,
+    "text_files_scanned_for_legacy_hosts": 222
+  },
+  "checks": [
+    {
+      "name": "analytics_initialization",
+      "passed": 2,
+      "failed": 0
+    },
+    {
+      "name": "analytics_tags",
+      "passed": 1400,
+      "failed": 0
+    },
+    {
+      "name": "asset_revisions",
+      "passed": 1194,
+      "failed": 0
+    },
+    {
+      "name": "canonical",
+      "passed": 201,
+      "failed": 0
+    },
+    {
+      "name": "configuration",
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "name": "discovery",
+      "passed": 8,
+      "failed": 0
+    },
+    {
+      "name": "image_dimensions",
+      "passed": 404,
+      "failed": 0
+    },
+    {
+      "name": "images",
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "name": "internal_references",
+      "passed": 15906,
+      "failed": 0
+    },
+    {
+      "name": "inventory",
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "name": "json_ld",
+      "passed": 4889,
+      "failed": 0
+    },
+    {
+      "name": "legacy_urls",
+      "passed": 222,
+      "failed": 0
+    },
+    {
+      "name": "manifest",
+      "passed": 7,
+      "failed": 0
+    },
+    {
+      "name": "metadata",
+      "passed": 4981,
+      "failed": 0
+    },
+    {
+      "name": "not_found",
+      "passed": 3,
+      "failed": 0
+    },
+    {
+      "name": "sitemap",
+      "passed": 201,
+      "failed": 0
+    },
+    {
+      "name": "social_metadata",
+      "passed": 3383,
+      "failed": 0
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/",
+      "indexable": true,
+      "json_ld_documents": 1,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "archive/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/archive/",
+      "indexable": true,
+      "json_ld_documents": 1,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "series/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/series/",
+      "indexable": true,
+      "json_ld_documents": 1,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "tracks/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/tracks/",
+      "indexable": true,
+      "json_ld_documents": 1,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "about/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/about/",
+      "indexable": true,
+      "json_ld_documents": 1,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/unbelievable/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/unbelievable/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-14/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/unstoppable/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/unstoppable/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/royalty-30th-anniv/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/royalty-30th-anniv/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-13-8/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/summer-madness-6/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/tms07-pete-rock/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/tms07-pete-rock/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/steps-3/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/steps-3/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/cristmas-ep-9a6c1ea3/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/cristmas-ep-9a6c1ea3/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/da-cypher-a7230316/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/da-cypher-a7230316/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/instinct-rep-d91ef3b4/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/instinct-rep-d91ef3b4/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/94-tape-21d339cb/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/94-tape-21d339cb/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/r-b-flava-mix-95-bonus-mix-bcaf53c8/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/r-b-flava-mix-95-bonus-mix-bcaf53c8/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/blend-source-cb5a9802/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/blend-source-cb5a9802/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/higher-level-vol-1-4c1fc873/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-1-4c1fc873/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/once-upon-a-time-in-the-east-fbcbcf1e/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/once-upon-a-time-in-the-east-fbcbcf1e/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/slow-mood-96-bonus-mix-32066566/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/slow-mood-96-bonus-mix-32066566/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/higher-level-vol-3-1cbb1e1d/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/r-b-joint-day-night-5a79df08/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/r-b-joint-day-night-5a79df08/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/cisco-r-b-fair-98-760dbaaf/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/high-school-high-251cab16/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/high-school-high-251cab16/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/urban-eskimo-79aa306c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/urban-eskimo-79aa306c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/freshmode-ed26ab1b/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/give-me-a-break-7d1ad41b/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/five-blunt-burning-side-a-db4863a5/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/five-blunt-burning-side-a-db4863a5/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/mix-mas-tape-1c8c8fa6/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/mix-mas-tape-1c8c8fa6/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/substream-8400a912/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/substream-8400a912/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/zacro-lounge-sampler-c7449986/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/zacro-lounge-sampler-c7449986/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/breakestra-limited-edition-b1e3ba05/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/breakestra-limited-edition-b1e3ba05/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/guideline-46f62598/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/guideline-46f62598/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/multiplex-d0170485/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/multiplex-d0170485/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/primitivism-81a059dd/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/primitivism-81a059dd/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/towa-tei-megamix-9d621805/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/towa-tei-megamix-9d621805/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/conception-460af379/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/conception-460af379/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/inspiration-box-cbff62eb/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/chill-out-jazzy-breaks-3b34fc77/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/deep-rooted-4ef9d6c8/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/deep-rooted-4ef9d6c8/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/four-mat-studio-03252003-39ec13b4/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-03252003-39ec13b4/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/four-mat-studio-05152003-feeb778a/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-05152003-feeb778a/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/live-at-home-2d54a227/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/lougin-d9acb5a1/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/maintain-the-focus-104638e9/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/maintain-the-focus-104638e9/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/rotf-return-of-the-fat-030313-1-a993ef30/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/four-mat-studio-04302004-fb87c02d/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-04302004-fb87c02d/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/healing-basics-46ed1093/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-46ed1093/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/healing-basics-2-fbcbbf85/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-fbcbbf85/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/recd-8dc8e91f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/recd-8dc8e91f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/creation-rockers-06d8c21c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/creation-rockers-06d8c21c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/healing-basics-2-5-aae11b59/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-5-aae11b59/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/it-s-a-new-standard-of-the-underground-a6fb755f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/it-s-a-new-standard-of-the-underground-a6fb755f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/my-keys-18d8264c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/my-keys-18d8264c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/no-school-rules-9b99c6ec/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/no-school-rules-9b99c6ec/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/part-time-rockers-9b25991f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/part-time-rockers-9b25991f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/sal-95ee0d3a/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/sal-95ee0d3a/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/tight-vol-12-dj-kiyo-1d28e086/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/tight-vol-12-dj-kiyo-1d28e086/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/mighty-90-s-beatlogy-chill-773b6078/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-chill-773b6078/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/mighty-90-s-beatlogy-ill-ead5c163/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-ill-ead5c163/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/next-heritage-388448e3/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-388448e3/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/output-studio-03122008-7e0f15bb/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/output-studio-03122008-7e0f15bb/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/smooth-operator-ef572605/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/smooth-operator-ef572605/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/underground-railroad-4-east-coastin-0e7de963/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/underground-railroad-4-east-coastin-0e7de963/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/90s-heritage-pt-1-a9d5378d/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-1-a9d5378d/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/90s-heritage-pt-2-217c55d6/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-2-217c55d6/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/the-basis-fe04a32f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/the-basis-fe04a32f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/healing-basics-3-5-e4dad1a0/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-3-5-e4dad1a0/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/night-shift-keep-in-music-project-vol-1-d1681259/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/night-shift-keep-in-music-project-vol-1-d1681259/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/output-studio-09112009-08536b6d/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/the-beatles-beatlogy-78463b84/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-78463b84/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/blues-blues-8e432ce8/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/blues-blues-8e432ce8/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/bootleggers-paradise-22fe6d79/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/bootleggers-paradise-22fe6d79/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/brazil-brazil-9f688eec/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/brazil-brazil-9f688eec/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/dream-match-94dcf9e2/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/september-chill-204241b1/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/september-chill-204241b1/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/they-comeout-from-their-space-8d340cff/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/they-comeout-from-their-space-8d340cff/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/the-beatles-beatlogy-2-remixes-b5301d54/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-2-remixes-b5301d54/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/ichiro-trademark-sound-mix-535ac59d/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/ichiro-trademark-sound-mix-535ac59d/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-5e58b49e/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-5e58b49e/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-2-quiet-night-8336e4cb/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-2-quiet-night-8336e4cb/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/next-heritage-pt-2-4735f42e/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-pt-2-4735f42e/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/remix-ep-fresh-dirty-vol-1-a615e2bc/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/remix-ep-fresh-dirty-vol-1-a615e2bc/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/urban-next-d24b12a5/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/urban-next-d24b12a5/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/beatstrumental-contemporary-vol-1-890a4631/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/boot-leggin-dj-kiyo-remixes-c276466d/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/boot-leggin-dj-kiyo-remixes-c276466d/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/freak-10th-anniversary-mix-a62e4c41/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/freak-10th-anniversary-mix-a62e4c41/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/healing-basics-4-8384634f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/link-premiere-party-live-mix-73635c2a/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/link-premiere-party-live-mix-73635c2a/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/melting-body-music-vol-1-336fe7c3/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-336fe7c3/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/melting-body-music-vol-1-5-0e6699fa/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-5-0e6699fa/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/melting-body-music-vol-2-bcb0312c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-2-bcb0312c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/oilworks-technics-mix-2012-9e9a12ee/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/year-of-the-dragon-1fb9efe0/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/year-of-the-dragon-1fb9efe0/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/jipang-beats-28a42637/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/jipang-beats-28a42637/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/lazy-replay-149d5673/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-149d5673/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/lazy-replay-mixed-by-dj-kiyo-b70b0755/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-mixed-by-dj-kiyo-b70b0755/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/live-at-the-do-over-tokyo-2013-10-13-b1faed24/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/live-at-the-do-over-tokyo-2013-10-13-b1faed24/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/moriocan-bootleg-mix-9c2f712f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/moriocan-bootleg-mix-9c2f712f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-3-moon-light-32491477/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-moon-light-32491477/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/nippon-raw-cuisine-7b76ae93/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/plug-researcher-9e4ccdb7/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/plug-researcher-9e4ccdb7/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/beatstrumental-contemporary-vol-2-74acd5bd/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/before-after-d17668c5/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/before-after-d17668c5/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/healing-basics-4-5-9bb00519/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/knxwledge-mixed-by-dj-kiyo-f644c7be/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/knxwledge-mixed-by-dj-kiyo-f644c7be/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/time-files-11493c46/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/time-files-11493c46/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/autumn-madness-9f5ea0be/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/fresh-dirty-2-63f469cd/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-2-63f469cd/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/nyc-06a1907d/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/nyc-06a1907d/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/random-ep-607707a8/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/random-ep-607707a8/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/spring-madness-8122cbc6/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/summer-madness-7836a55f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-7836a55f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/winter-madness-2c0a96d3/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/winter-madness-2c0a96d3/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/3-years-anniversary-mix-72b91f7c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/3-years-anniversary-mix-72b91f7c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/headgear-b72e4a57/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/mighty-90-s-beatlogy-vol-3-adc19845/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-3-adc19845/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-4-6deef38e/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-4-6deef38e/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/tone-and-tune-91bd923b/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/tone-and-tune-91bd923b/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/dusk-till-dawn-8d0f3fe6/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/fresh-dirty-3-7e693e01/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-3-7e693e01/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/iwawaki-fm-18-fc3541a1/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/iwawaki-fm-18-fc3541a1/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/mighty-90-s-beatlogy-vol-4-4852e686/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-4-4852e686/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-6-twilight-moon-0e093a12/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-6-twilight-moon-0e093a12/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/smooth-sailing-c4d79517/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/smooth-sailing-c4d79517/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/through-the-seasons-be87a8d3/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/through-the-seasons-be87a8d3/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/autumn-madness-2-cf56206f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-2-cf56206f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/good-vibes-only-b93684f6/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/good-vibes-only-b93684f6/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/madlib-trademarksound-series-vol-1-2fa83e59/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-1-2fa83e59/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/madlib-trademarksound-series-vol-2-47da718c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-2-47da718c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-7-0af31797/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-7-0af31797/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/hi-tek-trademarksound-series-vol-3-df3576a4/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/hi-tek-trademarksound-series-vol-3-df3576a4/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-8-0049b5a6/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-8-0049b5a6/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/summer-madness-2-d8f71b57/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/back-on-the-trail-1990-1992-4a5b5674/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1990-1992-4a5b5674/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/back-on-the-trail-1993-1995-fe179651/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1993-1995-fe179651/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/fugumix-d4ad4f45/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/fugumix-d4ad4f45/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/matte-plants-selected-mixed-by-dj-kiyo-3982341c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/matte-plants-selected-mixed-by-dj-kiyo-3982341c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/melting-body-music-vol-3-ea752f0b/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-3-ea752f0b/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-9-a443f2fc/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-9-a443f2fc/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/steps-979cfabc/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/steps-979cfabc/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/summer-madness-3-71fdb29b/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-3-71fdb29b/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/9th-wonder-trademarksound-series-vol-4-5d4f7b10/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/9th-wonder-trademarksound-series-vol-4-5d4f7b10/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/the-alchemist-trademarksound-series-vol-5-aeccb965/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/the-alchemist-trademarksound-series-vol-5-aeccb965/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/barbar-shop-flavor-95b7740c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/barbar-shop-flavor-95b7740c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/fresh-dirty-4-5a07af05/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-4-5a07af05/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/healing-basics-5-11819117/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/melting-body-music-vol-4-7f6b51d1/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-4-7f6b51d1/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-10-8b415b05/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-10-8b415b05/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/steps2-f33812a1/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/summer-madness-4-cc892657/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-4-cc892657/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/autumn-madness-3-08a5f84b/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-3-08a5f84b/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-11-91f4d013/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-11-91f4d013/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/spring-madness-2-ae6842e8/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-2-ae6842e8/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/statik-selektah-trademarksound-series-vol-6-a81e78c6/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/statik-selektah-trademarksound-series-vol-6-a81e78c6/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/summer-madness-5-7390dac5/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-5-7390dac5/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/autumn-madness-4-7dbfb074/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-4-7dbfb074/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/end-of-summer-2023-2d1aa483/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-2023-2d1aa483/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/honey-records-10th-anniversary-mix-ae4cef2c/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-12-866193f5/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-12-866193f5/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/spring-madness-3-b78efaff/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/clutter-pack-volume-one-6a73fdab/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-volume-one-6a73fdab/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/erick-sermon-trademarksound-series-vol-8-b28a75e7/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/erick-sermon-trademarksound-series-vol-8-b28a75e7/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/healing-basics-6-7add04b4/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-6-7add04b4/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-13-3ebc66a1/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-3ebc66a1/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-13-5-49dce19f/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/neo-comfort-vol-13-8-1beab182/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/spring-madness-4-f77c7ca2/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-4-f77c7ca2/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/nottz-trademarksound-series-vol-9-d4da0337/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/nottz-trademarksound-series-vol-9-d4da0337/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/mix-6b92bb98/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/mix-6b92bb98/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/joey-beat-tape-7649df91/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/joey-beat-tape-7649df91/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/sv-beat-tape-bfc44d52/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/sv-beat-tape-bfc44d52/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/fresh-push-breakin-693b7ddb/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/fresh-push-breakin-693b7ddb/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/30-minutes-of-slum-village-b47f6c4e/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/30-minutes-of-slum-village-b47f6c4e/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/autumn-madness-5-a2484c84/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-5-a2484c84/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "mixes/onsen-mix-2-cded8db3/index.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/",
+      "indexable": true,
+      "json_ld_documents": 2,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    },
+    {
+      "file": "404.html",
+      "url": "https://djnaoyaman.github.io/djkiyo/404.html",
+      "indexable": false,
+      "json_ld_documents": 0,
+      "ga_loaders": 1,
+      "analytics_bundles": 1,
+      "status": "passed"
+    }
+  ],
+  "failures": [],
+  "not_verified": [
+    "Live GitHub Pages availability, HTTP status codes, redirects and cache behavior.",
+    "GA4 server receipt or reporting; only local tag wiring and isolated initialization are checked.",
+    "Social-network crawler fetches, image rendering and cache refresh.",
+    "Search Console submission or indexing.",
+    "Interactive browser behavior, visual layout and native share/clipboard permission prompts.",
+    "External source-link reachability and content."
+  ]
+}

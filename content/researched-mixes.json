@@ -1,0 +1,1633 @@
+[
+  {
+    "slug": "unbelievable",
+    "title": "UNBELIEVABLE",
+    "artist": "DJ KIYO",
+    "yearDisplay": "1997 / 1998",
+    "sortYear": 1998,
+    "decade": "1990s",
+    "releaseDate": null,
+    "releaseStatus": "初出年の資料に相違あり",
+    "releaseNote": "DJ Naoyamanの個人記録は1997年。再発資料とPlan Bの実物カセット販売情報は1998年としているため、初出年は併記しています。",
+    "formats": [
+      "Cassette",
+      "2CD"
+    ],
+    "originalFormat": "Cassette",
+    "label": "ROYALTY PRODUCTION",
+    "catalogNumber": null,
+    "series": "ROYALTY",
+    "durationApproxMinutes": 76,
+    "durationNote": "DJ Naoyamanの記事に記された手元音源の概算。カセット販売情報ではA面40分・B面35分。",
+    "trackCount": 35,
+    "sideCounts": {
+      "A": 16,
+      "B": 19
+    },
+    "editions": [
+      {
+        "name": "オリジナル・カセット",
+        "year": "1997 / 1998",
+        "format": "Cassette",
+        "sourceUrl": "https://www.planb-online.com/items/116261358"
+      },
+      {
+        "name": "CD再発",
+        "year": "2010",
+        "format": "2CD",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808"
+      }
+    ],
+    "tracklistEdition": "DJ Naoyamanの手元音源。元カセットA面をDisc 1、B面をDisc 2として掲載。",
+    "synopsis": "Common SenseからPete Rock & C.L. Smoothへ。90年代ヒップホップの曲順と、短い切り返しの面白さを辿るROYALTYの初期作品。",
+    "editorCredit": "DJ Naoyamanのnote記事をもとに再編集",
+    "editorNotes": [
+      {
+        "title": "最初の二曲で、耳の向きを決める。",
+        "text": "Introの次に置かれた「Resurrection」、続く「In The House」。私はまず、この二曲の並びから聴き始めたい。曲名だけでも想像が広がる入口だ。",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808"
+      },
+      {
+        "title": "B面の終盤には、短い見せ場がある。",
+        "text": "記事で注目したのは「Crossover」から「Time 4 Sum Aksion」への切り返し。短く使われる曲が、前後の流れの中でどんな表情を見せるのか。曲順と一緒に確かめたい。",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808"
+      },
+      {
+        "title": "最後の一曲までを、一本で聴く。",
+        "text": "終盤はK-Solo、KRS-Oneを経てGang Starrへ。気になる曲を一曲ずつ追ったあとで、もう一度通して聴く。その往復が、このミックスを読む入口になる。",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DJ Naoyamanの元記事",
+        "url": "https://note.com/djnaoyaman/n/n3012dd8ad808"
+      },
+      {
+        "label": "Plan B カセット実物情報",
+        "url": "https://www.planb-online.com/items/116261358"
+      },
+      {
+        "label": "Chris Read — Commonのサンプル照合資料",
+        "url": "https://musicofsubstance.com/common-resurrection-25th-anniversary-mixtape/"
+      },
+      {
+        "label": "Chris Read — Pete Rock & C.L. Smoothのサンプル照合資料",
+        "url": "https://musicofsubstance.com/pete-rock-cl-smooth-main-ingredient-25th-anniversary-mixtape/"
+      },
+      {
+        "label": "Chris Read — Black Moonのサンプル照合資料",
+        "url": "https://musicofsubstance.com/discography/black-moon-enta-da-stage-25th-anniversary-mixtape/"
+      }
+    ],
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "DJ KIYO",
+        "title": "Kiyo's Intro",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "Common Sense",
+        "title": "Resurrection",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": "https://www.whosampled.com/Common/Resurrection/",
+        "samples": [
+          {
+            "artist": "Ahmad Jamal Trio",
+            "title": "Dolphin Dance",
+            "relationship": "sample",
+            "whoSampledUrl": "https://www.whosampled.com/sample/8102/Common-Resurrection-Ahmad-Jamal-Trio-Dolphin-Dance/",
+            "sourceUrl": "https://musicofsubstance.com/common-resurrection-25th-anniversary-mixtape/"
+          },
+          {
+            "artist": "Power of Zeus",
+            "title": "The Sorcerer of Isis (The Ritual of the Mole)",
+            "relationship": "sample",
+            "whoSampledUrl": "https://www.whosampled.com/sample/61668/Common-Resurrection-Power-of-Zeus-The-Sorcerer-of-Isis-%28The-Ritual-of-the-Mole%29/",
+            "sourceUrl": "https://musicofsubstance.com/common-resurrection-25th-anniversary-mixtape/"
+          },
+          {
+            "artist": "Nice & Smooth",
+            "title": "No Delayin'",
+            "relationship": "sample",
+            "whoSampledUrl": "https://www.whosampled.com/sample/48653/Common-Resurrection-Nice-%26-Smooth-No-Delayin%27/",
+            "sourceUrl": "https://musicofsubstance.com/common-resurrection-25th-anniversary-mixtape/"
+          }
+        ],
+        "whoSampledProvenance": {
+          "sourceUrl": "https://musicofsubstance.com/common-resurrection-25th-anniversary-mixtape/",
+          "status": "本人サイトの外部リンクを確認",
+          "targetPageContentVerified": false
+        }
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "Pete Rock & C.L. Smooth",
+        "title": "In The House",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": "https://www.whosampled.com/Pete-Rock-%26-C.L.-Smooth/In-the-House/",
+        "samples": [
+          {
+            "artist": "The Cannonball Adderley Quintet",
+            "title": "Capricorn",
+            "relationship": "sample",
+            "whoSampledUrl": "https://www.whosampled.com/sample/54738/Pete-Rock-%26-C.L.-Smooth-In-the-House-The-Cannonball-Adderley-Quintet-Capricorn/",
+            "sourceUrl": "https://musicofsubstance.com/pete-rock-cl-smooth-main-ingredient-25th-anniversary-mixtape/"
+          },
+          {
+            "artist": "A Tribe Called Quest",
+            "title": "Verses From the Abstract",
+            "relationship": "sample",
+            "whoSampledUrl": "https://www.whosampled.com/sample/6782/Pete-Rock-%26-C.L.-Smooth-In-the-House-A-Tribe-Called-Quest-Verses-From-the-Abstract/",
+            "sourceUrl": "https://musicofsubstance.com/pete-rock-cl-smooth-main-ingredient-25th-anniversary-mixtape/"
+          }
+        ],
+        "whoSampledProvenance": {
+          "sourceUrl": "https://musicofsubstance.com/pete-rock-cl-smooth-main-ingredient-25th-anniversary-mixtape/",
+          "status": "本人サイトの外部リンクを確認",
+          "targetPageContentVerified": false
+        }
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "A Tribe Called Quest",
+        "title": "We Can Get Down",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "Da Bush Babees",
+        "title": "Werunthings",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "The Pharcyde",
+        "title": "4 Better Or 4 Worse",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Gang Starr",
+        "title": "Comin' For Datazz",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "Da King & I",
+        "title": "Flip Da Scrip",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "Kirk",
+        "title": "Uptown Style",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "Super Lover Cee & Casanova Rud",
+        "title": "This Dub's For You",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 11,
+        "artist": "Black Moon",
+        "title": "Who Got Da Props",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": [
+          {
+            "artist": "Ronnie Laws",
+            "title": "Tidal Wave",
+            "relationship": "sample",
+            "whoSampledUrl": null,
+            "sourceUrl": "https://musicofsubstance.com/discography/black-moon-enta-da-stage-25th-anniversary-mixtape/"
+          }
+        ]
+      },
+      {
+        "side": "A",
+        "number": 12,
+        "artist": "Nice & Smooth",
+        "title": "Old To The New",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 13,
+        "artist": "Da Youngsta's",
+        "title": "Pass Da Mic",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 14,
+        "artist": "Zhigge",
+        "title": "Toss It Up",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 15,
+        "artist": "Mesanjarz Of Funk",
+        "title": "Flip Da Script",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 16,
+        "artist": "Leaders Of The New School",
+        "title": "What's Next?",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "Neneh Cherry",
+        "title": "I Ain't Gone Under Yet",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "Pete Rock & C.L. Smooth",
+        "title": "Lots Of Lovin",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Trends Of Culture",
+        "title": "Valley Of The Skinz",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "Black Sheep",
+        "title": "Without A Doubt",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "The Beatnuts",
+        "title": "Rik's Joint",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "M.O.P.",
+        "title": "Rugged Neva Smoove",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "Champ MC",
+        "title": "Keep It On The Real",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "Keith Murray",
+        "title": "The Most Beautifullest Thing In The World",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "Brand Nubian",
+        "title": "Word Is Bond",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "Boogiemonsters",
+        "title": "Strange",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 11,
+        "artist": "Yaggfu Front",
+        "title": "Left Field",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 12,
+        "artist": "Grand Puba",
+        "title": "Amazing",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 13,
+        "artist": "Prince Markie Dee & Soul Convention",
+        "title": "Something Special",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 14,
+        "artist": "Heavy D & The Boyz",
+        "title": "You Can't See What I Can See",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 15,
+        "artist": "EPMD",
+        "title": "Crossover",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 16,
+        "artist": "Redman",
+        "title": "Time 4 Sum Aksion",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 17,
+        "artist": "K-Solo",
+        "title": "Letterman",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 18,
+        "artist": "KRS-One",
+        "title": "I Can't Wake Up",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 19,
+        "artist": "Gang Starr",
+        "title": "Now You're Mine",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+        "whoSampledUrl": null,
+        "samples": []
+      }
+    ],
+    "id": "unbelievable",
+    "cover": "/assets/unbelievable-note.jpg",
+    "imageAlt": "UNBELIEVABLEのカセット版とCD版を並べたnote見出し画像",
+    "imageSourceUrl": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+    "imageSourceName": "DJ Naoyamanのnote記事",
+    "artistRoster": [
+      "DJ KIYO",
+      "Common Sense",
+      "Pete Rock & C.L. Smooth",
+      "A Tribe Called Quest",
+      "Da Bush Babees",
+      "The Pharcyde",
+      "Gang Starr",
+      "Da King & I",
+      "Kirk",
+      "Super Lover Cee & Casanova Rud",
+      "Black Moon",
+      "Nice & Smooth",
+      "Da Youngsta's",
+      "Zhigge",
+      "Mesanjarz Of Funk",
+      "Leaders Of The New School",
+      "Neneh Cherry",
+      "Trends Of Culture",
+      "Black Sheep",
+      "The Beatnuts",
+      "M.O.P.",
+      "Champ MC",
+      "Keith Murray",
+      "Brand Nubian",
+      "Boogiemonsters",
+      "Yaggfu Front",
+      "Grand Puba",
+      "Prince Markie Dee & Soul Convention",
+      "Heavy D & The Boyz",
+      "EPMD",
+      "Redman",
+      "K-Solo",
+      "KRS-One"
+    ],
+    "tags": [
+      "90s HIP HOP",
+      "CASSETTE",
+      "SCRATCH"
+    ],
+    "artworkCredit": null
+  },
+  {
+    "id": "neo-comfort-14",
+    "title": "NEO COMFORT 14",
+    "year": 2026,
+    "catalogNumber": "RYTMC-088",
+    "format": "MIX CD",
+    "series": "NEO COMFORT",
+    "sourceUrl": "https://royalcollective.stores.jp/items/6ab2339d95d929204f686e54",
+    "sourceName": "Royal Collective",
+    "artworkCredit": "YOHEI FROM MOCROCK",
+    "releasePrecision": "year",
+    "releaseNote": "商品ページでは2026年表記。紙ジャケット仕様。",
+    "artistRoster": [
+      "1Co.INR",
+      "Akili Ni Mali",
+      "BINA.",
+      "Chris Dave & Daniel Crawford",
+      "CoryaYo",
+      "cosmic collective & JP MUSIC COMPANY",
+      "Elijah Fox",
+      "Erykah Badu & The Alchemist",
+      "GENA",
+      "Joe Armon-Jones",
+      "Jourden",
+      "Jungle",
+      "Marques Murrey",
+      "Michi",
+      "Protoje",
+      "RC & The Gritz",
+      "Ruby Francis",
+      "Singularis",
+      "Silas Short",
+      "Sio",
+      "threetwenty",
+      "Thundercat",
+      "Tuxedo",
+      "Wakai",
+      "Yaahn Hunter Jr."
+    ],
+    "tags": [
+      "R&B",
+      "HIP HOP",
+      "BEATS"
+    ],
+    "artist": "DJ KIYO",
+    "label": "ROYALTY PRODUCTION",
+    "duration": null,
+    "tracklistStatus": "未確認",
+    "artistRosterStatus": "公式商品ページ掲載のアーティスト一覧。A–Z表記であり曲順ではありません。",
+    "imageUrl": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/production/5e3aca5dcf327f4e683a6aca/95b87104-8709-45db-8512-9d2d9e88ab12/fit=cover,w=920,h=920",
+    "imageSourcePage": "https://royalcollective.stores.jp/items/6ab2339d95d929204f686e54",
+    "localImagePath": "/workspace/scratch/273863d566ad/kiyo-assets/neo-comfort-14.jpg",
+    "imageContentType": "image/jpeg",
+    "cover": "/assets/neo-comfort-14.jpg",
+    "imageAlt": "NEO COMFORT 14のジャケット",
+    "imageSourceUrl": "https://royalcollective.stores.jp/items/6ab2339d95d929204f686e54",
+    "imageSourceName": "Royal Collective",
+    "yearDisplay": "2026",
+    "sortYear": 2026,
+    "decade": "2020s",
+    "formats": [
+      "MIX CD"
+    ],
+    "tracks": [],
+    "synopsis": "NEO COMFORTの第14作。Erykah Badu & The Alchemist、Thundercat、Tuxedoなど、公開されたアーティスト一覧から現在の選曲を辿る一枚。",
+    "editorNotes": [
+      {
+        "title": "一枚の中に、どんな名前が並ぶか。",
+        "text": "公式の収録アーティスト一覧には、Erykah Badu & The Alchemist、Thundercat、Tuxedo、Protojeなどが記されています。曲名と曲順はまだ未確認。まずは公表された名前から、このミックスへの入口を探します。"
+      },
+      {
+        "title": "ジャケットから始まる、新しい章。",
+        "text": "アートワークはYOHEI FROM MOCROCK。紙ジャケット仕様として案内された2026年の作品です。作品情報はレーベルの公開資料に基づき、実際の曲順と聴きどころは確認できた段階で追記します。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Collective 公式商品情報・画像",
+        "url": "https://royalcollective.stores.jp/items/6ab2339d95d929204f686e54"
+      }
+    ]
+  },
+  {
+    "slug": "unstoppable",
+    "title": "UNSTOPPABLE",
+    "artist": "DJ KIYO",
+    "yearDisplay": "1998",
+    "sortYear": 1998,
+    "decade": "1990s",
+    "releaseDate": null,
+    "releaseStatus": "年単位で確認",
+    "releaseNote": "初出年はDJ Naoyamanの記事で1998年と記録。月日は未確認。",
+    "formats": [
+      "Cassette",
+      "2CD"
+    ],
+    "originalFormat": "Cassette",
+    "label": "ROYALTY",
+    "catalogNumber": null,
+    "series": "ROYALTY",
+    "durationApproxMinutes": 82,
+    "durationNote": "DJ Naoyamanの記事に記された手元音源の概算。",
+    "trackCount": 32,
+    "sideCounts": {
+      "A": 17,
+      "B": 15
+    },
+    "editions": [
+      {
+        "name": "オリジナル・カセット",
+        "year": "1998",
+        "format": "Cassette",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f"
+      },
+      {
+        "name": "CD再発",
+        "year": "発売年未確認",
+        "format": "2CD",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f"
+      }
+    ],
+    "tracklistEdition": "DJ Naoyamanの手元音源。元カセットA面をDisc 1、B面をDisc 2として掲載。",
+    "synopsis": "スクラッチと曲のつなぎ目に耳を向けたくなる一本。Jazzy Jeff & Fresh Princeから走り出し、UMC'sへ着地する全32曲。",
+    "editorCredit": "DJ Naoyamanのnote記事をもとに再編集",
+    "editorNotes": [
+      {
+        "title": "スクラッチ好きの耳で聴く。",
+        "text": "私はスクラッチとエディットが好きだ。この作品では曲そのものに加えて、次の曲へ移る瞬間に耳を向けたくなる。選曲表だけでは見えない面白さを探したい。",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f"
+      },
+      {
+        "title": "A面の七曲目と八曲目。",
+        "text": "Dred Scott「Nuthin' Ta Lose」とBlack Maddness「Wild Brooklyn Bandits」。元の記事でも取り上げた二曲の並びだ。知っている曲と、まだ馴染みのない曲が、同じ流れに入ってくる。",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f"
+      },
+      {
+        "title": "終わり方から、もう一度振り返る。",
+        "text": "B面はGang Starr、Showbiz & A.G.、Original Flavorを通り、UMC's「Never Never Land」で終わる。最後の数曲を聴いてから冒頭へ戻ると、ミックス全体の組み立てを考えたくなる。",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DJ Naoyamanの元記事",
+        "url": "https://note.com/djnaoyaman/n/n383c9b2f509f"
+      }
+    ],
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "DJ KIYO",
+        "title": "Kiyo's Intro",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "Jazzy Jeff & Fresh Prince",
+        "title": "Somethin' Like Dis",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "Doug E. Fresh",
+        "title": "Bounce",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "Das EFX",
+        "title": "Loosey",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "The Pharcyde",
+        "title": "Officer",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "Original Flavor",
+        "title": "All That",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Dred Scott",
+        "title": "Nuthin' Ta Lose",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "Black Maddness",
+        "title": "Wild Brooklyn Bandits",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "Queen Latifah",
+        "title": "Latifah's Had It Up 2 Here",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "N.W.A.",
+        "title": "Express Yourself",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 11,
+        "artist": "Public Enemy",
+        "title": "Can't Truss It",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 12,
+        "artist": "Cypress Hill",
+        "title": "The Phuncky Feel One",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 13,
+        "artist": "Double XX Posse",
+        "title": "We Got It Goin' On",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 14,
+        "artist": "Jungle Brothers",
+        "title": "Doin' Our Own Dang",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 15,
+        "artist": "Chubb Rock",
+        "title": "Treat 'Em Right",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 16,
+        "artist": "EPMD",
+        "title": "It's Time To Party",
+        "highlight": true,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "A",
+        "number": 17,
+        "artist": "Boogie Down Productions",
+        "title": "You Must Learn",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "The Troubleneck Brothers",
+        "title": "Back To The Hip Hop",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "The Notorious B.I.G.",
+        "title": "Dreams",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Jeru The Damaja",
+        "title": "Da Bichez",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "KRS-One",
+        "title": "Return Of The Boom Bap",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "Heavy D & The Boyz",
+        "title": "Blue Funk",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "Akinyele",
+        "title": "Ak Ha Ha! Ak Hoo Hoo?",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "Intelligent Hoodlum",
+        "title": "At Large",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "A Tribe Called Quest",
+        "title": "Show Business",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "Diamond D",
+        "title": "Pass Dat Shit",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "Legion",
+        "title": "Legion Groove",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 11,
+        "artist": "Common Sense",
+        "title": "Take It Ez",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": [],
+        "sourceArtistSpelling": "Common Sence"
+      },
+      {
+        "side": "B",
+        "number": 12,
+        "artist": "Gang Starr",
+        "title": "2 Deep",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 13,
+        "artist": "Showbiz & A.G.",
+        "title": "Silence Of The Lambs",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 14,
+        "artist": "Original Flavor",
+        "title": "Can I Get Open",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      },
+      {
+        "side": "B",
+        "number": 15,
+        "artist": "UMC's",
+        "title": "Never Never Land",
+        "highlight": false,
+        "startTime": null,
+        "version": null,
+        "identification": "掲載記事で確認",
+        "sourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+        "whoSampledUrl": null,
+        "samples": []
+      }
+    ],
+    "id": "unstoppable",
+    "cover": "/assets/unstoppable-note.jpg",
+    "imageAlt": "UNSTOPPABLEのカセット版とCD版を並べたnote見出し画像",
+    "imageSourceUrl": "https://note.com/djnaoyaman/n/n383c9b2f509f",
+    "imageSourceName": "DJ Naoyamanのnote記事",
+    "artistRoster": [
+      "DJ KIYO",
+      "Jazzy Jeff & Fresh Prince",
+      "Doug E. Fresh",
+      "Das EFX",
+      "The Pharcyde",
+      "Original Flavor",
+      "Dred Scott",
+      "Black Maddness",
+      "Queen Latifah",
+      "N.W.A.",
+      "Public Enemy",
+      "Cypress Hill",
+      "Double XX Posse",
+      "Jungle Brothers",
+      "Chubb Rock",
+      "EPMD",
+      "Boogie Down Productions",
+      "The Troubleneck Brothers",
+      "The Notorious B.I.G.",
+      "Jeru The Damaja",
+      "KRS-One",
+      "Heavy D & The Boyz",
+      "Akinyele",
+      "Intelligent Hoodlum",
+      "A Tribe Called Quest",
+      "Diamond D",
+      "Legion",
+      "Common Sense",
+      "Gang Starr",
+      "Showbiz & A.G.",
+      "UMC's"
+    ],
+    "tags": [
+      "90s HIP HOP",
+      "CASSETTE",
+      "SCRATCH"
+    ],
+    "artworkCredit": null
+  },
+  {
+    "id": "royalty-30th-anniv",
+    "title": "ROYALTY 30TH ANNIV. MIX",
+    "year": 2026,
+    "catalogNumber": "RYTMC-085",
+    "format": "MIX CD",
+    "series": "ROYALTY",
+    "sourceUrl": "https://royalcollective.stores.jp/items/69cd43e010fe39ca88564eee",
+    "sourceName": "Royal Collective",
+    "artworkCredit": "Original logo design by EIGHTGRAPHICS",
+    "releasePrecision": "year",
+    "releaseNote": "12cm × 12cm ステッカー仕様ジャケット。",
+    "artistRoster": [
+      "A Tribe Called Quest",
+      "Bahamadia",
+      "Black Moon",
+      "Busta Rhymes",
+      "Camp Lo",
+      "Cella Dwellas",
+      "Common Sense",
+      "De La Soul",
+      "Digable Planets",
+      "Dred Scott",
+      "Grand Puba",
+      "Hieroglyphics",
+      "Jay-Z",
+      "Lord Finesse",
+      "Masta Ace Incorporated",
+      "Mobb Deep",
+      "Nas",
+      "O.C.",
+      "Pete Rock & C.L. Smooth",
+      "The Beatnuts",
+      "The Large Professor",
+      "The Notorious B.I.G.",
+      "The Pharcyde"
+    ],
+    "tags": [
+      "HIP HOP",
+      "90s"
+    ],
+    "artist": "DJ KIYO",
+    "label": "ROYALTY PRODUCTION",
+    "duration": null,
+    "tracklistStatus": "未確認",
+    "artistRosterStatus": "公式商品ページ掲載のアーティスト一覧。A–Z表記であり曲順ではありません。",
+    "imageUrl": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/35e208c0c44eb18fa199.png/fit=cover,w=920,h=920",
+    "imageSourcePage": "https://royalcollective.stores.jp/items/69cd43e010fe39ca88564eee",
+    "localImagePath": "/workspace/scratch/273863d566ad/kiyo-assets/royalty-30th-anniv.png",
+    "imageContentType": "image/png",
+    "cover": "/assets/royalty-30th-anniv.png",
+    "imageAlt": "ROYALTY 30TH ANNIV. MIXのジャケット",
+    "imageSourceUrl": "https://royalcollective.stores.jp/items/69cd43e010fe39ca88564eee",
+    "imageSourceName": "Royal Collective",
+    "yearDisplay": "2026",
+    "sortYear": 2026,
+    "decade": "2020s",
+    "formats": [
+      "MIX CD"
+    ],
+    "tracks": [],
+    "synopsis": "ROYALTYの30周年を冠した2026年のミックス。A Tribe Called Quest、Black Moon、Pete Rock & C.L. Smoothなどの名が並ぶ、90年代ヒップホップへの入口。",
+    "editorNotes": [
+      {
+        "title": "ROYALTYの名を、もう一度。",
+        "text": "ROYALTY 30TH ANNIV. MIXとして発表された作品。公式のアーティスト一覧には、Common Sense、The Pharcyde、Nas、The Beatnutsなどが掲載されています。初期作品とアーティストを見比べることも、聴き直すきっかけになります。"
+      },
+      {
+        "title": "ロゴを手元に残す。",
+        "text": "ジャケットは12cm角のステッカー仕様。公式ページにはOriginal logo design by EIGHTGRAPHICSと記されています。音とともに、レーベルの視覚的な記憶をたどれる仕様です。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Collective 公式商品情報・画像",
+        "url": "https://royalcollective.stores.jp/items/69cd43e010fe39ca88564eee"
+      }
+    ]
+  },
+  {
+    "id": "neo-comfort-13-8",
+    "title": "NEO COMFORT 13.8",
+    "subtitle": "Christmas Edition",
+    "year": 2025,
+    "catalogNumber": "RYTMC-082",
+    "format": "MIX CD",
+    "series": "NEO COMFORT",
+    "sourceUrl": "https://royalcollective.stores.jp/items/691d665859c1123537300316",
+    "sourceName": "Royal Collective",
+    "artworkCredit": null,
+    "releasePrecision": "year",
+    "releaseNote": "商品説明では2025年12月上旬リリース。紙ジャケット仕様CD、限定プレス。デジタル先行版との初出区別は別途確認。",
+    "artistRoster": [
+      "Ahwlee",
+      "Angelo Arce",
+      "Ceraadi",
+      "Chance The Rapper",
+      "Coco Jones",
+      "Devin Morrison",
+      "DRAM",
+      "Gareth Donkin",
+      "James A Norkawich",
+      "Kadhja Bonet",
+      "Kanye West",
+      "Love Renaissance (LVRN)",
+      "Mike & Keys",
+      "Ne-Yo",
+      "Mndsgn",
+      "Robert Glasper",
+      "Rowlene",
+      "Sebastian Mikael",
+      "Tinashe"
+    ],
+    "tags": [
+      "R&B",
+      "HIP HOP"
+    ],
+    "artist": "DJ KIYO",
+    "label": "ROYALTY PRODUCTION",
+    "duration": null,
+    "tracklistStatus": "未確認",
+    "artistRosterStatus": "公式商品ページ掲載のアーティスト一覧。A–Z表記であり曲順ではありません。",
+    "imageUrl": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/e45f598e807464ae9a6a.png/fit=cover,w=920,h=920",
+    "imageSourcePage": "https://royalcollective.stores.jp/items/691d665859c1123537300316",
+    "localImagePath": "/workspace/scratch/273863d566ad/kiyo-assets/neo-comfort-13-8.png",
+    "imageContentType": "image/png",
+    "cover": "/assets/neo-comfort-13-8.png",
+    "imageAlt": "NEO COMFORT 13.8のジャケット",
+    "imageSourceUrl": "https://royalcollective.stores.jp/items/691d665859c1123537300316",
+    "imageSourceName": "Royal Collective",
+    "yearDisplay": "2025",
+    "sortYear": 2025,
+    "decade": "2020s",
+    "formats": [
+      "MIX CD"
+    ],
+    "tracks": [],
+    "synopsis": "Christmas Editionとして案内されたNEO COMFORT 13.8のCD版。Devin Morrison、Mndsgn、Robert Glasperなど、公開された名前から辿る冬の一枚。",
+    "editorNotes": [
+      {
+        "title": "Christmas Editionという版。",
+        "text": "ここで扱うのは品番RYTMC-082のCD版です。公式説明では2025年12月上旬リリースとして案内されています。デジタル先行版の初出とは分けて記録しています。"
+      },
+      {
+        "title": "名前を入口に、耳を向ける。",
+        "text": "収録アーティストにはDevin Morrison、Mndsgn、Kadhja Bonet、Robert Glasperなど。掲載されているのはA–Zの一覧です。曲順や使われたバージョンは、確認できた範囲から追加していきます。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Collective 公式商品情報・画像",
+        "url": "https://royalcollective.stores.jp/items/691d665859c1123537300316"
+      }
+    ]
+  },
+  {
+    "id": "summer-madness-6",
+    "title": "SUMMER MADNESS VOL.6",
+    "year": 2025,
+    "catalogNumber": "RYTMC-078",
+    "format": "MIX CD",
+    "series": "MADNESS",
+    "sourceUrl": "https://royalcollective.stores.jp/items/686b6d50057a684215f9aff8",
+    "sourceName": "Royal Collective",
+    "artworkCredit": "LOOSE QP (ROOTLESS)",
+    "releasePrecision": "year",
+    "releaseNote": "商品ページでは2025年表記。",
+    "artistRoster": [
+      "Butcher Brown",
+      "Blvck Svm",
+      "Brian Simpson",
+      "Caixa Cubo",
+      "Ivan Ave",
+      "Jeff Lorber Fusion",
+      "Manuel Darquart",
+      "Minus 8",
+      "Nicholas Payton",
+      "Sade",
+      "Snoop Dogg",
+      "Space Ghost",
+      "Takoda",
+      "Terrace Martin",
+      "The Bahama Soul Club",
+      "Threetwenty"
+    ],
+    "tags": [
+      "JAZZ",
+      "R&B",
+      "HIP HOP"
+    ],
+    "artist": "DJ KIYO",
+    "label": "ROYALTY PRODUCTION",
+    "duration": null,
+    "tracklistStatus": "未確認",
+    "artistRosterStatus": "公式商品ページ掲載のアーティスト一覧。A–Z表記であり曲順ではありません。",
+    "imageUrl": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/48f39443f99d999115ab.jpg/fit=cover,w=920,h=920",
+    "imageSourcePage": "https://royalcollective.stores.jp/items/686b6d50057a684215f9aff8",
+    "localImagePath": "/workspace/scratch/273863d566ad/kiyo-assets/summer-madness-6.jpg",
+    "imageContentType": "image/jpeg",
+    "cover": "/assets/summer-madness-6.jpg",
+    "imageAlt": "SUMMER MADNESS VOL.6のジャケット",
+    "imageSourceUrl": "https://royalcollective.stores.jp/items/686b6d50057a684215f9aff8",
+    "imageSourceName": "Royal Collective",
+    "yearDisplay": "2025",
+    "sortYear": 2025,
+    "decade": "2020s",
+    "formats": [
+      "MIX CD"
+    ],
+    "tracks": [],
+    "synopsis": "季節の名を冠するSUMMER MADNESSの第6作。Sade、Terrace Martin、Butcher Brownなどを収録アーティストに掲げる2025年のミックス。",
+    "editorNotes": [
+      {
+        "title": "夏という入口から。",
+        "text": "SUMMER MADNESS VOL.6の公式アーティスト一覧には、Sade、Terrace Martin、Butcher Brown、Jeff Lorber Fusion、Snoop Doggなどが並びます。まだ曲順は未確認ですが、名前を追うだけでも聴きたい曲の想像が広がります。"
+      },
+      {
+        "title": "LOOSE QPによるアートワーク。",
+        "text": "ジャケットのクレジットはLOOSE QP (ROOTLESS)。公式商品ページに記された品番はRYTMC-078です。ここではジャケットと作品情報を記録し、聴取に基づく解説を今後加えていきます。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Collective 公式商品情報・画像",
+        "url": "https://royalcollective.stores.jp/items/686b6d50057a684215f9aff8"
+      }
+    ]
+  },
+  {
+    "id": "tms07-pete-rock",
+    "title": "TRADEMARKSOUND VOL.7",
+    "subtitle": "PETE ROCK",
+    "year": 2023,
+    "catalogNumber": "RYTMC-060",
+    "format": "MIX CD",
+    "series": "TRADEMARKSOUND",
+    "sourceUrl": "https://royalcollective.stores.jp/items/63d0cb97ae516e6cfdfde907",
+    "sourceName": "Royal Collective",
+    "artworkCredit": "GURU KATO",
+    "releasePrecision": "year",
+    "releaseNote": "公式販売ページの表記は「TMS07 - PETE ROCK」。",
+    "artistRoster": [
+      "AMXXR",
+      "AZ",
+      "Black Star",
+      "Camp Lo",
+      "CL Smooth",
+      "Gangstarr",
+      "Grand Agent",
+      "InI",
+      "Jay-Z",
+      "Kanye West",
+      "Ms Jones",
+      "Raekwon",
+      "Sadat X",
+      "Skyzoo",
+      "Smoke DZA",
+      "The Notorious B.I.G.",
+      "WestSide Gunn"
+    ],
+    "tags": [
+      "HIP HOP",
+      "BEATS"
+    ],
+    "artist": "DJ KIYO",
+    "label": "ROYALTY PRODUCTION",
+    "duration": null,
+    "tracklistStatus": "未確認",
+    "artistRosterStatus": "公式商品ページ掲載のアーティスト一覧。A–Z表記であり曲順ではありません。",
+    "imageUrl": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/fd10cdd5fbd82aa57182.jpg/fit=cover,w=920,h=920",
+    "imageSourcePage": "https://royalcollective.stores.jp/items/63d0cb97ae516e6cfdfde907",
+    "localImagePath": "/workspace/scratch/273863d566ad/kiyo-assets/tms07-pete-rock.jpg",
+    "imageContentType": "image/jpeg",
+    "cover": "/assets/tms07-pete-rock.jpg",
+    "imageAlt": "TRADEMARKSOUND VOL.7のジャケット",
+    "imageSourceUrl": "https://royalcollective.stores.jp/items/63d0cb97ae516e6cfdfde907",
+    "imageSourceName": "Royal Collective",
+    "yearDisplay": "2023",
+    "sortYear": 2023,
+    "decade": "2020s",
+    "formats": [
+      "MIX CD"
+    ],
+    "tracks": [],
+    "synopsis": "TRADEMARKSOUNDの第7作はPETE ROCK。公式商品名はTMS07 - PETE ROCK。InI、CL Smooth、Camp Loなどの収録アーティストが公表されています。",
+    "editorNotes": [
+      {
+        "title": "PETE ROCKの名を辿る。",
+        "text": "TMS07 - PETE ROCKとして発売された2023年の作品。公式アーティスト一覧ではInI、CL Smooth、Camp Lo、Black Star、Skyzooなどを確認できます。個々の曲やバージョンは未確認のため、確定した曲順としては掲載していません。"
+      },
+      {
+        "title": "シリーズを並べるための一枚。",
+        "text": "品番はRYTMC-060、アートワークはGURU KATO。TRADEMARKSOUNDシリーズを辿る入口として、まずこの作品の基本情報を収録しています。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Collective 公式商品情報・画像",
+        "url": "https://royalcollective.stores.jp/items/63d0cb97ae516e6cfdfde907"
+      }
+    ]
+  },
+  {
+    "id": "steps-3",
+    "title": "STEPS 3",
+    "year": 2025,
+    "catalogNumber": "RYTMC-076",
+    "format": "MIX CD",
+    "series": "STEPS",
+    "sourceUrl": "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173",
+    "sourceName": "Royal Collective",
+    "artworkCredit": null,
+    "releasePrecision": "year",
+    "releaseNote": "商品説明は2025年5月中旬リリース予定の表記。実発売日は未確認。",
+    "artistRoster": [
+      "A Tribe Called Quest",
+      "Benji",
+      "Blu & Exile",
+      "Cat Stevens",
+      "Common",
+      "D’Angelo",
+      "Dabrye",
+      "De La Soul",
+      "Dwele",
+      "Erick Sermon",
+      "Flying Lotus",
+      "J Dilla",
+      "Jaylib",
+      "Kaelin Ellis",
+      "Likeminds",
+      "Madlib",
+      "Potatohead People",
+      "Sebastian Mikael",
+      "Slum Village",
+      "Styles Davis",
+      "The Brand New Heavies"
+    ],
+    "tags": [
+      "HIP HOP",
+      "R&B",
+      "BEATS"
+    ],
+    "artist": "DJ KIYO",
+    "label": "ROYALTY PRODUCTION",
+    "duration": null,
+    "tracklistStatus": "未確認",
+    "artistRosterStatus": "公式商品ページ掲載のアーティスト一覧。A–Z表記であり曲順ではありません。",
+    "imageUrl": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/d6aca52ccd7d094d5775.png/fit=cover,w=920,h=920",
+    "imageSourcePage": "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173",
+    "localImagePath": "/workspace/scratch/273863d566ad/kiyo-assets/steps-3.png",
+    "imageContentType": "image/png",
+    "cover": "/assets/steps-3.png",
+    "imageAlt": "STEPS 3のジャケット",
+    "imageSourceUrl": "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173",
+    "imageSourceName": "Royal Collective",
+    "yearDisplay": "2025",
+    "sortYear": 2025,
+    "decade": "2020s",
+    "formats": [
+      "MIX CD"
+    ],
+    "tracks": [],
+    "synopsis": "STEPSの第3作。J Dilla、Madlib、D’Angelo、Commonなどの名前が公表されている、2025年のミックスCD。",
+    "editorNotes": [
+      {
+        "title": "収録アーティストから始める。",
+        "text": "J Dilla、Jaylib、Madlib、Slum Village、D’Angelo、Common。公式ページではこのほか、Cat StevensやThe Brand New Heaviesなども収録アーティストとして紹介されています。曲順を確かめながら、名前の先へ進みたい一枚です。"
+      },
+      {
+        "title": "まず、確認できる情報を。",
+        "text": "品番はRYTMC-076。公式説明にある「2025年5月中旬リリース予定」を参考に、年単位で掲載しています。実際の発売日とトラックリストは未確認です。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Collective 公式商品情報・画像",
+        "url": "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173"
+      }
+    ]
+  }
+]

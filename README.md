@@ -1,2 +1,81 @@
-# djkiyo
-DJ KIYO MIXTAPE ARCHIVE — DJ NaoyamanによるDJ KIYOのミックス専門アーカイブ。作品情報、トラックリスト、解説と楽曲のつながり。
+# DJ KIYO MIXTAPE ARCHIVE
+
+DJ Naoyaman's independent DJ KIYO collection archive. GitHub Pages deployment files are committed under `docs/`.
+
+## Collection coverage
+
+The 2026-12-12 collection edition includes **194 individual catalog pages** plus the homepage, archive, series, track index and about pages.
+
+- All **192 distinct album labels** in the supplied `Book1.xlsx` are represented one-to-one.
+- All **3,862 source rows** appear exactly once: **3,785 track entries** and **77 recording-file entries**. These are catalog entries, not a claim of 3,862 identified songs.
+- The 192 source records comprise 181 provisional mix records and 11 related-work records. Two previously researched releases absent from the workbook are retained, for 183 mix records and 11 related-work records in total.
+- All eight previous page IDs and researched content remain. The six source aliases were attached to their existing pages; similar source album labels were not silently merged.
+- 149 pages have real source-attributed artwork. The remaining 45 pages show a clearly labeled typography placeholder.
+- 3,016 named artist/title entries are eligible for the track index and WhoSampled search. Unknown tracks, structural entries and whole-mix files remain visible on their individual pages.
+
+## Source and build
+
+- `content/mixes.json` is the canonical, complete catalog including tracklists, recording logs, editorial notes, source rows and attribution.
+- `content/catalog-provenance.json` contains original workbook identity and coverage audit records. The workbook itself and its unrelated personal metadata are not shipped.
+- `content/researched-mixes.json` preserves the original eight-record researched baseline.
+- `content/early-mix-sources.json`, `content/artwork-sources.json` and `content/expanded-artwork-sources.json` retain public research and artwork provenance.
+- `content/artwork-refresh-sources.json` records the 2026-12-12 artwork refresh, including exact source pages, image assets, editions, hashes, image dimensions, and unresolved items.
+- `src/shell.html` is the page shell.
+- `docs/app.js` and `docs/styles.css` implement navigation, search, record types, pagination and details.
+- `docs/gallery.js` and `docs/gallery.css` implement the scrolling title/rotating-jacket homepage.
+- `scripts/build.py` builds all routes and the data bundle, validates unique source-row coverage, track anchors and image existence, and emits per-page metadata, breadcrumbs, a sitemap and a no-JavaScript reading fallback.
+
+Run `python scripts/build.py` after editing the catalog or shell. No dependency installation, external API, database or secret is required. The committed catalog and artwork are sufficient to rebuild.
+
+The one-time `scripts/import_catalog.py <normalized-source-json>` importer consumes the normalized source catalog and retains the existing researched baseline. Re-running it replaces later catalog enrichment, so use it deliberately. `scripts/enrich_artwork.py --official <json> --classic <json>` attaches verified downloaded source images from metadata files containing `localImagePath`. Routine editing does not require either import step.
+
+## Editorial distinctions
+
+The source's year column is personal catalog metadata, not automatically an official release year. `yearBasis` distinguishes researched year information from catalog years and missing years. A dated artwork edition does not automatically establish the date or format of the user's own recording.
+
+Track order imported from the workbook is labeled as source-list order. Whole-side, full-mix, part, remaster and GAINED files are kept separately under Recording Log. Numeric artist values such as 213, 112 and 1982 are preserved as strings; ambiguous or corrupt cells remain marked for checking. Unknown times, versions, durations, release dates and physical formats are not inferred from Excel time values or the genre value `Mix Tape`.
+
+The two early-release essays adapt DJ Naoyaman's existing note articles. Six researched release introductions remain attributed to their published product pages. New collection notes describe what is actually present in the source list; they do not claim new listening or invented track identifications. For researched editions supplemented with workbook tracks, the relationship between the two versions is explicitly marked as awaiting comparison.
+
+WhoSampled direct URLs and verified sample references from the previous edition remain intact. Search links are generated only for sufficiently identified artist/title records, and are not claims of a confirmed sampling relationship. WhoSampled target page contents were not accessible during the initial research. Original sample claims retain separate public reference links.
+
+Artwork is copied without editing. The displayed edition, reissue differences and image source are recorded on the relevant pages. Barlow Condensed is distributed under the SIL Open Font License in `docs/assets/FONT-LICENSE.txt`.
+
+The artwork refresh replaces 67 existing images and adds 73 images, covering 140 catalog pages. Diskunion and WENOD provide 119 of the selected images; official label/designer sources and matching collector photographs supply the remainder. Clean original artwork is preferred over a larger but darker, signed, or otherwise less representative photograph. White areas intrinsic to a cover or paper sleeve are preserved. Nine existing images remain pending a verified replacement, and 45 records still lack a confirmed cover. No release dates, formats, tracklists, or recording metadata were changed by this refresh.
+
+Real artwork now reaches the edges of its display frame in archive cards, series listings, and detail pages. Native image proportions are retained. Browser review confirmed the new local assets load in the horizontal gallery and that a 390px mobile detail view has no added image-frame padding, with its source credit visible.
+
+## Brand assets
+
+The approved C / Editorial logo uses outlined Inter letterforms in self-contained SVGs under `docs/assets/brand/`. The header and footer use the horizontal lockup at 280 CSS pixels, the compact lockup at 240 pixels on viewports up to 760 pixels, and the wordmark at 180 pixels up to 360 pixels. White assets are used on the dark gallery and black assets on the light reading pages. Favicons, Apple Touch Icon and manifest icons use the same approved mark.
+
+## Interaction and validation
+
+The homepage follows the supplied visual reference with a black field, quiet vertical rules, and a compact, left-aligned title/date index. At a 390px viewport titles are 17px, the secondary date line is 12px, and records are spaced at 70px. Verified release years, uncertain source-year disagreements and personal catalog years retain distinct labels. No month/day is invented where the canonical date is missing.
+
+Seven reusable jacket sleeves form one horizontal row. Scroll position drives only horizontal/depth translation and Y-axis rotation; there is no vertical displacement or diagonal spin. The list supports native vertical scrolling, free-area horizontal dragging/swiping, horizontal wheel input, directional keys, Home/End and motion pause. The initial NEO COMFORT 14 selection shows the neighboring sleeve as well as the featured cover. Titles link directly to detail pages. Reduced motion preserves the horizontal layout with immediate selection changes.
+
+Browser QA verified desktop and 390px/320px mobile layouts, the title/date alignment, no horizontal page overflow, menu navigation, horizontal dragging, all visible sleeve centers at the same height, and paused navigation to record 183.
+
+Archive pages show 40 records at a time. The track index shows 60 artist/title combinations at a time. Search includes album labels, mix artist, track names, artists and recording filenames. Filters, sorting and pagination are reflected in the URL.
+
+Validation completed for 192/192 source album labels and 3,862/3,862 rows, all 194 detail routes, unique track anchors, and every referenced local artwork asset. Browser review covered archive pagination through the final page, recording-credit search, track-index deep links and WhoSampled controls, gallery endpoints and pause, 390-pixel mobile layouts and long-title fit. The later horizontal-gallery revision has its separate checks described above. 
+
+## Launch package
+
+Prepared target: https://djnaoyaman.github.io/djkiyo/
+
+GitHub Pages uses `main` / `docs`; `.nojekyll` keeps the committed pages and files intact. The repository remains private until the owner approves public source visibility. A private Pages deployment is not supported by the current account plan.
+
+- Every indexable page has a unique title, description, canonical URL, OGP/X Card and JSON-LD.
+- All 199 social cards are 1200×630 JPEGs. Recreate them with `python scripts/generate_og.py`; this optional asset task uses Pillow, Inkscape, Inter and Noto Sans CJK JP.
+- SVG/ICO favicons, Apple Touch Icon, Android and maskable icons, and a scoped manifest use the approved C identity.
+- Safari pinned tabs use the approved transparent monochrome symbol. The manifest includes a description, and About offers a brief bookmark/home-screen guide.
+- Every HTML page, including 404, declares CSP and a referrer policy. Local assets and the required Google Analytics endpoints are allowed; viewport and safe-area spacing cover reading pages and gallery controls.
+- `sitemap.xml`, `robots.txt`, `feed.xml`, `llms.txt`, `llms-full.txt` and an independent `noindex,follow` 404 page are included.
+- The common MINA GA4 measurement ID is `G-PT03XG7KQR`. Page views and bounded interaction events use canonical page locations. Live GA4 receipt has not been verified.
+- Individual works offer native sharing with a copy-link fallback. Sharing occurs only when a visitor clicks the button.
+- Runtime routes, static links, CSS fonts and metadata support the `/djkiyo/` subpath.
+- Search Console submission and social-network card cache retrieval have not been performed.
+
+`launch-config.json` holds the target URL and update date. Run `python scripts/build.py` and `python scripts/validate_launch.py` before committing an update. The content is an independent archive; source attribution and uncertainty labels must be retained.

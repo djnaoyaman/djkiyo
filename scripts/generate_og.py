@@ -356,7 +356,8 @@ def main():
     args = parser.parse_args()
     mixes = json.loads((ROOT / "content/mixes.json").read_text())
     editions = json.loads((ROOT / "docs/collection-editions.json").read_text())
-    mixes += [entry['work'] for entry in editions.values() if entry.get('work')]
+    cassette = json.loads((ROOT / "docs/cassette-editions.json").read_text())
+    mixes += [entry['work'] for entry in (*editions.values(), *cassette.values()) if entry.get('work')]
     selected = set(args.only or [])
     known = {m["slug"] for m in mixes} | {"home", "archive", "series", "tracks", "about"}
     if selected - known:

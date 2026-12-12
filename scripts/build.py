@@ -35,6 +35,13 @@ for name, image in artwork_hires.items():
     assert image['kind'] != 'reconstruction' or image.get('referencePhoto')
 editions = json.loads((DIST / 'cassette-editions.json').read_text())
 for mix_id, edition in editions.items():
+    work = edition.get('work')
+    if work:
+        assert work['id'] == mix_id and work['recordType'] == 'mix', mix_id
+        assert work.get('catalogVariantOf') in {m['id'] for m in base_mixes}, mix_id
+        assert not any(m['id'] == mix_id for m in mixes), mix_id
+        assert work.get('sourceAlbumLabel') is None and work['sourceRowCount'] == 0, mix_id
+        mixes.append(work)
     assert any(m['id'] == mix_id and m['recordType'] == 'mix' for m in mixes), mix_id
     assert edition['format'] == 'Cassette' and re.fullmatch(r'https://www\.discogs\.com/release/\d+(?:-[^/]+)?',edition['source']), mix_id
     assert set(edition['sideCounts']) == {'A', 'B'} and all(n > 0 for n in edition['sideCounts'].values()), mix_id
@@ -108,7 +115,8 @@ routes = {
 lookup = {}
 for mix in mixes:
     path = 'mixes/' + mix['id']
-    routes[path] = (mix['title'] + ' — DJ KIYO MIXTAPE ARCHIVE', mix['synopsis'])
+    edition_suffix = '（カセット版）' if mix.get('catalogVariantOf') else ''
+    routes[path] = (mix['title'] + edition_suffix + ' — DJ KIYO MIXTAPE ARCHIVE', mix['synopsis'])
     lookup[path] = mix
 
 for path, (title, description) in routes.items():
@@ -148,7 +156,7 @@ for path, (title, description) in routes.items():
     if mix:
         work = {'@type':'CreativeWork' if mix.get('recordType') == 'related' else 'MusicPlaylist',
             '@id':canonical+'#work','name':mix['title'],'url':canonical,'description':mix['synopsis']}
-        if mix.get('cover'):
+        if mix.get('cover') and not mix.get('artworkReferenceOnly'):
             render_image = artwork_hires.get(mix['id'])
             # A reconstruction is not an archival image in structured discovery.
             work['image'] = ORIGIN + (render_image['cover'] if render_image and render_image['kind'] != 'reconstruction' else mix['cover'])
@@ -170,6 +178,10 @@ for path, (title, description) in routes.items():
         ]}
         head += '<script type="application/ld+json">' + json.dumps(breadcrumbs, **json_options).replace('</', '<\\/') + '</script>\n'
         fallback = '<main class="wrap static-fallback"><nav><a href="/archive/">作品一覧</a> › ' + esc(mix['title']) + '</nav><h1>' + esc(mix['title']) + '</h1><p>' + esc(mix['synopsis']) + '</p>'
+        variant = next((m for m in mixes if m['id'] == mix.get('catalogVariantOf') or m.get('catalogVariantOf') == mix['id']), None)
+        if variant:
+            kind = 'テープ版' if 'Cassette' in variant.get('formats', []) else 'CD版'
+            fallback += '<p><a href="/mixes/' + esc(variant['id']) + '/">' + kind + 'のページを見る</a></p>'
         fallback += '<h2>基本情報</h2><p>' + esc(mix['yearDisplay']) + ('（所蔵リストの登録年）' if mix.get('yearBasis') == 'catalog' else '') + ' ／ ' + esc(' / '.join(mix.get('formats', [])) or 'フォーマット未確認') + '</p>'
         hi = artwork_hires.get(mix['id'])
         cover = hi['cover'] if hi else mix.get('cover')
@@ -179,6 +191,8 @@ for path, (title, description) in routes.items():
             if status:
                 fallback += '<strong>' + esc(status) + '</strong>　'
             fallback += '<a href="' + esc(cover) + '">画像を原寸で開く</a>'
+            if mix.get('artworkReferenceOnly'):
+                fallback += '　<a href="' + esc(mix['imageSourceUrl']) + '">版の資料（Discogs）</a>'
             if hi:
                 original = hi.get('referencePhoto') or hi['previous']
                 fallback += '　<a href="' + esc(original) + '">' + ('元の写真を見る' if hi.get('referencePhoto') else '従来の画像を見る') + '</a>　<a href="' + esc(hi['sourceUrl']) + '">画像出典</a>'

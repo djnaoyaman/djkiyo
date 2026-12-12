@@ -203,5 +203,241 @@
         "title": "Unwind Your Mind"
       }
     ]
+  },
+  "substream-cassette-royalty-006": {
+    "format": "Cassette",
+    "label": "Royalty",
+    "catalogNumber": "006",
+    "source": "https://www.discogs.com/release/19789471-DJ-Kiyo-Substream",
+    "checkedAt": "2026-12-12",
+    "sideCounts": {
+      "A": 13,
+      "B": 12
+    },
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "Innerzone Orchestra",
+        "title": "People Make The World Go Round (Jaydee Remix)"
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "Tek 9",
+        "title": "Seven Days"
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "Q-Tip",
+        "title": "Higher (Inst)"
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "Artifacts",
+        "title": "It's Getting Hot (DJ Spinna Remix Inst)"
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "AIR",
+        "title": "Modulor Mix"
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "Mr. Bird",
+        "title": "For Your Ears Only"
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Jason Hogans",
+        "title": "Peter And The Rooster"
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "The Mighty Bop",
+        "title": "Vibrations Mystiques"
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "The Associates",
+        "title": "From The Ground Up (M-Boogie Remix Inst)"
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "J-88",
+        "title": "Get It Together (IG Culture Remix)"
+      },
+      {
+        "side": "A",
+        "number": 11,
+        "artist": "Tek 9",
+        "title": "Keep It Hot"
+      },
+      {
+        "side": "A",
+        "number": 12,
+        "artist": "Eligh",
+        "title": "The Crow"
+      },
+      {
+        "side": "A",
+        "number": 13,
+        "artist": "Black Eyed Peas",
+        "title": "Positivity"
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "J-Live",
+        "title": "Them That's Not"
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "Sir Menelik",
+        "title": "7XL (Inst)"
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Clatterbox",
+        "title": "Clatterbeat"
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "J's Pool",
+        "title": "3's Better"
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "Sean C",
+        "title": "Keep It Reala"
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "The Herbaliser",
+        "title": "When I Shine (Dynamic Syncopation Remix)"
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "Wayne Live",
+        "title": "Think You Jammin' (Inst)"
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "Attica Blues",
+        "title": "Abstract Original"
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "DJ Smash",
+        "title": "Mad Graffiti"
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "J-88",
+        "title": "Stupid Lies"
+      },
+      {
+        "side": "B",
+        "number": 11,
+        "artist": "88-Keys",
+        "title": "The Scott Steinway Trio (Montreux 76)"
+      },
+      {
+        "side": "B",
+        "number": 12,
+        "artist": "Slum Village",
+        "title": "Player"
+      }
+    ],
+    "work": {
+      "id": "substream-cassette-royalty-006",
+      "slug": "substream-cassette-royalty-006",
+      "artist": "DJ KIYO",
+      "title": "SUBSTREAM",
+      "subtitle": "Cassette · Royalty 006",
+      "series": "ROYALTY",
+      "recordType": "mix",
+      "editorialKind": "release_info",
+      "formats": [
+        "Cassette"
+      ],
+      "label": "Royalty",
+      "catalogNumber": "006",
+      "yearDisplay": "2000",
+      "yearBasis": "verified",
+      "sortYear": 2000,
+      "decade": "2000s",
+      "releaseYear": 2000,
+      "releaseDate": null,
+      "releaseNote": "Royalty 006のカセット版。2CD版とは面の構成が異なり、2CD版冒頭の「Intro」はこのカセット版の曲目にはありません。",
+      "synopsis": "Royalty 006の「SUBSTREAM」をカセット版として収録。A面13曲、B面12曲を、この版の曲順でたどれます。",
+      "cover": "/assets/artwork-hires/substream-cassette-royalty-006.webp",
+      "imageAlt": "SUBSTREAM テープ版のジャケット参考画像",
+      "imageWidth": 1536,
+      "imageHeight": 1024,
+      "artworkReferenceOnly": true,
+      "imageSourceName": "Discogs（カセット版の資料）",
+      "imageSourceUrl": "https://www.discogs.com/release/19789471-DJ-Kiyo-Substream",
+      "catalogVariantOf": "substream-8400a912",
+      "tracks": [],
+      "recordings": [],
+      "sourceAlbumLabel": null,
+      "sourceRowCount": 0,
+      "sourceRows": [],
+      "sourceYears": [],
+      "tags": [
+        "HIP HOP",
+        "MIXTAPE"
+      ],
+      "sources": [
+        {
+          "label": "Discogs — Royalty 006 カセット版の曲順",
+          "url": "https://www.discogs.com/release/19789471-DJ-Kiyo-Substream"
+        },
+        {
+          "label": "Discogs — 2CDプロモ版（比較用）",
+          "url": "https://www.discogs.com/release/9623092-DJ-Kiyo-Substream"
+        },
+        {
+          "label": "Discogs — 各版の一覧",
+          "url": "https://www.discogs.com/master/2910604-DJ-Kiyo-Substream"
+        }
+      ],
+      "editions": [
+        {
+          "name": "カセット版",
+          "format": "Cassette · Royalty 006",
+          "sourceUrl": "https://www.discogs.com/release/19789471-DJ-Kiyo-Substream"
+        },
+        {
+          "name": "2CDプロモ版（別ページ）",
+          "format": "2CD · Royalty",
+          "sourceUrl": "https://www.discogs.com/release/9623092-DJ-Kiyo-Substream"
+        }
+      ],
+      "editorNotes": [
+        {
+          "title": "カセット版の曲順",
+          "text": "背面の曲目表と同じくA面13曲、B面12曲。2CD版の冒頭にあるDJ KIYO「Intro」は、カセット版の独立した曲目には含めていません。"
+        }
+      ]
+    }
   }
 }

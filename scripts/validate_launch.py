@@ -141,7 +141,8 @@ def main():
     config = json.loads((ROOT / "launch-config.json").read_text(encoding="utf-8"))
     base_mixes = json.loads((ROOT / "content/mixes.json").read_text(encoding="utf-8"))
     editions = json.loads((DOCS / "collection-editions.json").read_text(encoding="utf-8"))
-    supplemental = [entry['work'] for entry in editions.values() if entry.get('work')]
+    cassette = json.loads((DOCS / "cassette-editions.json").read_text(encoding="utf-8"))
+    supplemental = [entry['work'] for entry in (*cassette.values(), *editions.values()) if entry.get('work')]
     mixes = base_mixes + supplemental
     data = (DOCS / "artwork-hires.js").read_text(encoding="utf-8").strip()
     hi = json.loads(data.removeprefix("window.KIYO_ARTWORK=").removesuffix(";"))
@@ -330,7 +331,9 @@ def main():
                         audit.equal("json_ld", work.get(key), expected, relative, "Work JSON-LD " + key)
                     audit.equal("json_ld", webpage.get("mainEntity"), {"@id": canonical + "#work"},
                                 relative, "Page must reference its work")
-                    if mix.get("cover"):
+                    if mix.get("artworkReferenceOnly"):
+                        audit.check("json_ld", "image" not in work, relative, "Do not present a reference jacket as a definitive image")
+                    if mix.get("cover") and not mix.get("artworkReferenceOnly"):
                         upgrade = hi.get(mix["id"])
                         cover = upgrade["cover"] if upgrade and upgrade["kind"] != "reconstruction" else mix["cover"]
                         cover_url = site_url + cover.lstrip("/")

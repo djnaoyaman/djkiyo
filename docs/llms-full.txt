@@ -2,7 +2,7 @@
 
 > DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。
 
-195件の掲載記録。ミックス184件、関連作品11件。所蔵リストの全3,862行を記録として扱い、楽曲数とは区別しています。
+196件の掲載記録。ミックス185件、関連作品11件。所蔵リストの全3,862行を記録として扱い、楽曲数とは区別しています。
 
 ## 主なページ
 
@@ -1192,6 +1192,12 @@ DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS 5」。2025年の記録�
 https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/
 
 DJ Naoyamanの所蔵リストに残る「ONSEN MIX #2」。2025年の記録として、曲単位のエントリ22件を掲載しています。
+
+### SUBSTREAM
+
+https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/
+
+Royalty 006の「SUBSTREAM」をカセット版として収録。A面13曲、B面12曲を、この版の曲順でたどれます。
 
 ### CLUTTER PACK Vol.2 '26 Summer Edition
 

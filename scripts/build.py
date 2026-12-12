@@ -26,6 +26,13 @@ for mix_id, edition in editions.items():
     for side,n in edition['sideCounts'].items():
         assert [t['number'] for t in edition['tracks'] if t['side'] == side] == list(range(1,n+1)), mix_id
     assert all(t['artist'].strip() and t['title'].strip() for t in edition['tracks']), mix_id
+collection_editions = json.loads((DIST / 'collection-editions.json').read_text())
+for mix_id, edition in collection_editions.items():
+    assert any(m['id'] == mix_id and m['recordType'] == 'mix' for m in mixes), mix_id
+    assert mix_id not in editions, mix_id
+    ts = edition['tracks']
+    assert [t['number'] for t in ts] == list(range(1, edition['entryCount'] + 1)), mix_id
+    assert all(t['artist'].strip() and t['title'].strip() and re.fullmatch(r'\d+:[0-5]\d',t['duration']) for t in ts), mix_id
 shell = (ROOT / 'src/shell.html').read_text().replace('{{APP_BASE}}', BASE)
 security_meta = '\n'.join(line.strip() for line in shell.splitlines()
                           if 'http-equiv="Content-Security-Policy"' in line or 'name="referrer"' in line)
@@ -139,7 +146,11 @@ for path, (title, description) in routes.items():
         fallback = '<main class="wrap static-fallback"><nav><a href="/archive/">作品一覧</a> › ' + esc(mix['title']) + '</nav><h1>' + esc(mix['title']) + '</h1><p>' + esc(mix['synopsis']) + '</p>'
         fallback += '<h2>基本情報</h2><p>' + esc(mix['yearDisplay']) + ('（所蔵リストの登録年）' if mix.get('yearBasis') == 'catalog' else '') + ' ／ ' + esc(' / '.join(mix.get('formats', [])) or 'フォーマット未確認') + '</p>'
         edition = editions.get(mix['id'])
-        if edition:
+        owned = collection_editions.get(mix['id'])
+        if owned:
+            fallback += '<h2>トラックリスト</h2><p>所蔵データの' + str(owned['entryCount']) + '項目確認。盤面の公式トラック番号・曲順と同一とは確認していません。</p>'
+            fallback += '<ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + ' (' + esc(t['duration']) + ')</li>' for t in owned['tracks']) + '</ol>'
+        elif edition:
             fallback += '<h2>トラックリスト ★</h2><p><a href="' + esc(edition['source']) + '">Discogs — 掲載カセット版の収録曲</a></p>'
             for side in edition['sideCounts']:
                 fallback += '<h3>SIDE ' + esc(side) + '</h3><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in edition['tracks'] if t['side'] == side) + '</ol>'

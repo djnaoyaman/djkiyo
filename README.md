@@ -87,3 +87,7 @@ The header's DJ Naoyaman credit, the homepage and mobile menus, reading-page foo
 ### Verified cassette editions
 
 `docs/cassette-editions.json` records independently reviewed cassette editions and track positions, keyed by existing work ID. Do not substitute a CD, an unspecified edition, an incomplete side, or an audio-file inventory. The source `content/mixes.json` is not overwritten. Preserve the collection's source rows, original notes, and artwork attribution. Only use the star for a published complete list, with a link to the exact Discogs release. Initial review: `Primitivism`, Royalty ROYALTY007, A19 + B13, Discogs r10245084. Existing cassette reissues remain unverified until the exact release is confirmed.
+
+### Owned digital tracklist records
+
+`docs/collection-editions.json` keeps owner-provided numbered tracklists separate from the Discogs cassette lane. Completeness of provided item numbering does not justify a star when release tracklists differ. NEO COMFORT 14 has 27 entries (26 and 27 share a title, with differing durations). No private library timestamps, upload state or audio is published.

@@ -50,3 +50,7 @@
 
 .mobile-nav.open{max-height:calc(100svh - 100px - var(--safe-top) - var(--safe-bottom));overflow-y:auto;overscroll-behavior:contain}
 .mobile-nav .creator-link{display:flex;align-items:center;gap:10px}.mobile-nav .creator-link span{font:12px var(--mono);opacity:.7}
+
+/* The single star denotes a verified, complete tracklist for this release. */
+.tracklist-complete{display:inline-block;margin-inline-start:.45em;color:#976605;font-size:.72em;vertical-align:middle;white-space:nowrap}
+.gallery-title .tracklist-complete{color:#ffcf66;text-shadow:0 1px 5px #000}

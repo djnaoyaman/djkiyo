@@ -17,6 +17,15 @@ ORIGIN = CONFIG['site_url'].rstrip('/')
 BASE = urlsplit(CONFIG['site_url']).path.rstrip('/') + '/'
 UPDATED = CONFIG['updated_date']
 mixes = json.loads((ROOT / 'content/mixes.json').read_text())
+editions = json.loads((DIST / 'cassette-editions.json').read_text())
+for mix_id, edition in editions.items():
+    assert any(m['id'] == mix_id and m['recordType'] == 'mix' for m in mixes), mix_id
+    assert edition['format'] == 'Cassette' and re.fullmatch(r'https://www\.discogs\.com/release/\d+(?:-[^/]+)?',edition['source']), mix_id
+    assert set(edition['sideCounts']) == {'A', 'B'} and all(n > 0 for n in edition['sideCounts'].values()), mix_id
+    assert Counter(t['side'] for t in edition['tracks']) == edition['sideCounts'], mix_id
+    for side,n in edition['sideCounts'].items():
+        assert [t['number'] for t in edition['tracks'] if t['side'] == side] == list(range(1,n+1)), mix_id
+    assert all(t['artist'].strip() and t['title'].strip() for t in edition['tracks']), mix_id
 shell = (ROOT / 'src/shell.html').read_text().replace('{{APP_BASE}}', BASE)
 security_meta = '\n'.join(line.strip() for line in shell.splitlines()
                           if 'http-equiv="Content-Security-Policy"' in line or 'name="referrer"' in line)
@@ -129,7 +138,12 @@ for path, (title, description) in routes.items():
         head += '<script type="application/ld+json">' + json.dumps(breadcrumbs, **json_options).replace('</', '<\\/') + '</script>\n'
         fallback = '<main class="wrap static-fallback"><nav><a href="/archive/">作品一覧</a> › ' + esc(mix['title']) + '</nav><h1>' + esc(mix['title']) + '</h1><p>' + esc(mix['synopsis']) + '</p>'
         fallback += '<h2>基本情報</h2><p>' + esc(mix['yearDisplay']) + ('（所蔵リストの登録年）' if mix.get('yearBasis') == 'catalog' else '') + ' ／ ' + esc(' / '.join(mix.get('formats', [])) or 'フォーマット未確認') + '</p>'
-        if mix['tracks']:
+        edition = editions.get(mix['id'])
+        if edition:
+            fallback += '<h2>トラックリスト ★</h2><p><a href="' + esc(edition['source']) + '">Discogs — 掲載カセット版の収録曲</a></p>'
+            for side in edition['sideCounts']:
+                fallback += '<h3>SIDE ' + esc(side) + '</h3><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in edition['tracks'] if t['side'] == side) + '</ol>'
+        elif mix['tracks']:
             fallback += '<h2>トラックリスト</h2><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in mix['tracks']) + '</ol>'
         if mix.get('recordings'):
             fallback += '<h2>音源記録</h2><ul>' + ''.join('<li>' + esc(t['title']) + '</li>' for t in mix['recordings']) + '</ul>'

@@ -83,3 +83,7 @@ The header's DJ Naoyaman credit, the homepage and mobile menus, reading-page foo
 - Search Console submission and social-network card cache retrieval have not been performed.
 
 `launch-config.json` holds the target URL and update date. Run `python scripts/build.py` and `python scripts/validate_launch.py` before committing an update. The content is an independent archive; source attribution and uncertainty labels must be retained.
+
+### Verified cassette editions
+
+`docs/cassette-editions.json` records independently reviewed cassette editions and track positions, keyed by existing work ID. Do not substitute a CD, an unspecified edition, an incomplete side, or an audio-file inventory. The source `content/mixes.json` is not overwritten. Preserve the collection's source rows, original notes, and artwork attribution. Only use the star for a published complete list, with a link to the exact Discogs release. Initial review: `Primitivism`, Royalty ROYALTY007, A19 + B13, Discogs r10245084. Existing cassette reissues remain unverified until the exact release is confirmed.

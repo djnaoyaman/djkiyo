@@ -20,7 +20,6 @@
     const nextButton = document.getElementById('gallery-next');
     const openLink = document.getElementById('gallery-open');
     const number = document.getElementById('gallery-number');
-    const metadata = document.getElementById('gallery-current-meta');
     const caption = document.getElementById('gallery-current-caption');
     const live = document.getElementById('gallery-live');
     const media = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -97,7 +96,6 @@
       rows.get(index)?.classList.add('is-active');
       if (link) { link.tabIndex = 0; link.setAttribute('aria-current','true'); }
       if (number) number.textContent = String(index + 1).padStart(String(mixes.length).length,'0');
-      if (metadata) metadata.textContent = ui.releaseLabel ? ui.releaseLabel(mix) : mix.yearDisplay || '発売日未確認';
       if (caption) caption.textContent = ui.formatLabel ? ui.formatLabel(mix) : (mix.formats || []).join(' / ');
       if (openLink) openLink.href = ui.mixUrl ? ui.mixUrl(mix) : link?.href || openLink.href;
       if (previousButton) previousButton.disabled = index === 0;

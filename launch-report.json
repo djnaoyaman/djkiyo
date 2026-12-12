@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T02:15:20.988230+00:00",
+  "generated_at": "2026-12-12T03:06:25.505445+00:00",
   "status": "passed",
   "scope": {
     "mode": "local_generated_artifacts",
@@ -11,14 +11,14 @@
     "network_checks": false
   },
   "summary": {
-    "assertions_passed": 32807,
+    "assertions_passed": 32808,
     "assertions_failed": 0,
     "pages_checked": 200,
     "internal_references_checked": 5302,
     "distinct_referenced_files": 569,
     "raster_images_inspected": 202,
     "social_images_expected": 199,
-    "text_files_scanned_for_legacy_hosts": 222
+    "text_files_scanned_for_legacy_hosts": 223
   },
   "checks": [
     {
@@ -78,7 +78,7 @@
     },
     {
       "name": "legacy_urls",
-      "passed": 222,
+      "passed": 223,
       "failed": 0
     },
     {

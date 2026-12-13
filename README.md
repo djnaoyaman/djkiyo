@@ -6,7 +6,7 @@ DJ Naoyaman's independent DJ KIYO collection archive. GitHub Pages deployment fi
 
 The 2026-12-12 collection edition includes **194 individual catalog pages** plus the homepage, archive, series, track index and about pages.
 
-- All **192 distinct album labels** in the supplied `Book1.xlsx` are represented one-to-one.
+- All **192 distinct album labels** in the supplied collection list (所蔵リスト) are represented one-to-one.
 - All **3,862 source rows** appear exactly once: **3,785 track entries** and **77 recording-file entries**. These are catalog entries, not a claim of 3,862 identified songs.
 - The 192 source records comprise 181 provisional mix records and 11 related-work records. Two previously researched releases absent from the workbook are retained, for 183 mix records and 11 related-work records in total.
 - All eight previous page IDs and researched content remain. The six source aliases were attached to their existing pages; similar source album labels were not silently merged.

@@ -25,7 +25,7 @@ CONTENT = ROOT / 'content'
 MIXES_PATH = CONTENT / 'mixes.json'
 RESEARCHED_PATH = CONTENT / 'researched-mixes.json'
 PROVENANCE_PATH = CONTENT / 'catalog-provenance.json'
-CATALOG_SOURCE = {'label': 'DJ Naoyaman 所蔵リスト「Book1.xlsx」', 'type': 'catalog', 'url': None}
+CATALOG_SOURCE = {'label': '所蔵リスト', 'type': 'catalog', 'url': None}
 ALIASES = {
     'Unbelievable': 'unbelievable',
     'Unstoppable': 'unstoppable',
@@ -279,7 +279,7 @@ def enrich_researched(baseline, album):
     if album is None:
         record.update({'recordType': 'mix', 'sourceAlbumLabel': None, 'sourceAlbumOrdinal': None,
                        'sourceRows': [], 'sourceRowCount': 0, 'sourceYears': [], 'sourceTracklist': False,
-                       'sourceScopeNote': '公開資料に基づく追加掲載作品。Book1.xlsxの192アルバムには含まれていません。',
+                       'sourceScopeNote': '公開資料に基づく追加掲載作品。所蔵リストの192アルバムには含まれていません。',
                        'recordings': []})
         return record
     record.update(source_payload(album))
@@ -363,7 +363,7 @@ def main():
     album_page_ids = {r['sourceAlbumLabel']: r['id'] for r in records if r['sourceAlbumLabel'] is not None}
     provenance = {
         'schemaVersion': 1,
-        'source': {k: source['source'][k] for k in ('filename', 'sheet', 'sha256', 'headerRow', 'rowCount', 'columnCount', 'albumLabelColumn')},
+        'source': {'label': '所蔵リスト', **{k: source['source'][k] for k in ('sheet', 'sha256', 'headerRow', 'rowCount', 'columnCount', 'albumLabelColumn')}},
         'coverage': {'sourceAlbums': 192, 'sourceRows': 3862, 'importedAlbumPages': 192,
                      'retainedResearchedAdditions': 2, 'totalPages': 194, 'capturedRows': len(captured),
                      'missingRows': missing, 'duplicateRows': duplicate_rows},

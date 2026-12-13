@@ -246,7 +246,7 @@ for path, (title, description) in routes.items():
         if mix.get('recordings'):
             fallback += '<h2>音源記録</h2><ul>' + ''.join('<li>' + esc(t['title']) + '</li>' for t in mix['recordings']) + '</ul>'
         if mix.get('sourceAlbumLabel'):
-            fallback += '<h2>出典</h2><p>DJ Naoyaman 所蔵リスト「Book1.xlsx」 ／ 元のアルバム名 ' + esc(mix['sourceAlbumLabel']) + '</p>'
+            fallback += '<h2>出典</h2><p>所蔵リスト ／ 元のアルバム名 ' + esc(mix['sourceAlbumLabel']) + '</p>'
         fallback += '<p><a href="/archive/">作品一覧へ戻る</a></p></main>'
     else:
         fallback = '<main class="wrap static-fallback"><h1>' + esc(title.split(' — ')[0]) + '</h1><p>' + esc(description) + '</p><ul>' + ''.join('<li><a href="/mixes/' + m['id'] + '/">' + esc(m['title']) + '</a>' + (' ' + release_time(m) if release_date(m) else '') + '</li>' for m in (visible_mixes if path in ('', 'archive') else mixes)) + '</ul></main>'

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": {
-    "filename": "Book1.xlsx",
+    "label": "所蔵リスト",
     "sheet": "Sheet1",
     "sha256": "39a6d6cdacd0932d1becb9339a22c55561b3e61d4301d13ee43904bce94d1d7a",
     "headerRow": null,

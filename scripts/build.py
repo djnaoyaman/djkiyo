@@ -236,7 +236,9 @@ for path, (title, description) in routes.items():
                 fallback += '<p>製品情報：<a href="' + esc(owned['formatSource']) + '">' + esc(owned['formatLabel']) + '</a></p>'
             fallback += '<ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + ' (' + esc(t['duration']) + ')</li>' for t in owned['tracks']) + '</ol>'
         elif edition:
-            fallback += '<h2>トラックリスト ★</h2><p><a href="' + esc(edition['source']) + '">Discogs — 掲載カセット版の収録曲</a></p>'
+            fallback += '<h2>トラックリスト' + (' ★' if edition.get('verificationStatus') != 'source-disagreement' else '') + '</h2><p><a href="' + esc(edition['source']) + '">Discogs — 掲載カセット版の収録曲</a></p>'
+            if edition.get('comparisonNote'):
+                fallback += '<p>' + esc(edition['comparisonNote']) + ' <a href="' + esc(edition['comparisonSource']) + '">Royal Collectiveの掲載曲</a></p>'
             for side in edition['sideCounts']:
                 fallback += '<h3>SIDE ' + esc(side) + '</h3><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in edition['tracks'] if t['side'] == side) + '</ol>'
         elif mix['tracks']:

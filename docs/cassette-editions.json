@@ -439,5 +439,231 @@
         }
       ]
     }
+  },
+  "conception-460af379": {
+    "source": "https://www.discogs.com/release/8636080-DJ-Kiyo-Conception",
+    "format": "Cassette",
+    "label": "Royalty",
+    "catalogNumber": "VOLUME 8 / ROYALTY008",
+    "sideCounts": {
+      "A": 17,
+      "B": 18
+    },
+    "reviewedOn": "2026-12-13",
+    "verificationStatus": "source-disagreement",
+    "comparisonSource": "https://royalcollective.stores.jp/items/5e43f96094cf7b0acc88c406",
+    "comparisonNote": "Royal Collectiveの掲載はA面17曲・B面14曲。Discogs版のB11〜B13とB18にあたる4曲の記載がなく、B15の題名表記にも差があります。このページはDiscogsの個別版の順番を採用し、差が確認できるため全曲確認の★は付けていません。",
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "DJ Kiyo",
+        "title": "Intro"
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "Mission",
+        "title": "Contagious (Sconsin Remix)"
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "Jay Dee",
+        "title": "Fxxk the Police (Inst.)"
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "The Poets of Rhythm",
+        "title": "Fondle Rock"
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "Antibalas Afrobeat Orchestra",
+        "title": "Battle of the Species"
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "Oneness of Juju",
+        "title": "African Rhythm"
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Common",
+        "title": "Heat"
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "Brentford All Stars",
+        "title": "Greedy G"
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "Hugh Masekela",
+        "title": "A Long Ways From Home"
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "I.N.I.",
+        "title": "What You Say"
+      },
+      {
+        "side": "A",
+        "number": 11,
+        "artist": "Conmen",
+        "title": "Beat #1"
+      },
+      {
+        "side": "A",
+        "number": 12,
+        "artist": "P.Way",
+        "title": "Takin Over"
+      },
+      {
+        "side": "A",
+        "number": 13,
+        "artist": "3582",
+        "title": "Yesterday (Fat Jon Remix)"
+      },
+      {
+        "side": "A",
+        "number": 14,
+        "artist": "Talib Kweli & Hi-Tek",
+        "title": "African Dream"
+      },
+      {
+        "side": "A",
+        "number": 15,
+        "artist": "The Funky Lowlives",
+        "title": "Latin Nights"
+      },
+      {
+        "side": "A",
+        "number": 16,
+        "artist": "Femi Kuti",
+        "title": "Truth Don Die (Lagos Dub)"
+      },
+      {
+        "side": "A",
+        "number": 17,
+        "artist": "DJ Spinna",
+        "title": "Deep Rooted"
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "DJ Kiyo",
+        "title": "Intro"
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "Joe Henderson Quintet",
+        "title": "If You’re Not Part of the Solution, You’re Part of the Problem"
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Alice Coltrane",
+        "title": "Los Caballos"
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "Gabor Szabo",
+        "title": "San Franciscan Nights"
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "People Under the Stairs",
+        "title": "San Francisco Knights (Inst.)"
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "Jayden Jones",
+        "title": "Just Dubbin"
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "Dudley Perkins",
+        "title": "Flowers (Inst.)"
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "Masterminds",
+        "title": "I'm Talented"
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "Madlib",
+        "title": "Madlib Break"
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "Asheru & Blue Black",
+        "title": "Soul"
+      },
+      {
+        "side": "B",
+        "number": 11,
+        "artist": "Que D",
+        "title": "Cash Flow"
+      },
+      {
+        "side": "B",
+        "number": 12,
+        "artist": "Maurice Galactica",
+        "title": "Triple Gold Daytons"
+      },
+      {
+        "side": "B",
+        "number": 13,
+        "artist": "Greyboy",
+        "title": "Freestylin'"
+      },
+      {
+        "side": "B",
+        "number": 14,
+        "artist": "DJ Spinna feat. Monet",
+        "title": "Bahia Blues"
+      },
+      {
+        "side": "B",
+        "number": 15,
+        "artist": "Schoolz of Thought",
+        "title": "One of Those Days"
+      },
+      {
+        "side": "B",
+        "number": 16,
+        "artist": "Starving Artists Crew feat. Thes One",
+        "title": "Four Square"
+      },
+      {
+        "side": "B",
+        "number": 17,
+        "artist": "Ray Barbee",
+        "title": "Let’s Persevere"
+      },
+      {
+        "side": "B",
+        "number": 18,
+        "artist": "Tommy Guerrero",
+        "title": "In My Head"
+      }
+    ]
   }
 }

@@ -343,7 +343,7 @@ def main():
                     work = nodes.get(canonical + "#work", {})
                     for key, expected in {
                         "@type": "CreativeWork" if mix.get("recordType") == "related" else "MusicPlaylist",
-                        "name": mix["title"], "url": canonical, "description": mix["synopsis"],
+                        "name": mix["title"], "url": canonical, "description": editions.get(mix["id"], {}).get("release", {}).get("synopsis") or mix["synopsis"],
                     }.items():
                         audit.equal("json_ld", work.get(key), expected, relative, "Work JSON-LD " + key)
                     audit.equal("json_ld", webpage.get("mainEntity"), {"@id": canonical + "#work"},

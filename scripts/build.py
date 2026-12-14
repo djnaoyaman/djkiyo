@@ -22,6 +22,33 @@ artwork_hires_raw = (DIST / 'artwork-hires.js').read_text().strip()
 assert artwork_hires_raw.startswith('window.KIYO_ARTWORK=') and artwork_hires_raw.endswith(';')
 artwork_hires = json.loads(artwork_hires_raw[len('window.KIYO_ARTWORK='):-1])
 mix_by_id = {m['id']: m for m in mixes}
+# Source-photo corners to frontal geometry. This changes rendering, not jacket pixels or type.
+artwork_fronts = json.loads((ROOT / 'content/artwork-fronts.json').read_text())
+def front_matrix(corners):
+    rows = []
+    for (x, y), (u, v) in zip(corners, [(0,0),(1000,0),(1000,1000),(0,1000)]):
+        rows.extend([[x,y,1,0,0,0,-u*x,-u*y,u],[0,0,0,x,y,1,-v*x,-v*y,v]])
+    for i in range(8):
+        k = max(range(i,8),key=lambda j:abs(rows[j][i]))
+        rows[i],rows[k] = rows[k],rows[i]
+        factor=rows[i][i]
+        assert abs(factor)>1e-10, 'Invalid artwork quadrilateral'
+        rows[i]=[v/factor for v in rows[i]]
+        for j in range(8):
+            if j!=i:
+                factor=rows[j][i]
+                rows[j]=[a-factor*b for a,b in zip(rows[j],rows[i])]
+    a,b,c,d,e,f,g,h=[r[-1] for r in rows]
+    for (x,y),(u,v) in zip(corners,[(0,0),(1000,0),(1000,1000),(0,1000)]):
+        denom=g*x+h*y+1
+        assert denom>0 and abs((a*x+b*y+c)/denom-u)<1e-6 and abs((d*x+e*y+f)/denom-v)<1e-6
+    return ','.join(f'{v:.12f}' for v in (a,d,0,g,b,e,0,h,0,0,1,0,c,f,0,1))
+for mix_id, front in artwork_fronts.items():
+    assert front['asset'] == artwork_hires.get(mix_id,{}).get('cover',mix_by_id[mix_id].get('cover')), mix_id
+    w,h=front['sourceSize']
+    assert len(front['corners'])==4 and all(0<=x<w and 0<=y<h for x,y in front['corners']),mix_id
+    front['transform']=front_matrix(front['corners'])
+
 for name, image in artwork_hires.items():
     mix = mix_by_id[name]
     assert image['kind'] in {'original','detail','reconstruction'}
@@ -140,12 +167,14 @@ json_options = {'ensure_ascii': False, 'separators': (',', ':')}
 # Acquisition paths stay in the source catalog, outside the public data bundle.
 public_mixes = [{key: value for key, value in mix.items() if key != 'localImagePath'} for mix in base_mixes]
 (DIST / 'data.js').write_text('window.KIYO_DATA=' + json.dumps(public_mixes, **json_options) + ';\nwindow.KIYO_STATS=' + json.dumps(stats, **json_options) + ';\n')
+(DIST / 'artwork-fronts.js').write_text('window.KIYO_ARTWORK_FRONTS=' + json.dumps(artwork_fronts, **json_options) + ';\n')
+shell = shell.replace('<script src="/app.js" defer></script>', '<script src="/artwork-fronts.js" defer></script>\n<script src="/app.js" defer></script>')
 (DIST / 'release-dates.js').write_text('window.KIYO_RELEASE_DATES=' + json.dumps(release_dates, **json_options) + ';\n')
 shell = shell.replace('<script src="/app.js" defer></script>', '<script src="/release-dates.js" defer></script>\n<script src="/app.js" defer></script>')
 assert '/release-dates.js' in shell
 
 # Revision-specific asset URLs prevent an old stylesheet/script from mixing with a new page.
-for asset in ('data.js', 'artwork-hires.js', 'release-dates.js', 'app.js', 'gallery.js', 'styles.css', 'gallery.css', 'analytics.js'):
+for asset in ('data.js', 'artwork-hires.js', 'artwork-fronts.js', 'release-dates.js', 'app.js', 'gallery.js', 'styles.css', 'gallery.css', 'analytics.js'):
     revision = hashlib.sha256((DIST / asset).read_bytes()).hexdigest()[:12]
     shell = shell.replace('/' + asset + '"', '/' + asset + '?v=' + revision + '"')
 
@@ -234,7 +263,14 @@ for path, (title, description) in routes.items():
         cover = hi['cover'] if hi else mix.get('cover')
         if cover:
             status = {'detail':'実物写真のジャケット部分','original':'高解像度の掲載画像'}.get(hi['kind'],'') if hi else ''
-            fallback += '<figure class="artwork-fallback"><div class="artwork-photo"><img src="' + esc(cover) + '" alt="' + esc(mix['title'] + ('のジャケット参考画像' if hi and hi['kind'] == 'reconstruction' else 'のジャケット')) + '" loading="lazy"></div><figcaption>'
+            alt=esc(mix['title'] + ('のジャケット参考画像' if hi and hi['kind'] == 'reconstruction' else 'のジャケット'))
+            fr=artwork_fronts.get(mix['id'])
+            if fr:
+                w,h=fr['sourceSize']
+                picture=f'<svg class="front-on" role="img" aria-label="{alt}（正面補正）" width="1000" height="1000" viewBox="0 0 1000 1000"><foreignObject width="1000" height="1000"><img src="{esc(cover)}" alt="" width="{w}" height="{h}" style="width:{w}px;height:{h}px;transform:matrix3d({fr["transform"]})"></foreignObject></svg>'
+            else:
+                picture=f'<img src="{esc(cover)}" alt="{alt}" loading="lazy">'
+            fallback += '<figure class="artwork-fallback"><div class="artwork-photo">'+picture+'</div><figcaption>'
             if status:
                 fallback += '<strong>' + esc(status) + '</strong>　'
             fallback += '<a href="' + esc(cover) + '">画像を原寸で開く</a>'

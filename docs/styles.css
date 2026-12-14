@@ -126,3 +126,11 @@
 :is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img:is([src$="substream-8400a912-3d243fc749de.webp"],[src$="beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp"],[src$="winter-madness-2c0a96d3-f71fdbe00ce3.webp"],[src$="higher-level-vol-3-1cbb1e1d.jpg"],[src$="mighty-90-s-beatlogy-vol-4-4852e686.jpg"],[src$="healing-basics-5-11819117.jpg"],[src$="steps-3-c2c651d43db1.webp"],[src$="royalty-30th-anniv-2e6315c06931.webp"],[src$="tms07-pete-rock-e5a88f597075.webp"])).orbit-sleeve>img { max-width:none; max-height:none; width:var(--trim-width); height:auto; }
 .artwork-photo { width:min(100%,40rem); margin-bottom:.45rem; }
 .artwork-photo>img { width:100%; margin-bottom:0; }
+
+/* A measured four-corner display transform: no replacement drawing or artificial border. */
+:is(.cover-wrap,.detail-cover,.series-art):has(>.front-on) {
+  display:block; aspect-ratio:auto; padding:0; background:none;
+}
+.front-on { display:block; width:100%; height:auto; aspect-ratio:1; overflow:hidden; }
+.front-on>foreignObject { overflow:visible; }
+.front-on img { display:block; max-width:none; max-height:none; margin:0; padding:0; transform-origin:0 0; box-shadow:none; object-fit:fill; }

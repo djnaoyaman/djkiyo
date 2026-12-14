@@ -100,6 +100,12 @@
   const highArtwork = m => window.KIYO_ARTWORK?.[m.id];
   function artwork(m,opts={}) {
     const hi = highArtwork(m);
+    const front=window.KIYO_ARTWORK_FRONTS?.[m.id];
+    if(front){
+      const [w,h]=front.sourceSize.map(Number);
+      return `<svg class="front-on" ${opts.decorative?'aria-hidden="true"':`role="img" aria-label="${e(m.title+'のジャケット（正面補正）')}"`} width="1000" height="1000" viewBox="0 0 1000 1000"><foreignObject width="1000" height="1000"><img src="${e(appUrl(front.asset))}" alt="" width="${w}" height="${h}" style="width:${w}px;height:${h}px;transform:matrix3d(${e(front.transform)})" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}></foreignObject></svg>`;
+    }
+
     const widths=hi?.preview && !opts.priority
       ? ` srcset="${e(appUrl(hi.preview))} 640w, ${e(appUrl(hi.cover))} ${Number(hi.width)}w" sizes="${opts.decorative?'(max-width: 600px) 59vw, (max-width: 900px) 43vw, (min-width: 1500px) 500px, 33vw':'(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 25vw'}"`
       : '';

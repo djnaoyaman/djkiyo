@@ -953,5 +953,201 @@
         "duration": "6:47"
       }
     ]
+  },
+  "substream-8400a912": {
+    "entryCount": 26,
+    "formatLabel": "2009年2CD再発版（Royal Collective）",
+    "formatSource": "https://royalcollective.stores.jp/items/5e8338eb2a9a423f94657924",
+    "orderBasis": "label_cd",
+    "source": "Royal Collectiveの2CD再発版商品ページ",
+    "tracklistNote": "レーベル掲載分はCD 1が14曲、CD 2が12曲です。取扱店には両ディスク14トラックとの記録もあるため、CD 2の掲載外の区切りは番号を振らず、全曲確認済みとはしません。カセット版の曲順とは区別しています。",
+    "release": {
+      "synopsis": "DJ KIYO「SUBSTREAM」の2009年2CD再発版。Royal Collectiveの掲載順でCD 1の14曲・CD 2の12曲を収録し、カセット版とは別に記録しています。",
+      "yearBasis": "verified_release",
+      "yearDisplay": "2009",
+      "releaseYear": 2009,
+      "label": "Royalty Production",
+      "formats": [
+        "2CD"
+      ],
+      "releaseStatus": "レーベルの2009年再発案内で確認",
+      "releaseNote": "2009年は2CD再発版の年。テープ版の発売年とは区別。",
+      "editorNotes": [
+        {
+          "title": "2CD版で確認できる26曲",
+          "text": "レーベル掲載分はCD 1が14曲、CD 2が12曲です。取扱店には両ディスク14トラックとの記録もあるため、CD 2の掲載外の区切りは番号を振らず、全曲確認済みとはしません。カセット版の曲順とは区別しています。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/5e8338eb2a9a423f94657924"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MusicBase — 2009年2CD版の登録・掲載外の記録",
+          "url": "https://musicbase.net/substream-16s8pfq"
+        },
+        {
+          "label": "Plan B — 2CD現物の取扱記録",
+          "url": "https://www.planb-online.com/items/136414087"
+        }
+      ]
+    },
+    "reviewedOn": "2026-12-15",
+    "tracks": [
+      {
+        "number": 1,
+        "disc": 1,
+        "title": "Intro",
+        "artist": "DJ KIYO"
+      },
+      {
+        "number": 2,
+        "disc": 1,
+        "title": "People Make the World Go ’Round (Jay Dee Remix)",
+        "artist": "Innerzone Orchestra"
+      },
+      {
+        "number": 3,
+        "disc": 1,
+        "title": "Seven Days",
+        "artist": "Tek 9"
+      },
+      {
+        "number": 4,
+        "disc": 1,
+        "title": "Higher (Instrumental)",
+        "artist": "Q-Tip"
+      },
+      {
+        "number": 5,
+        "disc": 1,
+        "title": "It's Getting Hot (DJ Spinna Remix Instrumental)",
+        "artist": "Artifacts"
+      },
+      {
+        "number": 6,
+        "disc": 1,
+        "title": "Modulor Mix",
+        "artist": "Air"
+      },
+      {
+        "number": 7,
+        "disc": 1,
+        "title": "For Your Ears Only",
+        "artist": "Mr. Bird"
+      },
+      {
+        "number": 8,
+        "disc": 1,
+        "title": "Peter and the Rooster",
+        "artist": "Jason Hogans"
+      },
+      {
+        "number": 9,
+        "disc": 1,
+        "title": "Vibrations Mystiques",
+        "artist": "The Mighty Bop"
+      },
+      {
+        "number": 10,
+        "disc": 1,
+        "title": "From the Ground Up (M-Boogie Remix Instrumental)",
+        "artist": "The Associates"
+      },
+      {
+        "number": 11,
+        "disc": 1,
+        "title": "Get It Together (IG Culture Remix)",
+        "artist": "J-88"
+      },
+      {
+        "number": 12,
+        "disc": 1,
+        "title": "Keep It Hot",
+        "artist": "Tek 9"
+      },
+      {
+        "number": 13,
+        "disc": 1,
+        "title": "The Crow",
+        "artist": "Eligh"
+      },
+      {
+        "number": 14,
+        "disc": 1,
+        "title": "Positivity",
+        "artist": "Black Eyed Peas"
+      },
+      {
+        "number": 15,
+        "disc": 2,
+        "title": "Them That's Not",
+        "artist": "J-Live"
+      },
+      {
+        "number": 16,
+        "disc": 2,
+        "title": "7XL (Instrumental)",
+        "artist": "Sir Menelik"
+      },
+      {
+        "number": 17,
+        "disc": 2,
+        "title": "Clatterbeat",
+        "artist": "Clatterbox"
+      },
+      {
+        "number": 18,
+        "disc": 2,
+        "title": "3's Better",
+        "artist": "J's Pool"
+      },
+      {
+        "number": 19,
+        "disc": 2,
+        "title": "Keep It Reala",
+        "artist": "Sean C"
+      },
+      {
+        "number": 20,
+        "disc": 2,
+        "title": "When I Shine (Dynamic Syncopation Remix)",
+        "artist": "The Herbaliser feat. Bahamadia"
+      },
+      {
+        "number": 21,
+        "disc": 2,
+        "title": "Think You Jammin' (Instrumental)",
+        "artist": "Wayne Live"
+      },
+      {
+        "number": 22,
+        "disc": 2,
+        "title": "Abstract Original",
+        "artist": "Attica Blues"
+      },
+      {
+        "number": 23,
+        "disc": 2,
+        "title": "Mad Graffiti",
+        "artist": "DJ Smash"
+      },
+      {
+        "number": 24,
+        "disc": 2,
+        "title": "Stupid Lies",
+        "artist": "J-88"
+      },
+      {
+        "number": 25,
+        "disc": 2,
+        "title": "The Scott Steinway Trio (Montreux ’76)",
+        "artist": "88-Keys"
+      },
+      {
+        "number": 26,
+        "disc": 2,
+        "title": "Player",
+        "artist": "Slum Village"
+      }
+    ]
   }
 }

@@ -61,8 +61,14 @@ for mix_id, edition in collection_editions.items():
     assert mix_id not in editions, mix_id
     ts = edition['tracks']
     assert [t['number'] for t in ts] == list(range(1, edition['entryCount'] + 1)), mix_id
-    assert all(t['artist'].strip() and t['title'].strip() and re.fullmatch(r'\d+:[0-5]\d',t['duration']) for t in ts), mix_id
+    assert all(t['artist'].strip() and t['title'].strip() and (t.get('duration') is None if edition.get('orderBasis') == 'label_cd' else bool(re.fullmatch(r'\d+:[0-5]\d',t['duration']))) for t in ts), mix_id
     public_track_keys = {'number','title','artist','duration','entryNote','providedArtist','providedTitle','comparisonUrl','creditUrl'}
+    if edition.get('orderBasis') == 'label_cd':
+        public_track_keys.add('disc')
+        assert all(type(t['disc']) is int and t['disc'] >= 1 for t in ts), mix_id
+        discs = [t['disc'] for t in ts]
+        assert discs == sorted(discs) and list(dict.fromkeys(discs)) == list(range(1, max(discs) + 1)), mix_id
+
     assert all(set(t) <= public_track_keys for t in ts), 'Only public editorial metadata may appear in the published tracks'
 static_release = {
     mix_id: edition['release'] for mix_id, edition in collection_editions.items()
@@ -240,7 +246,11 @@ for path, (title, description) in routes.items():
             fallback += '</figcaption></figure>'
         edition = editions.get(mix['id'])
         owned = collection_editions.get(mix['id'])
-        if owned:
+        if owned and owned.get('orderBasis') == 'label_cd':
+            fallback += '<h2>トラックリスト</h2><p><a href="' + esc(owned['formatSource']) + '">' + esc(owned['formatLabel']) + '</a> ／ ' + esc(owned['tracklistNote']) + '</p>'
+            for disc in dict.fromkeys(t['disc'] for t in owned['tracks']):
+                fallback += '<h3>CD ' + str(disc) + '</h3><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in owned['tracks'] if t['disc'] == disc) + '</ol>'
+        elif owned:
             fallback += '<h2>トラックリスト</h2><p>所蔵データの' + str(owned['entryCount']) + '項目を掲載。' + ('提供表の上からの掲載順です。' if owned.get('orderBasis') == 'listed' else '所蔵AACの番号順です。') + '盤面の公式トラック番号・曲順と同一とは確認していません。</p>'
             if mix['id'] in static_release and owned.get('tracklistNote'):
                 fallback += '<p>' + esc(owned['tracklistNote']) + '</p>'

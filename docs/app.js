@@ -81,7 +81,7 @@
   const mixUrl = m => appUrl(`/mixes/${encodeURIComponent(m.id)}/`);
   const trackId = t => `track-${t.side || 'list'}-${t.number}`;
   const formatLabel = m => m.formats?.length ? m.formats.join(' / ') : '形式未確認';
-  const completeTracklistLabel = m => m.cassetteEdition && m.cassetteEdition.verificationStatus !== 'source-disagreement' ? 'トラックリスト全曲確認済み' : '';
+  const completeTracklistLabel = m => (m.tracklistComplete === true || (m.cassetteEdition && m.cassetteEdition.verificationStatus !== 'source-disagreement')) ? 'トラックリスト全曲確認済み' : '';
   const completeTracklistMark = m => {
     const label=completeTracklistLabel(m);
     return label ? `<span class="tracklist-complete" title="${e(label)}"><span aria-hidden="true">★</span><span class="visually-hidden">${e(label)}</span></span>` : '';

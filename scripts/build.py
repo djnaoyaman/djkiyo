@@ -242,7 +242,7 @@ for path, (title, description) in routes.items():
             for side in edition['sideCounts']:
                 fallback += '<h3>SIDE ' + esc(side) + '</h3><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in edition['tracks'] if t['side'] == side) + '</ol>'
         elif mix['tracks']:
-            fallback += '<h2>トラックリスト</h2><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in mix['tracks']) + '</ol>'
+            fallback += '<h2>トラックリスト' + (' ★' if mix.get('tracklistComplete') is True else '') + '</h2><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in mix['tracks']) + '</ol>'
         if mix.get('recordings'):
             fallback += '<h2>音源記録</h2><ul>' + ''.join('<li>' + esc(t['title']) + '</li>' for t in mix['recordings']) + '</ul>'
         if mix.get('sourceAlbumLabel'):

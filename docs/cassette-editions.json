@@ -813,7 +813,7 @@
     "reviewedOn": "2026-12-15",
     "verificationStatus": "source-disagreement",
     "comparisonSource": "https://royalcollective.stores.jp/items/5e43f931cf327f50dbb8ff30",
-    "comparisonNote": "曲順はRoyal Collectiveのカセット版に掲載された40項目（A面21／B面19）。A13はアーティスト名のみで曲名は未確認。B面の複数曲を併記した項目は分割していません。Discogsの個別版へのリンクを添えていますが、曲目本文の照合は未完のため★は付けていません。",
+    "comparisonNote": "曲順はRoyal Collectiveのカセット版に掲載された40項目（A面21／B面19）。A13はアーティスト名のみで曲名は未確認。B面の複数曲を併記した項目は分割していません。Discogsの個別版へのリンクを添えていますが、曲目本文の照合は未完のため★は付けていません。B12の後半はD-Styles本人の曲名表記「Felonious Funk」に合わせています。",
     "tracks": [
       {
         "side": "A",
@@ -1011,7 +1011,7 @@
         "side": "B",
         "number": 12,
         "artist": "Barrington Levy / D-Styles",
-        "title": "Under Mi Sensi (Version) / Felonious Monk"
+        "title": "Under Mi Sensi (Version) / Felonious Funk"
       },
       {
         "side": "B",
@@ -1055,7 +1055,14 @@
         "artist": "Kid Koala",
         "title": "Vacation Island"
       }
-    ]
+    ],
+    "creditCorrections": {
+      "B12": {
+        "originalLabelText": "Felonious Monk / D-Style",
+        "trackSource": "https://d-styles.bandcamp.com/track/felonious-funk-feat-babu-melo-d-qbert",
+        "editionCrossCheck": "https://musicbase.net/inspiration-box"
+      }
+    }
   },
   "give-me-a-break-7d1ad41b": {
     "source": "https://www.discogs.com/release/25539493",

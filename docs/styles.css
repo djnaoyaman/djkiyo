@@ -90,3 +90,39 @@
   max-width: 100%;
   max-height: 100%;
 }
+
+/* Measured external photo mats. The original remains available through the artwork link. */
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="substream-8400a912-3d243fc749de.webp"]){--trim-ratio:1.01030928;--trim-width:102.04081633%;--trim-left:-1.02040816%;--trim-top:-1.03092784%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp"]){--trim-ratio:1.11111111;--trim-width:111.11111111%;--trim-left:-5.55555556%;--trim-top:-23.45679012%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="winter-madness-2c0a96d3-f71fdbe00ce3.webp"]){--trim-ratio:0.91919192;--trim-width:109.89010989%;--trim-left:-4.39560440%;--trim-top:-1.01010101%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="higher-level-vol-3-1cbb1e1d.jpg"]){--trim-ratio:1.55769231;--trim-width:123.45679012%;--trim-left:-12.34567901%;--trim-top:-38.46153846%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="mighty-90-s-beatlogy-vol-4-4852e686.jpg"]){--trim-ratio:1.06493506;--trim-width:121.95121951%;--trim-left:-10.97560976%;--trim-top:-15.58441558%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="healing-basics-5-11819117.jpg"]){--trim-ratio:1.24050633;--trim-width:102.04081633%;--trim-left:-1.02040816%;--trim-top:-13.92405063%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="steps-3-c2c651d43db1.webp"]){--trim-ratio:1.02061298;--trim-width:123.45679012%;--trim-left:-13.58024691%;--trim-top:-14.10256410%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="royalty-30th-anniv-2e6315c06931.webp"]){--trim-ratio:0.86904762;--trim-width:136.98630137%;--trim-left:-20.54794521%;--trim-top:-1.19047619%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="tms07-pete-rock-e5a88f597075.webp"]){--trim-ratio:1.18987342;--trim-width:106.38297872%;--trim-left:-3.19148936%;--trim-top:-13.92405063%;}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img:is([src$="substream-8400a912-3d243fc749de.webp"],[src$="beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp"],[src$="winter-madness-2c0a96d3-f71fdbe00ce3.webp"],[src$="higher-level-vol-3-1cbb1e1d.jpg"],[src$="mighty-90-s-beatlogy-vol-4-4852e686.jpg"],[src$="healing-basics-5-11819117.jpg"],[src$="steps-3-c2c651d43db1.webp"],[src$="royalty-30th-anniv-2e6315c06931.webp"],[src$="tms07-pete-rock-e5a88f597075.webp"])) {
+  aspect-ratio:var(--trim-ratio);
+  height:auto;
+  overflow:hidden;
+  padding:0;
+  background:transparent;
+}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img:is([src$="substream-8400a912-3d243fc749de.webp"],[src$="beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp"],[src$="winter-madness-2c0a96d3-f71fdbe00ce3.webp"],[src$="higher-level-vol-3-1cbb1e1d.jpg"],[src$="mighty-90-s-beatlogy-vol-4-4852e686.jpg"],[src$="healing-basics-5-11819117.jpg"],[src$="steps-3-c2c651d43db1.webp"],[src$="royalty-30th-anniv-2e6315c06931.webp"],[src$="tms07-pete-rock-e5a88f597075.webp"])):not(.orbit-sleeve,.hero-jacket-link) { position:relative; }
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img:is([src$="substream-8400a912-3d243fc749de.webp"],[src$="beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp"],[src$="winter-madness-2c0a96d3-f71fdbe00ce3.webp"],[src$="higher-level-vol-3-1cbb1e1d.jpg"],[src$="mighty-90-s-beatlogy-vol-4-4852e686.jpg"],[src$="healing-basics-5-11819117.jpg"],[src$="steps-3-c2c651d43db1.webp"],[src$="royalty-30th-anniv-2e6315c06931.webp"],[src$="tms07-pete-rock-e5a88f597075.webp"]))>img {
+  position:absolute;
+  display:block;
+  inline-size:var(--trim-width);
+  block-size:auto;
+  max-inline-size:none;
+  max-block-size:none;
+  left:var(--trim-left);
+  top:var(--trim-top);
+  margin:0;
+  aspect-ratio:auto;
+  object-fit:fill;
+  transform:none;
+}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img:is([src$="substream-8400a912-3d243fc749de.webp"],[src$="beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp"],[src$="winter-madness-2c0a96d3-f71fdbe00ce3.webp"],[src$="higher-level-vol-3-1cbb1e1d.jpg"],[src$="mighty-90-s-beatlogy-vol-4-4852e686.jpg"],[src$="healing-basics-5-11819117.jpg"],[src$="steps-3-c2c651d43db1.webp"],[src$="royalty-30th-anniv-2e6315c06931.webp"],[src$="tms07-pete-rock-e5a88f597075.webp"])).orbit-sleeve>img { max-width:none; max-height:none; width:var(--trim-width); height:auto; }
+.artwork-photo { width:min(100%,40rem); margin-bottom:.45rem; }
+.artwork-photo>img { width:100%; margin-bottom:0; }

@@ -234,7 +234,7 @@ for path, (title, description) in routes.items():
         cover = hi['cover'] if hi else mix.get('cover')
         if cover:
             status = {'detail':'実物写真のジャケット部分','original':'高解像度の掲載画像'}.get(hi['kind'],'') if hi else ''
-            fallback += '<figure class="artwork-fallback"><img src="' + esc(cover) + '" alt="' + esc(mix['title'] + ('のジャケット参考画像' if hi and hi['kind'] == 'reconstruction' else 'のジャケット')) + '" loading="lazy"><figcaption>'
+            fallback += '<figure class="artwork-fallback"><div class="artwork-photo"><img src="' + esc(cover) + '" alt="' + esc(mix['title'] + ('のジャケット参考画像' if hi and hi['kind'] == 'reconstruction' else 'のジャケット')) + '" loading="lazy"></div><figcaption>'
             if status:
                 fallback += '<strong>' + esc(status) + '</strong>　'
             fallback += '<a href="' + esc(cover) + '">画像を原寸で開く</a>'

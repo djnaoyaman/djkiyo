@@ -63,3 +63,30 @@
 .artwork-fallback a {display:inline-block}
 
 .card-meta time,.mix-release-month{font-variant-numeric:tabular-nums}.mix-release-month{display:block;color:var(--muted);margin:.35rem 0 .8rem;font-size:.94rem;letter-spacing:.06em}
+
+/* Preserve the jacket's own edge and proportions, not the dimensions of a square mat. */
+.cover-wrap:has(>img), .detail-cover:has(>img),
+.series-covers .series-art:has(>img) {
+  display: block;
+  aspect-ratio: auto;
+  padding: 0;
+  background: transparent;
+  align-self: start;
+}
+.cover-wrap > img, .detail-cover > img, .series-covers .series-art > img,
+.hero-jacket-link > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: auto;
+  background: transparent;
+  box-shadow: none;
+}
+.list-view .cover-wrap:has(>img) { padding: 0; }
+.gallery-mode .orbit-sleeve > img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+}

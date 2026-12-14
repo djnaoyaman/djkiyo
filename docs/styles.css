@@ -134,3 +134,7 @@
 .front-on { display:block; width:100%; height:auto; aspect-ratio:1; overflow:hidden; }
 .front-on>foreignObject { overflow:visible; }
 .front-on img { display:block; max-width:none; max-height:none; margin:0; padding:0; transform-origin:0 0; box-shadow:none; object-fit:fill; }
+
+/* Frontal jacket files carry their own corrected pixels, including in iOS and image zoom. */
+:is(.cover-wrap,.detail-cover,.series-art):has(>img[src$="-front.webp"]) { padding:0; background:none; }
+:is(.mix-card:hover .cover-wrap,.detail-cover)>img[src$="-front.webp"] { transform:none; box-shadow:none; }

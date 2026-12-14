@@ -757,5 +757,201 @@
         "duration": "5:10"
       }
     ]
+  },
+  "neo-comfort-vol-12-866193f5": {
+    "entryCount": 24,
+    "formatLabel": "Royal CollectiveのMIX CD（RYTMC-062）",
+    "formatSource": "https://royalcollective.stores.jp/items/64e04db420d299002da62a2a",
+    "orderBasis": "listed",
+    "source": "DJ Naoyaman提供の所蔵トラック表",
+    "tracklistNote": "1・2番は提供表どおり同名の別枠（2:25／1:43）。6番（1:09）は曲名・アーティスト未確認です。盤の全曲・曲順は照合できていません。",
+    "release": {
+      "synopsis": "浮遊感をテーマにしたDJ KIYOのシリーズ第12弾。2023年のMIX CD（RYTMC-062）。所蔵表から24項目の曲名・アーティスト・時間を掲載しています。",
+      "editorNotes": [
+        {
+          "title": "所蔵表の曲順と時間",
+          "text": "DJ Naoyaman提供の所蔵表から24項目を掲載。1・2番の同名曲は記載時間が異なるため、2枠を保持しました。6番の曲名とアーティストは未確認です。",
+          "sourceUrl": null
+        },
+        {
+          "title": "製品版との照合",
+          "text": "Royal Collectiveは収録アーティストをアルファベット順で案内しています。掲載順は提供表に基づき、CDの公式曲順・区切りとは区別しています。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/64e04db420d299002da62a2a"
+        }
+      ],
+      "formats": [
+        "CD"
+      ],
+      "originalFormat": "CD",
+      "label": "Royalty Production",
+      "catalogNumber": "RYTMC-062",
+      "releaseYear": 2023,
+      "yearBasis": "verified_release",
+      "yearDisplay": "2023",
+      "releaseStatus": "MIX CD版をレーベルと取扱店で確認",
+      "releaseNote": "表示月はWENODとディスクユニオンの発売案内に基づきます。",
+      "sources": [
+        {
+          "label": "ディスクユニオン — MIX CD版の発売情報",
+          "url": "https://diskunion.net/detail/1008715572"
+        }
+      ]
+    },
+    "reviewedOn": "2026-12-15",
+    "tracks": [
+      {
+        "number": 1,
+        "title": "Do Yourself a Favor",
+        "artist": "keiyaA",
+        "duration": "2:25",
+        "creditUrl": "https://keiyaa.bandcamp.com/album/forever-ya-girl-3",
+        "entryNote": "提供表では同名の連続した2項目。音源上の区切りや別テイクかどうかは未確認です。"
+      },
+      {
+        "number": 2,
+        "title": "Do Yourself a Favor",
+        "artist": "keiyaA",
+        "duration": "1:43",
+        "creditUrl": "https://keiyaa.bandcamp.com/album/forever-ya-girl-3",
+        "entryNote": "提供表では同名の連続した2項目。音源上の区切りや別テイクかどうかは未確認です。"
+      },
+      {
+        "number": 3,
+        "title": "And So It's So.",
+        "artist": "Iman Europe & Kaelin Ellis",
+        "duration": "1:56"
+      },
+      {
+        "number": 4,
+        "title": "Honey",
+        "artist": "The Bleus",
+        "duration": "2:20"
+      },
+      {
+        "number": 5,
+        "title": "She'sreddy.",
+        "artist": "Foisey.",
+        "duration": "1:09"
+      },
+      {
+        "number": 6,
+        "title": "トラック06（曲名未確認）",
+        "artist": "アーティスト未確認",
+        "duration": "1:09",
+        "entryNote": "提供表でも曲名とアーティスト名は未確認。記載時間は1:09です。"
+      },
+      {
+        "number": 7,
+        "title": "what2do.",
+        "artist": "Santhosh.",
+        "duration": "1:08"
+      },
+      {
+        "number": 8,
+        "title": "Browneez",
+        "artist": "Mndsgn",
+        "duration": "1:49"
+      },
+      {
+        "number": 9,
+        "title": "The Head Nod (feat. Styles Davis & Justin Wyatt)",
+        "artist": "Fr1th",
+        "duration": "3:14"
+      },
+      {
+        "number": 10,
+        "title": "Ya Energy",
+        "artist": "Maxine Scott & Alf.E",
+        "duration": "2:05"
+      },
+      {
+        "number": 11,
+        "title": "3AM",
+        "artist": "Swarvy & Pink Siifu",
+        "duration": "2:10"
+      },
+      {
+        "number": 12,
+        "title": "Kawai Voyage",
+        "artist": "DJ Harrison",
+        "duration": "2:48"
+      },
+      {
+        "number": 13,
+        "title": "Flowers Before the Grave",
+        "artist": "Huey Briss & Nikobeats",
+        "duration": "2:33"
+      },
+      {
+        "number": 14,
+        "title": "Foxtail Linx (feat. A. Lynn)",
+        "artist": "Seafood Sam",
+        "duration": "3:17",
+        "creditUrl": "https://seafood4sam.bandcamp.com/track/foxtail-linx-ft-a-lynn"
+      },
+      {
+        "number": 15,
+        "title": "Highway 41",
+        "artist": "Kiefer",
+        "duration": "3:40"
+      },
+      {
+        "number": 16,
+        "title": "PENNYWISE",
+        "artist": "KOTA the Friend",
+        "duration": "1:39"
+      },
+      {
+        "number": 17,
+        "title": "Thinkin Bout You (KAYTRANADA Remix feat. Talib Kweli)",
+        "artist": "Robert Glasper Experiment",
+        "duration": "2:14",
+        "creditUrl": "https://www.universal-music.co.jp/robert-glasper/news/2018-04-13-news/"
+      },
+      {
+        "number": 18,
+        "title": "Bad Company",
+        "artist": "Yazmin Lacey",
+        "duration": "3:29"
+      },
+      {
+        "number": 19,
+        "title": "3AM Traffic (feat. Keyon Harrold)",
+        "artist": "Terrace Martin",
+        "duration": "2:48"
+      },
+      {
+        "number": 20,
+        "title": "Careless (Tiny Room Sessions)",
+        "artist": "Greg Spero",
+        "duration": "1:38"
+      },
+      {
+        "number": 21,
+        "title": "No Wrong, No Right (Remix feat. Robert Glasper & James Fauntleroy)",
+        "artist": "Terrace Martin",
+        "duration": "5:19",
+        "entryNote": "Remixは提供表の表記です。このミックスに使われた版は未確認です。",
+        "creditUrl": "https://vimeo.com/71378607"
+      },
+      {
+        "number": 22,
+        "title": "Everything",
+        "artist": "OSHUN",
+        "duration": "2:40"
+      },
+      {
+        "number": 23,
+        "title": "Addicted",
+        "artist": "Tweet",
+        "duration": "3:33"
+      },
+      {
+        "number": 24,
+        "title": "On Your Own",
+        "artist": "Lalah Hathaway",
+        "duration": "6:47"
+      }
+    ]
   }
 }

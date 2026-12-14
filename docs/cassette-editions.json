@@ -800,5 +800,261 @@
         "title": "Love Means More (Kiyo’s Original Blend)"
       }
     ]
+  },
+  "inspiration-box-cbff62eb": {
+    "source": "https://www.discogs.com/release/25539541-DJ-Kiyo-Inspiration-Box",
+    "format": "Cassette",
+    "label": "Royalty",
+    "catalogNumber": "VOLUME 9 / ROYALTY009",
+    "sideCounts": {
+      "A": 21,
+      "B": 19
+    },
+    "reviewedOn": "2026-12-15",
+    "verificationStatus": "source-disagreement",
+    "comparisonSource": "https://royalcollective.stores.jp/items/5e43f931cf327f50dbb8ff30",
+    "comparisonNote": "曲順はRoyal Collectiveのカセット版に掲載された40項目（A面21／B面19）。A13はアーティスト名のみで曲名は未確認。B面の複数曲を併記した項目は分割していません。Discogsの個別版へのリンクを添えていますが、曲目本文の照合は未完のため★は付けていません。",
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "DJ KIYO",
+        "title": "Intro"
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "DJ Hype",
+        "title": "Point of No Return"
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "Mr. Bambu",
+        "title": "Am I Your Kneegroe?"
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "Mr. Dibbs",
+        "title": "Chin Shot"
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "Jeru the Damaja",
+        "title": "War"
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "Induce",
+        "title": "Break"
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Strikkly Vikkly",
+        "title": "Isso"
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "Medeski Martin & Wood",
+        "title": "Satan’s Church of Hypnotized Logic (Bill Laswell Remix)"
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "Andrea Parker",
+        "title": "Clutching at Straws (It’s Straws Remix)"
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "Domu",
+        "title": "Gotta Set It"
+      },
+      {
+        "side": "A",
+        "number": 11,
+        "artist": "KRS-One",
+        "title": "Shiva"
+      },
+      {
+        "side": "A",
+        "number": 12,
+        "artist": "D-Styles",
+        "title": "Bonus Beat"
+      },
+      {
+        "side": "A",
+        "number": 13,
+        "artist": "The Amalgamation of Soundz",
+        "title": "曲名未確認"
+      },
+      {
+        "side": "A",
+        "number": 14,
+        "artist": "Nobody",
+        "title": "Afternoon Focus (Instrumental)"
+      },
+      {
+        "side": "A",
+        "number": 15,
+        "artist": "Ape Break",
+        "title": "Uroko’s Revenge"
+      },
+      {
+        "side": "A",
+        "number": 16,
+        "artist": "Nappy G",
+        "title": "Break"
+      },
+      {
+        "side": "A",
+        "number": 17,
+        "artist": "Us",
+        "title": "Just an R-8"
+      },
+      {
+        "side": "A",
+        "number": 18,
+        "artist": "Prefuse 73 feat. Tommy Guerrero",
+        "title": "Storm Returns"
+      },
+      {
+        "side": "A",
+        "number": 19,
+        "artist": "Richy Pitch feat. J-Jive",
+        "title": "The Lyricist (Oxygum Remix)"
+      },
+      {
+        "side": "A",
+        "number": 20,
+        "artist": "The Isolationist",
+        "title": "MD 81"
+      },
+      {
+        "side": "A",
+        "number": 21,
+        "artist": "Erykah Badu",
+        "title": "I Want You"
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "DJ KIYO",
+        "title": "Intro"
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "Wildchild",
+        "title": "Kiana (Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Ralph Myerz & the Jack Herren Band",
+        "title": "Savannah"
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "Styles of Beyond",
+        "title": "Mr. Brown (Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "アーティスト表記なし",
+        "title": "Interlude"
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "Prince Paul",
+        "title": "Vexual Healing (Vaccilation)"
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "T.Raumschmiere with Lifesavas",
+        "title": "Monstertruckdriver (Dabrye Remix)"
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "Baby Blak",
+        "title": "No Coast Allstars (Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "Prince Paul / Triple Threat feat. Rob Swift & Roc Raida",
+        "title": "Cryme Pays (Instrumental) / The Cipha"
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "The Deejay Proper / Mad Lion",
+        "title": "Lick Back / Shoot to Kill (Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 11,
+        "artist": "Def Tex",
+        "title": "Dancehall (Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 12,
+        "artist": "Barrington Levy / D-Styles",
+        "title": "Under Mi Sensi (Version) / Felonious Monk"
+      },
+      {
+        "side": "B",
+        "number": 13,
+        "artist": "Walker Man",
+        "title": "Listen to the Mama (Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 14,
+        "artist": "J-Live",
+        "title": "Satisfied? (Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 15,
+        "artist": "Tied & Tickled Trio",
+        "title": "Revolution"
+      },
+      {
+        "side": "B",
+        "number": 16,
+        "artist": "Nobody",
+        "title": "Planets Ain’t Aligned (Z-Trip Remix)"
+      },
+      {
+        "side": "B",
+        "number": 17,
+        "artist": "Tommy Guerrero",
+        "title": "Post Primitive"
+      },
+      {
+        "side": "B",
+        "number": 18,
+        "artist": "DJ Top Bill & Shing02",
+        "title": "Follow Me (Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 19,
+        "artist": "Kid Koala",
+        "title": "Vacation Island"
+      }
+    ]
   }
 }

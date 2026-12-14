@@ -1056,5 +1056,448 @@
         "title": "Vacation Island"
       }
     ]
+  },
+  "give-me-a-break-7d1ad41b": {
+    "source": "https://www.discogs.com/release/25539493",
+    "label": "Royalty",
+    "catalogNumber": "VOLUME FIVE",
+    "verificationStatus": "source-disagreement",
+    "sourceCheck": {
+      "mirror": "https://disco.dog/release/25539493-give-me-a-break-vol-5-live-at-la-marchal",
+      "comparison": "https://mixtapejp.seesaa.net/article/60656153.html",
+      "note": "A25–27の区切り方に転記差があるためDiscogsの掲載順・項目を維持し、★は付けない。",
+      "titleAuthority": "https://catalogue.bnf.fr/ark:/12148/cb383644249"
+    },
+    "sideCounts": {
+      "A": 27,
+      "B": 21
+    },
+    "format": "Cassette",
+    "reviewedOn": "2026-12-15",
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "Jean-Jacques Perrey",
+        "title": "E.V.A. (Fatboy Slim Remix)"
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "DJ Food",
+        "title": "Spiral"
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "Runaways",
+        "title": "Finders Kreepers"
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "Tek 9",
+        "title": "2001"
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "Deejay Punk-Roc",
+        "title": "No Meaning (Instrumental)"
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "Fanatik",
+        "title": "Hydro (w/ Deejay Punk Roc's Scratch)"
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Wagon Christ",
+        "title": "Piano Playa Hata"
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "Thomilla",
+        "title": "Wenn Der Beat Flippt"
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "Blackalicious",
+        "title": "One Of A Kind"
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "Common Ground",
+        "title": "Angels Never Fall In Love"
+      },
+      {
+        "side": "A",
+        "number": 11,
+        "artist": "Josh Virgin",
+        "title": "Something Personal"
+      },
+      {
+        "side": "A",
+        "number": 12,
+        "artist": "Bushy & Professor",
+        "title": "Periscope D'Amour"
+      },
+      {
+        "side": "A",
+        "number": 13,
+        "artist": "Pierre Henry & Michel Colombier",
+        "title": "Psyché Rock (Chopped Up by Coldcut’s Computer + Hex)"
+      },
+      {
+        "side": "A",
+        "number": 14,
+        "artist": "Masters At Work",
+        "title": "Just A \"Lil\" Dope"
+      },
+      {
+        "side": "A",
+        "number": 15,
+        "artist": "Kurtis Mantronik",
+        "title": "Push Yer Hands Up (DJ Cash Money Scratch Mix)"
+      },
+      {
+        "side": "A",
+        "number": 16,
+        "artist": "Rare Force",
+        "title": "A Quick Flash"
+      },
+      {
+        "side": "A",
+        "number": 17,
+        "artist": "Purple Penguin",
+        "title": "Apollo"
+      },
+      {
+        "side": "A",
+        "number": 18,
+        "artist": "Howie B.",
+        "title": "Switch"
+      },
+      {
+        "side": "A",
+        "number": 19,
+        "artist": "The Ballistic Brothers vs. The Eccentric Afro’s",
+        "title": "Grovers' Return"
+      },
+      {
+        "side": "A",
+        "number": 20,
+        "artist": "Quannum MC's",
+        "title": "I Changed My Mind"
+      },
+      {
+        "side": "A",
+        "number": 21,
+        "artist": "Outcast",
+        "title": "Top Floor"
+      },
+      {
+        "side": "A",
+        "number": 22,
+        "artist": "Concrete Puppy",
+        "title": "The Great Raspberry Rip Off"
+      },
+      {
+        "side": "A",
+        "number": 23,
+        "artist": "Propellerheads",
+        "title": "A Number Of Microphones"
+      },
+      {
+        "side": "A",
+        "number": 24,
+        "artist": "Freska Allstars",
+        "title": "Get Fresh"
+      },
+      {
+        "side": "A",
+        "number": 25,
+        "artist": "Bill, Ben & Baggio",
+        "title": "Pusherman (Thwomp Remix)"
+      },
+      {
+        "side": "A",
+        "number": 26,
+        "artist": "Why?",
+        "title": "Demitri's Beat"
+      },
+      {
+        "side": "A",
+        "number": 27,
+        "artist": "A Tribe Called Quest",
+        "title": "Live And Direkt / Can I Kick It? (Pimp Juice Beat)"
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "Nuyorican Soul",
+        "title": "Jazzy Jeff's Theme"
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "Clinton",
+        "title": "Buttoned Down Disco (The Scratch Perverts Remix)"
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Pepe Deluxé",
+        "title": "B-Boy Breakdown"
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "Jungle Brothers",
+        "title": "Down With The JBeez (Kiyo's Blend Mix)"
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "Boogie Down Productions",
+        "title": "Who Protects Us From You? (Kiyo's Blend Mix)"
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "Jungle Brothers",
+        "title": "Jungle Brother (Urban Takeover Remix)"
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "DJ Cam",
+        "title": "Success (Kenny Dope Remix)"
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "DJ Vadim",
+        "title": "U.S.S.R. Repertoire (Clatterbox Remix)"
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "Dan The Automator, Kool Keith",
+        "title": "A Better Tomorrow (Z-Trip Remix)"
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "Dan the Automator & Kool Keith",
+        "title": "Neva Come Close"
+      },
+      {
+        "side": "B",
+        "number": 11,
+        "artist": "Chicken Lips",
+        "title": "You Need A Medic"
+      },
+      {
+        "side": "B",
+        "number": 12,
+        "artist": "Videodrone",
+        "title": "Face Plant (DJ Spinna Remix)"
+      },
+      {
+        "side": "B",
+        "number": 13,
+        "artist": "Push Button Objects",
+        "title": "Nocturnal Device"
+      },
+      {
+        "side": "B",
+        "number": 14,
+        "artist": "The Herbaliser",
+        "title": "Ka-Boink!!"
+      },
+      {
+        "side": "B",
+        "number": 15,
+        "artist": "Pepe Deluxé",
+        "title": "Woman In Blue (Pressure Drop Remix)"
+      },
+      {
+        "side": "B",
+        "number": 16,
+        "artist": "The Chemical Brothers",
+        "title": "Morning Lemon"
+      },
+      {
+        "side": "B",
+        "number": 17,
+        "artist": "Cut And Paste",
+        "title": "Cut And Paste"
+      },
+      {
+        "side": "B",
+        "number": 18,
+        "artist": "Freestylers",
+        "title": "Spaced Invader"
+      },
+      {
+        "side": "B",
+        "number": 19,
+        "artist": "Deejay Punk-Roc",
+        "title": "I Hate Everybody"
+      },
+      {
+        "side": "B",
+        "number": 20,
+        "artist": "Kojak",
+        "title": "You Can't Stop It (DJ Spinna Remix)"
+      },
+      {
+        "side": "B",
+        "number": 21,
+        "artist": "Paul Hunter",
+        "title": "(Outro)"
+      }
+    ]
+  },
+  "end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4": {
+    "source": "https://www.discogs.com/release/33799191",
+    "label": "Not On Label",
+    "catalogNumber": "品番なし",
+    "comparisonSource": "https://royalcollective.stores.jp/items/63e63c857c42ee4d4553afbf",
+    "comparisonNote": "1999年のオリジナル・カセットはDiscogsの掲載順です。Royal Collectiveの2023年リマスターは同じ20曲をB面相当→A面相当の順で収録。ここではカセットの順番を採用しています。",
+    "sideCounts": {
+      "A": 10,
+      "B": 10
+    },
+    "format": "Cassette",
+    "reviewedOn": "2026-12-15",
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "The Roots",
+        "title": "Mellow My Man"
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "Rob Swift",
+        "title": "Modern Day Music"
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "Scritti Politti",
+        "title": "Tinseltown To The Boogiedown (Psycho Les Variation)"
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "No I.D.",
+        "title": "Sky's The Limit"
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "The Notorious B.I.G.",
+        "title": "Sky's The Limit"
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "Black Eyed Peas",
+        "title": "Duet"
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Common",
+        "title": "Reminding Me (Of Sef) (The Roots Remix)"
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "The Roots",
+        "title": "What They Do"
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "J-88",
+        "title": "The Look Of Love"
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "Trends Of Culture",
+        "title": "Top Ten"
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "The Pharcyde",
+        "title": "Bullshit"
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "2 Face",
+        "title": "Hey Hey Hey"
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Mood",
+        "title": "Secrets Of The Sand (Jay Dee Remix)"
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "Shadez Of Brooklyn",
+        "title": "Change"
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "Camp Lo",
+        "title": "Black Connection"
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "Brand Nubian",
+        "title": "Love Vs. Hate"
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "The Pharcyde",
+        "title": "Runnin' (Jay Dee Remix)"
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "Malcolm McLaren",
+        "title": "Hey DJ"
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "All City",
+        "title": "Daydreaming"
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "Lord Tariq & Peter Gunz",
+        "title": "Keep On"
+      }
+    ]
   }
 }

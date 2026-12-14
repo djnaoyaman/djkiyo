@@ -1506,5 +1506,148 @@
         "title": "Keep On"
       }
     ]
+  },
+  "higher-level-vol-3-1cbb1e1d": {
+    "source": "https://www.discogs.com/release/25539076",
+    "format": "Cassette",
+    "label": "Higher Level",
+    "catalogNumber": "",
+    "sideCounts": {
+      "A": 11,
+      "B": 10
+    },
+    "reviewedOn": "2026-12-15",
+    "verificationStatus": "complete",
+    "comparisonSource": "https://royalcollective.stores.jp/items/5e43f9b694cf7b0acc88c43e",
+    "comparisonNote": "Discogsの個別版データとRoyal Collectiveのカセット版を照合。曲順はA面11曲・B面10曲。A3の客演名はDiscogsのカセット版表記。",
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "Mummy-D, Twigy, Macka-Chin, Kreva, Naked Artz, Rappagariya, MC Shiro & Kohei Japan",
+        "title": "Free Style"
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "Mountain Brothers",
+        "title": "Paper Chase"
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "Group Home feat. Brainsick Enterprize",
+        "title": "East NY Theory"
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "Ak Skills",
+        "title": "East Ta West"
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "MC Eiht",
+        "title": "Thuggin It Up (DJ Spinna Remix)"
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "The Roots",
+        "title": "Ital (The Universal Side)"
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Keith Murray feat. 50 Grand",
+        "title": "Dangerous Ground"
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "Circle of Power",
+        "title": "Get Da Paper"
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "Da Bush Babees",
+        "title": "Gravity"
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "J-Live",
+        "title": "Can I Get It?"
+      },
+      {
+        "side": "A",
+        "number": 11,
+        "artist": "B-Real, Busta Rhymes, Coolio, LL Cool J & Method Man",
+        "title": "Hit ’Em High (Track Masters’ Remix)"
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "T.O.P. Rankaz",
+        "title": "T.O.P. of the Head"
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "No I.D.",
+        "title": "The Real Weight"
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Science of Sound",
+        "title": "No Diggidy"
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "Jeru the Damaja",
+        "title": "Too Perverted"
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "KRS-One",
+        "title": "The MC"
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "World-N-San",
+        "title": "Tit 4 Tat"
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "Emar feat. Shamus",
+        "title": "Death"
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "Keith Murray",
+        "title": "Manifique (Original Rules)"
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "A Tribe Called Quest",
+        "title": "What Really Goes On"
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "Big Noyd",
+        "title": "Usual Suspect (DJ Kiyo Remix)"
+      }
+    ],
+    "editionCrossCheck": "https://disco.dog/release/25539076-higher-level-vol-3"
   }
 }

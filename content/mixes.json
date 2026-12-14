@@ -10805,10 +10805,10 @@
     "artistRoster": [],
     "artistRosterStatus": "所蔵リストのアーティスト欄から作成。公式発表の一覧ではありません。",
     "tags": [],
-    "cover": null,
-    "imageAlt": null,
-    "imageSourceUrl": null,
-    "imageSourceName": null,
+    "cover": "/assets/catalog/give-me-a-break-live-at-la-marchal-front.jpeg",
+    "imageAlt": "GIVE ME A BREAK Vol.5 カセット表面。赤地にLIVE AT LA MARCHALと白いRoyaltyロゴ。",
+    "imageSourceUrl": "https://www.discogs.com/release/25539493",
+    "imageSourceName": "提供されたカセット表面の画像、Discogsの同版情報と照合",
     "artworkCredit": null,
     "synopsis": "DJ Naoyamanの所蔵リストに残る「GIVE ME A BREAK」。1999年の記録として、全編・面別などの音源ファイル2件を掲載しています。",
     "editorialKind": "catalog",
@@ -10890,7 +10890,9 @@
     "sourceTracklistScope": "recording_file_inventory",
     "sourceYearStatus": "source_catalog_metadata",
     "sourceArtistUnknownCount": 0,
-    "sourceUnidentifiedTrackCount": 0
+    "sourceUnidentifiedTrackCount": 0,
+    "imageWidth": 480,
+    "imageHeight": 360
   },
   {
     "id": "five-blunt-burning-side-a-db4863a5",

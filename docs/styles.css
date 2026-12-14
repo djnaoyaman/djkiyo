@@ -138,3 +138,14 @@
 /* Frontal jacket files carry their own corrected pixels, including in iOS and image zoom. */
 :is(.cover-wrap,.detail-cover,.series-art):has(>img[src$="-front.webp"]) { padding:0; background:none; }
 :is(.mix-card:hover .cover-wrap,.detail-cover)>img[src$="-front.webp"] { transform:none; box-shadow:none; }
+
+/* Remove the transfer's 8px top and 7px bottom bars, not printed artwork. */
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="give-me-a-break-live-at-la-marchal-front.jpeg"]) {
+  position:relative; aspect-ratio:480/345; overflow:hidden; background:transparent; padding:0; height:auto;
+}
+:is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo)>img[src$="give-me-a-break-live-at-la-marchal-front.jpeg"] {
+  position:absolute; inset:-2.31884% 0 auto 0; width:100%; height:auto; max-width:none; max-height:none; margin:0; object-fit:fill; transform:none; box-shadow:none;
+}
+.cassette-back { margin:1.5rem 0 0; max-width:599px; }
+.cassette-back img { display:block; width:100%; height:auto; }
+.cassette-back figcaption { margin-top:.5rem; }

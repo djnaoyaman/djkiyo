@@ -59,6 +59,11 @@
     "edition": "ディスクユニオン掲載のCD版",
     "source": "https://diskunion.net/detail/1007357910"
   },
+  "blend-source-cb5a9802": {
+    "edition": "日本盤 Artical Effects カセット版（品番なし、1996年のみ確認）",
+    "source": "https://www.discogs.com/release/25539175-DJ-Kiyo-Blend-Source",
+    "year": 1996
+  },
   "clutter-pack-vol-2-26-summer-edition": {
     "date": "2026-08-31",
     "edition": "ROYALTY PRODUCTION MIX CD RYTMC-087（WENODの同版とも一致）",
@@ -68,6 +73,11 @@
     "date": "2024-10-31",
     "edition": "WENOD掲載のMIX CD版ジャケット",
     "source": "https://www.wenod.com/?pid=182980181"
+  },
+  "conception-460af379": {
+    "date": "2002-06-01",
+    "edition": "ディスクユニオン掲載の日本盤カセット ROYALTY008。Discogs r8636080は2002年のみ。",
+    "source": "https://diskunion.net/detail/1000397928"
   },
   "dusk-till-dawn-8d0f3fe6": {
     "date": "2017-09-30",
@@ -423,10 +433,5 @@
     "date": "2015-01-16",
     "edition": "ディスクユニオン掲載のCD版",
     "source": "https://diskunion.net/detail/1006546211"
-  },
-  "conception-460af379": {
-    "date": "2002-06-01",
-    "edition": "ディスクユニオン掲載の日本盤カセット ROYALTY008。Discogs r8636080は2002年のみ。",
-    "source": "https://diskunion.net/detail/1000397928"
   }
 }

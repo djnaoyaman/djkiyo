@@ -665,5 +665,140 @@
         "title": "In My Head"
       }
     ]
+  },
+  "blend-source-cb5a9802": {
+    "source": "https://www.discogs.com/release/25539175-DJ-Kiyo-Blend-Source",
+    "format": "Cassette",
+    "label": "Artical Effects",
+    "catalogNumber": "品番なし",
+    "sideCounts": {
+      "A": 10,
+      "B": 10
+    },
+    "reviewedOn": "2026-12-14",
+    "comparisonSource": "https://royalcollective.stores.jp/items/617254dca92a782446b2b6a6",
+    "comparisonNote": "1996年のArtical Effects盤。カセットから直接収録したRoyal Collective配信版の掲載曲と、A・B面ともに曲順を照合しました。",
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "J-Live",
+        "title": "Hush the Crowd"
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "Dead Poetz Society",
+        "title": "Lick a Shot (Remix)"
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "The Roots",
+        "title": "Push Up Ya Lighter"
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "Ed O.G",
+        "title": "What U Got"
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "Camp Lo",
+        "title": "Swing"
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "A Tribe Called Quest",
+        "title": "Crew"
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "Heltah Skeltah",
+        "title": "Therapy"
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "Bush Babees",
+        "title": "The Love Song"
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "Big Noyd",
+        "title": "The Usual Suspects (Stretch Armstrong Mix)"
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "Sadat X",
+        "title": "The Lump Lump (Nubian Mix)"
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "A+",
+        "title": "All I See (Kiyo’s Original Blend)"
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "Heather B.",
+        "title": "Takin’ Mine (Kiyo’s Original Blend)"
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "Nas",
+        "title": "Street Dreams"
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "Alfonzo Hunter",
+        "title": "Just the Way (Kiyo’s Original Blend)"
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "BLACKstreet",
+        "title": "No Diggity"
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "Soul for Real",
+        "title": "Never Felt This Way (Kiyo’s Original Blend)"
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "Faith Evans",
+        "title": "I Just Can’t"
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "Billy Lawrence",
+        "title": "Come On"
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "Jay-Z",
+        "title": "Can’t Knock the Hustle"
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "Shades",
+        "title": "Love Means More (Kiyo’s Original Blend)"
+      }
+    ]
   }
 }

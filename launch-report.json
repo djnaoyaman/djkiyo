@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T01:34:07.977089+00:00",
+  "generated_at": "2026-12-14T00:41:00.431634+00:00",
   "status": "passed",
   "scope": {
     "mode": "local_generated_artifacts",
@@ -11,7 +11,7 @@
     "network_checks": false
   },
   "summary": {
-    "assertions_passed": 35875,
+    "assertions_passed": 35876,
     "assertions_failed": 0,
     "pages_checked": 202,
     "internal_references_checked": 6067,
@@ -103,7 +103,7 @@
     },
     {
       "name": "release_dates",
-      "passed": 170,
+      "passed": 171,
       "failed": 0
     },
     {

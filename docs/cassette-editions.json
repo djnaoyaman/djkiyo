@@ -1649,5 +1649,152 @@
       }
     ],
     "editionCrossCheck": "https://disco.dog/release/25539076-higher-level-vol-3"
+  },
+  "guideline-46f62598": {
+    "source": "https://www.discogs.com/release/25539307",
+    "format": "Cassette",
+    "label": "自主制作・配布盤",
+    "catalogNumber": "",
+    "sideCounts": {
+      "A": 11,
+      "B": 10
+    },
+    "reviewedOn": "2026-12-15",
+    "verificationStatus": "source-disagreement",
+    "tracks": [
+      {
+        "side": "A",
+        "number": 1,
+        "artist": "DJ KIYO",
+        "title": "Intro"
+      },
+      {
+        "side": "A",
+        "number": 2,
+        "artist": "Herbest Moon & Sapporo 99",
+        "title": "Concrete River"
+      },
+      {
+        "side": "A",
+        "number": 3,
+        "artist": "THA BLUE HERB",
+        "title": "Bossizm"
+      },
+      {
+        "side": "A",
+        "number": 4,
+        "artist": "Shing02 & Terracotta Troops",
+        "title": "イカルス (Instrumental)"
+      },
+      {
+        "side": "A",
+        "number": 5,
+        "artist": "Shing02 & Terracotta Troops",
+        "title": "応答せよ"
+      },
+      {
+        "side": "A",
+        "number": 6,
+        "artist": "E.G.G. MAN feat. Kriminul & Mr. Voodoo",
+        "title": "Text: 地球の歩き方"
+      },
+      {
+        "side": "A",
+        "number": 7,
+        "artist": "DJ YAS feat. El Da Sensei & Rino Latina II",
+        "title": "Across the Globe"
+      },
+      {
+        "side": "A",
+        "number": 8,
+        "artist": "Gore-Tex, S-Word, Macka-Chin & Dabo",
+        "title": "Bambu"
+      },
+      {
+        "side": "A",
+        "number": 9,
+        "artist": "RHYMESTER",
+        "title": "Hey, DJ JIN (仮面貴族ルチャリブレ Remix)"
+      },
+      {
+        "side": "A",
+        "number": 10,
+        "artist": "RHYMESTER",
+        "title": "真夜中の闘技場"
+      },
+      {
+        "side": "A",
+        "number": 11,
+        "artist": "NITRO MICROPHONE UNDERGROUND",
+        "title": "Mischief"
+      },
+      {
+        "side": "B",
+        "number": 1,
+        "artist": "Shing02 & Terracotta Troops",
+        "title": "人生ゲーム"
+      },
+      {
+        "side": "B",
+        "number": 2,
+        "artist": "四街道ネイチャー",
+        "title": "Nature Calling"
+      },
+      {
+        "side": "B",
+        "number": 3,
+        "artist": "四街道ネイチャー",
+        "title": "Inhuman Nature"
+      },
+      {
+        "side": "B",
+        "number": 4,
+        "artist": "四街道ネイチャー",
+        "title": "Sour Time"
+      },
+      {
+        "side": "B",
+        "number": 5,
+        "artist": "S-Word",
+        "title": "Azure"
+      },
+      {
+        "side": "B",
+        "number": 6,
+        "artist": "MICROPHONE PAGER",
+        "title": "病む街 (Lord Finesse Remix)"
+      },
+      {
+        "side": "B",
+        "number": 7,
+        "artist": "E.G.G. MAN",
+        "title": "Realistic Love"
+      },
+      {
+        "side": "B",
+        "number": 8,
+        "artist": "Flying Pupa",
+        "title": "None Better (Whip Out Instrumental)"
+      },
+      {
+        "side": "B",
+        "number": 9,
+        "artist": "RHYMESTER",
+        "title": "ビッグ・ウェンズデー (Force of Nature Remix)"
+      },
+      {
+        "side": "B",
+        "number": 10,
+        "artist": "KOHEI JAPAN",
+        "title": "Young & Foolish"
+      }
+    ],
+    "editionCrossCheck": "https://musicbase.net/guideline",
+    "creditCrossChecks": [
+      "https://maryjoy.lnk.to/ROJ",
+      "https://slash-record.com/?pid=181609685",
+      "https://mixtapejp.seesaa.net/article/60656153.html"
+    ],
+    "tracklistEditorialNote": "面構成を版データと所蔵順で照合。A6は版データにある客演表記を採用し、原所蔵メモにあるHABの名義は未確定。1999年説と所蔵リスト2001年を混同しない。"
   }
 }

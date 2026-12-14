@@ -166,7 +166,10 @@ def main():
     for name, art in hi.items():
         f = DOCS / art['cover'].lstrip('/')
         audit.equal("artwork_hires", hashlib.sha256(f.read_bytes()).hexdigest(), art["sha256"], name, "Published master hash")
-        audit.check("artwork_hires", art["width"] >= art["previousPixels"][0] and art["height"] >= art["previousPixels"][1], name, "Better resolution on both axes")
+        if art.get("exactUserReference"):
+            audit.check("artwork_hires", art["kind"] == "original" and art["inputPixels"] == [art["width"], art["height"]] and bool(art.get("referencePhoto")), name, "Owner-supplied exact image takes precedence over size; retain the earlier photo")
+        else:
+            audit.check("artwork_hires", art["width"] >= art["previousPixels"][0] and art["height"] >= art["previousPixels"][1], name, "Better resolution on both axes")
         html = (DOCS / "mixes" / name / "index.html").read_text()
         if art['kind'] == 'reconstruction':
             audit.check("artwork_hires", 'AIで再現' not in html and 'AI再現' not in html and '元の写真を見る' in html and art['referencePhoto'] in html, name, "No visible treatment label; source photo preserved")

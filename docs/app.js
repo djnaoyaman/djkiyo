@@ -171,7 +171,8 @@
       body=`<h2>TRACKLIST</h2><p class="note-banner">曲別のトラックリストは確認待ちです。${m.recordings?.length?'元リストにある音源ファイルは、下の「音源記録」に掲載しています。':'元リストの登録内容は、基本情報と出典欄に記録しています。'}</p>`;
     }
     const back = m.cassetteEdition?.backArtwork;
-    const backPhoto = back ? `<figure class="cassette-back"><a href="${e(appUrl(back.src))}"><img src="${e(appUrl(back.src))}" width="${Number(back.width)}" height="${Number(back.height)}" loading="lazy" alt="${e(back.alt)}"></a><figcaption>${e(back.caption)}</figcaption></figure>` : '';
+    const backSrc = back ? (back.largeSrc || back.src) : null;
+    const backPhoto = back ? `<figure class="cassette-back"><a href="${e(appUrl(backSrc))}"><img src="${e(appUrl(backSrc))}" width="${Number(back.largeWidth || back.width)}" height="${Number(back.largeHeight || back.height)}" loading="lazy" alt="${e(back.alt)}"></a><figcaption>${e(back.caption)}${back.largeSrc ? `　<a href="${e(appUrl(back.src))}">元写真を見る</a>` : ''}</figcaption></figure>` : '';
     return `<section class="detail-section" id="tracklist">${body}${backPhoto}</section>`;
   }
   function recordings(m){if(!m.recordings?.length)return '';const labels={mix_side_recording:'面の録音',mix_part_recording:'区間の録音',full_mix_recording:'ミックス全編',unidentified_recording:'音源の区分未確認'};return `<section class="detail-section" id="recordings"><div class="section-title-line"><h2>RECORDING LOG</h2><span class="track-total">${m.recordings.length} FILES</span></div><p class="section-description">元リストにある音源ファイルの記録です。A面・B面、全編、別バージョンのファイルを個別楽曲の数に含めていません。Remasterなどの表記は元ファイル名に基づきます。</p><ol class="recording-list">${m.recordings.map(r=>`<li><span class="recording-kind">${e(labels[r.kind] || '音源記録')}</span><h3>${e(r.title)}</h3><p>${e(r.artist || '担当者未確認')}</p><small>元リスト ${r.sourceRow} 行目${r.variantLabels?.length?' · '+e(r.variantLabels.join(' / ')):''}</small></li>`).join('')}</ol></section>`;}

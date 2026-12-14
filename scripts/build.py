@@ -302,7 +302,10 @@ for path, (title, description) in routes.items():
             back = edition.get('backArtwork')
             if back:
                 assert back['src'].startswith('/assets/catalog/') and (DIST / back['src'].lstrip('/')).is_file()
-                fallback += '<figure class="cassette-back"><a href="' + esc(back['src']) + '"><img src="' + esc(back['src']) + '" width="' + str(back['width']) + '" height="' + str(back['height']) + '" alt="' + esc(back['alt']) + '" loading="lazy"></a><figcaption>' + esc(back['caption']) + '</figcaption></figure>'
+                display_back = back.get('largeSrc', back['src'])
+                if display_back != back['src']:
+                    assert display_back.startswith('/assets/artwork-hires/') and (DIST / display_back.lstrip('/')).is_file()
+                fallback += '<figure class="cassette-back"><a href="' + esc(display_back) + '"><img src="' + esc(display_back) + '" width="' + str(back.get('largeWidth', back['width'])) + '" height="' + str(back.get('largeHeight', back['height'])) + '" alt="' + esc(back['alt']) + '" loading="lazy"></a><figcaption>' + esc(back['caption']) + (('　<a href="' + esc(back['src']) + '">元写真を見る</a>') if display_back != back['src'] else '') + '</figcaption></figure>'
         elif mix['tracks']:
             fallback += '<h2>トラックリスト' + (' ★' if mix.get('tracklistComplete') is True else '') + '</h2><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in mix['tracks']) + '</ol>'
         if mix.get('recordings'):

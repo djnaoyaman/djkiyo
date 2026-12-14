@@ -444,7 +444,10 @@
       "width": 599,
       "height": 421,
       "alt": "SUBSTREAM Royalty 006 カセット背面。青地にA面・B面の曲目表と白いRoyaltyロゴ。",
-      "caption": "カセット版の背面。A面13曲・B面12曲の印刷を確認できます。"
+      "caption": "カセット背面の拡大図。曲名は掲載中のA面13曲・B面12曲に照らし合わせています。",
+      "largeSrc": "/assets/artwork-hires/substream-royalty-006-back-readable.svg",
+      "largeWidth": 1497,
+      "largeHeight": 1051
     },
     "creditCrossCheck": "https://ninjatune.net/release/the-herbaliser/the-missing-suitcase"
   },

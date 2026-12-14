@@ -64,6 +64,16 @@ for mix_id, edition in collection_editions.items():
     assert all(t['artist'].strip() and t['title'].strip() and re.fullmatch(r'\d+:[0-5]\d',t['duration']) for t in ts), mix_id
     public_track_keys = {'number','title','artist','duration','entryNote','providedArtist','providedTitle','comparisonUrl','creditUrl'}
     assert all(set(t) <= public_track_keys for t in ts), 'Only public editorial metadata may appear in the published tracks'
+static_release = {
+    mix_id: edition['release'] for mix_id, edition in collection_editions.items()
+    if edition.get('release', {}).get('synopsis')
+}
+def static_mix(mix):
+    release = static_release.get(mix['id'])
+    if not release:
+        return mix
+    return {**mix, **release, 'sources': [*mix['sources'], *release.get('sources', [])]}
+
 shell = (ROOT / 'src/shell.html').read_text().replace('{{APP_BASE}}', BASE)
 security_meta = '\n'.join(line.strip() for line in shell.splitlines()
                           if 'http-equiv="Content-Security-Policy"' in line or 'name="referrer"' in line)
@@ -141,7 +151,7 @@ routes = {
     'about': ('このアーカイブについて — DJ KIYO MIXTAPE ARCHIVE', 'DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。所蔵リスト、編集方針と出典。'),
 }
 lookup = {}
-for mix in mixes:
+for mix in map(static_mix, mixes):
     path = 'mixes/' + mix['id']
     edition_suffix = '（カセット版）' if mix.get('catalogVariantOf') else ''
     routes[path] = (mix['title'] + edition_suffix + ' — DJ KIYO MIXTAPE ARCHIVE', mix['synopsis'])
@@ -232,6 +242,8 @@ for path, (title, description) in routes.items():
         owned = collection_editions.get(mix['id'])
         if owned:
             fallback += '<h2>トラックリスト</h2><p>所蔵データの' + str(owned['entryCount']) + '項目を掲載。' + ('提供表の上からの掲載順です。' if owned.get('orderBasis') == 'listed' else '所蔵AACの番号順です。') + '盤面の公式トラック番号・曲順と同一とは確認していません。</p>'
+            if mix['id'] in static_release and owned.get('tracklistNote'):
+                fallback += '<p>' + esc(owned['tracklistNote']) + '</p>'
             if owned.get('formatLabel'):
                 fallback += '<p>製品情報：<a href="' + esc(owned['formatSource']) + '">' + esc(owned['formatLabel']) + '</a></p>'
             fallback += '<ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + ' (' + esc(t['duration']) + ')</li>' for t in owned['tracks']) + '</ol>'
@@ -283,5 +295,5 @@ llms += '## 主なページ\n\n' + '\n'.join('- ['+title.split(' — ')[0]+']('+
 llms += '## 編集上の注意\n\n- 所蔵記録の年と、確認された発売年は区別します。\n- トラックリスト、全編音源の記録、関連作品は区別します。\n- WhoSampledの検索リンクはサンプリング関係を証明するものではありません。\n- ジャケットの出典と確認した版を各作品ページに掲載しています。\n- このサイトは音源の配信・ダウンロードを提供しません。\n- 記述の出典は各作品ページとAboutを確認してください。\n\n'
 llms += '## 機械可読情報\n\n- [全作品案内]('+ORIGIN+'/llms-full.txt)\n- [サイトマップ]('+ORIGIN+'/sitemap.xml)\n- [RSS]('+ORIGIN+'/feed.xml)\n'
 (DIST / 'llms.txt').write_text(llms)
-(DIST / 'llms-full.txt').write_text(llms+'\n## 全作品\n\n'+'\n\n'.join('### '+m['title']+'\n\n'+ORIGIN+'/mixes/'+m['id']+'/\n\n'+m['synopsis'] for m in mixes)+'\n')
+(DIST / 'llms-full.txt').write_text(llms+'\n## 全作品\n\n'+'\n\n'.join('### '+m['title']+'\n\n'+ORIGIN+'/mixes/'+m['id']+'/\n\n'+static_mix(m)['synopsis'] for m in mixes)+'\n')
 print(json.dumps({'pagesBuilt': len(routes), **stats}, ensure_ascii=False))

@@ -592,5 +592,170 @@
         "duration": "3:06"
       }
     ]
+  },
+  "spring-madness-3-b78efaff": {
+    "entryCount": 20,
+    "formatLabel": "Royal CollectiveのMIX CD（RYTMC-061）",
+    "formatSource": "https://royalcollective.stores.jp/items/643d600b864282002ad2077b",
+    "orderBasis": "listed",
+    "source": "DJ Naoyaman提供の所蔵トラック表",
+    "tracklistNote": "記載時間の合計は54:50。レーベルの案内は約60分で、CD版の公式曲順・全曲収録は未確認です。",
+    "release": {
+      "synopsis": "春のMADNESSシリーズ第3弾。2023年のRoyalty ProductionのMIX CD。DJ Naoyamanの提供表から20件の曲名、収録アーティスト、所蔵ファイルの時間を掲載しました。",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "提供された所蔵表の順に20件を掲載。時間は各行の記載を使用し、CD盤面の曲順・トラック番号とは区別しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "曲目を辿るために",
+          "text": "所蔵表の記載時間は合計54分50秒。レーベルが案内する約60分や、収録アーティストの一部が提供表の名義欄にないことから、CDの全曲がそろったとは判定していません。",
+          "sourceUrl": null
+        }
+      ],
+      "formats": [
+        "CD"
+      ],
+      "originalFormat": "CD",
+      "releaseNote": "CD版はRoyal Collective・WENODで確認。表示月はWENODの案内に基づきます。",
+      "releaseYear": 2023,
+      "releaseStatus": "MIX CD版をレーベルと取扱店で確認",
+      "label": "Royalty Production",
+      "catalogNumber": "RYTMC-061",
+      "yearBasis": "verified_release",
+      "yearDisplay": "2023",
+      "sources": []
+    },
+    "reviewedOn": "2026-12-15",
+    "tracks": [
+      {
+        "number": 1,
+        "artist": "Domo Genesis",
+        "title": "The Most Subtle Flex Ever",
+        "duration": "2:22",
+        "creditUrl": "https://livemixtapes.com/mixtape/domo-genesis-under-the-influence-2"
+      },
+      {
+        "number": 2,
+        "artist": "Togayther",
+        "title": "Moog Menu",
+        "duration": "2:04"
+      },
+      {
+        "number": 3,
+        "artist": "ieatkittensss",
+        "title": "Central Line",
+        "duration": "1:45"
+      },
+      {
+        "number": 4,
+        "artist": "D'Angelo",
+        "title": "Lady (feat. AZ) [Just Tha Beat Mix]",
+        "duration": "2:16",
+        "creditUrl": "https://music.apple.com/us/song/1444221424",
+        "entryNote": "提供表の「DJ Premier Remix」は、配信の正式表記では「Just Tha Beat Mix」。"
+      },
+      {
+        "number": 5,
+        "artist": "J Dilla",
+        "title": "Crushin' (Yeeeeaah!)",
+        "duration": "3:04"
+      },
+      {
+        "number": 6,
+        "artist": "JUNIE.",
+        "title": "Burn Baby Burn (feat. Amir Bilal)",
+        "duration": "1:44"
+      },
+      {
+        "number": 7,
+        "artist": "Smoke DZA & The Smokers Club",
+        "title": "Quarter Million $ Mattress",
+        "duration": "2:39",
+        "creditUrl": "https://foundation-media.ffm.to/moneyfordummies"
+      },
+      {
+        "number": 8,
+        "artist": "Hit-Boy",
+        "title": "Nominated (feat. Dom Kennedy)",
+        "duration": "3:10"
+      },
+      {
+        "number": 9,
+        "artist": "Joey Bada$$",
+        "title": "Snakes (feat. T'nah Apex)",
+        "duration": "3:33"
+      },
+      {
+        "number": 10,
+        "artist": "Maxo",
+        "title": "Free!",
+        "duration": "3:12"
+      },
+      {
+        "number": 11,
+        "artist": "Maxo",
+        "title": "Both Handed (feat. Liv.e)",
+        "duration": "2:34",
+        "creditUrl": "https://rrcmusicco.bandcamp.com/album/even-god-has-a-sense-of-humor"
+      },
+      {
+        "number": 12,
+        "artist": "NxWorries",
+        "title": "Where I Go (feat. H.E.R.)",
+        "duration": "3:21",
+        "creditUrl": "https://www.stonesthrow.com/news/nx22/"
+      },
+      {
+        "number": 13,
+        "artist": "Lance Skiiiwalker",
+        "title": "Friends",
+        "duration": "4:28"
+      },
+      {
+        "number": 14,
+        "artist": "Symba",
+        "title": "Sacrifices (feat. Fridayy)",
+        "duration": "2:30"
+      },
+      {
+        "number": 15,
+        "artist": "JAY-Z",
+        "title": "Marcy Me",
+        "duration": "2:53"
+      },
+      {
+        "number": 16,
+        "artist": "Samiyam",
+        "title": "you're gonna learn edit",
+        "duration": "0:54",
+        "creditUrl": "https://samiyam.bandcamp.com/track/youre-gonna-learn-edit"
+      },
+      {
+        "number": 17,
+        "artist": "Sideshow",
+        "title": "MR COULDN'T HURT A FLY",
+        "duration": "2:42"
+      },
+      {
+        "number": 18,
+        "artist": "redveil",
+        "title": "Soulfood",
+        "duration": "2:00"
+      },
+      {
+        "number": 19,
+        "artist": "Choosey & Exile",
+        "title": "No Routine",
+        "duration": "2:29"
+      },
+      {
+        "number": 20,
+        "artist": "Tyler, The Creator",
+        "title": "SWEET / I THOUGHT YOU WANTED TO DANCE",
+        "duration": "5:10"
+      }
+    ]
   }
 }

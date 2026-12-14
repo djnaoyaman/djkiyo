@@ -91,6 +91,22 @@
   max-height: 100%;
 }
 
+/* Match cassette card scale without putting a mat around the artwork. */
+:where(.mix-card:not(.list-view .mix-card)) .cover-wrap:has(>img[data-tape-jacket]) {
+  display:grid; aspect-ratio:1; place-items:center; background:transparent;
+}
+:where(.mix-card:not(.list-view .mix-card)) .cover-wrap>img[data-tape-jacket] {
+  width:100%; height:100%; min-width:0; min-height:0; object-fit:contain;
+}
+.detail-cover>img[data-tape-jacket] {
+  max-height:min(65svh, 30rem, (100vw - 48px) * 1.40); width:auto; max-width:100%; margin-inline:auto; object-fit:contain;
+}
+.artwork-photo:has(>img[data-tape-jacket]) { text-align:center; }
+.artwork-photo>img[data-tape-jacket] {
+  width:auto; max-width:100%; max-height:min(65svh, 30rem, (100vw - 48px) * 1.40); margin-inline:auto;
+}
+
+/* Existing individually measured crops below take precedence. */
 /* Measured external photo mats. The original remains available through the artwork link. */
 :is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="substream-8400a912-3d243fc749de.webp"]){--trim-ratio:1.01030928;--trim-width:102.04081633%;--trim-left:-1.02040816%;--trim-top:-1.03092784%;}
 :is(.cover-wrap,.detail-cover,.series-art,.hero-jacket-link,.orbit-sleeve,.artwork-photo):has(>img[src$="beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp"]){--trim-ratio:1.11111111;--trim-width:111.11111111%;--trim-left:-5.55555556%;--trim-top:-23.45679012%;}

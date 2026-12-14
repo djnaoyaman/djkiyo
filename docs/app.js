@@ -100,6 +100,7 @@
   const highArtwork = m => window.KIYO_ARTWORK?.[m.id];
   function artwork(m,opts={}) {
     const hi = highArtwork(m);
+    const tape = m.formats?.includes('Cassette') && !m.formats.includes('CD') ? ' data-tape-jacket' : '';
     const front=window.KIYO_ARTWORK_FRONTS?.[m.id];
     if(front){
       const [w,h]=front.sourceSize.map(Number);
@@ -109,8 +110,8 @@
     const widths=hi?.preview && !opts.priority
       ? ` srcset="${e(appUrl(hi.preview))} 640w, ${e(appUrl(hi.cover))} ${Number(hi.width)}w" sizes="${opts.decorative?'(max-width: 600px) 59vw, (max-width: 900px) 43vw, (min-width: 1500px) 500px, 33vw':'(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 25vw'}"`
       : '';
-    if(hi) return `<img src="${e(appUrl(hi.cover))}"${widths} alt="${opts.decorative?'':e(m.title+(hi.kind==='reconstruction'?'のジャケット参考画像':'のジャケット'))}" width="${Number(hi.width)}" height="${Number(hi.height)}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
-    if(m.cover) return `<img src="${e(appUrl(m.cover))}" alt="${opts.decorative?'':e(m.imageAlt || m.title+'のジャケット')}" width="${m.imageWidth || 600}" height="${m.imageHeight || 600}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
+    if(hi) return `<img${tape} src="${e(appUrl(hi.cover))}"${widths} alt="${opts.decorative?'':e(m.title+'の'+(hi.showEdition?hi.edition:hi.kind==='reconstruction'?'ジャケット参考画像':'ジャケット'))}" width="${Number(hi.width)}" height="${Number(hi.height)}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
+    if(m.cover) return `<img${tape} src="${e(appUrl(m.cover))}" alt="${opts.decorative?'':e(m.imageAlt || m.title+'のジャケット')}" width="${m.imageWidth || 600}" height="${m.imageHeight || 600}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
     const hue = [...m.id].reduce((n,c)=>n+c.charCodeAt(0),0) % 75 + 20;
     return `<div class="catalog-sleeve" style="--sleeve-hue:${hue}" ${opts.decorative?'aria-hidden="true"':'role="img" aria-label="'+e(m.title)+' — ジャケット未確認"'}><span class="sleeve-top">DJ KIYO / COLLECTION</span><strong>${e(m.title)}</strong><span class="sleeve-bottom"><span>NO. ${String(m.sourceAlbumOrdinal || MIXES.indexOf(m)+1).padStart(3,'0')}</span><span>ジャケット未確認</span></span></div>`;
   }
@@ -182,11 +183,11 @@
     const zoom=external(appUrl(enlarged), '画像を原寸で開く','artwork-zoom');
     if(m.artworkReferenceOnly) return `カセット版 · ${external(m.imageSourceUrl,'版の資料（Discogs）','')}<br>${zoom}`;
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;
-    const edition=hi.kind==='reconstruction'?'':e(hi.edition)+'<br>';
+    const edition=hi.kind==='reconstruction'&&!hi.showEdition?'':e(hi.edition)+'<br>';
     const original=external(appUrl(hi.referencePhoto || hi.previous), hi.referencePhoto?'元の写真を見る':'従来の画像を見る','artwork-zoom');
     const credit=e(hi.credit || m.artworkCredit || "");
     const status=hi.kind==='detail'?'実物写真からジャケット部分を抜粋。<br>':'';
-    return `${status}${edition}${hi.kind==='reconstruction'?'参照写真':'画像出典'}　${external(hi.sourceUrl,e(hi.sourceName),'')}${credit?' ／ Artwork by '+credit:''}<br>${zoom}　${original}`;
+    return `${status}${edition}${hi.showEdition?'版の資料':hi.kind==='reconstruction'?'参照写真':'画像出典'}　${external(hi.sourceUrl,hi.showEdition?(hi.sourceUrl.includes('discogs.com')?'Discogs':'Royal Collective'):e(hi.sourceName),'')}${credit?' ／ Artwork by '+credit:''}<br>${zoom}　${original}`;
   }
   function mixPage(m){
     const variant = m.catalogVariantOf ? MIXES.find(x=>x.id===m.catalogVariantOf) : MIXES.find(x=>x.catalogVariantOf===m.id);

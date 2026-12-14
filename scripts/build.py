@@ -263,14 +263,17 @@ for path, (title, description) in routes.items():
         cover = hi['cover'] if hi else mix.get('cover')
         if cover:
             status = {'detail':'実物写真のジャケット部分','original':'高解像度の掲載画像'}.get(hi['kind'],'') if hi else ''
-            alt=esc(mix['title'] + ('のジャケット参考画像' if hi and hi['kind'] == 'reconstruction' else 'のジャケット'))
+            alt=esc(mix['title'] + ('の' + hi['edition'] if hi and hi.get('showEdition') else 'のジャケット参考画像' if hi and hi['kind'] == 'reconstruction' else 'のジャケット'))
             fr=artwork_fronts.get(mix['id'])
             if fr:
                 w,h=fr['sourceSize']
                 picture=f'<svg class="front-on" role="img" aria-label="{alt}（正面補正）" width="1000" height="1000" viewBox="0 0 1000 1000"><foreignObject width="1000" height="1000"><img src="{esc(cover)}" alt="" width="{w}" height="{h}" style="width:{w}px;height:{h}px;transform:matrix3d({fr["transform"]})"></foreignObject></svg>'
             else:
-                picture=f'<img src="{esc(cover)}" alt="{alt}" loading="lazy">'
+                tape_attr = ' data-tape-jacket' if 'Cassette' in mix.get('formats', []) and 'CD' not in mix.get('formats', []) else ''
+                picture=f'<img{tape_attr} src="{esc(cover)}" alt="{alt}" loading="lazy">'
             fallback += '<figure class="artwork-fallback"><div class="artwork-photo">'+picture+'</div><figcaption>'
+            if hi and hi.get('showEdition'):
+                fallback += '<strong>' + esc(hi['edition']) + '</strong>　'
             if status:
                 fallback += '<strong>' + esc(status) + '</strong>　'
             fallback += '<a href="' + esc(cover) + '">画像を原寸で開く</a>'
@@ -278,7 +281,7 @@ for path, (title, description) in routes.items():
                 fallback += '　<a href="' + esc(mix['imageSourceUrl']) + '">版の資料（Discogs）</a>'
             if hi:
                 original = hi.get('referencePhoto') or hi['previous']
-                fallback += '　<a href="' + esc(original) + '">' + ('元の写真を見る' if hi.get('referencePhoto') else '従来の画像を見る') + '</a>　<a href="' + esc(hi['sourceUrl']) + '">画像出典</a>'
+                fallback += '　<a href="' + esc(original) + '">' + ('元の写真を見る' if hi.get('referencePhoto') else '従来の画像を見る') + '</a>　<a href="' + esc(hi['sourceUrl']) + '">' + ('版の資料' if hi.get('showEdition') else '画像出典') + '</a>'
             fallback += '</figcaption></figure>'
         edition = editions.get(mix['id'])
         owned = collection_editions.get(mix['id'])

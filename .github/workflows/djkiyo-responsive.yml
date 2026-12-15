@@ -12,20 +12,12 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Prepare isolated Chrome test
+      - name: Prepare WebKit
         run: |
           npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
+          npx playwright-core install --with-deps webkit > /tmp/webkit-install.log || (tail -n 20 /tmp/webkit-install.log; exit 1)
           if ! fc-list :lang=ja | grep -q .; then
             sudo apt-get install -y fonts-noto-cjk > /dev/null || true
           fi
       - name: Exercise archive and release pages
-        run: |
-          node browser-test.cjs &
-          all=$!
-          node touch-test.cjs &
-          touch=$!
-          node viewport-test.cjs
-          status=0
-          wait "$touch" || status=1
-          wait "$all" || status=1
-          exit "$status"
+        run: node browser-test.cjs

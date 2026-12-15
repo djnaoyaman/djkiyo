@@ -1973,6 +1973,30 @@
           "artist": "O'Donel Levy"
         },
         {
+          "number": 10,
+          "before": [
+            "Ramsey Lewis Trio",
+            "Wanderin' Rose"
+          ],
+          "artist": "The Ramsey Lewis Trio",
+          "sources": [
+            "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592"
+          ],
+          "note": "Royal CollectiveのCD版の表記。"
+        },
+        {
+          "number": 11,
+          "before": [
+            "Willie Williams/Jackie Mittoo",
+            "No One Can Stop Us"
+          ],
+          "artist": "Willi Williams & Jackie Mittoo",
+          "sources": [
+            "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592"
+          ],
+          "note": "Royal CollectiveのCD版の表記。"
+        },
+        {
           "number": 14,
           "before": [
             "Ken Booth",
@@ -2007,7 +2031,14 @@
           "artist": "Boris Gardiner"
         }
       ],
-      "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/b1b6febb18426ad9885f.jpg/fit=cover,w=920,h=920"
+      "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/b1b6febb18426ad9885f.jpg/fit=cover,w=920,h=920",
+      "photoView": {
+        "front": "healing-basics-2-fbcbbf85-royal",
+        "source": "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592",
+        "caption": "左下の「THE BOOT CONDUCTOR」が、ディスクユニオンの写真では黒く、Royal Collectiveの写真では紙と同じ色に見えます。",
+        "sha256": "834dd4fae93342a8c7cea79144b0f2e1ea6ddb89a9c289c24d2ca8a87a621cf1"
+      },
+      "trackNote": "全18曲の並びをRoyal CollectiveのCD掲載順と照合しました。曲名と名義は、原曲のクレジットも参照しています。"
     },
     "healing-basics-2-5-aae11b59": {
       "official": [

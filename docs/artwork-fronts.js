@@ -924,6 +924,7 @@ const fronts={
   ]
  }
 };
+fronts["healing-basics-2-fbcbbf85-royal"]={"asset":"/assets/artwork-hires/healing-basics-2-royal-834dd4fa.avif","sourceSize":[920,920],"frame":[1000,1000],"corners":[[141,106],[766,109],[888,747],[36,755]]};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

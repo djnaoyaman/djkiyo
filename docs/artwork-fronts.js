@@ -1,1 +1,929 @@
-window.KIYO_ARTWORK_FRONTS={};
+'use strict';
+(() => {
+function projectJacket({corners,frame:[w,h]}) {
+  // Solve the four observed paper corners against the display rectangle.
+  // Only the source photograph is rendered. No retouching or inferred pixels.
+  const dest=[[0,0],[w,0],[w,h],[0,h]];
+  const rows=corners.flatMap(([x,y],i)=>{
+    const [u,v]=dest[i];
+    return [[x,y,1,0,0,0,-x*u,-y*u,u],[0,0,0,x,y,1,-x*v,-y*v,v]];
+  });
+  for(let k=0;k<8;k++){
+    let p=k;
+    for(let j=k+1;j<8;j++)if(Math.abs(rows[j][k])>Math.abs(rows[p][k]))p=j;
+    [rows[k],rows[p]]=[rows[p],rows[k]];
+    const pivot=rows[k][k];
+    if(Math.abs(pivot)<1e-9)throw Error('Invalid jacket geometry');
+    rows[k]=rows[k].map(n=>n/pivot);
+    for(let j=0;j<8;j++)if(j!==k){
+      const factor=rows[j][k];
+      rows[j]=rows[j].map((n,i)=>n-factor*rows[k][i]);
+    }
+  }
+  const [a,b,c,d,e,f,g,hp]=rows.map(r=>r[8]);
+  return [a,d,0,g,b,e,0,hp,0,0,1,0,c,f,0,1].map(n=>+n.toFixed(12)).join(',');
+}
+const fronts={
+ "unstoppable": {
+  "asset": "/assets/unstoppable-note.jpg",
+  "sourceSize": [
+   1280,
+   670
+  ],
+  "frame": [
+   1000,
+   1000
+  ],
+  "corners": [
+   [
+    631,
+    102
+   ],
+   [
+    1100,
+    101
+   ],
+   [
+    1099,
+    580
+   ],
+   [
+    632,
+    580
+   ]
+  ]
+ },
+ "unbelievable": {
+  "asset": "/assets/unbelievable-note.jpg",
+  "sourceSize": [
+   1280,
+   670
+  ],
+  "frame": [
+   1000,
+   1000
+  ],
+  "corners": [
+   [
+    691,
+    56
+   ],
+   [
+    1224,
+    61
+   ],
+   [
+    1226,
+    591
+   ],
+   [
+    692,
+    591
+   ]
+  ]
+ },
+ "neo-comfort-14": {
+  "asset": "/assets/artwork-hires/neo-comfort-14-2bd529ff6293.webp",
+  "sourceSize": [
+   1662,
+   1601
+  ],
+  "frame": [
+   1000,
+   1000
+  ],
+  "corners": [
+   [
+    273,
+    166
+   ],
+   [
+    1432,
+    177
+   ],
+   [
+    1498,
+    1388
+   ],
+   [
+    216,
+    1388
+   ]
+  ]
+ },
+ "steps-3": {
+  "asset": "/assets/artwork-hires/steps-3-c2c651d43db1.webp",
+  "sourceSize": [
+   1258,
+   1280
+  ],
+  "frame": [
+   1000,
+   1000
+  ],
+  "corners": [
+   [
+    182,
+    166
+   ],
+   [
+    1101,
+    148
+   ],
+   [
+    1165,
+    1113
+   ],
+   [
+    138,
+    1121
+   ]
+  ]
+ },
+ "healing-basics-4-8384634f": {
+  "asset": "/assets/artwork-hires/healing-basics-4-gold-reference.webp",
+  "sourceSize": [
+   1000,
+   870
+  ],
+  "frame": [
+   1000,
+   870
+  ],
+  "corners": [
+   [
+    25,
+    0
+   ],
+   [
+    969,
+    0
+   ],
+   [
+    998,
+    860
+   ],
+   [
+    1,
+    861
+   ]
+  ]
+ },
+ "conception-460af379": {
+  "asset": "/assets/catalog/conception-460af379.jpg",
+  "sourceSize": [
+   920,
+   920
+  ],
+  "frame": [
+   660,
+   1000
+  ],
+  "corners": [
+   [
+    201,
+    94
+   ],
+   [
+    678,
+    82
+   ],
+   [
+    789,
+    793
+   ],
+   [
+    124,
+    796
+   ]
+  ]
+ },
+ "inspiration-box-cbff62eb": {
+  "asset": "/assets/catalog/inspiration-box-cbff62eb.jpg",
+  "sourceSize": [
+   920,
+   920
+  ],
+  "frame": [
+   660,
+   1000
+  ],
+  "corners": [
+   [
+    189,
+    75
+   ],
+   [
+    694,
+    61
+   ],
+   [
+    795,
+    820
+   ],
+   [
+    111,
+    823
+   ]
+  ]
+ },
+ "90s-heritage-pt-1-a9d5378d": {
+  "asset": "/assets/catalog/90s-heritage-pt-1-a9d5378d.jpg",
+  "sourceSize": [
+   920,
+   920
+  ],
+  "frame": [
+   1000,
+   1000
+  ],
+  "corners": [
+   [
+    136,
+    94
+   ],
+   [
+    782,
+    97
+   ],
+   [
+    882,
+    777
+   ],
+   [
+    36,
+    778
+   ]
+  ]
+ },
+ "give-me-a-break-7d1ad41b": {
+  "asset": "/assets/catalog/give-me-a-break-live-at-la-marchal-front.jpeg",
+  "sourceSize": [
+   480,
+   360
+  ],
+  "frame": [
+   480,
+   345
+  ],
+  "corners": [
+   [
+    0,
+    8
+   ],
+   [
+    480,
+    8
+   ],
+   [
+    480,
+    353
+   ],
+   [
+    0,
+    353
+   ]
+  ]
+ },
+ "blend-source-cb5a9802": {
+  "asset": "/assets/catalog/blend-source-1996-reference.jpg",
+  "sourceSize": [
+   384,
+   600
+  ],
+  "frame": [
+   640,
+   1000
+  ],
+  "corners": [
+   [
+    15,
+    26
+   ],
+   [
+    373,
+    25
+   ],
+   [
+    371,
+    584
+   ],
+   [
+    16,
+    585
+   ]
+  ]
+ },
+ "higher-level-vol-1-4c1fc873": {
+  "asset": "/assets/catalog/higher-level-mixed-tape-vol-1-1996-reference.jpg",
+  "sourceSize": [
+   1200,
+   1200
+  ],
+  "frame": [
+   700,
+   1000
+  ],
+  "corners": [
+   [
+    201,
+    68
+   ],
+   [
+    909,
+    74
+   ],
+   [
+    935,
+    1134
+   ],
+   [
+    136,
+    1123
+   ]
+  ]
+ },
+ "guideline-46f62598": {
+  "asset": "/assets/catalog/guideline-cassette-original.png",
+  "sourceSize": [
+   270,
+   360
+  ],
+  "frame": [
+   640,
+   1000
+  ],
+  "corners": [
+   [
+    35,
+    27
+   ],
+   [
+    236,
+    26
+   ],
+   [
+    236,
+    339
+   ],
+   [
+    41,
+    341
+   ]
+  ]
+ },
+ "mighty-90-s-beatlogy-vol-4-4852e686": {
+  "asset": "/assets/catalog/mighty-90-s-beatlogy-vol-4-4852e686.jpg",
+  "sourceSize": [
+   920,
+   920
+  ],
+  "frame": [
+   1000,
+   1000
+  ],
+  "corners": [
+   [
+    180,
+    181
+   ],
+   [
+    748,
+    180
+   ],
+   [
+    812,
+    733
+   ],
+   [
+    106,
+    732
+   ]
+  ]
+ },
+ "higher-level-vol-3-1cbb1e1d": {
+  "asset": "/assets/catalog/higher-level-vol-3-1cbb1e1d.jpg",
+  "sourceSize": [
+   920,
+   920
+  ],
+  "frame": [
+   1560,
+   1000
+  ],
+  "corners": [
+   [
+    105,
+    187
+   ],
+   [
+    820,
+    188
+   ],
+   [
+    829,
+    646
+   ],
+   [
+    101,
+    647
+   ]
+  ]
+ },
+ "r-b-joint-day-night-5a79df08": {
+  "asset": "/assets/artwork/r-b-joint-day-night-5a79df08-a81c328d9746.webp",
+  "sourceSize": [
+   300,
+   300
+  ],
+  "frame": [
+   218,
+   294
+  ],
+  "corners": [
+   [
+    10,
+    1
+   ],
+   [
+    228,
+    1
+   ],
+   [
+    228,
+    295
+   ],
+   [
+    10,
+    295
+   ]
+  ]
+ },
+ "end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4": {
+  "asset": "/assets/artwork/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-b37f289f00db.webp",
+  "sourceSize": [
+   300,
+   300
+  ],
+  "frame": [
+   263,
+   250
+  ],
+  "corners": [
+   [
+    24,
+    49
+   ],
+   [
+    287,
+    49
+   ],
+   [
+    287,
+    299
+   ],
+   [
+    24,
+    299
+   ]
+  ]
+ },
+ "substream-8400a912": {
+  "asset": "/assets/artwork/substream-8400a912-3d243fc749de.webp",
+  "sourceSize": [
+   150,
+   150
+  ],
+  "frame": [
+   144,
+   145
+  ],
+  "corners": [
+   [
+    3,
+    3
+   ],
+   [
+    147,
+    3
+   ],
+   [
+    147,
+    148
+   ],
+   [
+    3,
+    148
+   ]
+  ]
+ },
+ "four-mat-studio-03252003-39ec13b4": {
+  "asset": "/assets/artwork/four-mat-studio-03252003-39ec13b4-f5b39c451c3f.webp",
+  "sourceSize": [
+   200,
+   200
+  ],
+  "frame": [
+   180,
+   152
+  ],
+  "corners": [
+   [
+    2,
+    23
+   ],
+   [
+    182,
+    23
+   ],
+   [
+    182,
+    175
+   ],
+   [
+    2,
+    175
+   ]
+  ]
+ },
+ "four-mat-studio-05152003-feeb778a": {
+  "asset": "/assets/artwork/four-mat-studio-05152003-feeb778a-0d8845c8a0ef.webp",
+  "sourceSize": [
+   200,
+   200
+  ],
+  "frame": [
+   174,
+   148
+  ],
+  "corners": [
+   [
+    26,
+    26
+   ],
+   [
+    200,
+    26
+   ],
+   [
+    200,
+    174
+   ],
+   [
+    26,
+    174
+   ]
+  ]
+ },
+ "maintain-the-focus-104638e9": {
+  "asset": "/assets/artwork/maintain-the-focus-104638e9-535c177a2918.webp",
+  "sourceSize": [
+   200,
+   200
+  ],
+  "frame": [
+   198,
+   190
+  ],
+  "corners": [
+   [
+    1,
+    6
+   ],
+   [
+    199,
+    6
+   ],
+   [
+    199,
+    196
+   ],
+   [
+    1,
+    196
+   ]
+  ]
+ },
+ "four-mat-studio-04302004-fb87c02d": {
+  "asset": "/assets/artwork/four-mat-studio-04302004-fb87c02d-0044c9b4cfbc.webp",
+  "sourceSize": [
+   200,
+   200
+  ],
+  "frame": [
+   185,
+   149
+  ],
+  "corners": [
+   [
+    15,
+    26
+   ],
+   [
+    200,
+    26
+   ],
+   [
+    200,
+    175
+   ],
+   [
+    15,
+    175
+   ]
+  ]
+ },
+ "smooth-operator-ef572605": {
+  "asset": "/assets/artwork/smooth-operator-ef572605-e729dfd85636.webp",
+  "sourceSize": [
+   298,
+   300
+  ],
+  "frame": [
+   205,
+   287
+  ],
+  "corners": [
+   [
+    39,
+    6
+   ],
+   [
+    244,
+    6
+   ],
+   [
+    244,
+    293
+   ],
+   [
+    39,
+    293
+   ]
+  ]
+ },
+ "output-studio-09112009-08536b6d": {
+  "asset": "/assets/artwork/output-studio-09112009-08536b6d-972b2aade8fb.webp",
+  "sourceSize": [
+   200,
+   200
+  ],
+  "frame": [
+   191,
+   150
+  ],
+  "corners": [
+   [
+    8,
+    30
+   ],
+   [
+    199,
+    30
+   ],
+   [
+    199,
+    180
+   ],
+   [
+    8,
+    180
+   ]
+  ]
+ },
+ "blues-blues-8e432ce8": {
+  "asset": "/assets/artwork/blues-blues-8e432ce8-c5d918067fda.webp",
+  "sourceSize": [
+   300,
+   300
+  ],
+  "frame": [
+   283,
+   261
+  ],
+  "corners": [
+   [
+    17,
+    19
+   ],
+   [
+    300,
+    19
+   ],
+   [
+    300,
+    280
+   ],
+   [
+    17,
+    280
+   ]
+  ]
+ },
+ "september-chill-204241b1": {
+  "asset": "/assets/artwork/september-chill-204241b1-190f8554d470.webp",
+  "sourceSize": [
+   200,
+   200
+  ],
+  "frame": [
+   168,
+   167
+  ],
+  "corners": [
+   [
+    14,
+    28
+   ],
+   [
+    182,
+    28
+   ],
+   [
+    182,
+    195
+   ],
+   [
+    14,
+    195
+   ]
+  ]
+ },
+ "beatstrumental-contemporary-vol-1-890a4631": {
+  "asset": "/assets/artwork/beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp",
+  "sourceSize": [
+   300,
+   300
+  ],
+  "frame": [
+   247,
+   240
+  ],
+  "corners": [
+   [
+    30,
+    60
+   ],
+   [
+    277,
+    60
+   ],
+   [
+    277,
+    300
+   ],
+   [
+    30,
+    300
+   ]
+  ]
+ },
+ "jipang-beats-28a42637": {
+  "asset": "/assets/artwork/jipang-beats-28a42637-48f3169ab682.jpg",
+  "sourceSize": [
+   300,
+   300
+  ],
+  "frame": [
+   300,
+   257
+  ],
+  "corners": [
+   [
+    0,
+    21
+   ],
+   [
+    300,
+    21
+   ],
+   [
+    300,
+    278
+   ],
+   [
+    0,
+    278
+   ]
+  ]
+ },
+ "beatstrumental-contemporary-vol-2-74acd5bd": {
+  "asset": "/assets/artwork/beatstrumental-contemporary-vol-2-74acd5bd-d628a369415e.webp",
+  "sourceSize": [
+   300,
+   300
+  ],
+  "frame": [
+   270,
+   270
+  ],
+  "corners": [
+   [
+    15,
+    26
+   ],
+   [
+    285,
+    26
+   ],
+   [
+    285,
+    296
+   ],
+   [
+    15,
+    296
+   ]
+  ]
+ },
+ "healing-basics-4-5-9bb00519": {
+  "asset": "/assets/artwork/healing-basics-4-5-9bb00519-24fd7f523d93.webp",
+  "sourceSize": [
+   300,
+   300
+  ],
+  "frame": [
+   265,
+   264
+  ],
+  "corners": [
+   [
+    16,
+    29
+   ],
+   [
+    281,
+    29
+   ],
+   [
+    281,
+    293
+   ],
+   [
+    16,
+    293
+   ]
+  ]
+ },
+ "winter-madness-2c0a96d3": {
+  "asset": "/assets/artwork/winter-madness-2c0a96d3-f71fdbe00ce3.webp",
+  "sourceSize": [
+   500,
+   500
+  ],
+  "frame": [
+   412,
+   410
+  ],
+  "corners": [
+   [
+    44,
+    90
+   ],
+   [
+    456,
+    90
+   ],
+   [
+    456,
+    500
+   ],
+   [
+    44,
+    500
+   ]
+  ]
+ },
+ "mighty-90-s-beatlogy-vol-3-adc19845": {
+  "asset": "/assets/artwork/mighty-90-s-beatlogy-vol-3-adc19845-ff459625145f.webp",
+  "sourceSize": [
+   300,
+   300
+  ],
+  "frame": [
+   243,
+   245
+  ],
+  "corners": [
+   [
+    30,
+    53
+   ],
+   [
+    273,
+    53
+   ],
+   [
+    273,
+    298
+   ],
+   [
+    30,
+    298
+   ]
+  ]
+ }
+};
+for (const front of Object.values(fronts)) front.transform=projectJacket(front);
+window.KIYO_ARTWORK_FRONTS=fronts;
+})();

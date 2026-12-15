@@ -146,7 +146,11 @@ def main():
     mixes = base_mixes + supplemental
     release_dates = json.loads((ROOT / 'content/release-dates.json').read_text())
     public_release_dates = (DOCS / 'release-dates.js').read_text().strip()
-    audit.equal('release_dates', json.loads(public_release_dates.removeprefix('window.KIYO_RELEASE_DATES=').removesuffix(';')), release_dates, 'docs/release-dates.js', 'One verified date catalog')
+    audit.equal('release_dates', json.loads(public_release_dates.splitlines()[0].removeprefix('window.KIYO_RELEASE_DATES=').removesuffix(';')), release_dates, 'docs/release-dates.js', 'One verified date catalog')
+    known_date_notes = json.loads((ROOT / 'content/release-date-notes.json').read_text())
+    audit.equal('release_dates', json.loads(public_release_dates.splitlines()[1].removeprefix('window.KIYO_RELEASE_DATE_NOTES=').removesuffix(';')), known_date_notes, 'docs/release-dates.js', 'Unresolved date notes match the sources')
+    for work_id, item in known_date_notes.items():
+        audit.check('release_dates', work_id not in release_dates and all(urlsplit(u).scheme == 'https' for u in item['sources'].values()), work_id, 'Do not promote a disputed date to a release date')
     audit.check('release_dates', set(release_dates) <= {m['id'] for m in mixes}, 'content/release-dates.json', 'All dates have known work IDs')
     for key, entry in release_dates.items():
         val = entry.get('date')

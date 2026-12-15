@@ -1,0 +1,22 @@
+name: DJ KIYO browser check
+on:
+  push:
+    branches: [qa/djkiyo-responsive-20261215]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare isolated Chrome test
+        run: |
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
+          if ! fc-list :lang=ja | grep -q .; then
+            sudo apt-get install -y fonts-noto-cjk > /dev/null || true
+          fi
+      - name: Exercise archive and release pages
+        run: node browser-test.cjs

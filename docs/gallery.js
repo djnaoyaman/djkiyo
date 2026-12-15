@@ -146,14 +146,16 @@
         }
         if (element.dataset.assignedIndex !== String(index)) {
           element.dataset.assignedIndex = String(index);
+          window.KIYO_UI?.releaseJackets?.(element);
           element.innerHTML = window.KIYO_UI?.artwork ? window.KIYO_UI.artwork(mixes[index],{decorative:true}) : '';
+          window.KIYO_UI?.fitJackets?.(element);
         }
         const distance = index - smooth;
         const angle = distance * angleStep;
         const x = Math.sin(angle) * radius;
         const z = (Math.cos(angle) - 1) * radius * 0.55;
         const yaw = -angle * 180 / Math.PI;
-        const opacity = clamp(0.94 - Math.abs(distance) * 0.13,0.30,0.94);
+        const opacity = clamp(1 - Math.abs(distance) * 0.59,0.12,1);
         element.style.visibility = 'visible';
         element.style.opacity = String(opacity);
         element.style.transform = `translate(-50%,-50%) translate3d(${x.toFixed(3)}px,0px,${z.toFixed(3)}px) rotateY(${yaw.toFixed(3)}deg)`;
@@ -223,8 +225,8 @@
       rowHeight = nextRowHeight; anchor = nextAnchor; cardWidth = Math.max(120,nextCardWidth);
       const initialIndex = clamp(Number.parseInt(viewport.dataset.initialIndex,10) || 0,0,mixes.length - 1);
       const selected = current < 0 ? initialIndex : current;
-      const before = Math.max(0,height * anchor - rowHeight / 2);
-      const after = Math.max(0,height * (1 - anchor) - rowHeight / 2);
+      const before = Math.max(10,height * anchor - rowHeight / 2);
+      const after = Math.max(0,height - before - rowHeight);
       if (list) {
         list.style.paddingTop = `${before}px`;
         list.style.paddingBottom = `${after}px`;
@@ -314,12 +316,16 @@
     listen(viewport,'keydown',onNavigation);
     listen(previousButton,'click',() => go(navigationBase() - 1));
     listen(nextButton,'click',() => go(navigationBase() + 1));
-    listen(viewport,'pointerdown',onPointerDown,{passive:true});
-    listen(viewport,'pointermove',onPointerMove,{passive:false});
-    listen(viewport,'pointerup',event => { if (gesture?.id === event.pointerId) stopHorizontalGesture(); });
-    listen(viewport,'pointercancel',event => { if (gesture?.id === event.pointerId) stopHorizontalGesture(false); });
-    listen(viewport,'lostpointercapture',event => { if (gesture?.id === event.pointerId) stopHorizontalGesture(); });
-    listen(viewport,'wheel',onHorizontalWheel,{passive:false});
+    listen(shell,'pointerdown',onPointerDown,{passive:true});
+    listen(shell,'pointermove',onPointerMove,{passive:false});
+    listen(shell,'pointerup',event => { if (gesture?.id === event.pointerId) stopHorizontalGesture(); });
+    listen(shell,'pointercancel',event => { if (gesture?.id === event.pointerId) stopHorizontalGesture(false); });
+    // Touch starts on the cover. Ignore the implicit capture lost by that
+    // child when the horizontal drag is handed to the scrolling viewport.
+    listen(viewport,'lostpointercapture',event => {
+      if (event.target === viewport && gesture?.id === event.pointerId) stopHorizontalGesture();
+    });
+    listen(shell,'wheel',onHorizontalWheel,{passive:false});
     listen(motion,'click',() => { paused = !paused; updateMotion(); });
     listen(media,'change',event => { paused = event.matches; updateMotion(); });
     listen(window,'resize',scheduleResize,{passive:true});

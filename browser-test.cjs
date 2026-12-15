@@ -1,7 +1,8 @@
 const { webkit }=require('playwright-core');
-const fs=require('node:fs'),http=require('node:http'),path=require('node:path');
+const fs=require('node:fs'),http=require('node:https'),path=require('node:path');
 const base=path.resolve('docs');
-const server=http.createServer((req,res)=>{
+require('node:child_process').execFileSync('openssl',['req','-x509','-newkey','rsa:2048','-nodes','-days','1','-subj','/CN=localhost','-keyout','/tmp/test-key.pem','-out','/tmp/test-cert.pem'],{stdio:'ignore'});
+const server=http.createServer({key:fs.readFileSync('/tmp/test-key.pem'),cert:fs.readFileSync('/tmp/test-cert.pem')},(req,res)=>{
   let url=new URL(req.url,'http://localhost').pathname;
   if(!url.startsWith('/djkiyo/')){res.writeHead(404);return res.end();}
   const k=path.resolve(base,url.slice(8)+(url.endsWith('/')?'index.html':''));
@@ -10,15 +11,17 @@ const server=http.createServer((req,res)=>{
   fs.createReadStream(k).pipe(res);
 });
 server.listen(0,'127.0.0.1',async()=>{
-const root='http://127.0.0.1:'+server.address().port+'/djkiyo/';
+const root='https://127.0.0.1:'+server.address().port+'/djkiyo/';
 let failures=0;
 const check=(ok,msg)=>{if(!ok){failures++;console.log('FAIL '+msg)}};
 const br=await webkit.launch({headless:true});
 console.log('WebKit '+br.version());
 try{
-const p=await br.newPage({reducedMotion:'reduce'});
+const p=await br.newPage({ignoreHTTPSErrors:true,reducedMotion:'reduce'});
 p.setDefaultTimeout(13500);p.on('pageerror',e=>check(false,e.message));
-await p.route('https://**',r=>r.abort());
+await p.route('https://**',r=>r.request().url().startsWith(root)?r.continue():r.abort());
+p.on('console',m=>{if(m.type()==='error')console.log('CLIENT',m.text().slice(0,180))});
+p.on('requestfailed',r=>{if(r.url().startsWith(root))console.log('NETWORK',r.url(),r.failure())});
 const sleep=ms=>p.waitForTimeout(ms);
 async function go(url){
   await p.goto(root+url,{waitUntil:'domcontentloaded'});

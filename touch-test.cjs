@@ -97,6 +97,7 @@ let rendered=await p.evaluate(async()=>{
   ui.fitJackets(area);
   await Promise.all([...area.querySelectorAll('img')].map(x=>x.decode()));
   await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+  for(let i=0;i<100 && area.querySelectorAll('canvas').length!==entries.length;i++)await new Promise(resolve=>setTimeout(resolve,40));
   return [...area.querySelectorAll('canvas')].map(el=>[el.parentNode.dataset.artKey,el.width,el.height]);
 });
 check(rendered.length===14,'oblique photos '+rendered.length);

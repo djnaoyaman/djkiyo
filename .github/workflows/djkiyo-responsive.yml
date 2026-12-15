@@ -20,6 +20,8 @@ jobs:
           fi
       - name: Exercise archive and release pages
         run: |
-          timeout 75s node touch-test.cjs
-          timeout 130s node browser-test.cjs
-          timeout 95s node viewport-test.cjs
+          status=0
+          timeout 75s node touch-test.cjs || status=1
+          timeout 130s node browser-test.cjs || status=1
+          timeout 95s node viewport-test.cjs || status=1
+          exit "$status"

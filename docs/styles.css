@@ -197,3 +197,12 @@
 
 .front-on.projected>img{opacity:0;transform:none!important;pointer-events:none}
 .front-on>canvas{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.listening-review .review-text+.review-text{margin-top:1.1em}
+.review-evidence{margin-top:22px;font-size:14px;line-height:1.8;overflow-wrap:anywhere}
+.review-evidence summary{cursor:pointer;color:var(--muted);padding:10px 0;font-weight:600;line-height:1.65}
+.review-evidence summary:hover,.review-reference:hover{color:var(--accent)}
+.review-evidence[open] summary{color:var(--ink)}
+.review-evidence p{margin:3px 0 9px;font-size:14px;line-height:1.8}
+.review-evidence ul{list-style:none;margin:0;padding:0}
+.review-evidence li+li{border-top:1px dotted var(--line)}
+.review-reference{display:block;padding:9px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}

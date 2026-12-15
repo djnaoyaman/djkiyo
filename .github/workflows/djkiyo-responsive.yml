@@ -25,5 +25,7 @@ jobs:
           node touch-test.cjs &
           touch=$!
           node viewport-test.cjs
-          wait "$touch"
-          wait "$all"
+          status=0
+          wait "$touch" || status=1
+          wait "$all" || status=1
+          exit "$status"

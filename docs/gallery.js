@@ -320,7 +320,11 @@
     listen(shell,'pointermove',onPointerMove,{passive:false});
     listen(shell,'pointerup',event => { if (gesture?.id === event.pointerId) stopHorizontalGesture(); });
     listen(shell,'pointercancel',event => { if (gesture?.id === event.pointerId) stopHorizontalGesture(false); });
-    listen(shell,'lostpointercapture',event => { if (gesture?.id === event.pointerId) stopHorizontalGesture(); });
+    // Touch starts on the cover. Ignore the implicit capture lost by that
+    // child when the horizontal drag is handed to the scrolling viewport.
+    listen(viewport,'lostpointercapture',event => {
+      if (event.target === viewport && gesture?.id === event.pointerId) stopHorizontalGesture();
+    });
     listen(shell,'wheel',onHorizontalWheel,{passive:false});
     listen(motion,'click',() => { paused = !paused; updateMotion(); });
     listen(media,'change',event => { paused = event.matches; updateMotion(); });

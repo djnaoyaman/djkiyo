@@ -43,7 +43,10 @@ async function swipe(x,y,dx,dy){
 }
 await go('');await sleep(450);
 const current=async()=>Number(await p.locator('#gallery-number').innerText());
+p.on('console',msg=>{ if(msg.text().startsWith('DRAG'))console.log(msg.text()); });
+await p.evaluate(()=>['pointerdown','pointermove','pointerup','pointercancel','gotpointercapture','lostpointercapture'].forEach(type=>document.addEventListener(type,e=>console.log('DRAG',type,e.target.className,e.clientX,document.getElementById('gallery-viewport').scrollTop),true)));
 await swipe(305,191,-215,1);console.log('MEASURE swipe horizontal '+await current());check(await current()===2,'horizontal swipe');
+await swipe(88,190,205,1);check(await current()===1,'reverse swipe');
 await swipe(158,690,1,-154);console.log('MEASURE swipe vertical '+await current());check(await current()>2,'scroll titles');
 const now=await current();
 await p.setViewportSize({width:844,height:390});await sleep(440);

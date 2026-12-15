@@ -48,7 +48,7 @@ for(const [width,height] of [[375,812],[1280,800],[320,568],[390,844],[768,1024]
   check(await run()===0,'first '+width);
   
   await p.locator('#gallery-next').click();await sleep(250);
-  if([375,1280,768].includes(width))await snap('second'+width);
+  
   check(await run()===1,'next '+width);
   await p.locator('#gallery-prev').click();await sleep(250);check((await p.locator('#gallery-number').innerText())==='001','previous '+width);
   await p.locator('.menu-toggle').click();check(await p.locator('.mobile-nav').isVisible(),'menu '+width);

@@ -136,7 +136,7 @@
     if(front){
       const [w,h]=front.sourceSize.map(Number);
       const [fw,fh]=front.frame||[1000,1000];
-      return `<span class="front-on" data-frame-width="${fw}" style="aspect-ratio:${fw}/${fh};--fit-width:${Math.min(100,100*fw/fh)}%"><img src="${e(appUrl(front.asset))}" alt="${opts.decorative?'':e(m.title+'のジャケット（正面補正）')}" width="${w}" height="${h}" style="width:${w}px;height:${h}px;transform:scale(var(--front-scale,0)) matrix3d(${e(front.transform)})" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}></span>`;
+      return `<span class="front-on" data-art-key="${e(m.id)}" data-frame-width="${fw}" style="aspect-ratio:${fw}/${fh};--fit-width:${Math.min(100,100*fw/fh)}%"><img src="${e(appUrl(front.asset))}" alt="${opts.decorative?'':e(m.title+'のジャケット（正面補正）')}" width="${w}" height="${h}" style="width:${w}px;height:${h}px;transform:scale(var(--front-scale,0)) matrix3d(${e(front.transform)})" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}></span>`;
     }
 
     const widths=hi?.preview && !opts.priority
@@ -156,8 +156,59 @@
   const jacketObserver=typeof ResizeObserver==='function'?new ResizeObserver(entries=>{
     for(const entry of entries) sizeJacket(entry.target,entry.contentRect.width);
   }):null;
+  // WebKit can flatten the perspective terms of a CSS matrix when painting
+  // an image. For oblique photos, sample only the measured paper quadrilateral
+  // on a 2D display surface. The original image and credit link are retained.
+  function paintFront(frame) {
+    const info=window.KIYO_ARTWORK_FRONTS?.[frame.dataset.artKey];
+    const img=frame.querySelector('img');
+    if(!info || !img || frame.querySelector('canvas'))return;
+    const [a,d,,g,b,e,,h,,,,,c,f]=info.transform.split(',').map(Number);
+    if(!g&&!h)return; // Affine crops need no per-pixel projection.
+    const render=()=>{
+      if(!frame.isConnected||!img.naturalWidth||frame.querySelector('canvas'))return;
+      const [fw,fh]=info.frame;
+      const length=(i,j)=>Math.hypot(info.corners[i][0]-info.corners[j][0],info.corners[i][1]-info.corners[j][1]);
+      const scale=Math.min(1440/Math.max(fw,fh),Math.max(length(0,1)/fw,length(3,2)/fw,length(0,3)/fh,length(1,2)/fh));
+      const W=Math.round(fw*scale), H=Math.round(fh*scale);
+      const [sw,sh]=info.sourceSize;
+      const raw=document.createElement('canvas'), canvas=document.createElement('canvas');
+      raw.width=sw; raw.height=sh; canvas.width=W; canvas.height=H;
+      const src=raw.getContext('2d',{willReadFrequently:true}), ctx=canvas.getContext('2d');
+      if(!src || !ctx)return;
+      src.drawImage(img,0,0,sw,sh);
+      const pixels=src.getImageData(0,0,sw,sh).data;
+      raw.width=raw.height=0;
+      const output=ctx.createImageData(W,H), out=output.data;
+      // Invert the source-to-frame homography at pixel centres.
+      const A=e-f*h,B=c*h-b,C=b*f-c*e,D=f*g-d,E=a-c*g,F=c*d-a*f,G=d*h-e*g,J=b*g-a*h,K=a*e-b*d;
+      let pos=0;
+      for(let row=0;row<H;row++){
+        const v=(row+.5)*fh/H;
+        for(let col=0;col<W;col++){
+          const u=(col+.5)*fw/W, q=1/(G*u+J*v+K);
+          const x=Math.max(0,Math.min(sw-1,(A*u+B*v+C)*q-.5));
+          const y=Math.max(0,Math.min(sh-1,(D*u+E*v+F)*q-.5));
+          const ix=Math.min(sw-2,Math.floor(x)), iy=Math.min(sh-2,Math.floor(y));
+          const tx=x-ix,ty=y-iy, p=4*(ix+sw*iy), r=p+sw*4;
+          for(let ch=0;ch<4;ch++){
+            const top=pixels[p+ch]*(1-tx)+pixels[p+4+ch]*tx;
+            const bottom=pixels[r+ch]*(1-tx)+pixels[r+4+ch]*tx;
+            out[pos++]=top*(1-ty)+bottom*ty;
+          }
+        }
+      }
+      ctx.putImageData(output,0,0);
+      canvas.setAttribute('aria-hidden','true');
+      frame.append(canvas);
+      frame.classList.add('projected');
+    };
+    if(img.complete)render();
+    else img.addEventListener('load',render,{once:true});
+  }
   function fitJackets(root){
     for(const frame of root.querySelectorAll('.front-on')){
+      paintFront(frame);
       if(jacketObserver) jacketObserver.observe(frame);
       else sizeJacket(frame,frame.clientWidth);
     }

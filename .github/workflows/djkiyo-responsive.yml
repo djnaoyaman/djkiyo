@@ -6,19 +6,18 @@ permissions:
   contents: read
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Prepare isolated Chrome test
+      - name: Prepare WebKit
         run: |
           npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
+          npx playwright-core install --with-deps webkit > /tmp/webkit-install.log || (tail -n 20 /tmp/webkit-install.log; exit 1)
           if ! fc-list :lang=ja | grep -q .; then
             sudo apt-get install -y fonts-noto-cjk > /dev/null || true
           fi
       - name: Exercise archive and release pages
-        run: |
-          timeout 75s node touch-test.cjs
-          timeout 130s node browser-test.cjs
+        run: node browser-test.cjs

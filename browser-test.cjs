@@ -48,15 +48,20 @@ for(const [width,height] of [[375,812],[1280,800],[320,568],[390,844],[768,1024]
   check(await run()===0,'first '+width);
   if(width===375||width===1280)await snap('home'+width);
   await p.locator('#gallery-next').click();await sleep(250);
+  if([375,1280,768].includes(width))await snap('second'+width);
   check(await run()===1,'next '+width);
   await p.locator('#gallery-prev').click();await sleep(250);check((await p.locator('#gallery-number').innerText())==='001','previous '+width);
   await p.locator('.menu-toggle').click();check(await p.locator('.mobile-nav').isVisible(),'menu '+width);
   await p.keyboard.press('Escape');
   await go('archive/');check(await p.locator('.mix-card').count()>0,'no cards');
-  if(width===375||width===1280)await snap('grid'+width);
+  if(width===375||width===1280){
+    await p.locator('.mix-card').first().evaluate(el=>el.scrollIntoView({block:'start'}));await sleep(250);
+    await snap('grid'+width);
+  }
   await p.locator('[data-view=list]').click();await p.locator('#catalog-search').fill('Healing Basics 2');await sleep(80);
   check((await p.locator('#mix-grid').innerText()).includes('Healing Basics 2'),'search '+width);
   check(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'list overflow '+width);
+  if(width===375)await snap('list');
   await go('mixes/healing-basics-2-fbcbbf85/');
   check(await p.locator('#review').count()===1,'review missing');
   await p.locator('[aria-controls=cover-royal]').click();await p.locator('#cover-royal img').evaluate(el=>el.decode());
@@ -64,7 +69,7 @@ for(const [width,height] of [[375,812],[1280,800],[320,568],[390,844],[768,1024]
   await p.locator('a[href="#review"]').first().click();await sleep(160);
   if(width===375)await snap('review');
   await go('mixes/neo-comfort-14/');check(await p.locator('.track-row').count()===27,'tracks');
-  if(width===1280)await snap('detail');
+  if(width===1280||width===375||width===768)await snap('detail'+width);
   await go('series/');if(width===375)await snap('series');
   await go('tracks/');await go('about/');
 }

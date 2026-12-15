@@ -51,12 +51,22 @@ await Promise.all([0,1,2].map(async worker=>{
         }
         const cover=rect(find('.detail-art')),title=rect(find('.mix-intro h1'));
         if(cover.right>title.left+1&&cover.bottom>title.top+1)list.push('overlap');
-        const el=find('.detail-cover .front-on');
+        const el=[...document.querySelectorAll('.detail-cover .front-on')].find(node=>!node.closest('[hidden]'));
         if(el && (!el.clientWidth||!el.clientHeight||Math.abs(parseFloat(el.style.getPropertyValue('--front-scale')||0)*el.dataset.frameWidth-el.clientWidth)>1))list.push('cover size');
         if(find('a[href*="/djkiyo/notes/"]'))list.push('notes');
         if(find('.section-nav')&&find('.section-nav').scrollWidth>find('.section-nav').clientWidth+1)list.push('navigation');
         return list;
       });
+      if(id==='healing-basics-2-fbcbbf85'){
+        for(const option of ['cover-royal','cover-shop']){
+          await p.locator('[aria-controls="'+option+'"]').click();
+          await p.locator('#'+option+' img').evaluate(el=>el.decode());
+          await p.waitForFunction((k)=>{
+            const pane=document.getElementById(k),frame=pane.querySelector('.front-on');
+            return !pane.hidden && pane.clientWidth>0 && pane.clientHeight>0 && (!frame||Math.abs(parseFloat(frame.style.getPropertyValue('--front-scale')||0)*frame.dataset.frameWidth-frame.clientWidth)<1);
+          },option);
+        }
+      }
       dimensions++;
       if(issues.length)check(false,id+' '+width+' '+issues.join(' '));
     }

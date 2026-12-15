@@ -145,7 +145,7 @@
     if(hi) return `<img${tape} src="${e(appUrl(hi.cover))}"${widths} alt="${opts.decorative?'':e(m.title+'の'+(hi.showEdition?hi.edition:hi.kind==='reconstruction'?'ジャケット参考画像':'ジャケット'))}" width="${Number(hi.width)}" height="${Number(hi.height)}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
     if(m.cover) return `<img${tape} src="${e(appUrl(m.cover))}" alt="${opts.decorative?'':e(m.imageAlt || m.title+'のジャケット')}" width="${m.imageWidth || 600}" height="${m.imageHeight || 600}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
     const hue = [...m.id].reduce((n,c)=>n+c.charCodeAt(0),0) % 75 + 20;
-    return `<div class="catalog-sleeve" style="--sleeve-hue:${hue}" ${opts.decorative?'aria-hidden="true"':'role="img" aria-label="'+e(m.title)+' — ジャケット未確認"'}><span class="sleeve-top">DJ KIYO / COLLECTION</span><strong>${e(m.title)}</strong><span class="sleeve-bottom"><span>NO. ${String(m.sourceAlbumOrdinal || MIXES.indexOf(m)+1).padStart(3,'0')}</span><span>ジャケット未確認</span></span></div>`;
+    return `<div class="catalog-sleeve" style="--sleeve-hue:${hue}" ${opts.decorative?'aria-hidden="true"':'role="img" aria-label="'+e(m.title)+' — ジャケット未確認"'}><span class="sleeve-top">ジャケット未確認</span><strong>${e(m.title)}</strong><span class="sleeve-bottom"><span>NO. ${String(m.sourceAlbumOrdinal || MIXES.indexOf(m)+1).padStart(3,'0')}</span><span>DJ KIYO</span></span></div>`;
   }
   window.KIYO_GALLERY=GALLERY;
   // The measured photograph stays in an ordinary clipped HTML frame. A CSS
@@ -337,12 +337,15 @@
       if(sort.value==='oldest')found.sort((a,b)=>compareReleaseDate(a,b,-1));
       if(sort.value==='title')found.sort((a,b)=>a.title.localeCompare(b.title));
       if(sort.value==='source')found.sort((a,b)=>(a.sourceAlbumOrdinal || 9999)-(b.sourceAlbumOrdinal || 9999));
+      const query=normalize(input.value);
+      const exactTitle=query && sort.value===DEFAULT_SORT && found.some(m=>normalize(m.title)===query);
+      if(exactTitle)found.sort((a,b)=>Number(normalize(b.title)===query)-Number(normalize(a.title)===query));
       const totalPages=Math.max(1,Math.ceil(found.length/pageSize));page=Math.min(page,totalPages);
       releaseJackets(grid);
       grid.innerHTML=found.length?found.slice((page-1)*pageSize,page*pageSize).map(card).join(''):'<div class="empty-state"><p>条件に合う作品がありません。<br>検索語や絞り込みを変えてみてください。</p><button class="button secondary" id="reset-filters">絞り込みを解除</button></div>';
       fitJackets(grid);
       grid.classList.toggle('list-view',view==='list');
-      document.getElementById('result-count').textContent=`${found.length} 件 / 全 ${MIXES.length} 件${found.length?'　·　'+((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,found.length)+' 件を表示':''}`;
+      document.getElementById('result-count').textContent=`${found.length} 件 / 全 ${MIXES.length} 件${found.length?'　·　'+((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,found.length)+' 件を表示':''}${exactTitle&&found.length>1?'（作品名の完全一致を優先）':''}`;
       document.querySelectorAll('[data-decade]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.decade===decade)));
       document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
       const params=new URLSearchParams();if(input.value)params.set('q',input.value);if(series.value)params.set('series',series.value);if(format.value)params.set('format',format.value);if(type.value)params.set('type',type.value);if(decade)params.set('decade',decade);if(sort.value!==DEFAULT_SORT)params.set('sort',sort.value);if(page>1)params.set('page',page);if(view==='list')params.set('view',view);

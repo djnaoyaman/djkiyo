@@ -278,7 +278,7 @@ for path, (title, description) in routes.items():
                 w,h=fr['sourceSize']
                 picture=f'<svg class="front-on" role="img" aria-label="{alt}（正面補正）" width="1000" height="1000" viewBox="0 0 1000 1000"><foreignObject width="1000" height="1000"><img src="{esc(cover)}" alt="" width="{w}" height="{h}" style="width:{w}px;height:{h}px;transform:matrix3d({fr["transform"]})"></foreignObject></svg>'
             else:
-                tape_attr = ' data-tape-jacket' if 'Cassette' in mix.get('formats', []) and 'CD' not in mix.get('formats', []) else ''
+                tape_attr = ' data-tape-jacket' if (hi and hi.get('artworkFormat') == 'Cassette') or ('Cassette' in mix.get('formats', []) and 'CD' not in mix.get('formats', [])) else ''
                 picture=f'<img{tape_attr} src="{esc(cover)}" alt="{alt}" loading="lazy">'
             fallback += '<figure class="artwork-fallback"><div class="artwork-photo">'+picture+'</div><figcaption>'
             if hi and hi.get('showEdition'):

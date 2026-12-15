@@ -102,7 +102,7 @@
   const highArtwork = m => window.KIYO_ARTWORK?.[m.id];
   function artwork(m,opts={}) {
     const hi = highArtwork(m);
-    const tape = m.formats?.includes('Cassette') && !m.formats.includes('CD') ? ' data-tape-jacket' : '';
+    const tape = (hi?.artworkFormat === 'Cassette' || (m.formats?.includes('Cassette') && !m.formats.includes('CD'))) ? ' data-tape-jacket' : '';
     const front=window.KIYO_ARTWORK_FRONTS?.[m.id];
     if(front){
       const [w,h]=front.sourceSize.map(Number);
@@ -180,8 +180,8 @@
   }
   function recordings(m){if(!m.recordings?.length)return '';const labels={mix_side_recording:'面の録音',mix_part_recording:'区間の録音',full_mix_recording:'ミックス全編',unidentified_recording:'音源の区分未確認'};return `<section class="detail-section" id="recordings"><div class="section-title-line"><h2>RECORDING LOG</h2><span class="track-total">${m.recordings.length} FILES</span></div><p class="section-description">元リストにある音源ファイルの記録です。A面・B面、全編、別バージョンのファイルを個別楽曲の数に含めていません。Remasterなどの表記は元ファイル名に基づきます。</p><ol class="recording-list">${m.recordings.map(r=>`<li><span class="recording-kind">${e(labels[r.kind] || '音源記録')}</span><h3>${e(r.title)}</h3><p>${e(r.artist || '担当者未確認')}</p><small>元リスト ${r.sourceRow} 行目${r.variantLabels?.length?' · '+e(r.variantLabels.join(' / ')):''}</small></li>`).join('')}</ol></section>`;}
   function artworkCredit(m){
-    if(!m.cover) return 'ジャケット画像は確認待ちです。作品名を使った仮の表示です。';
     const hi=highArtwork(m), enlarged=hi?.cover || m.cover;
+    if(!enlarged) return 'ジャケット画像は確認待ちです。作品名を使った仮の表示です。';
     const zoom=external(appUrl(enlarged), '画像を原寸で開く','artwork-zoom');
     if(m.artworkReferenceOnly) return `カセット版 · ${external(m.imageSourceUrl,'版の資料（Discogs）','')}<br>${zoom}`;
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;

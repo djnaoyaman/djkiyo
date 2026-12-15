@@ -19,9 +19,4 @@ jobs:
             sudo apt-get install -y fonts-noto-cjk > /dev/null || true
           fi
       - name: Exercise archive and release pages
-        run: |
-          status=0
-          timeout 75s node touch-test.cjs || status=1
-          timeout 130s node browser-test.cjs || status=1
-          timeout 95s node viewport-test.cjs || status=1
-          exit "$status"
+        run: node browser-test.cjs

@@ -285,7 +285,7 @@
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;
     const edition=hi.kind==='reconstruction'&&!hi.showEdition?'':e(hi.edition)+'<br>';
     if(hi.kind==='photograph') return `${e(hi.edition)}<br>元写真　${external(hi.sourceUrl,e(hi.sourceName),'')}　${zoom}${hi.referencePhoto?'　'+external(appUrl(hi.referencePhoto),e(hi.referencePhotoLabel || '元の写真を見る'),'artwork-zoom'):''}`;
-    const original=external(appUrl(hi.referencePhoto || hi.previous), hi.referencePhoto?'元の写真を見る':'従来の画像を見る','artwork-zoom');
+    const original=external(appUrl(hi.referencePhoto || hi.previous), hi.referencePhoto?e(hi.referencePhotoLabel || '元の写真を見る'):'従来の画像を見る','artwork-zoom');
     const credit=e(hi.credit || m.artworkCredit || "");
     const status=hi.kind==='detail'?'実物写真からジャケット部分を抜粋。<br>':'';
     return `${status}${edition}${hi.showEdition?'版の資料':hi.kind==='reconstruction'?'参照写真':'画像出典'}　${external(hi.sourceUrl,hi.showEdition?(hi.sourceUrl.includes('discogs.com')?'Discogs':'Royal Collective'):e(hi.sourceName),'')}${credit?' ／ Artwork by '+credit:''}<br>${zoom}　${original}`;

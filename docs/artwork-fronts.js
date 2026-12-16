@@ -372,7 +372,7 @@ const fronts={
    ]
   ]
  },
- "r-b-joint-day-night-5a79df08": {
+ "r-b-joint-day-night-5a79df08-tape": {
   "asset": "/assets/artwork/r-b-joint-day-night-5a79df08-a81c328d9746.webp",
   "sourceSize": [
    300,
@@ -888,7 +888,6 @@ delete fronts["output-studio-09112009-08536b6d"];
 fronts["slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267"]={"asset":"/assets/artwork-hires/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-collection-63a1b9014074.jpg","sourceSize":[280,186],"frame":[188,185],"corners":[[0,0],[188,0],[188,185],[0,185]]};
 fronts["once-upon-a-time-in-the-east-fbcbcf1e"]={"asset":"/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-collection-ac8c711ac0c2.jpg","sourceSize":[280,186],"frame":[600,600],"corners":[[75,4],[239,12],[215,181],[35,154]]};
 fronts["heavysick-zero-10th-anniversary-live-mix-4b4ff86d"]={"asset":"/assets/artwork-hires/heavysick-zero-10th-anniversary-live-mix-4b4ff86d-collection-5fd4a1aab077.jpg","sourceSize":[280,186],"frame":[600,600],"corners":[[47,14],[229,14],[229,182],[47,182]]};
-fronts["dream-match-94dcf9e2"]={"asset":"/assets/artwork-hires/dream-match-94dcf9e2-collection-f1accfbfd469.jpg","sourceSize":[280,186],"frame":[190,185],"corners":[[89,0],[279,0],[279,185],[89,185]]};
 fronts["chill-out-jazzy-breaks-3b34fc77"]={"asset":"/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-collection-1adc6c2e67ae.jpg","sourceSize":[280,186],"frame":[600,600],"corners":[[63,9],[231,12],[220,181],[31,154]]};
 fronts["rotf-return-of-the-fat-030313-1-a993ef30"]={"asset":"/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-collection-98d1ac9c55ea.jpg","sourceSize":[280,186],"frame":[233,132],"corners":[[28,23],[261,23],[261,155],[28,155]]};
 fronts["94-tape-21d339cb"]={"asset":"/assets/artwork-hires/94-tape-21d339cb-collection-a2d587d589b9.jpg","sourceSize":[280,186],"frame":[1000,638],"corners":[[109,95],[211,95],[222,165],[102,165]]};
@@ -925,6 +924,7 @@ fronts["it-s-a-new-standard-of-the-underground-a6fb755f"]={"asset":"/assets/artw
 fronts["it-s-a-new-standard-of-the-underground-a6fb755f-back"]={"asset":"/assets/artwork-hires/up-above-back-fef8f0277345.jpg","sourceSize":[1200,900],"corners":[[207,76],[1037,77],[1039,802],[177,777]],"frame":[846,720]};
 fronts["good-vibes-only-b93684f6"]={"asset":"/assets/artwork-hires/good-vibes-only-belyni-6adcce318495.jpeg","sourceSize":[1080,1076],"frame":[1071,1071],"corners":[[5,1],[1077,0],[1073,1072],[2,1071]],"alt":"Good Vibes Only　上部にbelyniのシール、赤と黄の盤面"};
 fronts["good-vibes-only-b93684f6-vinyl-magic"]={"asset":"/assets/artwork-hires/good-vibes-only-vinyl-magic-88aca3ff8d05.jpeg","sourceSize":[2000,1994],"frame":[1993,1993],"corners":[[5,2],[1999,0],[1995,1994],[3,1994]],"alt":"Good Vibes Only　上部にVINYL MAGICのシール、緑と黄の盤面"};
+fronts["r-b-joint-day-night-5a79df08-original"]={"asset":"/assets/artwork-hires/day-night-4cd-photo-48282275ae62.jpeg","sourceSize":[810,1080],"frame":[603,817],"corners":[[119,110],[665,115],[719,918],[83,931]],"alt":"4CD版の実物を正面から見た表示"};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

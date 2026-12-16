@@ -3,9 +3,9 @@
   "summary": {
     "works": 197,
     "cover": {
-      "photo_or_original": 178,
-      "missing": 9,
-      "reference_reconstruction": 10
+      "photo_or_original": 177,
+      "missing": 8,
+      "reference_reconstruction": 12
     },
     "release": {
       "day": 117,
@@ -13,8 +13,8 @@
       "unconfirmed": 15,
       "month": 6
     },
-    "reviews": 124,
-    "withoutReview": 73
+    "reviews": 127,
+    "withoutReview": 70
   },
   "works": [
     {
@@ -135,7 +135,8 @@
       "releaseNote": "ROYALTY PRODUCTION MIX CD RYTMC-078。取扱店の案内が7月と8月に分かれるため月未採用。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 17
     },
     {
       "id": "tms07-pete-rock",
@@ -155,7 +156,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット（RYTMC-060）",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "steps-3",
@@ -326,7 +328,8 @@
       "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 3
     },
     {
       "id": "slow-mood-96-bonus-mix-32066566",
@@ -343,7 +346,8 @@
       "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 10
     },
     {
       "id": "higher-level-vol-3-1cbb1e1d",
@@ -370,20 +374,46 @@
       "title": "R&B Joint Day & Night",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork/r-b-joint-day-night-5a79df08-a81c328d9746.webp",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/day-night-4cd-reference-3aada84d1020.png",
       "pixels": [
-        300,
-        300
+        1086,
+        1448
       ],
-      "coverSource": "https://diskunion.net/detail/1001470781",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/day-night-4cd-photo-48282275ae62.jpeg",
       "release": "1997",
       "releasePrecision": "year",
       "releaseSource": "https://mixtapetroopers.blog.fc2.com/blog-entry-1019.html",
       "releaseNote": "掲載カセット版のコレクター資料記載年。別の販売資料に1998年表記もあるため、初出月日未確定。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "coverVariants": [
+        {
+          "label": "4CD版の参考復元。提供原写真からAIで作成。",
+          "cover": "/assets/artwork-hires/day-night-4cd-reference-3aada84d1020.png",
+          "pixels": [
+            1086,
+            1448
+          ]
+        },
+        {
+          "label": "4CD版の提供原写真",
+          "cover": "/assets/artwork-hires/day-night-4cd-photo-48282275ae62.jpeg",
+          "pixels": [
+            810,
+            1080
+          ]
+        },
+        {
+          "label": "カセット版の掲載資料",
+          "cover": "/assets/artwork/r-b-joint-day-night-5a79df08-a81c328d9746.webp",
+          "pixels": [
+            300,
+            300
+          ]
+        }
+      ]
     },
     {
       "id": "cisco-r-b-fair-98-760dbaaf",
@@ -540,7 +570,7 @@
       "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "cassette_insert_photo"
     },
     {
       "id": "substream-8400a912",
@@ -680,7 +710,8 @@
       "releaseNote": "『テイ・トウワ ベスト』の購入者向け応募特典。2001年10月24日は対象CDの発売日。カセットの発送日は未確認。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 15
     },
     {
       "id": "conception-460af379",
@@ -780,7 +811,8 @@
       "releaseNote": "ディスクユニオン掲載CD-R版の発売日。作品名の日付は2003年3月25日。初回頒布日は未確認。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "four-mat-studio-05152003-feeb778a",
@@ -1067,17 +1099,41 @@
       "title": "My Keys",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/my-keys-reference-fc63b5aa15b2.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/my-keys-original-0f3798a856f2.webp",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
-      "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
-      "review": false,
+      "releaseNote": "録音表記07/05/2004。所蔵表の2005年とは区別。発売日は未確認。",
+      "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "printed_tracklist",
+      "coverVariants": [
+        {
+          "label": "My Keys　提供原画像に基づく参考復元",
+          "cover": "/assets/artwork-hires/my-keys-reference-fc63b5aa15b2.png",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "credit": "AIによる参考復元 / 原画像提供 DJ Naoyaman"
+        },
+        {
+          "label": "My Keys　DULO名義とA・B面の曲目を印刷した提供原画像",
+          "cover": "/assets/artwork-hires/my-keys-original-0f3798a856f2.webp",
+          "pixels": [
+            800,
+            801
+          ],
+          "credit": "DJ Naoyaman 提供"
+        }
+      ],
+      "listeningCandidates": 25
     },
     {
       "id": "no-school-rules-9b99c6ec",
@@ -1377,7 +1433,8 @@
       "releaseNote": "所蔵表の2009年と、11、12番に挙がる原盤の発表時期（2011年、2010年）が合いません。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "night-shift-keep-in-music-project-vol-1-d1681259",
@@ -1494,7 +1551,8 @@
       "releaseNote": "旧所蔵記事ではRoyaltyの2010年作品。OUTPUTSTUDIO 05252010の表記があり、頒布日は不明。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 8
     },
     {
       "id": "dream-match-94dcf9e2",
@@ -1502,19 +1560,40 @@
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/dream-match-94dcf9e2-collection-f1accfbfd469.jpg",
+      "cover": "/assets/artwork-hires/dream-match-disc-fe8142407461.jpeg",
       "pixels": [
-        280,
-        186
+        500,
+        501
       ],
-      "coverSource": "https://web.archive.org/web/20210118031346/http://djkiyo.naoyaman.jp/dream-match-dj-kiyo-wdj-mist-the-beat-novelty-2010/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/dream-match-disc-fe8142407461.jpeg",
       "release": "2010-12-11",
       "releasePrecision": "day",
       "releaseSource": "https://web.archive.org/web/20210118031346/http://djkiyo.naoyaman.jp/dream-match-dj-kiyo-wdj-mist-the-beat-novelty-2010/",
       "releaseNote": "福岡・club BASEでの「DADAISM」8周年。前売りチケットでの入場者に先着で配布。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "coverVariants": [
+        {
+          "label": "Dream Match　8THのロゴとDJ二人の名前を配した黒い盤面",
+          "cover": "/assets/artwork-hires/dream-match-disc-fe8142407461.jpeg",
+          "pixels": [
+            500,
+            501
+          ],
+          "credit": "DJ Naoyaman 提供"
+        },
+        {
+          "label": "DADAISM 8周年のフライヤー。2010年12月11日、福岡・club BASE。下部に限定ミックスCDの配布告知。",
+          "cover": "/assets/artwork-hires/dream-match-dadaism-flyer-411c38f7ab20.webp",
+          "pixels": [
+            800,
+            977
+          ],
+          "credit": "DJ Naoyaman 提供"
+        }
+      ],
+      "listeningCandidates": 8
     },
     {
       "id": "september-chill-204241b1",
@@ -1754,7 +1833,8 @@
       "releaseNote": "所蔵者が記す初回プレスの発売日。曲ごとに区切られた再プレスは同じ資料で2013年3月21日。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "healing-basics-4-8384634f",
@@ -1814,7 +1894,8 @@
       "releaseNote": "DVDの先行発売特典として紹介されたライブミックスCD-R。2012年8月18日はLOVEBALLでの公演日で、頒布月日は未確認。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 19
     },
     {
       "id": "melting-body-music-vol-1-336fe7c3",
@@ -1914,7 +1995,8 @@
       "releaseNote": "ROYALTY PRODUCTION MIX CD-R。",
       "review": false,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 5
     },
     {
       "id": "true-school-underground-contemporary-mix-vol-2-609ebdac",
@@ -1934,7 +2016,8 @@
       "releaseNote": "ROYALTY PRODUCTION MIX CD-R。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 9
     },
     {
       "id": "true-school-underground-contemporary-mix-vol-3-87a28efc",
@@ -1954,7 +2037,8 @@
       "releaseNote": "ディスクユニオン掲載CD版の発売月。掲載日付は10月1日。日単位は他資料との照合待ち。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 5
     },
     {
       "id": "year-of-the-dragon-1fb9efe0",
@@ -1974,7 +2058,8 @@
       "releaseNote": "ROYALTY PRODUCTION RYTFP008。",
       "review": false,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 4
     },
     {
       "id": "belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7",
@@ -1994,7 +2079,8 @@
       "releaseNote": "ROYALTY PRODUCTIONの周年MIX CD-R。年のみ確認。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f",
@@ -2114,7 +2200,8 @@
       "releaseNote": "2013年7月14日の盛岡MOTHER「ALL STAR」前売り特典CDとして告知。市販の発売日と制作枚数は未確認。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 16
     },
     {
       "id": "neo-comfort-vol-3-moon-light-32491477",
@@ -2134,7 +2221,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 5
     },
     {
       "id": "neo-comfort-vol-3-5-dawn-4fc5fe44",
@@ -2154,7 +2242,8 @@
       "releaseNote": "ROYALTY PRODUCTION限定MIX CD-R。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 4
     },
     {
       "id": "nippon-raw-cuisine-7b76ae93",
@@ -2254,7 +2343,8 @@
       "releaseNote": "ROYALTY PRODUCTIONのRYTFP016。年のみ確認。",
       "review": false,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "healing-basics-4-5-9bb00519",
@@ -2314,7 +2404,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": false,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 7
     },
     {
       "id": "autumn-madness-9f5ea0be",
@@ -2334,7 +2425,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "fresh-dirty-2-63f469cd",
@@ -2431,7 +2523,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "summer-madness-7836a55f",
@@ -2451,7 +2544,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 8
     },
     {
       "id": "winter-madness-2c0a96d3",
@@ -2509,9 +2603,30 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=109612270",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_with_separate_comparison",
+      "coverVariants": [
+        {
+          "label": "HEADGEAR　Royal Collective公式写真",
+          "cover": "/assets/artwork-hires/headgear-b72e4a57-royal-1a928340d557.jpg",
+          "pixels": [
+            1800,
+            1800
+          ],
+          "credit": "Royal Collective"
+        },
+        {
+          "label": "HEADGEAR　金色の題字と右上にRYTMC-030の赤いシールがある実物",
+          "cover": "/assets/artwork-hires/headgear-collection-cc0ffae1423a.jpeg",
+          "pixels": [
+            800,
+            796
+          ],
+          "credit": "DJ Naoyaman 提供"
+        }
+      ],
+      "listeningCandidates": 27
     },
     {
       "id": "mighty-90-s-beatlogy-vol-3-adc19845",
@@ -2571,7 +2686,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "tone-and-tune-91bd923b",
@@ -2591,7 +2707,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": false,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 3
     },
     {
       "id": "beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2",
@@ -2631,7 +2748,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": false,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 7
     },
     {
       "id": "fresh-dirty-3-7e693e01",
@@ -2751,7 +2869,8 @@
       "releaseNote": "2017年8月は購入特典の告知月。8月18日付のレーベル告知には、5,000円以上の購入で数量限定とあります。個別の配布日は未確認です。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "autumn-madness-2-cf56206f",
@@ -2771,7 +2890,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "good-vibes-only-b93684f6",
@@ -2811,7 +2931,8 @@
           ],
           "credit": "DJ Naoyaman 提供"
         }
-      ]
+      ],
+      "listeningCandidates": 4
     },
     {
       "id": "madlib-trademarksound-series-vol-1-2fa83e59",
@@ -2831,7 +2952,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "madlib-trademarksound-series-vol-2-47da718c",
@@ -2851,7 +2973,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 20
     },
     {
       "id": "neo-comfort-vol-7-0af31797",
@@ -2871,7 +2994,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "hi-tek-trademarksound-series-vol-3-df3576a4",
@@ -2931,7 +3055,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": false,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "back-on-the-trail-1990-1992-4a5b5674",
@@ -3011,7 +3136,8 @@
       "releaseNote": "Crate AlmanacのRoyalty盤CDの年。所蔵記録とも一致。発売月日は未確認。",
       "review": true,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "melting-body-music-vol-3-ea752f0b",
@@ -3031,7 +3157,8 @@
       "releaseNote": "現在表示しているCD版 RCMC003。2020年デジタル版（RCMD002）とは区別。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 17
     },
     {
       "id": "neo-comfort-vol-9-a443f2fc",
@@ -3071,7 +3198,8 @@
       "releaseNote": "Royal Collective掲載のCD版 RCMC001。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 26
     },
     {
       "id": "summer-madness-3-71fdb29b",
@@ -3091,7 +3219,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 1
     },
     {
       "id": "9th-wonder-trademarksound-series-vol-4-5d4f7b10",
@@ -3211,7 +3340,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": false,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 20
     },
     {
       "id": "melting-body-music-vol-4-7f6b51d1",
@@ -3231,7 +3361,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 25
     },
     {
       "id": "neo-comfort-vol-10-8b415b05",
@@ -3251,7 +3382,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "steps2-f33812a1",
@@ -3271,7 +3403,8 @@
       "releaseNote": "Crate Almanacでは「Steps 02」として掲載のRoyalty盤CDの年。2021年に実物の紹介記録もある。",
       "review": false,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 27
     },
     {
       "id": "summer-madness-4-cc892657",
@@ -3291,7 +3424,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": false,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 3
     },
     {
       "id": "autumn-madness-3-08a5f84b",
@@ -3311,7 +3445,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": false,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 15
     },
     {
       "id": "daily-things-jazzy-sport-x-beams-t-e1f9e1ba",
@@ -3331,7 +3466,8 @@
       "releaseNote": "掲載ジャケットのJazzy Sport／ROYALTY PRODUCTION CD版 JSRP-001。初出は2022年2月のBEAMS T購入者限定配信。",
       "review": false,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 5
     },
     {
       "id": "neo-comfort-vol-11-91f4d013",
@@ -3351,7 +3487,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "spring-madness-2-ae6842e8",
@@ -3471,7 +3608,8 @@
       "releaseNote": "Honey RecordsによるCD・デジタル版の同日発売告知。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 35
     },
     {
       "id": "neo-comfort-vol-12-866193f5",
@@ -3531,7 +3669,8 @@
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "erick-sermon-trademarksound-series-vol-8-b28a75e7",
@@ -3591,7 +3730,8 @@
       "releaseNote": "ROYALTY PRODUCTIONのMIX CD-R。販売ページの見出しと本文で日が異なるため月まで。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 2
     },
     {
       "id": "neo-comfort-vol-13-3ebc66a1",
@@ -3651,7 +3791,8 @@
       "releaseNote": "Royal Collectiveの2024年デジタル版。2025年CD版の日付とは区別。",
       "review": false,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "listeningCandidates": 19
     },
     {
       "id": "spring-madness-4-f77c7ca2",

@@ -901,6 +901,8 @@ fronts["onsen-mix-2-cded8db3"]={"asset":"/assets/artwork-hires/onsen-mix-2-cded8
 fronts["the-beatles-beatlogy-78463b84"]={"asset":"/assets/artwork-hires/the-beatles-beatlogy-78463b84-royal-544d7dfc42df.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[269,310],[1526,322],[1745,1448],[77,1459]]};
 fronts["night-shift-keep-in-music-project-vol-1-d1681259"]={"asset":"/assets/artwork-hires/night-shift-keep-in-music-project-vol-1-d1681259-royal-cfc77a99ad37.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[270,194],[1536,194],[1713,1512],[117,1518]]};
 fronts["90s-heritage-pt-2-217c55d6"]={"asset":"/assets/artwork-hires/90s-heritage-pt-2-217c55d6-royal-9a294c70c44b.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[277,216],[1499,214],[1712,1504],[70,1510]]};
+fronts["part-time-rockers-9b25991f"]={"asset":"/assets/artwork-hires/part-time-rockers-9b25991f-royal-e3e349b0243e.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[263,315],[1544,298],[1720,1431],[105,1448]]};
+fronts["ichiro-trademark-sound-mix-535ac59d"]={"asset":"/assets/artwork-hires/ichiro-trademark-sound-mix-535ac59d-naoyaman-9c59eb6f5483.jpg","sourceSize":[300,300],"frame":[270,270],"corners":[[31,16],[299,16],[299,286],[31,286]]};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

@@ -307,7 +307,101 @@
     </section></main>`;
   }
   function archive(){return `<main id="main" class="archive-page wrap">${crumbs([{title:'作品一覧'}])}<section class="page-heading"><p class="eyebrow">THE COLLECTION</p><h1 class="display">MIX ARCHIVE</h1><p>一枚ずつ、聴き直すための棚。<br>DJ Naoyamanの所蔵リスト${sourceCount}件と、調査で加えた${MIXES.length-sourceCount}作品を掲載しています。</p><div class="archive-stats"><span><strong>${num(MIXES.length)}</strong> 掲載ページ</span><span><strong>${num(sourceRows)}</strong> 元リストの収録情報</span><a href="${appUrl('/archive/?type=related')}">うち${relatedCount}件は関連作品の記録</a></div></section><section class="section" aria-label="作品一覧">${catalog()}</section></main>`;}
-  function seriesPage(){const names=[...new Set(MIXES.map(m=>m.series))];return `<main id="main" class="wrap">${crumbs([{title:'シリーズ・レーベル一覧'}])}<section class="page-heading"><p class="eyebrow">ANOTHER WAY INTO THE COLLECTION</p><h1 class="display">SERIES & LABEL</h1><p>同じ名前のもとに集まったミックスを、並べて眺める。<br>作品名のシリーズ表記と、確認済みのレーベルを入口にまとめました。</p></section><div class="series-grid">${names.map(name=>{const ms=MIXES.filter(m=>m.series===name),art=[...ms].sort((a,b)=>Boolean(b.cover)-Boolean(a.cover)).slice(0,2);return `<section class="series-card"><h2>${e(name)}</h2><p>掲載 ${ms.length} 件</p><a href="${appUrl('/archive/')}?series=${encodeURIComponent(name)}" aria-label="${e(name)}の作品一覧"><div class="series-covers">${art.map(m=>`<div class="series-art">${artwork(m)}</div>`).join('')}</div><span class="text-link">このシリーズを見る</span></a></section>`}).join('')}</div></main>`;}
+  function seriesPage(){
+    const names=[...new Set(MIXES.map(m=>m.series))];
+    const rows=names.map((name,index)=>{
+      const works=MIXES.filter(m=>m.series===name).sort(compareReleaseDateNewest);
+      const id='series-'+index;
+      const jackets=works.map(m=>{
+        const title=[m.title,m.subtitle].filter(Boolean).join(' ');
+        const label=name.length>18 && title.toUpperCase().startsWith(name+' ') ? title.slice(name.length+1) : title;
+        return `<a class="series-work" href="${mixUrl(m)}" title="${e(title)}" aria-label="${e(title)}の作品情報">
+          <div class="series-art"><template>${artwork(m)}</template></div>
+          <span class="series-title">${e(label)}</span>
+        </a>`;
+      }).join('');
+      return `<section class="series-card" aria-labelledby="${id}-title">
+        <div class="series-heading"><h2 id="${id}-title">${e(name)}</h2><span>全${works.length}件</span></div>
+        <div class="series-covers" id="${id}">${jackets}</div>
+        <div class="series-actions">
+          <a class="text-link" href="${appUrl('/archive/')}?series=${encodeURIComponent(name)}" aria-label="${e(name)}の作品一覧">このシリーズを見る</a>
+          <div class="series-controls" hidden>
+            <button type="button" aria-controls="${id}" aria-label="${e(name)}の前の作品"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+            <button type="button" aria-controls="${id}" aria-label="${e(name)}の次の作品"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </section>`;
+    }).join('');
+    return `<main id="main" class="wrap">${crumbs([{title:'シリーズ・レーベル一覧'}])}<section class="page-heading"><p class="eyebrow">ANOTHER WAY INTO THE COLLECTION</p><h1 class="display">SERIES & LABEL</h1><p>同じ名前のもとに集まったミックスを、並べて眺める。<br>ジャケットを横に送って、気になる一枚へ。</p></section><div class="series-grid">${rows}</div></main>`;
+  }
+
+  function wireSeries(){
+    const rows=document.querySelectorAll('.series-covers');
+    const saved=history.state?.seriesRows;
+    // Preload the next jacket in either direction without fetching an entire long row.
+    function reveal(item){
+      const template=item?.querySelector('template');
+      if(!template)return;
+      template.replaceWith(template.content);
+      fitJackets(item);
+    }
+    const visible='IntersectionObserver' in window ? new IntersectionObserver(entries=>{
+      for(const {target,intersectionRatio,isIntersecting} of entries){
+        if(!isIntersecting)continue;
+        reveal(target.previousElementSibling);
+        reveal(target);
+        reveal(target.nextElementSibling);
+        target.classList.toggle('partial',intersectionRatio<.95);
+      }
+    },{rootMargin:'420px 0px',threshold:[0,.95]}) : null;
+    for(const row of rows){
+      const controls=row.closest('.series-card').querySelector('.series-controls');
+      const [prev,next]=controls.querySelectorAll('button');
+      const items=row.children;
+      for(const item of items)visible ? visible.observe(item) : reveal(item);
+      const step=()=>items.length>1 ? items[1].getBoundingClientRect().left-items[0].getBoundingClientRect().left : 0;
+      const sync=()=>{
+        const end=row.scrollWidth-row.clientWidth;
+        controls.hidden=end<=1;
+        prev.disabled=row.scrollLeft<=1;
+        next.disabled=row.scrollLeft>=end-1;
+      };
+      // Base each arrow step on the actual jacket spacing, including a partial last step.
+      function move(direction){
+        const width=step();
+        if(!width)return;
+        const position=row.scrollLeft/width;
+        const i=direction>0 ? Math.floor(position+0.02)+1 : Math.ceil(position-0.02)-1;
+        row.scrollTo({left:i*width});
+      }
+      prev.addEventListener('click',()=>move(-1));
+      next.addEventListener('click',()=>move(1));
+      row.addEventListener('scroll',sync,{passive:true});
+      if('ResizeObserver' in window) new ResizeObserver(sync).observe(row);
+      else window.addEventListener('resize',sync);
+      row.addEventListener('keydown',ev=>{
+        if(ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey)return;
+        const current=ev.target.closest('.series-work');
+        if(!current)return;
+        const target={ArrowLeft:current.previousElementSibling,ArrowRight:current.nextElementSibling,
+          Home:items[0],End:items[items.length-1]}[ev.key];
+        if(!target)return;
+        ev.preventDefault();
+        target.focus({preventScroll:true});
+        target.scrollIntoView({block:'nearest',inline:'nearest'});
+      });
+      if(saved?.[row.id])row.scrollTo({left:saved[row.id],behavior:'instant'});
+      sync();
+    }
+    // The async catalog may finish after the browser attempts to restore the page.
+    if(saved && !location.hash)window.scrollTo({top:history.state.seriesY,behavior:'instant'});
+    // Keep each row's position in this history entry when returning from a release.
+    window.addEventListener('pagehide',()=>{
+      const seriesRows=Object.fromEntries([...rows].map(row=>[row.id,row.scrollLeft]));
+      history.replaceState({...history.state,seriesRows,seriesY:window.scrollY},'');
+    });
+  }
+
   function tracksPage(){return `<main id="main" class="wrap">${crumbs([{title:'収録曲索引'}])}<section class="page-heading"><p class="eyebrow">FROM A TRACK TO A MIX</p><h1 class="display">TRACK INDEX</h1><p>曲名やアーティスト名から、その曲が入った一枚へ。<br>曲名とアーティストを記載した${num(namedTracks.length)}項目を索引化しています。同じ表記の曲はまとめて表示します。</p><p class="catalog-caveat">曲名未確認の項目と、A面・全編などの音源ファイルは各作品ページに掲載しています。</p></section><label class="search-field block-search"><span class="visually-hidden">曲名またはアーティスト名を検索</span>${icon('search')}<input id="track-index-search" type="search" placeholder="例　Common、Gang Starr、Resurrection" autocomplete="off"></label><p class="result-count index-count" id="index-count" aria-live="polite"></p><div id="track-index-results" class="track-index-results"></div><nav class="pagination" id="track-pages" aria-label="収録曲索引のページ"></nav></main>`;}
   function trackRow(t,m){
     const search='https://www.whosampled.com/search/?q='+encodeURIComponent(t.artist+' '+t.title);
@@ -556,6 +650,7 @@
   document.querySelector('.menu-toggle').addEventListener('click',function(){const open=this.getAttribute('aria-expanded')!=='true';this.setAttribute('aria-expanded',String(open));this.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');document.getElementById('mobile-nav').classList.toggle('open',open);});
   document.addEventListener('keydown',ev=>{if(ev.key==='Escape'){const button=document.querySelector('.menu-toggle');if(button.getAttribute('aria-expanded')==='true'){button.click();button.focus();}}});
   fitJackets(document);
+  if(PATH==='/series')wireSeries();
   wireCatalog();wireTracks();wireShare();wireStorePhoto();wireJackets();
   if(PATH==='/' && window.initKiyoGallery)window.initKiyoGallery(GALLERY);
   if(location.hash){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{id='';}const target=document.getElementById(id);if(target){if(target.tagName==='DETAILS')target.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));}}

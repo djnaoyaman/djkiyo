@@ -3,9 +3,9 @@
   "summary": {
     "works": 206,
     "cover": {
-      "photo_or_original": 186,
+      "photo_or_original": 185,
       "missing": 6,
-      "reference_reconstruction": 14
+      "reference_reconstruction": 15
     },
     "release": {
       "day": 121,
@@ -17,8 +17,8 @@
       "inscription": 1,
       "announced": 1
     },
-    "reviews": 127,
-    "withoutReview": 79
+    "reviews": 206,
+    "withoutReview": 0
   },
   "works": [
     {
@@ -199,7 +199,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://ameblo.jp/kmdepmd/entry-12337074449.html",
       "releaseNote": "epmdさんが掲載した配信画面のリリース日。記事の投稿日とは分けています。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "digital_listing_and_catalog",
       "artist": "DULO a.k.a DJ KIYO"
@@ -217,7 +217,7 @@
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
       "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -375,7 +375,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/5e43f9b694cf7b0acc88c43e",
       "releaseNote": "Royal Collectiveがカセット版とその直接録音による配信版に記載した原作年。所蔵音源の一部には1997年の記録もある。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition"
     },
@@ -481,7 +481,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1001262127",
       "releaseNote": "掲載画像と同じCD復刻版の発売日。初出カセットは1998年とする所蔵・コレクター資料がある。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -528,22 +528,22 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/artist/6065?nors=1&pageno=7",
       "releaseNote": "ROYALTY004のカセット版の販売資料。2010年の2CD再発とは別。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
     {
       "id": "give-me-a-break-7d1ad41b",
       "title": "GIVE ME A BREAK",
-      "series": "OTHER MIXES",
+      "series": "ROYALTY",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/catalog/give-me-a-break-live-at-la-marchal-front.jpeg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/give-me-a-break-royalty-reference-98c63bbadc4c.webp",
       "pixels": [
-        480,
-        360
+        1480,
+        1062
       ],
-      "coverSource": "https://www.discogs.com/release/25539493",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/catalog/give-me-a-break-live-at-la-marchal-front.jpeg",
       "release": "1999",
       "releasePrecision": "year",
       "releaseSource": "https://mixtapetroopers.blog.fc2.com/blog-entry-725.html",
@@ -588,7 +588,7 @@
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
       "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "cassette_insert_photo"
     },
@@ -668,7 +668,7 @@
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
       "releaseNote": "市販盤ではなくVirgin Megastoreの配布カセット。配布年はコレクターの版資料で1999年、DJ Naoyamanの記録では2001年と異なり、未確定。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -697,13 +697,13 @@
     {
       "id": "primitivism-81a059dd",
       "title": "Primitivism",
-      "series": "OTHER MIXES",
+      "series": "ROYALTY",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
       "cover": "/assets/catalog/primitivism-81a059dd.jpg",
       "pixels": [
-        null,
-        null
+        1280,
+        1761
       ],
       "coverSource": "https://www.planb-online.com/items/128568675",
       "release": "2001",
@@ -751,14 +751,14 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1000397928",
       "releaseNote": "ディスクユニオン掲載の日本盤カセット ROYALTY008。Discogs r8636080は2002年のみ。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition"
     },
     {
       "id": "inspiration-box-cbff62eb",
       "title": "Inspiration Box",
-      "series": "OTHER MIXES",
+      "series": "ROYALTY",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
       "cover": "/assets/catalog/inspiration-box-cbff62eb.jpg",
@@ -771,7 +771,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/5e43f931cf327f50dbb8ff30",
       "releaseNote": "ROYALTY009 カセット版。レーベルの作品年は2002年。販売店の掲載日には2003年の記載もある。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -791,7 +791,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://web.archive.org/web/20210118043124/http://djkiyo.naoyaman.jp/chill-out-jazzy-breaks-dj-kiyo-novelty-2003/",
       "releaseNote": "所蔵者が2003年の配布盤として記録。曲ごとの区切りがない版。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -892,7 +892,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/labels/royalty/",
       "releaseNote": "CD版はCrate AlmanacとDJ Naoyamanの非売品の記録でともに2003年。両資料と所蔵音源名の綴りは「LOUNGIN」。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -912,7 +912,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1001257606",
       "releaseNote": "ディスクユニオン掲載CD-R版の発売日。所蔵記録の2003年は別途確認中。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -932,7 +932,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://ameblo.jp/naoyaman/entry-11448160361.html",
       "releaseNote": "所蔵者の版記録による年。タイトル中の数字は発売日とみなさない。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_with_separate_notes"
     },
@@ -1223,7 +1223,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1000442479",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -1243,7 +1243,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://diskunion.net/detail/1002674603",
       "releaseNote": "ディスクユニオンでは高円寺のセレクトショップ「SAL」開店記念の配布を2004年と紹介。所蔵記録の2006年とは異なる。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1263,7 +1263,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://www.wenod.com/?pid=37717738",
       "releaseNote": "KEMURI PRODUCTIONS MIX CD。日付が確認できた販売資料は再プレス版。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1283,7 +1283,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1000632640",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -1389,7 +1389,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/5e43f32894cf7b7f8188c300",
       "releaseNote": "ROYALTY PRODUCTIONの2CD版。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -1409,7 +1409,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1000473885",
       "releaseNote": "ディスクユニオン掲載CD版の発売日。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1469,7 +1469,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.oricon.co.jp/prof/333464/products/794726/1/",
       "releaseNote": "OCTAVE MIX CD OTCD-2183。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1524,7 +1524,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1000484631",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -1603,7 +1603,7 @@
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
       "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1705,7 +1705,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1001266618",
       "releaseNote": "ディスクユニオン掲載のCD-R版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1746,7 +1746,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/artist/6065?nors=1&pageno=6",
       "releaseNote": "OilworksのMIX CD。Ichiroの元アルバムの発売日とは別。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1826,7 +1826,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1001379932",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -1846,7 +1846,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1001441589",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1906,7 +1906,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://ameblo.jp/kmdepmd/entry-12100909131.html",
       "releaseNote": "所蔵者が記す初回プレスの発売日。曲ごとに区切られた再プレスは同じ資料で2013年3月21日。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 2
@@ -1927,7 +1927,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/5e3ead0094cf7b7b8574efc3",
       "releaseNote": "THE BOOT CONDUCTOR名義のMIX CD RYTMC-022。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
       "artist": "The Boot Conductor",
@@ -1951,7 +1951,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/artists/dj-kiyo/",
       "releaseNote": "10周年パーティーのライブミックスCDの資料年。同名のコンピレーション本編とは別の記録。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -1971,7 +1971,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/artists/dj-kiyo/",
       "releaseNote": "DVDの先行発売特典として紹介されたライブミックスCD-R。2012年8月18日はLOVEBALLでの公演日で、頒布月日は未確認。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 19
@@ -2052,7 +2052,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://www.wenod.com/?pid=54264203",
       "releaseNote": "WENOD掲載CD版の年。作品名の2012年はイベントの年として区別。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -2072,7 +2072,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://www.wenod.com/?gid=1059643&mode=grp&sort=p",
       "releaseNote": "ROYALTY PRODUCTION MIX CD-R。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 5
@@ -2093,7 +2093,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://www.wenod.com/?gid=1059643&mode=grp&sort=p",
       "releaseNote": "ROYALTY PRODUCTION MIX CD-R。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 9
@@ -2114,7 +2114,7 @@
       "releasePrecision": "month",
       "releaseSource": "https://diskunion.net/detail/1001784728",
       "releaseNote": "ディスクユニオン掲載CD版の発売月。掲載日付は10月1日。日単位は他資料との照合待ち。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 5
@@ -2135,7 +2135,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/5e43f1b8c78a536473ed9b83",
       "releaseNote": "ROYALTY PRODUCTION RYTFP008。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 4
@@ -2156,7 +2156,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://diskunion.net/artist/6065?nors=1&pageno=5",
       "releaseNote": "ROYALTY PRODUCTIONの周年MIX CD-R。年のみ確認。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 1
@@ -2217,7 +2217,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.billboard-japan.com/goods/detail/374266",
       "releaseNote": "LAZY WOMAN MUSIC LWM-19。2CDパッケージの発売日。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -2237,7 +2237,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://wenod.shop-pro.jp/?pid=54274712",
       "releaseNote": "LAZY WOMAN MUSIC LWM-19のDisc 2。単独盤ではなく2CDパッケージの発売日。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -2257,7 +2257,7 @@
       "releasePrecision": "month",
       "releaseSource": "https://www.mixcloud.com/TheDoOver/dj-kiyo-live-the-do-over-tokyo-101313/",
       "releaseNote": "主催者がMixcloudで公開した月。東京公演の収録は2013年10月13日。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -2277,7 +2277,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://ameblo.jp/skdmusic/entry-11566838441.html",
       "releaseNote": "2013年7月14日の盛岡MOTHER「ALL STAR」前売り特典CDとして告知。市販の発売日と制作枚数は未確認。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 16
@@ -2420,7 +2420,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/5e3ead36c78a537144d677c9",
       "releaseNote": "ROYALTY PRODUCTIONのRYTFP016。年のみ確認。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 1
@@ -2441,7 +2441,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1006282681",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition",
       "artist": "The Boot Conductor",
@@ -2485,7 +2485,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1006164430",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 7
@@ -2527,7 +2527,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=90687957",
       "releaseNote": "MONEYMAKER INCの初回MIX CD。2017年の再発とは別。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -2584,7 +2584,7 @@
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
       "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "creditBasis": "DJ Naoyaman（所蔵者確認）",
@@ -2668,7 +2668,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://web.archive.org/web/20210125002333/http://djkiyo.naoyaman.jp/novel-attraction-records-3rd-anniversary-dj-kiyo-novelty-2015/",
       "releaseNote": "Novel Attraction Recordsの3周年イベント当日。告知に限定100枚、うち50枚は先着の前売り分と記載。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_with_separate_notes"
     },
@@ -2790,7 +2790,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1007281397",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 3
@@ -2831,7 +2831,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=122326698",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 7
@@ -2852,7 +2852,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=125964091",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -2872,7 +2872,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1007539120",
       "releaseNote": "ディスクユニオン記載のCD版（IWAWAKIFM#18）の発売日。WENODの2017年12月中旬という案内と一致。Royal Collectiveの作品年表記は2018年。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -2932,7 +2932,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=121368812",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -2994,7 +2994,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/labels/royalty/",
       "releaseNote": "Royalty盤CDの資料年。コレクターの記録でも2018年のbelyniとvinyl magicの周年記念盤として紹介される。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "coverVariants": [
@@ -3138,7 +3138,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1007917112",
       "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 1
@@ -3363,7 +3363,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=165314350",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition"
     },
@@ -3383,7 +3383,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=157981682",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition"
     },
@@ -3403,7 +3403,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/61725da59dbfee4565ae4e38",
       "releaseNote": "THE BOOT CONDUCTOR名義のMIX CD RCMC005。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition",
       "artist": "The Boot Conductor",
@@ -3427,7 +3427,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=157048158",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 20
@@ -3490,7 +3490,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/labels/royalty/",
       "releaseNote": "Crate Almanacでは「Steps 02」として掲載のRoyalty盤CDの年。2021年に実物の紹介記録もある。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 27
@@ -3511,7 +3511,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=161070216",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 3
@@ -3532,7 +3532,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=170911741",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 15
@@ -3553,7 +3553,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://banguard.stores.jp/items/66e165ce2514e8047548819f",
       "releaseNote": "掲載ジャケットのJazzy Sport／ROYALTY PRODUCTION CD版 JSRP-001。初出は2022年2月のBEAMS T購入者限定配信。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 5
@@ -3675,7 +3675,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=177537967",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition"
     },
@@ -3695,9 +3695,9 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.honeyrecords.net/blog/2023/03/17/103748",
       "releaseNote": "Honey RecordsによるCD・デジタル版の同日発売告知。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition",
+      "trackSource": "catalog_cd",
       "listeningCandidates": 35
     },
     {
@@ -3736,7 +3736,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://www.wenod.com/?pid=174007680",
       "releaseNote": "WENOD掲載のMIX CD版ジャケット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition"
     },
@@ -3862,7 +3862,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
       "releaseNote": "Royal Collective掲載のデジタル版。掲載写真の物理版の頒布年月日は未確認。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -3882,7 +3882,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://royalcollective.bandcamp.com/album/neo-comfort-138-christmas-edition-2024",
       "releaseNote": "Royal Collectiveの2024年デジタル版。2025年CD版の日付とは区別。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 19
@@ -3943,7 +3943,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/689459159ecd349d33bc6d11",
       "releaseNote": "Royal Collectiveの2周年カセット",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -4062,7 +4062,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/artists/dj-kiyo/",
       "releaseNote": "Nujabes、DJ Ryow、DJ KIYOの名が並ぶCD版の資料年。タイトルの11月30日はイベントの日付で、発売月日は未確認。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -4122,7 +4122,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://tomoyahotel.stores.jp/items/67d0fe50df6a590046ce07cc",
       "releaseNote": "友家ホテルとのコラボレーションCD。一般流通日や発送予定日と初出を混同しない。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
     },
@@ -4142,7 +4142,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/artist/6065?nors=1&pageno=7",
       "releaseNote": "ROYALTY006のカセット版。後年の2CDとは別。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },
@@ -4203,7 +4203,7 @@
       "releasePrecision": "inscription",
       "releaseSource": null,
       "releaseNote": "ジャケットと盤面の日付。発売日は未確認です。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "unconfirmed",
       "releaseLabel": "1999.09.11（盤面表記）",
@@ -4229,7 +4229,7 @@
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
       "releaseNote": "盤面とジャケットに発売日の記載は見当たりません。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "unconfirmed",
       "releaseLabel": "発売時期未確認",
@@ -4254,7 +4254,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://hiphopguide.jp/cgi-local/archives/080japan/409dj/000493.html",
       "releaseNote": "CDの発売日。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "printed_tracklist"
     },
@@ -4275,7 +4275,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://hiphopguide.jp/cgi-local/archives/080japan/409dj/000493.html",
       "releaseNote": "CDの発売日。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "printed_tracklist"
     },
@@ -4296,7 +4296,7 @@
       "releasePrecision": "year",
       "releaseSource": "https://takechas.com/?pid=15045081",
       "releaseNote": "7インチ盤の発売年。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "printed_tracklist"
     },
@@ -4317,7 +4317,7 @@
       "releasePrecision": "month",
       "releaseSource": "https://diskunion.net/detail/1000480420",
       "releaseNote": "販売店2店の記録が一致する発売月。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "store"
     },
@@ -4338,7 +4338,7 @@
       "releasePrecision": "month",
       "releaseSource": "https://tower.jp/artist/413630",
       "releaseNote": "タワーレコードの記録では2011年12月中旬。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "store"
     },
@@ -4359,7 +4359,7 @@
       "releasePrecision": "announced",
       "releaseSource": null,
       "releaseNote": "Royal Collectiveは2026年11月末発売予定と告知。実際の発売日は未確認です。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "printed_tracklist",
       "releaseLabel": "2026.11末（発売予定と告知）",
@@ -4385,7 +4385,7 @@
       "releasePrecision": "day",
       "releaseSource": "https://royalcollective.bandcamp.com/album/blendy",
       "releaseNote": "Royal CollectiveのBandcamp配信日。",
-      "review": false,
+      "review": true,
       "officialProductLinks": 1,
       "trackSource": "label"
     }

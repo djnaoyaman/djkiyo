@@ -124,3 +124,10 @@
 - 公開の原本は docs/data.js、版別の2つのJSON、catalog-updates.json、artwork-hires.js、artwork-fronts.js、release-dates.js、app.js。公開時は launch-config.json の更新日を確認し、リポジトリ直下から python -B scripts/build.py、python -B scripts/validate_launch.py を順に実行する。Node.jsとPython 3を使用する。配信HTML、RSS、サイトマップ、AI向けテキストは同じカタログから出力する。一次資料は content/ に残す。
 - 共有画像を更新したら src/social-revisions.json のキーにベース名、値にJPEGのSHA-256先頭12文字を記録する。固有の規格番号や出典URLなどは src/work-attributes.json。公開前に画像と版を比べる。
 - 現行Googleタグは G-S4MXG0VK42。古いMINA共通タグと別のコンテナは併設しない。src/shell.html の初期化部分に合わせてCSPのハッシュが自動生成される。独自イベントからは検索語を除外。計測先を移行する場合は launch-config.json と docs/analytics.js の両方を更新する。サイトの確認は URL プレフィックス https://djnaoyaman.github.io/djkiyo/ 単位で行う。ホスト直下の robots.txt には sitemap.xml の掲載あり。
+
+## 2026-12-17
+
+- 音楽評を79本追加し、206作品すべての #review に本文、出典、聴き比べを掲載。今後の追加時も、選曲の前後や盤の違いなど、資料から確かめられる具体的な一点を掘る。原盤とミックスで同名曲の版が同じとは限らない。未試聴の音やつなぎは描写せず、聴き取り候補は本文で誰の記録かを明示する。既存稿と着眼点が重ならないかも通読する。
+- 所蔵者の指定で GIVE ME A BREAK（VOLUME FIVE）、Primitivism（ROYALTY007）、Inspiration Box（ROYALTY009）を ROYALTY に分類。SUBSTREAM はカセット版と後年の2CD版を区別する。
+- GIVE ME A BREAK は所蔵者の依頼により提供写真をもとにしたAI参考復元（1480×1062）を表示。元写真（480×360）を別に保持。正面補正は元写真だけに適用。人物・細かい文字の照合や転記には復元画像を使わない。
+- HONEY RECORDS 10TH ANNIVERSARY MIX は Honey Records 公式の[CD版](https://www.honeyrecords.net/items/71934647)と[配信版](https://www.honeyrecords.net/items/71936629)を照合。全35曲をCD版の表記で収録。32番は公式のKeishoを採用。epmdさんのK-SHOW表記を含む35件のメモは元のまま残し、索引に重ねて入れない。

@@ -2,7 +2,7 @@
 
 > DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-16 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,586件、同じ表記をまとめると3,488項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-17 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,621件、同じ表記をまとめると3,523項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -43,6 +43,8 @@ A面は娘のROWAN、B面は父のDULO BEATSことDJ KIYO。親子がそれぞ�
 
 Royal Collectiveは2026年11月末発売予定と告知。実際の発売日は未確認です。
 
+[音楽評「お父さんのほうが、三十四秒長い」](https://djnaoyaman.github.io/djkiyo/mixes/lucky-cat-special/#review)
+
 収録曲（全曲確認済み）
 
 - A1　ROWAN — Cap
@@ -72,6 +74,8 @@ The Boot Conductor ／ 2026.10.30 ／ 配信
 JamalとSlum Village、OutkastとThe Alchemist、J DillaとAngela Winbush。The Boot Conductorが3組のブレンドを1曲ずつ、BPMを添えて公開しました。
 
 Royal CollectiveのBandcamp配信日。
+
+[音楽評「ジャマルの十二インチに、もう一溝」](https://djnaoyaman.github.io/djkiyo/mixes/blendy/#review)
 
 収録曲（全曲確認済み）
 
@@ -438,6 +442,8 @@ DJ Naoyamanの所蔵リストに残る「シシュウブギウギMIX」。2025�
 
 Royal Collectiveの2周年カセット
 
+[音楽評「チュニジアに三十九秒」](https://djnaoyaman.github.io/djkiyo/mixes/mix-6b92bb98/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Charlie Parker — A Night In Tunisia
@@ -472,6 +478,8 @@ DJ KIYO ／ 2025 ／ CD
 DJ Naoyamanの所蔵リストに残る「ONSEN MIX #2」。2025年の記録として、曲単位のエントリ22件を掲載しています。
 
 友家ホテルとのコラボレーションCD。一般流通日や発送予定日と初出を混同しない。
+
+[音楽評「二曲目と、後ろから二曲目」](https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -540,6 +548,8 @@ DJ KIYO ／ 2024.12.01 ／ 配信
 『NEO Comfort』のクリスマス編。配信とCDの公式情報に、epmdさんの記録にある19曲の候補を加えました。
 
 Royal Collectiveの2024年デジタル版。2025年CD版の日付とは区別。
+
+[音楽評「六曲ぶん、そっくり入れ替える」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/#review)
 
 曲別索引への掲載なし。
 
@@ -622,6 +632,8 @@ DJ KIYO ／ 2024.09.27 ／ CD
 DJ Naoyamanの所蔵リストに残る「DAILY THINGS [ jazzy sport x beams t ]」。2022年の記録として、曲単位のエントリ26件を掲載しています。うち5件は曲名の照合が必要です。
 
 掲載ジャケットのJazzy Sport／ROYALTY PRODUCTION CD版 JSRP-001。初出は2022年2月のBEAMS T購入者限定配信。
+
+[音楽評「パーカを買った人が先に聴けた「Remind Me」」](https://djnaoyaman.github.io/djkiyo/mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -781,6 +793,8 @@ DJ KIYO ／ 2024 ／ 配信
 
 Royal Collective掲載のデジタル版。掲載写真の物理版の頒布年月日は未確認。
 
+[音楽評「五曲目のあとで、ひっくり返す」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/#sources)
@@ -832,6 +846,8 @@ DJ KIYO ／ 2023.10.10 ／ CD・配信
 DJ Naoyamanの所蔵リストに残る「End OF SUMMER 2023」。2023年の記録として、曲単位のエントリ28件を掲載しています。
 
 WENOD掲載のMIX CD版ジャケット
+
+[音楽評「二〇二三年の夏、途中で二〇〇七年」](https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-2023-2d1aa483/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -915,6 +931,8 @@ DJ KIYO ／ 2023.04.28 ／ CD
 
 WENOD掲載のMIX CD版ジャケット
 
+[音楽評「針を戻すなら、五曲ぶん」](https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Domo Genesis — The Most Subtle Flex Ever
@@ -942,14 +960,52 @@ WENOD掲載のMIX CD版ジャケット
 
 ### [HONEY RECORDS 10TH ANNIVERSARY MIX](https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/)
 
-DJ KIYO ／ 2023.03.17 ／ 形式未確認
+DJ KIYO ／ 2023.03.17 ／ CD・配信
 シリーズ　OTHER MIXES
 
-HONEY RECORDSの10周年を記念したミックス。epmdさんの曲目メモにはYotaroからYasu-Pacinoまで35項目が並びます。
+Honey Recordsの10周年盤。YotaroからYasu-Pacinoまで全35曲。27曲目の「098 Asiana Rappi」に続いて、すぐさま同曲のIll Sugiによるリミックスが来ます。
 
 Honey RecordsによるCD・デジタル版の同日発売告知。
 
-曲別索引への掲載なし。
+[音楽評「「098」の次も「098」」](https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/#review)
+
+収録曲（全曲確認済み）
+
+- 1　Yotaro — Turnin'up
+- 2　Catharsiz feat. Gosekky — The Beginning 柏倉隆史&中村圭作 remix
+- 3　Catharsiz — No Sun
+- 4　Ill Sugi — chidori
+- 5　Yasu-Pacino x Ritto — Hau High
+- 6　Yotaro — fluent
+- 7　Phat Mellowz West — S/T
+- 8　Ill Sugi — bunbochou
+- 9　grooveman Spot — Untitled No.18
+- 10　grooveman Spot — Untitled No.11
+- 11　Ill Sugi x Yasu-Pacino — luck
+- 12　Denim — De 2 Kan
+- 13　Yotaro — Departure
+- 14　Phat Mellowz West — Talk 2 U
+- 15　Yotaro — comfortable
+- 16　Yotaro — Lonely Night
+- 17　Catharsiz — Real Time
+- 18　Yotaro — Twilight Time
+- 19　Yotaro — Weird World pt.2
+- 20　Catharsiz — Skitt
+- 21　SIM Bros. — No Evil
+- 22　grooveman Spot — Untitled No.14
+- 23　Yasu-Pacino — untitled
+- 24　grooveman Spot — Untitled No.13
+- 25　grooveman Spot — Untitled No.19
+- 26　Yasu-Pacino feat. Keisaku Nakamura&Yotaro — City Mind
+- 27　Yasu-Pacino x Ritto — 098 Asiana Rappi
+- 28　Yasu-Pacino x Ritto — 098 Asiana Rappi Illsugi Remix
+- 29　Yasu-Pacino feat. ISSUGI&仙人掌 — Atavistic
+- 30　Budamunk — Light
+- 31　Catharsiz — Groove Rotation
+- 32　Yotaro feat. Keisho — All free
+- 33　Yasu-Pacino feat. Budamunk&Keisaku Nakamura — somewhere
+- 34　Yotaro — like this
+- 35　Yasu-Pacino feat. Keisaku Nakamura — 40days
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/#sources)
 
@@ -1006,6 +1062,8 @@ DJ KIYO ／ 2022.10.28 ／ CD・配信
 DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS 3」。2022年の記録として、曲単位のエントリ25件を掲載しています。うち15件は曲名の照合が必要です。
 
 WENOD掲載のMIX CD版ジャケット
+
+[音楽評「去年出た、九〇年代のマッドリブ」](https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-3-08a5f84b/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -1192,6 +1250,8 @@ DJ Naoyamanの所蔵リストに残る「BARBER SHOP FLAVOR」。2021年の記�
 
 WENOD掲載のMIX CD版ジャケット
 
+[音楽評「いつもの、十四番で」](https://djnaoyaman.github.io/djkiyo/mixes/barbar-shop-flavor-95b7740c/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Blu & Exile — The Feeling
@@ -1266,6 +1326,8 @@ DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 4」。2021年の記録�
 
 WENOD掲載のMIX CD版ジャケット
 
+[音楽評「お父さんのキャデラックで、スヌープの早口を」](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-4-cc892657/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Snoop Dogg — I've Been Looking For You feat.Eric Jaye
@@ -1320,6 +1382,8 @@ DJ Naoyamanの所蔵リストに残る「FRESH&DIRTY 4」。2021年の記録と�
 
 WENOD掲載のMIX CD版ジャケット
 
+[音楽評「ドクター・ドレーを一人、書き足してみる」](https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-4-5a07af05/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　213 — Keep It Gangsta
@@ -1358,6 +1422,8 @@ DJ KIYO ／ 2021.02.10 ／ CD・カセット
 DJ Naoyamanの所蔵リストに残る「J DILLA DEDICATION MIX ʻWEʼRE YANCY CHILDRENʼ (RE-ISSUE)」。2021年の記録として、曲単位のエントリ27件を掲載しています。うち20件は曲名の照合が必要です。
 
 WENOD掲載のMIX CD版ジャケット
+
+[音楽評「ピート・ロックのミックスを後ろから拾う」](https://djnaoyaman.github.io/djkiyo/mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -1438,6 +1504,8 @@ DJ Naoyamanの所蔵リストに残る「Healing Basics 5」。2021年の記録�
 
 THE BOOT CONDUCTOR名義のMIX CD RCMC005。
 
+[音楽評「ジャネットを探すなら、ハーブ・アルパートのところへ」](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Patti Austin — Stop, Look, Listen
@@ -1470,6 +1538,8 @@ DJ KIYO ／ 2021 ／ CD
 『STEPS』第2作。公式発表の参加者名と、epmdさんが聴き取った27項目を別々に掲載しています。
 
 Crate Almanacでは「Steps 02」として掲載のRoyalty盤CDの年。2021年に実物の紹介記録もある。
+
+[音楽評「ディラがビートを作らない、真ん中の一曲」](https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/#review)
 
 曲別索引への掲載なし。
 
@@ -1834,6 +1904,8 @@ DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 2」。2019年の記録�
 
 ディスクユニオン掲載のCD版
 
+[音楽評「六分二十秒のクッキン・ソウル」](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Med — Serious
@@ -2096,6 +2168,8 @@ DJ KIYO ／ 2018 ／ CD
 
 Royalty盤CDの資料年。コレクターの記録でも2018年のbelyniとvinyl magicの周年記念盤として紹介される。
 
+[音楽評「ブラウンシュガー、黒砂糖、それからパイ」](https://djnaoyaman.github.io/djkiyo/mixes/good-vibes-only-b93684f6/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Kidaf — In The Air feat.Shuko
@@ -2129,6 +2203,8 @@ DJ KIYO ／ 2017.12.27 ／ CD
 DJ Naoyamanの所蔵リストに残る「FRESH&DIRTY 3」。2017年の記録として、曲単位のエントリ29件を掲載しています。
 
 WENOD掲載のMIX CD版ジャケット
+
+[音楽評「BJ・ザ・シカゴ・キッドの、掛け持ちの上手さ」](https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-3-7e693e01/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -2173,6 +2249,8 @@ IWAWAKI FMの第18弾。WENODの入荷案内とディスクユニオンの発売
 
 ディスクユニオン記載のCD版（IWAWAKIFM#18）の発売日。WENODの2017年12月中旬という案内と一致。Royal Collectiveの作品年表記は2018年。
 
+[音楽評「バハマディアのところで、兄が弟を待っていた」](https://djnaoyaman.github.io/djkiyo/mixes/iwawaki-fm-18-fc3541a1/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　DJ KIYO & Wisesensei — Intro
@@ -2214,6 +2292,8 @@ DULO a.k.a DJ KIYO ／ 2017.12.12 ／ 配信
 DULO a.k.a DJ KIYOのクリスマスEP。「angels sing」で始まり、最後の曲は「goodnight」。
 
 epmdさんが掲載した配信画面のリリース日。記事の投稿日とは分けています。
+
+[音楽評「「oh paul」の二分三十九秒を、ちょっと拝借」](https://djnaoyaman.github.io/djkiyo/mixes/cristmas-ep-9a6c1ea3/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -2272,6 +2352,8 @@ DJ Naoyamanの所蔵リストに残る「DUSK TILL DAWN」。2017年の記録と
 
 WENOD掲載のMIX CD版ジャケット
 
+[音楽評「カンパニー・フロウの次にビギーを呼ぶ」](https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Willie Evans Jr. — Gamma Whip
@@ -2300,6 +2382,8 @@ DJ KIYO ／ 2017.09.20 ／ MIX CD
 A June & J Beat「Into The New World」から始まる全21曲。冒頭の五曲は、レーベルの10周年特典盤『Through The Seasons』にも、順番を変えて15〜19曲目に収録されています。
 
 WENOD掲載のMIX CD版ジャケット
+
+[音楽評「夏と冬、二曲挟んでひとつ前へ」](https://djnaoyaman.github.io/djkiyo/mixes/smooth-sailing-c4d79517/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -2466,6 +2550,8 @@ DJ KIYO ／ 2016.12.29 ／ CD
 DJ Naoyamanの所蔵リストに残る「TONE AND TUNE」。2016年の記録として、曲単位のエントリ22件を掲載しています。うち6件は曲名の照合が必要です。
 
 ディスクユニオン掲載のCD版
+
+[音楽評「十三曲入りのアルバムの、十五曲目を探す」](https://djnaoyaman.github.io/djkiyo/mixes/tone-and-tune-91bd923b/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -2779,6 +2865,8 @@ DJ KIYOとDJ FUJIに30分ずつ。Novel Attraction Recordsが3周年に用意し
 
 Novel Attraction Recordsの3周年イベント当日。告知に限定100枚、うち50枚は先着の前売り分と記載。
 
+[音楽評「ジェイ・ディーの次にいた人たち」](https://djnaoyaman.github.io/djkiyo/mixes/3-years-anniversary-mix-72b91f7c/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/3-years-anniversary-mix-72b91f7c/#sources)
@@ -2791,6 +2879,8 @@ DJ KIYO ／ 2015.06.13 ／ CD
 DJ Naoyamanの所蔵リストに残る「FRESH&DIRTY 2」。2015年の記録として、曲単位のエントリ24件を掲載しています。
 
 MONEYMAKER INCの初回MIX CD。2017年の再発とは別。
+
+[音楽評「「Shame」をかけても、まだ帰れない」](https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-2-63f469cd/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -2974,6 +3064,8 @@ DJ Naoyamanの所蔵リストに残る「Healing Basics 4.5」。2014年の記�
 
 ディスクユニオン掲載のCD版
 
+[音楽評「スティーヴィーは何曲でしょう」](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Al Green — Jesus Is Waiting
@@ -3006,6 +3098,8 @@ DJ Naoyamanの所蔵リストに残る「Time Flies」。2014年の記録とし�
 
 ディスクユニオン掲載のCD版
 
+[音楽評「十二曲目、ちょっと出来すぎです」](https://djnaoyaman.github.io/djkiyo/mixes/time-files-11493c46/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Knxwledge — Intro-Wngs
@@ -3035,6 +3129,8 @@ DJ KIYO ／ 2014 ／ CD
 DJ Naoyamanの所蔵リストに残る「BEFORE AFTER」。2014年の記録として、曲単位のエントリ22件を掲載しています。うち2件は曲名の照合が必要です。
 
 ROYALTY PRODUCTIONのRYTFP016。年のみ確認。
+
+[音楽評「差出人はデヴィッド・ボウイ」](https://djnaoyaman.github.io/djkiyo/mixes/before-after-d17668c5/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -3160,6 +3256,8 @@ DJ KIYO ／ 2013.11 ／ 配信
 2013年10月13日の東京公演から、DJ KIYOのセットを主催者が翌月に公開。東京の名入りの赤いMixcloud版と、緑のロゴのSoundCloud版で、配信画像にも違いがあります。
 
 主催者がMixcloudで公開した月。東京公演の収録は2013年10月13日。
+
+[音楽評「誰がかけるか、何をかけるか」](https://djnaoyaman.github.io/djkiyo/mixes/live-at-the-do-over-tokyo-2013-10-13-b1faed24/#review)
 
 曲別索引への掲載なし。
 
@@ -3334,6 +3432,8 @@ DJ Naoyamanの所蔵リストに残る「Lazy Replay」。2013年の記録とし
 
 LAZY WOMAN MUSIC LWM-19。2CDパッケージの発売日。
 
+[音楽評「夕暮れのひとつ前には、いつもBUSHMIND」](https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-149d5673/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-149d5673/#sources)
@@ -3346,6 +3446,8 @@ DJ KIYO ／ 2013.03.20 ／ 形式未確認
 DJ Naoyamanの所蔵リストに残る「LAZY REPLAY mixed by DJ KIYO」。2013年の記録として、曲単位のエントリ34件を掲載しています。
 
 LAZY WOMAN MUSIC LWM-19のDisc 2。単独盤ではなく2CDパッケージの発売日。
+
+[音楽評「ベッドルームの時計はあてにならない」](https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-mixed-by-dj-kiyo-b70b0755/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -3448,6 +3550,8 @@ DJ Naoyamanの所蔵リストに残る「OILWORKS TECHNICS MIX 2012」。2012年
 
 WENOD掲載CD版の年。作品名の2012年はイベントの年として区別。
 
+[音楽評「一曲わかると、別のレーベルに着いた」](https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 3　Luisterwaar — Royal Flush
@@ -3462,6 +3566,8 @@ DJ KIYO ／ 2013 ／ 形式未確認
 DJ Naoyamanの所蔵リストに残る「belyni 9th ANNIVERSARY 2013 SUMMER JAM MIX」。2013年の記録として、曲単位のエントリ20件を掲載しています。うち2件は曲名の照合が必要です。
 
 ROYALTY PRODUCTIONの周年MIX CD-R。年のみ確認。
+
+[音楽評「夏の行き先はバハマに決まった」](https://djnaoyaman.github.io/djkiyo/mixes/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -3494,6 +3600,8 @@ DJ KIYO ／ 2013 ／ CD
 2013年7月14日、盛岡MOTHERの「ALL STAR」で配布されたミックス。ト音記号の盤面と当日のフライヤー、epmdさんが挙げた16曲の候補を掲載しています。
 
 2013年7月14日の盛岡MOTHER「ALL STAR」前売り特典CDとして告知。市販の発売日と制作枚数は未確認。
+
+[音楽評「盛岡の十三番が気になる」](https://djnaoyaman.github.io/djkiyo/mixes/moriocan-bootleg-mix-9c2f712f/#review)
 
 曲別索引への掲載なし。
 
@@ -3709,6 +3817,8 @@ DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MI
 
 ディスクユニオン掲載CD版の発売月。掲載日付は10月1日。日単位は他資料との照合待ち。
 
+[音楽評「おしまいの一曲で、B面が始まる」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Apollo Brown — Anotha One
@@ -3777,6 +3887,8 @@ DJ KIYO ／ 2012.07.27 ／ CD
 
 所蔵者が記す初回プレスの発売日。曲ごとに区切られた再プレスは同じ資料で2013年3月21日。
 
+[音楽評「「Rewind」の入った盤をひっくり返すと」](https://djnaoyaman.github.io/djkiyo/mixes/freak-10th-anniversary-mix-a62e4c41/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Eliot Lipp — The Rabbit (Intro.)
@@ -3836,6 +3948,8 @@ DJ Naoyamanの所蔵リストに残る「Healing Basics 4」。2012年の記録�
 
 THE BOOT CONDUCTOR名義のMIX CD RYTMC-022。
 
+[音楽評「マイケルの出番は、もう二曲あと」](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Earth Wind & Fire — Can't Hide Love
@@ -3864,6 +3978,8 @@ DJ KIYO ／ 2012 ／ CD
 
 10周年パーティーのライブミックスCDの資料年。同名のコンピレーション本編とは別の記録。
 
+[音楽評「中野の金曜、十三曲の外にいる人」](https://djnaoyaman.github.io/djkiyo/mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/#sources)
@@ -3877,6 +3993,8 @@ DJ KIYO ／ 2012 ／ CD-R
 
 DVDの先行発売特典として紹介されたライブミックスCD-R。2012年8月18日はLOVEBALLでの公演日で、頒布月日は未確認。
 
+[音楽評「ダムの二曲に挟まれた、ピート・ロックとオディシー」](https://djnaoyaman.github.io/djkiyo/mixes/link-premiere-party-live-mix-73635c2a/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/link-premiere-party-live-mix-73635c2a/#sources)
@@ -3889,6 +4007,8 @@ DJ KIYO ／ 2012 ／ 再発CD・再発配信
 DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち6件は曲名の照合が必要です。
 
 ROYALTY PRODUCTION MIX CD-R。
+
+[音楽評「プラネット・エイジアにもう一度会うには」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -3920,6 +4040,8 @@ DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MI
 
 ROYALTY PRODUCTION MIX CD-R。
 
+[音楽評「十九番と、空欄の二十番」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 2　MED — Ain't Bragging(feat. Guilty Simpson)
@@ -3942,6 +4064,8 @@ DJ KIYO ／ 2012 ／ CD
 DJ Naoyamanの所蔵リストに残る「YEAR OF THE DRAGON」。2012年の記録として、曲単位のエントリ49件を掲載しています。うち4件は曲名の照合が必要です。
 
 ROYALTY PRODUCTION RYTFP008。
+
+[音楽評「ディラが曲名から出てくるまで」](https://djnaoyaman.github.io/djkiyo/mixes/year-of-the-dragon-1fb9efe0/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -4000,6 +4124,8 @@ DJ KIYO ／ 2011.12 ／ 7インチ
 朝もやで始まり、ひっくり返すと日が沈む。Lazy Woman Musicから300枚限定で出た、DJ KIYOの7インチです。
 
 タワーレコードの記録では2011年12月中旬。
+
+[音楽評「裏返すのに三曲かかる七インチ」](https://djnaoyaman.github.io/djkiyo/mixes/asamoya-mr-sunset/#review)
 
 収録曲（全曲確認済み）
 
@@ -4062,6 +4188,8 @@ DJ Naoyamanの所蔵リストに残る「Urban Next」。2011年の記録とし�
 
 ディスクユニオン掲載のCD版
 
+[音楽評「Reynard Silvaを五曲、どこに置くか」](https://djnaoyaman.github.io/djkiyo/mixes/urban-next-d24b12a5/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Uness — Nothing Else Matters
@@ -4104,6 +4232,8 @@ DJ Naoyamanの所蔵リストに残る「ICHIRO TRADEMARK SOUND MIX」。2011年
 
 OilworksのMIX CD。Ichiroの元アルバムの発売日とは別。
 
+[音楽評「「chad」のところに、もうひとり」](https://djnaoyaman.github.io/djkiyo/mixes/ichiro-trademark-sound-mix-535ac59d/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　ICHIRO_ — sun dong yeol
@@ -4143,6 +4273,8 @@ DJ KIYO ／ 2011.05.19 ／ CD
 DJ Naoyamanの所蔵リストに残る「Remix Ep Fresh & Dirty Vol.1」。2011年の記録として、曲単位のエントリ10件を掲載しています。
 
 ディスクユニオン掲載のCD版
+
+[音楽評「三月と五月の「Roc Boys」」](https://djnaoyaman.github.io/djkiyo/mixes/remix-ep-fresh-dirty-vol-1-a615e2bc/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -4313,6 +4445,8 @@ DJ Naoyamanの所蔵リストに残る「THEY COMEOUT FROM THEIR SPACE」。2010
 
 ディスクユニオン掲載のCD-R版
 
+[音楽評「夜と朝で、リミックス係が替わる」](https://djnaoyaman.github.io/djkiyo/mixes/they-comeout-from-their-space-8d340cff/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/they-comeout-from-their-space-8d340cff/#sources)
@@ -4367,6 +4501,8 @@ DJ KIYO ／ 2010.09.03 ／ CD
 DJ Naoyamanの所蔵リストに残る「Urban-Eskimo」。1998年の記録として、曲単位のエントリ23件を掲載しています。
 
 掲載画像と同じCD復刻版の発売日。初出カセットは1998年とする所蔵・コレクター資料がある。
+
+[音楽評「マントロニクスには歌を、ラティファにはピアノを」](https://djnaoyaman.github.io/djkiyo/mixes/urban-eskimo-79aa306c/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -4465,6 +4601,8 @@ DJ KIYO ／ 2010.08.19 ／ 形式未確認
 DJ Naoyamanの所蔵リストに残る「Maintain The Focus」。2003年の記録として、曲単位のエントリ26件を掲載しています。うち1件は曲名の照合が必要です。
 
 ディスクユニオン掲載CD-R版の発売日。所蔵記録の2003年は別途確認中。
+
+[音楽評「モブ・ディープを挟んで、ドゥームが持ち場を替える」](https://djnaoyaman.github.io/djkiyo/mixes/maintain-the-focus-104638e9/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -4742,6 +4880,8 @@ DJ Naoyamanの所蔵リストに残る「Night Shift -Keep In Music Project Vol.
 
 ディスクユニオン掲載のCD版
 
+[音楽評「二枚とも、いちばん内側」](https://djnaoyaman.github.io/djkiyo/mixes/night-shift-keep-in-music-project-vol-1-d1681259/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 2　Hubert Daviz — Sunset Light
@@ -4782,6 +4922,8 @@ Coffee & Cigarettes Band / DULO a.k.a DJ KIYO ／ 2009.04 ／ 12インチ
 
 販売店2店の記録が一致する発売月。
 
+[音楽評「キャプテン・プラネットと背中合わせ」](https://djnaoyaman.github.io/djkiyo/mixes/jazz-loves-dub-ep/#review)
+
 収録曲（全曲確認済み）
 
 - A1　Coffee & Cigarettes Band — Lights
@@ -4799,6 +4941,8 @@ DJ KIYO ／ 2009.01.14 ／ 形式未確認
 DJ Naoyamanの所蔵リストに残る「The BASIS」。2009年の記録として、曲単位のエントリ25件を掲載しています。
 
 OCTAVE MIX CD OTCD-2183。
+
+[音楽評「ドンを二曲、レコードは何枚いるか」](https://djnaoyaman.github.io/djkiyo/mixes/the-basis-fe04a32f/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -4880,6 +5024,8 @@ DJ KIYO ／ 2008.07.23 ／ 形式未確認
 DJ Naoyamanの所蔵リストに残る「Underground Railroad 4 "East Coastin'"」。2008年の記録として、曲単位のエントリ23件を掲載しています。
 
 ディスクユニオン掲載CD版の発売日。
+
+[音楽評「二曲目と九曲目のラジオ番組」](https://djnaoyaman.github.io/djkiyo/mixes/underground-railroad-4-east-coastin-0e7de963/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -4978,6 +5124,8 @@ DJ KIYO ／ 2008 ／ 2CD
 DJ Naoyamanの所蔵リストに残る「Smooth Operator」。2008年の記録として、曲単位のエントリ32件を掲載しています。
 
 ROYALTY PRODUCTIONの2CD版。
+
+[音楽評「シャーデーの十曲目は動かさない」](https://djnaoyaman.github.io/djkiyo/mixes/smooth-operator-ef572605/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -5096,6 +5244,8 @@ DULO a.k.a DJ KIYOが2007年に出した2枚のアルバムから、片面に1�
 
 7インチ盤の発売年。
 
+[音楽評「マスタリングの人が、裏面に出てくる」](https://djnaoyaman.github.io/djkiyo/mixes/higher-than-ever/#review)
+
 収録曲（全曲確認済み）
 
 - A1　DULO a.k.a DJ KIYO — Higher Than Ever
@@ -5111,6 +5261,8 @@ DJ KIYO ／ 2007.11.17 ／ CD
 DJ Naoyamanの所蔵リストに残る「Bastard Jazz Presents... "hear no evil, see no evil, speak no evil."」。2007年の記録として、曲単位のエントリ17件を掲載しています。
 
 ディスクユニオン掲載のCD版
+
+[音楽評「「Everyday」の間に十三曲」](https://djnaoyaman.github.io/djkiyo/mixes/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -5143,6 +5295,8 @@ DULO a.k.a DJ KIYO ／ 2007.09.22 ／ CD
 
 CDの発売日。
 
+[音楽評「マイルスと二度、待ち合わせる」](https://djnaoyaman.github.io/djkiyo/mixes/billion-way-of-listen/#review)
+
 収録曲（全曲確認済み）
 
 - 1　DULO a.k.a DJ KIYO — Through the chaos
@@ -5166,6 +5320,8 @@ DULO a.k.a DJ KIYO ／ 2007.03.24 ／ CD
 「Truth Finder」で始まるDULO a.k.a DJ KIYOのファーストアルバム。全11曲のインストゥルメンタルを自ら制作し、Output Studioでミックスしました。
 
 CDの発売日。
+
+[音楽評「三曲目に誰を呼ぶか」](https://djnaoyaman.github.io/djkiyo/mixes/million-way-of-listen/#review)
 
 収録曲（全曲確認済み）
 
@@ -5289,6 +5445,8 @@ DJ Naoyamanの所蔵リストに残る「Part Time Rockers」。2006年の記録
 
 ディスクユニオン掲載のCD版
 
+[音楽評「二本の川を飛び越して」](https://djnaoyaman.github.io/djkiyo/mixes/part-time-rockers-9b25991f/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 2　I Roy — Sidewalk Killer
@@ -5407,6 +5565,8 @@ DJ KIYO ／ 2006 ／ 形式未確認
 DJ Naoyamanの所蔵リストに残る「Tight Vol.12 / DJ KIYO」。2006年の記録として、曲単位のエントリ25件を掲載しています。うち4件は曲名の照合が必要です。
 
 KEMURI PRODUCTIONS MIX CD。日付が確認できた販売資料は再プレス版。
+
+[音楽評「七曲目のカッコから出てくる人」](https://djnaoyaman.github.io/djkiyo/mixes/tight-vol-12-dj-kiyo-1d28e086/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -5628,6 +5788,8 @@ DJ KIYO ／ 2004 ／ 形式未確認
 
 ディスクユニオンでは高円寺のセレクトショップ「SAL」開店記念の配布を2004年と紹介。所蔵記録の2006年とは異なる。
 
+[音楽評「ピアノの椅子が替わるところ」](https://djnaoyaman.github.io/djkiyo/mixes/sal-95ee0d3a/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 2　Mice Parade — The Good Red Road
@@ -5667,6 +5829,8 @@ DJ KIYO ／ 2003 ／ CD
 タイトルを書いた罫線入りのシールと、赤いROYALTYのロゴ。所蔵者によると、この2003年の配布盤は曲ごとの頭出しができない仕様です。
 
 所蔵者が2003年の配布盤として記録。曲ごとの区切りがない版。
+
+[音楽評「EPMDのひとつ手前は誰ですか」](https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/#review)
 
 曲別索引への掲載なし。
 
@@ -5734,6 +5898,8 @@ DJ KIYO ／ 2003 ／ CD-R
 
 CD版はCrate AlmanacとDJ Naoyamanの非売品の記録でともに2003年。両資料と所蔵音源名の綴りは「LOUNGIN」。
 
+[音楽評「28分のあたりで、裏返したくなるか」](https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/#sources)
@@ -5747,6 +5913,8 @@ DJ KIYO ／ 2003 ／ Cassette
 
 所蔵者の版記録による年。タイトル中の数字は発売日とみなさない。
 
+[音楽評「そのスクラッチ、どっちのDJだろう」](https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/#sources)
@@ -5759,6 +5927,8 @@ DJ KIYO ／ 2002.06.01 ／ Cassette
 DJ Naoyamanの所蔵リストに残る「CONCEPTION」。2002年の記録として、全編・面別などの音源ファイル4件を掲載しています。
 
 ディスクユニオン掲載の日本盤カセット ROYALTY008。Discogs r8636080は2002年のみ。
+
+[音楽評「Nightsの頭に、発音しないKがつく」](https://djnaoyaman.github.io/djkiyo/mixes/conception-460af379/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -5803,11 +5973,13 @@ DJ Naoyamanの所蔵リストに残る「CONCEPTION」。2002年の記録とし�
 ### [Inspiration Box](https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/)
 
 DJ KIYO ／ 2002 ／ Cassette
-シリーズ　OTHER MIXES
+シリーズ　ROYALTY
 
-DJ Naoyamanの所蔵リストに残る「Inspiration Box」。2002年の記録として、全編・面別などの音源ファイル2件を掲載しています。
+2002年のRoyalty第9作。カセットのB面で、二曲ずつ組み合わせたブレンドの合間にデフ・テックス「Dancehall」が一曲だけ顔を出します。
 
 ROYALTY009 カセット版。レーベルの作品年は2002年。販売店の掲載日には2003年の記載もある。
+
+[音楽評「「Dancehall」には相棒がいない」](https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -5863,6 +6035,8 @@ Nujabes、DJ Ryow、DJ KIYOの名が並ぶ『Hydeout Sound Lab』。LOOPでの11
 
 Nujabes、DJ Ryow、DJ KIYOの名が並ぶCD版の資料年。タイトルの11月30日はイベントの日付で、発売月日は未確認。
 
+[音楽評「「Makeda」の次はエリカ・バドゥ」](https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/#review)
+
 曲別索引への掲載なし。
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/#sources)
@@ -5902,9 +6076,9 @@ DJ Naoyamanが2001年のカセットとして記録。月日は未確認。
 ### [Primitivism](https://djnaoyaman.github.io/djkiyo/mixes/primitivism-81a059dd/)
 
 DJ KIYO ／ 2001 ／ Cassette
-シリーズ　OTHER MIXES
+シリーズ　ROYALTY
 
-DJ Naoyamanの所蔵リストに残る「Primitivism」。2001年の記録として、全編・面別などの音源ファイル8件を掲載しています。
+2001年のRoyalty第7作。A面に三度登場するブレイクストラ。最初の一曲「The Live Mix Pt. 2」は、ギャング・スターとカリズマ＆ピーナッツ・バター・ウルフの間です。
 
 Royalty 007 カセット版
 
@@ -5970,6 +6144,8 @@ DJ KIYO ／ 2000.10.04 ／ Cassette
 Royalty 006の「SUBSTREAM」をカセット版として収録。A面13曲、B面12曲を、この版の曲順でたどれます。
 
 ROYALTY006のカセット版。後年の2CDとは別。
+
+[音楽評「88のあとに88、もう一度よく見ると」](https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/#review)
 
 収録曲（全曲確認済み）
 
@@ -6052,6 +6228,8 @@ DJ Naoyamanの所蔵リストに残る「FRESHMODE」。1999年の記録とし�
 
 ROYALTY004のカセット版の販売資料。2010年の2CD再発とは別。
 
+[音楽評「七時間目が先、六時間目があと」](https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 2　Common — Car Horn
@@ -6090,6 +6268,8 @@ DJ KIYO ／ 1999.09.11（盤面表記） ／ CD
 DJ KIYOがミックスを手がけたROYALTYのプロモCD。ジャケットと盤面には、タイトルに続いて「1999-09-11」と印刷されています。
 
 ジャケットと盤面の日付。発売日は未確認です。
+
+[音楽評「九月の土曜日が、二つ」](https://djnaoyaman.github.io/djkiyo/mixes/lost-found-vol-01/#review)
 
 曲別索引への掲載なし。
 
@@ -6134,7 +6314,7 @@ DJ KIYO ／ 1999年 カセット初出 ／ 2012年 CD-R再発 ／ Cassette・CD-
 ### [GIVE ME A BREAK](https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/)
 
 DJ KIYO ／ 1999 ／ Cassette
-シリーズ　OTHER MIXES
+シリーズ　ROYALTY
 
 1999年のRoyalty第5作。カセットB面、Jungle Brothersの二曲でBoogie Down Productionsを挟んだところに、二通りのミックス仕事が並びます。
 
@@ -6419,6 +6599,8 @@ Royal Collectiveが1996年の作品として紹介する第3巻。カセット�
 
 Royal Collectiveがカセット版とその直接録音による配信版に記載した原作年。所蔵音源の一部には1997年の記録もある。
 
+[音楽評「ビッグ・ノイドのあとに、もう一曲ありますか」](https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/#review)
+
 収録曲（全曲確認済み）
 
 - A1　Mummy-D, Twigy, Macka-Chin, Kreva, Naked Artz, Rappagariya, MC Shiro & Kohei Japan — Free Style
@@ -6451,6 +6633,8 @@ DJ KIYO ／ 発売時期未確認 ／ 形式未確認
 シリーズ　OTHER MIXES
 
 DJ Naoyamanの所蔵リストに残る「Da Cypher」。年未確認の記録として、曲単位のエントリ40件と、全編・面別などの音源ファイル1件を掲載しています。うち25件は曲名の照合が必要です。
+
+[音楽評「「Without a Doubt」はどの一曲？」](https://djnaoyaman.github.io/djkiyo/mixes/da-cypher-a7230316/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -6569,6 +6753,8 @@ DJ KIYO ／ 発売時期未確認 ／ Cassette
 
 吉祥寺のS.P.C NITEで配布されたと伝わるカセット。赤い曲目カードで、Jurassic 5から始まるA面13曲とBlack Eyed PeasからのB面10曲を確認しました。
 
+[音楽評「「子供のお話」のあと、六曲寄り道」](https://djnaoyaman.github.io/djkiyo/mixes/mix-mas-tape-1c8c8fa6/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - A1　Jurassic 5 — Concrete Schoolyard
@@ -6605,6 +6791,8 @@ DJ KIYO ／ 発売時期未確認 ／ Cassette
 DJ Naoyamanの所蔵リストに残る「GUIDELINE」。2001年の記録として、曲単位のエントリ21件と、全編・面別などの音源ファイル2件を掲載しています。
 
 市販盤ではなくVirgin Megastoreの配布カセット。配布年はコレクターの版資料で1999年、DJ Naoyamanの記録では2001年と異なり、未確定。
+
+[音楽評「四街道で途中下車、三曲ぶん」](https://djnaoyaman.github.io/djkiyo/mixes/guideline-46f62598/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -6669,6 +6857,8 @@ DJ KIYO ／ 発売時期未確認 ／ 形式未確認
 
 DJ Naoyamanの所蔵リストに残る「BOOTLEGGERS PARADISE」。2010年の記録として、曲単位のエントリ14件を掲載しています。うち12件は曲名の照合が必要です。
 
+[音楽評「ナズの名前が消えたほうを探す」](https://djnaoyaman.github.io/djkiyo/mixes/bootleggers-paradise-22fe6d79/#review)
+
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Nas — It Ain't Hard To Tell [DJ KIYO Remix]
@@ -6682,6 +6872,8 @@ KILO a.k.a DJ KIYO ／ 発売時期未確認 ／ 形式未確認
 シリーズ　DULO/KILO a.k.a DJ KIYO
 
 KILO a.k.a DJ KIYOによる6曲入りのEP。「calling」から「2bc」まで、所蔵表の順に掲載しています。
+
+[音楽評「四曲目は、二文字」](https://djnaoyaman.github.io/djkiyo/mixes/random-ep-607707a8/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -6702,6 +6894,8 @@ DJ KIYO ／ 発売時期未確認 ／ CD
 握った手に「ORENO...」、Cの形に開いた手に「CLASSIC」と、ジャケットの表裏でひとつのタイトルになるミックスCD。盤面には、手の輪郭に沿って「MIXED BY DJ KIYO」と記されています。
 
 盤面とジャケットに発売日の記載は見当たりません。
+
+[音楽評「あなたならビートナッツの何を入れますか」](https://djnaoyaman.github.io/djkiyo/mixes/oreno-classic/#review)
 
 曲別索引への掲載なし。
 

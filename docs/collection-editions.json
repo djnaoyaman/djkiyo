@@ -1665,5 +1665,209 @@
         }
       ]
     }
+  },
+  "honey-records-10th-anniversary-mix-ae4cef2c": {
+    "source": "Honey RecordsのCD版と配信版の公式曲順を照合",
+    "orderBasis": "catalog_cd",
+    "formatSource": "https://www.honeyrecords.net/items/71934647",
+    "formatLabel": "Honey Records",
+    "tracklistNote": "Honey RecordsのCD版と配信版に共通する全35曲。曲名と名義の表記はCD版に合わせています。",
+    "reviewedOn": "2026-12-17",
+    "entryCount": 35,
+    "tracks": [
+      {
+        "number": 1,
+        "title": "Turnin'up",
+        "artist": "Yotaro"
+      },
+      {
+        "number": 2,
+        "title": "The Beginning 柏倉隆史&中村圭作 remix",
+        "artist": "Catharsiz feat. Gosekky"
+      },
+      {
+        "number": 3,
+        "title": "No Sun",
+        "artist": "Catharsiz"
+      },
+      {
+        "number": 4,
+        "title": "chidori",
+        "artist": "Ill Sugi"
+      },
+      {
+        "number": 5,
+        "title": "Hau High",
+        "artist": "Yasu-Pacino x Ritto"
+      },
+      {
+        "number": 6,
+        "title": "fluent",
+        "artist": "Yotaro"
+      },
+      {
+        "number": 7,
+        "title": "S/T",
+        "artist": "Phat Mellowz West"
+      },
+      {
+        "number": 8,
+        "title": "bunbochou",
+        "artist": "Ill Sugi"
+      },
+      {
+        "number": 9,
+        "title": "Untitled No.18",
+        "artist": "grooveman Spot"
+      },
+      {
+        "number": 10,
+        "title": "Untitled No.11",
+        "artist": "grooveman Spot"
+      },
+      {
+        "number": 11,
+        "title": "luck",
+        "artist": "Ill Sugi x Yasu-Pacino"
+      },
+      {
+        "number": 12,
+        "title": "De 2 Kan",
+        "artist": "Denim"
+      },
+      {
+        "number": 13,
+        "title": "Departure",
+        "artist": "Yotaro"
+      },
+      {
+        "number": 14,
+        "title": "Talk 2 U",
+        "artist": "Phat Mellowz West"
+      },
+      {
+        "number": 15,
+        "title": "comfortable",
+        "artist": "Yotaro"
+      },
+      {
+        "number": 16,
+        "title": "Lonely Night",
+        "artist": "Yotaro"
+      },
+      {
+        "number": 17,
+        "title": "Real Time",
+        "artist": "Catharsiz"
+      },
+      {
+        "number": 18,
+        "title": "Twilight Time",
+        "artist": "Yotaro"
+      },
+      {
+        "number": 19,
+        "title": "Weird World pt.2",
+        "artist": "Yotaro"
+      },
+      {
+        "number": 20,
+        "title": "Skitt",
+        "artist": "Catharsiz"
+      },
+      {
+        "number": 21,
+        "title": "No Evil",
+        "artist": "SIM Bros."
+      },
+      {
+        "number": 22,
+        "title": "Untitled No.14",
+        "artist": "grooveman Spot"
+      },
+      {
+        "number": 23,
+        "title": "untitled",
+        "artist": "Yasu-Pacino"
+      },
+      {
+        "number": 24,
+        "title": "Untitled No.13",
+        "artist": "grooveman Spot"
+      },
+      {
+        "number": 25,
+        "title": "Untitled No.19",
+        "artist": "grooveman Spot"
+      },
+      {
+        "number": 26,
+        "title": "City Mind",
+        "artist": "Yasu-Pacino feat. Keisaku Nakamura&Yotaro"
+      },
+      {
+        "number": 27,
+        "title": "098 Asiana Rappi",
+        "artist": "Yasu-Pacino x Ritto"
+      },
+      {
+        "number": 28,
+        "title": "098 Asiana Rappi Illsugi Remix",
+        "artist": "Yasu-Pacino x Ritto"
+      },
+      {
+        "number": 29,
+        "title": "Atavistic",
+        "artist": "Yasu-Pacino feat. ISSUGI&仙人掌"
+      },
+      {
+        "number": 30,
+        "title": "Light",
+        "artist": "Budamunk"
+      },
+      {
+        "number": 31,
+        "title": "Groove Rotation",
+        "artist": "Catharsiz"
+      },
+      {
+        "number": 32,
+        "title": "All free",
+        "artist": "Yotaro feat. Keisho"
+      },
+      {
+        "number": 33,
+        "title": "somewhere",
+        "artist": "Yasu-Pacino feat. Budamunk&Keisaku Nakamura"
+      },
+      {
+        "number": 34,
+        "title": "like this",
+        "artist": "Yotaro"
+      },
+      {
+        "number": 35,
+        "title": "40days",
+        "artist": "Yasu-Pacino feat. Keisaku Nakamura"
+      }
+    ],
+    "release": {
+      "label": "Honey Records",
+      "formats": [
+        "CD",
+        "配信"
+      ],
+      "tracklistComplete": true,
+      "sources": [
+        {
+          "label": "Honey Records ｜ 10周年記念ミックス CD版の全35曲",
+          "url": "https://www.honeyrecords.net/items/71934647"
+        },
+        {
+          "label": "Honey Records ｜ 10周年記念ミックス 配信版の全35曲",
+          "url": "https://www.honeyrecords.net/items/71936629"
+        }
+      ]
+    }
   }
 }

@@ -452,9 +452,9 @@
     const standard=`<div class="detail-cover">${artwork(m,{priority:true})}</div><p class="image-credit">${artworkCredit(m)}</p>`;
     const extraInfo=highArtwork(m), extra=extraInfo?.additionalPhoto;
     const extraView=extra?`<details class="store-photo"><summary>${e(extraInfo.additionalPhotoLabel || "ケースとカセットを並べた写真を見る")}</summary><figure><img src="${e(appUrl(extra))}" alt="${e(m.title)}　${e(extraInfo.additionalPhotoAlt || "ケースとカセット")}" loading="lazy" decoding="async"><figcaption>${e(extraInfo.additionalPhotoCredit || "DJ Naoyaman提供写真")}　${external(appUrl(extra),'画像を原寸で開く','text-link')}${extraInfo.additionalPhotoSourceUrl?'　'+external(extraInfo.additionalPhotoSourceUrl,e(extraInfo.additionalPhotoSourceLabel || '公式商品情報'),'text-link'):''}${extraInfo.additionalPhotoCaption?'<p>'+e(extraInfo.additionalPhotoCaption)+'</p>':''}</figcaption></figure></details>`:'';
-    const views=extraInfo?.referenceViews;
+    const views=extraInfo?.photoViews || extraInfo?.referenceViews;
     if(!views?.length)return standard+extraView+officialPhotograph(m);
-    const items=[{key:'reference',label:'参考復元'}, ...views];
+    const items=[{key:'reference',label:extraInfo.photoViews?'表ジャケット':'参考復元'}, ...views];
     const controls=items.map(({key,label},i)=>
       `<button type="button" aria-pressed="${i===0}" aria-controls="cover-${e(key)}">${e(label)}</button>`).join('');
     const originals=views.map(v=>{

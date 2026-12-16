@@ -918,6 +918,8 @@ fronts["zacro-lounge-sampler-c7449986"]={"asset":"/assets/artwork-hires/zacro-lo
 fronts["a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd"]={"asset":"/assets/artwork-hires/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd-fesn-281a5db5ad95.png","sourceSize":[550,550],"frame":[482,425],"corners":[[34,63],[515,63],[515,487],[34,487]]};
 fronts["fugumix-d4ad4f45"]={"asset":"/assets/artwork-hires/fugumix-d4ad4f45-fugu-00015f686ec1.jpg","sourceSize":[4032,3024],"frame":[1600,1600],"corners":[[429,426],[2273,450],[2253,2250],[416,2254]]};
 fronts["through-the-seasons-be87a8d3"]={"asset":"/assets/artwork-hires/through-the-seasons-9d837f280ff3.jpeg","sourceSize":[2000,2020],"frame":[2000,2000],"corners":[[0,20],[2000,20],[2000,2020],[0,2020]]};
+fronts["statik-selektah-trademarksound-series-vol-6-a81e78c6"]={"asset":"/assets/artwork-hires/statik-6-front-b7571f85474d.png","sourceSize":[1184,1280],"frame":[1000,1000],"corners":[[157,175],[1045,166],[1128,1107],[74,1108]]};
+fronts["statik-selektah-trademarksound-series-vol-6-a81e78c6-back"]={"asset":"/assets/artwork-hires/statik-6-back-965d266265fe.png","sourceSize":[1800,1800],"frame":[1500,1500],"corners":[[241,220],[1534,215],[1741,1563],[34,1571]]};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

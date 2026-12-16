@@ -3,18 +3,18 @@
   "summary": {
     "works": 196,
     "cover": {
-      "photo_or_original": 175,
-      "missing": 11,
+      "photo_or_original": 176,
+      "missing": 10,
       "reference_reconstruction": 10
     },
     "release": {
       "day": 116,
       "year": 59,
-      "unconfirmed": 16,
-      "month": 5
+      "unconfirmed": 15,
+      "month": 6
     },
-    "reviews": 121,
-    "withoutReview": 75
+    "reviews": 122,
+    "withoutReview": 74
   },
   "works": [
     {
@@ -2738,15 +2738,18 @@
       "title": "Through The Seasons",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
-      "release": null,
-      "releasePrecision": "unconfirmed",
-      "releaseSource": null,
-      "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
-      "review": false,
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/through-the-seasons-9d837f280ff3.jpeg",
+      "pixels": [
+        2000,
+        2020
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/through-the-seasons-9d837f280ff3.jpeg",
+      "release": "2017-08",
+      "releasePrecision": "month",
+      "releaseSource": "https://www.introducingproductions.com/news#:~:text=2017.08.18.",
+      "releaseNote": "2017年8月は購入特典の告知月。8月18日付のレーベル告知には、5,000円以上の購入で数量限定とあります。個別の配布日は未確認です。",
+      "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
     },

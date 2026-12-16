@@ -42,8 +42,8 @@ def describe(m):
     title=display(m)
     credits=m['artist']
     if credits!='DJ KIYO' and credits.lower() not in title.lower(): title+=' ／ '+credits
-    if m['id'].startswith('five-blunt-burning-'):title+=' Vol. 2 Side A'
-    if m['id'].startswith('output-studio-03122008'):title+='（Various Situation Pt.1）'
+    if m['id'].startswith('five-blunt-burning-'):title+=' Vol.2 Side A'
+    if m['id'].startswith('output-studio-03122008'):title+='（Various Situation 1）'
     items=[t for t in m['tracks'] if t['eligible'] and not t['estimated']]
     formats=m['formats']
     fmt=('Mix Tape' if any(f in ['カセット','Cassette'] for f in formats) else

@@ -3,9 +3,9 @@
   "summary": {
     "works": 206,
     "cover": {
-      "photo_or_original": 185,
-      "missing": 6,
-      "reference_reconstruction": 15
+      "photo_or_original": 170,
+      "missing": 2,
+      "reference_reconstruction": 34
     },
     "release": {
       "collection_year": 1,
@@ -140,7 +140,7 @@
     },
     {
       "id": "summer-madness-6",
-      "title": "SUMMER MADNESS VOL.6",
+      "title": "SUMMER MADNESS Vol.6",
       "series": "MADNESS",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -161,7 +161,7 @@
     },
     {
       "id": "tms07-pete-rock",
-      "title": "TRADEMARKSOUND VOL.7",
+      "title": "TRADEMARKSOUND Vol.7",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -285,10 +285,13 @@
       "title": "R&B FLAVA MIX '95 (BONUS MIX)",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/r-b-flava-mix-95-bonus-mix-bcaf53c8-restored-7365460e8e48.webp",
+      "pixels": [
+        1572,
+        1001
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/r-b-flava-mix-95-bonus-mix-bcaf53c8-source-c68f5023e19f.jpg",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
@@ -319,16 +322,16 @@
     },
     {
       "id": "higher-level-vol-1-4c1fc873",
-      "title": "HIGHER LEVEL VOL.1",
+      "title": "HIGHER LEVEL Vol.1",
       "series": "HIGHER LEVEL",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/catalog/higher-level-mixed-tape-vol-1-1996-reference.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/higher-level-vol-1-4c1fc873-restored-efa4a51857c2.webp",
       "pixels": [
-        1200,
-        1200
+        1122,
+        1402
       ],
-      "coverSource": "https://www.discogs.com/release/25501387",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/higher-level-vol-1-4c1fc873-source-fcb3ba30cdda.webp",
       "release": "1996",
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/617245889dbfee163eae51f0",
@@ -342,13 +345,13 @@
       "title": "ONCE UPON A TIME IN THE EAST",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-collection-ac8c711ac0c2.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-restored-947e21e17959.webp",
       "pixels": [
-        280,
-        186
+        1285,
+        1224
       ],
-      "coverSource": "https://web.archive.org/web/20201125225806/http://djkiyo.naoyaman.jp/once-upon-a-time-in-the-east-dj-kiyo-royalty-20/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-source-7129916a68ff.webp",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
@@ -363,10 +366,13 @@
       "title": "SLOW MOOD '96 (BONUS MIX)",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/slow-mood-96-bonus-mix-32066566-restored-e82dc3f7c77d.webp",
+      "pixels": [
+        1575,
+        999
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/slow-mood-96-bonus-mix-32066566-source-eeb5aba5b3a6.webp",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
@@ -378,16 +384,16 @@
     },
     {
       "id": "higher-level-vol-3-1cbb1e1d",
-      "title": "HIGHER LEVEL VOL.3",
+      "title": "HIGHER LEVEL Vol.3",
       "series": "HIGHER LEVEL",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-royal-3ae169a1836a.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-restored-ffe7d2221dba.webp",
       "pixels": [
-        1800,
-        1800
+        1312,
+        1199
       ],
-      "coverSource": "https://royalcollective.stores.jp/items/5e43f9b694cf7b0acc88c43e",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-source-08676c0ee58c.webp",
       "release": "1996",
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/5e43f9b694cf7b0acc88c43e",
@@ -448,12 +454,12 @@
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-rnbsource-8f3a9e3e90fa.jpg",
+      "cover": "/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-source-795a6f8a4ad3.webp",
       "pixels": [
-        868,
-        1345
+        480,
+        514
       ],
-      "coverSource": "https://www.rnbsource.com/post/dj-kiyo-cisco-rnb-fair-98",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-source-795a6f8a4ad3.webp",
       "release": "1998-03",
       "releasePrecision": "month",
       "releaseSource": "https://mixtapetroopers.blog.fc2.com/blog-entry-586.html",
@@ -635,12 +641,12 @@
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/zacro-lounge-sampler-c7449986-troopers-070e4bc15454.jpg",
+      "cover": "/assets/artwork-hires/zacro-lounge-sampler-c7449986-front-389f8946a3fd.webp",
       "pixels": [
-        640,
-        480
+        509,
+        795
       ],
-      "coverSource": "https://mixtapetroopers.blog.fc2.com/blog-entry-630.html",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/zacro-lounge-sampler-c7449986-source-f75c894df596.webp",
       "release": "2000",
       "releasePrecision": "year",
       "releaseSource": "https://musicbase.net/zacro-lounge-sampler",
@@ -797,13 +803,13 @@
       "title": "Chill Out Jazzy Breaks",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-collection-1adc6c2e67ae.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-restored-51b1b3d5a744.webp",
       "pixels": [
-        280,
-        186
+        1326,
+        1186
       ],
-      "coverSource": "https://web.archive.org/web/20210118043124/http://djkiyo.naoyaman.jp/chill-out-jazzy-breaks-dj-kiyo-novelty-2003/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-source-a7d2afc8983b.webp",
       "release": "2003",
       "releasePrecision": "year",
       "releaseSource": "https://web.archive.org/web/20210118043124/http://djkiyo.naoyaman.jp/chill-out-jazzy-breaks-dj-kiyo-novelty-2003/",
@@ -817,13 +823,13 @@
       "title": "DEEP ROOTED",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/deep-rooted-4ef9d6c8-collection-2d0803c11c13.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/deep-rooted-4ef9d6c8-restored-2b9518a40006.webp",
       "pixels": [
-        280,
-        186
+        1342,
+        1172
       ],
-      "coverSource": "https://web.archive.org/web/20210125020558/http://djkiyo.naoyaman.jp/deep-rooted-dj-kiyo-royalty-2003/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/deep-rooted-4ef9d6c8-source-48984ba0be51.webp",
       "release": "2003",
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/labels/royalty/",
@@ -878,13 +884,13 @@
       "title": "Live at HOME",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/live-at-home-2d54a227-collection-b83e131f0cfb.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/live-at-home-2d54a227-restored-6fdcc451fa8a.webp",
       "pixels": [
-        280,
-        186
+        1344,
+        1170
       ],
-      "coverSource": "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/live-at-home-2d54a227-source-c915e4ecb3a6.webp",
       "release": "2003",
       "releasePrecision": "year",
       "releaseSource": "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/",
@@ -895,16 +901,16 @@
     },
     {
       "id": "lougin-d9acb5a1",
-      "title": "LOUNGIN",
+      "title": "Loungin'",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/lougin-d9acb5a1-collection-175f33a5d52c.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/lougin-d9acb5a1-restored-38130e66baa1.webp",
       "pixels": [
-        280,
-        186
+        1335,
+        1178
       ],
-      "coverSource": "https://web.archive.org/web/20200930190745/http://djkiyo.naoyaman.jp/lounging-dj-kiyo-royalty-2003/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lougin-d9acb5a1-source-dad9353543c9.webp",
       "release": "2003",
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/labels/royalty/",
@@ -938,13 +944,13 @@
       "title": "ROTF Return Of The Fat 030313-1",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-collection-98d1ac9c55ea.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-restored-4551424b2138.webp",
       "pixels": [
-        280,
-        186
+        1586,
+        992
       ],
-      "coverSource": "https://web.archive.org/web/20200930193500/http://djkiyo.naoyaman.jp/rotf-dj-kiyo-wdj-ackky-royalty-2003/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-source-8453855130f8.webp",
       "release": "2003",
       "releasePrecision": "year",
       "releaseSource": "https://ameblo.jp/naoyaman/entry-11448160361.html",
@@ -1068,13 +1074,13 @@
       "title": "RECD",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/recd-8dc8e91f-collection-c8623a00be6c.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/recd-8dc8e91f-restored-48a0e39866aa.webp",
       "pixels": [
-        280,
-        186
+        1241,
+        1267
       ],
-      "coverSource": "https://web.archive.org/web/20210118040351/http://djkiyo.naoyaman.jp/recd-dj-kiyo-royalty-2005/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/recd-8dc8e91f-source-98886f1b7dcc.webp",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
@@ -1089,12 +1095,12 @@
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/creation-rockers-06d8c21c-collection-a5f4ba6df131.jpg",
+      "cover": "/assets/artwork-hires/creation-rockers-06d8c21c-source-a2f3349e41c6.webp",
       "pixels": [
-        280,
-        186
+        1128,
+        985
       ],
-      "coverSource": "https://web.archive.org/web/20210118031057/http://djkiyo.naoyaman.jp/creation-rockers-dj-kiyo-royalty-20/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/creation-rockers-06d8c21c-source-a2f3349e41c6.webp",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
@@ -1229,13 +1235,13 @@
       "title": "Part Time Rockers",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/part-time-rockers-9b25991f-royal-e3e349b0243e.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/part-time-rockers-9b25991f-restored-00467475d240.webp",
       "pixels": [
-        1800,
-        1800
+        1254,
+        1254
       ],
-      "coverSource": "https://royalcollective.stores.jp/items/5e43f52ec78a530588ed944f",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/part-time-rockers-9b25991f-source-8d8bc635c828.jpg",
       "release": "2006-07-31",
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/detail/1000442479",
@@ -1432,7 +1438,7 @@
     },
     {
       "id": "90s-heritage-pt-1-a9d5378d",
-      "title": "90s Heritage Pt.1",
+      "title": "90s Heritage 1",
       "series": "90S HERITAGE",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -1452,7 +1458,7 @@
     },
     {
       "id": "90s-heritage-pt-2-217c55d6",
-      "title": "90s Heritage Pt.2",
+      "title": "90s Heritage 2",
       "series": "90S HERITAGE",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -1590,13 +1596,13 @@
       "title": "BLUES BLUES",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork/blues-blues-8e432ce8-c5d918067fda.webp",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/blues-blues-8e432ce8-restored-f5457f57268d.webp",
       "pixels": [
-        300,
-        300
+        1254,
+        1254
       ],
-      "coverSource": "https://diskunion.net/detail/1002666051",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/blues-blues-8e432ce8-source-790b4cef82f4.webp",
       "release": "2010",
       "releasePrecision": "year",
       "releaseSource": "https://web.archive.org/web/20200814171224/http://djkiyo.naoyaman.jp/",
@@ -1612,10 +1618,13 @@
       "title": "BOOTLEGGERS PARADISE",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/bootleggers-paradise-22fe6d79-restored-4081e6b15776.webp",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/bootleggers-paradise-22fe6d79-source-b8cd4e441c8a.webp",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
@@ -1629,13 +1638,13 @@
       "title": "BRAZIL BRAZIL",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/brazil-brazil-9f688eec-collection-3559a9bf64c8.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/brazil-brazil-9f688eec-restored-5ad7647e3a8b.webp",
       "pixels": [
-        280,
-        186
+        1254,
+        1254
       ],
-      "coverSource": "https://web.archive.org/web/20201125214703/http://djkiyo.naoyaman.jp/brazil-brazil-dj-kiyo-royalty-2013/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/brazil-brazil-9f688eec-source-b92ff8419ca0.webp",
       "release": "2010",
       "releasePrecision": "year",
       "releaseSource": "https://web.archive.org/web/20201125214703/http://djkiyo.naoyaman.jp/brazil-brazil-dj-kiyo-royalty-2013/",
@@ -1809,7 +1818,7 @@
     },
     {
       "id": "next-heritage-pt-2-4735f42e",
-      "title": "Next Heritage Pt.2",
+      "title": "Next Heritage 2",
       "series": "NEXT HERITAGE",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -1869,7 +1878,7 @@
     },
     {
       "id": "beatstrumental-contemporary-vol-1-890a4631",
-      "title": "BEATSTRUMENTAL CONTEMPORARY VOL.1",
+      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.1",
       "series": "BEATSTRUMENTAL CONTEMPORARY",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -1912,13 +1921,13 @@
       "title": "FREAK 10TH ANNIVERSARY MIX",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork/freak-10th-anniversary-mix-a62e4c41-bfbe97344ada.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/freak-10th-anniversary-mix-a62e4c41-restored-c4f5e502ce07.webp",
       "pixels": [
-        741,
-        750
+        1254,
+        1254
       ],
-      "coverSource": "https://ameblo.jp/kmdepmd/entry-12100909131.html",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/freak-10th-anniversary-mix-a62e4c41-source-a4dacf2bec95.webp",
       "release": "2012-07-27",
       "releasePrecision": "day",
       "releaseSource": "https://ameblo.jp/kmdepmd/entry-12100909131.html",
@@ -2058,13 +2067,13 @@
       "title": "OILWORKS TECHNICS MIX 2012",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork/oilworks-technics-mix-2012-9e9a12ee-a3cdbf4a19df.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/oilworks-technics-mix-2012-9e9a12ee-restored-124f52154312.webp",
       "pixels": [
-        301,
-        301
+        1254,
+        1254
       ],
-      "coverSource": "https://www.wenod.com/?pid=54264203",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/oilworks-technics-mix-2012-9e9a12ee-source-6bb34084c3f8.webp",
       "release": "2013",
       "releasePrecision": "year",
       "releaseSource": "https://www.wenod.com/?pid=54264203",
@@ -2075,7 +2084,7 @@
     },
     {
       "id": "true-school-underground-contemporary-mix-vol-1-18491b4c",
-      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1",
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.1",
       "series": "TRUE SCHOOL UNDERGROUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -2096,7 +2105,7 @@
     },
     {
       "id": "true-school-underground-contemporary-mix-vol-2-609ebdac",
-      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.2",
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.2",
       "series": "TRUE SCHOOL UNDERGROUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -2117,7 +2126,7 @@
     },
     {
       "id": "true-school-underground-contemporary-mix-vol-3-87a28efc",
-      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.3",
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.3",
       "series": "TRUE SCHOOL UNDERGROUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -2180,7 +2189,7 @@
     },
     {
       "id": "ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f",
-      "title": "IMA #07 Latest Hip Hop Mix Mixed by DJ KIYO",
+      "title": "IMA 7 Latest Hip Hop Mix Mixed by DJ KIYO",
       "series": "IMA",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -2403,7 +2412,7 @@
     },
     {
       "id": "beatstrumental-contemporary-vol-2-74acd5bd",
-      "title": "BEATSTRUMENTAL CONTEMPORARY VOL.2",
+      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.2",
       "series": "BEATSTRUMENTAL CONTEMPORARY",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -2550,7 +2559,7 @@
     },
     {
       "id": "ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf",
-      "title": "IMA #17 Latest Hip Hop Mix Mixed by DJ KIYO",
+      "title": "IMA 17 Latest Hip Hop Mix Mixed by DJ KIYO",
       "series": "IMA",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -2573,13 +2582,13 @@
       "title": "NYC",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/nyc-06a1907d-collection-b556a04454ed.gif",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/nyc-06a1907d-restored-f51747dd76d2.webp",
       "pixels": [
-        280,
-        186
+        1254,
+        1254
       ],
-      "coverSource": "https://web.archive.org/web/20210118035354/http://djkiyo.naoyaman.jp/nyc-dj-kiyo-royalty-2015/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/nyc-06a1907d-source-cc8422aa8dec.webp",
       "release": "2015-12-25",
       "releasePrecision": "day",
       "releaseSource": "https://web.archive.org/web/20210118035354/http://djkiyo.naoyaman.jp/nyc-dj-kiyo-royalty-2015/",
@@ -2814,7 +2823,7 @@
     },
     {
       "id": "beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2",
-      "title": "BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-",
+      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.3 -MIDNIGHT SPECIAL-",
       "series": "BEATSTRUMENTAL CONTEMPORARY",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -2875,7 +2884,7 @@
     },
     {
       "id": "iwawaki-fm-18-fc3541a1",
-      "title": "IWAWAKI FM #18",
+      "title": "IWAWAKI FM 18",
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3038,7 +3047,7 @@
     },
     {
       "id": "madlib-trademarksound-series-vol-1-2fa83e59",
-      "title": "MADLIB TRADEMARKSOUND SERIES VOL.1",
+      "title": "MADLIB TRADEMARKSOUND SERIES Vol.1",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3059,7 +3068,7 @@
     },
     {
       "id": "madlib-trademarksound-series-vol-2-47da718c",
-      "title": "MADLIB TRADEMARKSOUND SERIES VOL.2",
+      "title": "MADLIB TRADEMARKSOUND SERIES Vol.2",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3101,7 +3110,7 @@
     },
     {
       "id": "hi-tek-trademarksound-series-vol-3-df3576a4",
-      "title": "HI-TEK TRADEMARKSOUND SERIES VOL.3",
+      "title": "HI-TEK TRADEMARKSOUND SERIES Vol.3",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3326,7 +3335,7 @@
     },
     {
       "id": "9th-wonder-trademarksound-series-vol-4-5d4f7b10",
-      "title": "9TH WONDER TRADEMARKSOUND SERIES VOL.4",
+      "title": "9TH WONDER TRADEMARKSOUND SERIES Vol.4",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3346,7 +3355,7 @@
     },
     {
       "id": "the-alchemist-trademarksound-series-vol-5-aeccb965",
-      "title": "THE ALCHEMIST TRADEMARKSOUND SERIES VOL.5",
+      "title": "THE ALCHEMIST TRADEMARKSOUND SERIES Vol.5",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3618,7 +3627,7 @@
     },
     {
       "id": "statik-selektah-trademarksound-series-vol-6-a81e78c6",
-      "title": "STATIK SELEKTAH TRADEMARKSOUND SERIES VOL.6",
+      "title": "STATIK SELEKTAH TRADEMARKSOUND SERIES Vol.6",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3759,7 +3768,7 @@
     },
     {
       "id": "clutter-pack-volume-one-6a73fdab",
-      "title": "CLUTTER PACK Volume One",
+      "title": "CLUTTER PACK Vol.1",
       "series": "CLUTTER PACK",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3780,7 +3789,7 @@
     },
     {
       "id": "erick-sermon-trademarksound-series-vol-8-b28a75e7",
-      "title": "ERICK SERMON TRADEMARKSOUND SERIES VOL.8",
+      "title": "ERICK SERMON TRADEMARKSOUND SERIES Vol.8",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3926,7 +3935,7 @@
     },
     {
       "id": "nottz-trademarksound-series-vol-9-d4da0337",
-      "title": "NOTTZ TRADEMARKSOUND SERIES VOL.9",
+      "title": "NOTTZ TRADEMARKSOUND SERIES Vol.9",
       "series": "TRADEMARKSOUND",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -3970,16 +3979,16 @@
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-collection-63a1b9014074.jpg",
+      "cover": "/assets/artwork-hires/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-source-18a9e2d82b1a.webp",
       "pixels": [
-        280,
-        186
+        250,
+        355
       ],
-      "coverSource": "https://web.archive.org/web/20200930180613/http://djkiyo.naoyaman.jp/gravis-presents-creative-departures-slum-village-live-in-tokyo-2013-mix/",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-source-18a9e2d82b1a.webp",
       "release": "2013-11-16",
       "releasePrecision": "day",
       "releaseSource": "https://clubberia.com/ja/interviews/618-DJ-KIYO/",
-      "releaseNote": "代官山のUNITとSALOONで開かれた「Creative Departures」の来場者向けに告知されたDJ KIYOとDJ KENTAの非売品ミックスCD。",
+      "releaseNote": "代官山のUNITとSALOONで開かれた「Creative Departures」の来場者に配布された非売品CD。2013年11月16日は公演日です。",
       "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_with_separate_notes"
@@ -4071,10 +4080,13 @@
       "title": "HydeOut Sound Lab. 11/30(sat) @ Loop",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/hydeout-sound-lab-11-30-sat-loop-d28ff5fe-restored-e35da17e1176.webp",
+      "pixels": [
+        1338,
+        1175
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/hydeout-sound-lab-11-30-sat-loop-d28ff5fe-source-469c4899e234.webp",
       "release": "2002",
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/artists/dj-kiyo/",
@@ -4098,7 +4110,7 @@
       "release": "2013",
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/67a8b1a6b4982d6d31392f2d",
-      "releaseNote": "Royal Collectiveが記載する初出のイベント頒布年。現在のリマスターCD-Rとは区別。",
+      "releaseNote": "2013年は来日公演での初出年です。掲載ジャケットと品番は2025年にDJ KIYO名義で再発されたリマスターCD-Rのものです。",
       "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"
@@ -4125,7 +4137,7 @@
     },
     {
       "id": "onsen-mix-2-cded8db3",
-      "title": "ONSEN MIX #2",
+      "title": "ONSEN MIX 2",
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
@@ -4205,7 +4217,7 @@
     },
     {
       "id": "lost-found-vol-01",
-      "title": "LOST & FOUND VOL.01",
+      "title": "LOST & FOUND Vol.1",
       "series": "OTHER MIXES",
       "recordType": "mix",
       "artist": "DJ KIYO",

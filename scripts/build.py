@@ -306,7 +306,7 @@ for path, (title, description) in routes.items():
             for disc in dict.fromkeys(t['disc'] for t in owned['tracks']):
                 fallback += '<h3>CD ' + str(disc) + '</h3><ol>' + ''.join('<li>' + esc(t['artist']) + ' — ' + esc(t['title']) + '</li>' for t in owned['tracks'] if t['disc'] == disc) + '</ol>'
         elif owned:
-            fallback += '<h2>トラックリスト</h2><p>所蔵データの' + str(owned['entryCount']) + '項目を掲載。' + ('提供表の上からの掲載順です。' if owned.get('orderBasis') == 'listed' else '所蔵AACの番号順です。') + '盤面の公式トラック番号・曲順と同一とは確認していません。</p>'
+            fallback += '<h2>トラックリスト</h2><p>所蔵データの' + str(owned['entryCount']) + '項目を掲載。' + ('提供表の上からの掲載順です。' if owned.get('orderBasis') == 'listed' else 'DJ Naoyamanのライブラリ曲順です。') + '盤面の公式トラック番号・曲順と同一とは確認していません。</p>'
             if mix['id'] in static_release and owned.get('tracklistNote'):
                 fallback += '<p>' + esc(owned['tracklistNote']) + '</p>'
             if owned.get('formatLabel'):

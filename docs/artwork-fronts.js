@@ -285,7 +285,7 @@ const fronts={
    ]
   ]
  },
- "higher-level-vol-1-4c1fc873": {
+ "higher-level-vol-1-4c1fc873-previous": {
   "asset": "/assets/catalog/higher-level-mixed-tape-vol-1-1996-reference.jpg",
   "sourceSize": [
    1200,
@@ -343,7 +343,7 @@ const fronts={
    ]
   ]
  },
- "higher-level-vol-3-1cbb1e1d": {
+ "higher-level-vol-3-1cbb1e1d-previous": {
   "asset": "/assets/catalog/higher-level-vol-3-1cbb1e1d.jpg",
   "sourceSize": [
    920,
@@ -604,7 +604,7 @@ const fronts={
    ]
   ]
  },
- "blues-blues-8e432ce8": {
+ "blues-blues-8e432ce8-previous": {
   "asset": "/assets/artwork/blues-blues-8e432ce8-c5d918067fda.webp",
   "sourceSize": [
    300,
@@ -846,7 +846,7 @@ fronts["onsen-mix-2-cded8db3"]={"asset":"/assets/artwork-hires/onsen-mix-2-cded8
 fronts["the-beatles-beatlogy-78463b84"]={"asset":"/assets/artwork-hires/the-beatles-beatlogy-78463b84-royal-544d7dfc42df.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[269,310],[1526,322],[1745,1448],[77,1459]]};
 fronts["night-shift-keep-in-music-project-vol-1-d1681259"]={"asset":"/assets/artwork-hires/night-shift-keep-in-music-project-vol-1-d1681259-royal-cfc77a99ad37.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[270,194],[1536,194],[1713,1512],[117,1518]]};
 fronts["90s-heritage-pt-2-217c55d6"]={"asset":"/assets/artwork-hires/90s-heritage-pt-2-217c55d6-royal-9a294c70c44b.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[277,216],[1499,214],[1712,1504],[70,1510]]};
-fronts["part-time-rockers-9b25991f"]={"asset":"/assets/artwork-hires/part-time-rockers-9b25991f-royal-e3e349b0243e.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[263,315],[1544,298],[1720,1431],[105,1448]]};
+fronts["part-time-rockers-9b25991f-previous"]={"asset":"/assets/artwork-hires/part-time-rockers-9b25991f-royal-e3e349b0243e.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[263,315],[1544,298],[1720,1431],[105,1448]]};
 fronts["ichiro-trademark-sound-mix-535ac59d"]={"asset":"/assets/artwork-hires/ichiro-trademark-sound-mix-535ac59d-naoyaman-9c59eb6f5483.jpg","sourceSize":[300,300],"frame":[270,270],"corners":[[31,16],[299,16],[299,286],[31,286]]};
 fronts["no-school-rules-9b99c6ec"]={"asset":"/assets/artwork-hires/no-school-rules-9b99c6ec-royal-81876a36e64e.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[316,212],[1471,218],[1693,1488],[101,1502]]};
 fronts["steps-979cfabc"]={"asset":"/assets/artwork-hires/steps-979cfabc-royal-af393dc09e52.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[314,308],[1500,301],[1651,1539],[179,1541]]};
@@ -857,18 +857,18 @@ delete fronts["four-mat-studio-04302004-fb87c02d"];
 delete fronts["four-mat-studio-03252003-39ec13b4"];
 delete fronts["four-mat-studio-05152003-feeb778a"];
 delete fronts["output-studio-09112009-08536b6d"];
-fronts["slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267"]={"asset":"/assets/artwork-hires/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-collection-63a1b9014074.jpg","sourceSize":[280,186],"frame":[188,185],"corners":[[0,0],[188,0],[188,185],[0,185]]};
-fronts["once-upon-a-time-in-the-east-fbcbcf1e"]={"asset":"/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-collection-ac8c711ac0c2.jpg","sourceSize":[280,186],"frame":[600,600],"corners":[[75,4],[239,12],[215,181],[35,154]]};
+fronts["slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-previous"]={"asset":"/assets/artwork-hires/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-collection-63a1b9014074.jpg","sourceSize":[280,186],"frame":[188,185],"corners":[[0,0],[188,0],[188,185],[0,185]]};
+fronts["once-upon-a-time-in-the-east-fbcbcf1e-previous"]={"asset":"/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-collection-ac8c711ac0c2.jpg","sourceSize":[280,186],"frame":[600,600],"corners":[[75,4],[239,12],[215,181],[35,154]]};
 fronts["heavysick-zero-10th-anniversary-live-mix-4b4ff86d"]={"asset":"/assets/artwork-hires/heavysick-zero-10th-anniversary-live-mix-4b4ff86d-collection-5fd4a1aab077.jpg","sourceSize":[280,186],"frame":[600,600],"corners":[[47,14],[229,14],[229,182],[47,182]]};
-fronts["chill-out-jazzy-breaks-3b34fc77"]={"asset":"/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-collection-1adc6c2e67ae.jpg","sourceSize":[280,186],"frame":[600,600],"corners":[[63,9],[231,12],[220,181],[31,154]]};
-fronts["rotf-return-of-the-fat-030313-1-a993ef30"]={"asset":"/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-collection-98d1ac9c55ea.jpg","sourceSize":[280,186],"frame":[233,132],"corners":[[28,23],[261,23],[261,155],[28,155]]};
+fronts["chill-out-jazzy-breaks-3b34fc77-previous"]={"asset":"/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-collection-1adc6c2e67ae.jpg","sourceSize":[280,186],"frame":[600,600],"corners":[[63,9],[231,12],[220,181],[31,154]]};
+fronts["rotf-return-of-the-fat-030313-1-a993ef30-previous"]={"asset":"/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-collection-98d1ac9c55ea.jpg","sourceSize":[280,186],"frame":[233,132],"corners":[[28,23],[261,23],[261,155],[28,155]]};
 fronts["94-tape-21d339cb"]={"asset":"/assets/artwork-hires/94-tape-21d339cb-collection-a2d587d589b9.jpg","sourceSize":[280,186],"frame":[1000,638],"corners":[[109,95],[211,95],[222,165],[102,165]]};
 fronts["beatstrumental-contemporary-vol-1-890a4631"]={"asset":"/assets/artwork-hires/beatstrumental-contemporary-vol-1-890a4631-royal-109c234d29b6.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[325,358],[1444,347],[1558,1525],[211,1524]]};
 fronts["boot-leggin-dj-kiyo-remixes-c276466d"]={"asset":"/assets/artwork-hires/boot-leggin-dj-kiyo-remixes-c276466d-royal-a69e635bc13d.jpg","sourceSize":[1800,1800],"frame":[1350,1200],"corners":[[242,279],[1573,238],[1746,1505],[84,1519]]};
 fronts["headgear-b72e4a57"]={"asset":"/assets/artwork-hires/headgear-b72e4a57-royal-1a928340d557.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[257,211],[1497,212],[1723,1504],[65,1523]]};
 fronts["healing-basics-2-5-aae11b59-royal"]={"asset":"/assets/artwork-hires/healing-basics-2-5-aae11b59-royal-5fd111781f07.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[276,229],[1528,244],[1728,1530],[126,1544]]};
 fronts["healing-basics-4-5-9bb00519"]={"asset":"/assets/artwork-hires/healing-basics-4-5-9bb00519-royal-6516e9b271dc.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[356,411],[1478,407],[1619,1591],[257,1607]]};
-fronts["higher-level-vol-3-1cbb1e1d"]={"asset":"/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-royal-3ae169a1836a.jpg","sourceSize":[1800,1800],"frame":[1560,1000],"corners":[[208,368],[1601,368],[1625,1264],[198,1267]]};
+fronts["higher-level-vol-3-1cbb1e1d-previous"]={"asset":"/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-royal-3ae169a1836a.jpg","sourceSize":[1800,1800],"frame":[1560,1000],"corners":[[208,368],[1601,368],[1625,1264],[198,1267]]};
 fronts["melting-body-music-vol-1-336fe7c3"]={"asset":"/assets/artwork-hires/melting-body-music-vol-1-336fe7c3-royal-fe181b92b111.jpg","sourceSize":[1800,1800],"frame":[1350,1200],"corners":[[283,273],[1515,271],[1662,1404],[144,1406]]};
 fronts["melting-body-music-vol-2-bcb0312c"]={"asset":"/assets/artwork-hires/melting-body-music-vol-2-bcb0312c-royal-380abc32ee31.jpg","sourceSize":[1800,1800],"frame":[1350,1200],"corners":[[246,319],[1517,303],[1708,1475],[78,1472]]};
 fronts["mighty-90-s-beatlogy-vol-3-adc19845"]={"asset":"/assets/artwork-hires/mighty-90-s-beatlogy-vol-3-adc19845-royal-9950e3d919bd.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[342,424],[1442,424],[1629,1581],[203,1592]]};
@@ -880,10 +880,10 @@ fronts["the-beatles-beatlogy-2-remixes-b5301d54"]={"asset":"/assets/artwork-hire
 fronts["the-boot-conductor-blend-exclusive-1994-2004-0fe1f157"]={"asset":"/assets/artwork-hires/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157-royal-4d91e8240315.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[312,249],[1496,260],[1661,1493],[161,1489]]};
 fronts["time-files-11493c46"]={"asset":"/assets/artwork-hires/time-files-11493c46-royal-3f6ea27f402e.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[344,409],[1447,403],[1609,1581],[206,1592]]};
 fronts["we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8"]={"asset":"/assets/artwork-hires/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8-royal-23063ac6e419.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[305,375],[1486,374],[1619,1639],[175,1639]]};
-fronts["cisco-r-b-fair-98-760dbaaf"]={"asset":"/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-rnbsource-8f3a9e3e90fa.jpg","sourceSize":[868,1345],"frame":[800,1250],"corners":[[33,54],[831,51],[838,1305],[34,1302]]};
+fronts["cisco-r-b-fair-98-760dbaaf-previous"]={"asset":"/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-rnbsource-8f3a9e3e90fa.jpg","sourceSize":[868,1345],"frame":[800,1250],"corners":[[33,54],[831,51],[838,1305],[34,1302]]};
 fronts["instinct-rep-d91ef3b4"]={"asset":"/assets/artwork-hires/instinct-rep-d91ef3b4-troopers-b1a420cbe10f.jpg","sourceSize":[640,480],"frame":[550,350],"corners":[[42,57],[603,60],[600,409],[50,408]]};
 fronts["multiplex-d0170485-front"]={"asset":"/assets/artwork-hires/multiplex-d0170485-troopers-6527b355e6e6.jpg","sourceSize":[480,640],"frame":[335,534],"corners":[[48,31],[378,37],[383,566],[47,576]]};
-fronts["zacro-lounge-sampler-c7449986"]={"asset":"/assets/artwork-hires/zacro-lounge-sampler-c7449986-troopers-070e4bc15454.jpg","sourceSize":[640,480],"frame":[190,300],"corners":[[212,100],[384,42],[476,329],[267,384]]};
+fronts["zacro-lounge-sampler-c7449986-previous"]={"asset":"/assets/artwork-hires/zacro-lounge-sampler-c7449986-troopers-070e4bc15454.jpg","sourceSize":[640,480],"frame":[190,300],"corners":[[212,100],[384,42],[476,329],[267,384]]};
 fronts["a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd"]={"asset":"/assets/artwork-hires/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd-fesn-281a5db5ad95.png","sourceSize":[550,550],"frame":[482,425],"corners":[[34,63],[515,63],[515,487],[34,487]]};
 fronts["fugumix-d4ad4f45"]={"asset":"/assets/artwork-hires/fugumix-d4ad4f45-fugu-00015f686ec1.jpg","sourceSize":[4032,3024],"frame":[1600,1600],"corners":[[429,426],[2273,450],[2253,2250],[416,2254]]};
 fronts["through-the-seasons-be87a8d3"]={"asset":"/assets/artwork-hires/through-the-seasons-9d837f280ff3.jpeg","sourceSize":[2000,2020],"frame":[2000,2000],"corners":[[0,20],[2000,20],[2000,2020],[0,2020]]};

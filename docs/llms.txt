@@ -2,7 +2,7 @@
 
 > DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。
 
-197件の掲載記録。ミックス186件、関連作品11件。所蔵リストの全3,862行を記録として扱い、楽曲数とは区別しています。
+206件の掲載記録。ミックス188件、関連作品18件。所蔵リストの全3,862行を記録として扱い、楽曲数とは区別しています。
 
 ## 主なページ
 
@@ -11,6 +11,11 @@
 - [シリーズ一覧](https://djnaoyaman.github.io/djkiyo/series/)
 - [収録曲索引](https://djnaoyaman.github.io/djkiyo/tracks/)
 - [このアーカイブについて](https://djnaoyaman.github.io/djkiyo/about/)
+
+## 別名義の作品
+
+- [DULO/KILO a.k.a DJ KIYO](https://djnaoyaman.github.io/djkiyo/archive/?series=DULO%2FKILO%20a.k.a%20DJ%20KIYO)
+- [The Boot Conductor](https://djnaoyaman.github.io/djkiyo/archive/?series=The%20Boot%20Conductor)
 
 ## 編集上の注意
 

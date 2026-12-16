@@ -1,22 +1,24 @@
 {
   "scope": "公開データと版別追加レコードの棚卸し。画像の存在は来歴・版の最終確認を意味しない。資料を追加した場合のみ変更。",
   "summary": {
-    "works": 197,
+    "works": 206,
     "cover": {
-      "photo_or_original": 178,
+      "photo_or_original": 187,
       "missing": 6,
       "reference_reconstruction": 13
     },
     "release": {
-      "day": 118,
-      "year": 59,
-      "unconfirmed": 12,
-      "month": 6,
+      "day": 121,
+      "year": 60,
+      "unconfirmed": 13,
+      "month": 8,
+      "estimated_date": 1,
       "estimated_from": 1,
-      "estimated_date": 1
+      "inscription": 1,
+      "announced": 1
     },
     "reviews": 127,
-    "withoutReview": 70
+    "withoutReview": 79
   },
   "works": [
     {
@@ -184,7 +186,7 @@
     {
       "id": "cristmas-ep-9a6c1ea3",
       "title": "Christmas Tree EP",
-      "series": "RELATED WORKS",
+      "series": "DULO/KILO a.k.a DJ KIYO",
       "recordType": "related",
       "coverStatus": "photo_or_original",
       "cover": "/assets/artwork-hires/dulo-christmas-tree-ep-fbd2c6387f5e.jpg",
@@ -199,7 +201,8 @@
       "releaseNote": "epmdさんが掲載した配信画面のリリース日。記事の投稿日とは分けています。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "digital_listing_and_catalog"
+      "trackSource": "digital_listing_and_catalog",
+      "artist": "DULO a.k.a DJ KIYO"
     },
     {
       "id": "da-cypher-a7230316",
@@ -256,7 +259,9 @@
       "releaseNote": "旧記事が引用するDJ KIYO本人の告知による制作時期。公開された音源は2本で、ダウンロード期間は1週間。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_with_separate_notes"
+      "trackSource": "catalog_with_separate_notes",
+      "artist": "DJ KIYO",
+      "creditBasis": "DJ Naoyaman（所蔵者確認）"
     },
     {
       "id": "r-b-flava-mix-95-bonus-mix-bcaf53c8",
@@ -678,7 +683,9 @@
       "releaseNote": "DJ Naoyamanが2001年のカセットとして記録。月日は未確認。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "DJ KIYO",
+      "creditBasis": "DJ Naoyaman（所蔵者確認）"
     },
     {
       "id": "primitivism-81a059dd",
@@ -925,7 +932,7 @@
     {
       "id": "the-boot-conductor-blend-exclusive-1994-2004-0fe1f157",
       "title": "The Boot Conductor-BLEND EXCLUSIVE 1994-2004",
-      "series": "OTHER MIXES",
+      "series": "The Boot Conductor",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
       "cover": "/assets/artwork-hires/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157-royal-4d91e8240315.jpg",
@@ -940,12 +947,13 @@
       "releaseNote": "掲載ジャケットに対応するMIX CD RYTMC041。1994–2004はタイトル中の期間。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor"
     },
     {
       "id": "the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29",
       "title": "The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004",
-      "series": "OTHER MIXES",
+      "series": "The Boot Conductor",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
       "cover": "/assets/artwork/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29-dca466629354.webp",
@@ -960,7 +968,8 @@
       "releaseNote": "掲載ジャケットに対応するMIX CD RYTMC033。1994–2004はタイトル中の期間。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor"
     },
     {
       "id": "four-mat-studio-04302004-fb87c02d",
@@ -1000,7 +1009,11 @@
       "releaseNote": "レーベルが掲示した初出の年。所蔵リストの2004年とは区別。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor",
+      "otherSeries": [
+        "The Boot Conductor"
+      ]
     },
     {
       "id": "healing-basics-2-fbcbbf85",
@@ -1020,7 +1033,11 @@
       "releaseNote": "レーベルが掲示した初出の年。所蔵リストの2004年とは区別。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor",
+      "otherSeries": [
+        "The Boot Conductor"
+      ]
     },
     {
       "id": "recd-8dc8e91f",
@@ -1080,7 +1097,11 @@
       "releaseNote": "レーベルが掲示した初出の年。所蔵リストの2005年とは区別。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor",
+      "otherSeries": [
+        "The Boot Conductor"
+      ]
     },
     {
       "id": "it-s-a-new-standard-of-the-underground-a6fb755f",
@@ -1105,7 +1126,7 @@
     {
       "id": "my-keys-18d8264c",
       "title": "My Keys",
-      "series": "OTHER MIXES",
+      "series": "DULO/KILO a.k.a DJ KIYO",
       "recordType": "mix",
       "coverStatus": "reference_reconstruction",
       "cover": "/assets/artwork-hires/my-keys-reference-fc63b5aa15b2.png",
@@ -1156,7 +1177,8 @@
           "A4"
         ],
         "audioVerified": false
-      }
+      },
+      "artist": "DULO a.k.a DJ KIYO"
     },
     {
       "id": "no-school-rules-9b99c6ec",
@@ -1336,7 +1358,13 @@
       "releaseNote": "DJ Naoyamanの個別記事では2008年のノベルティ。3月12日は題名にある日付で、初回頒布日は未確認。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_with_separate_notes"
+      "trackSource": "catalog_with_separate_notes",
+      "artist": "DULO a.k.a DJ KIYO",
+      "otherSeries": [
+        "DULO/KILO a.k.a DJ KIYO"
+      ],
+      "creditBasis": "DJ Naoyaman（所蔵者確認）",
+      "alternateTitle": "Various Situation Pt.1"
     },
     {
       "id": "smooth-operator-ef572605",
@@ -1467,6 +1495,10 @@
         "https://brownoutmusic.bandcamp.com/album/aguilas-cobras-remixed-and-regrooved",
         "https://royalcollective.stores.jp/items/5e3ead0094cf7b7b8574efc3",
         "https://music.apple.com/us/album/the-road-from-memphis-deluxe-edition/1485052804"
+      ],
+      "artist": "The Boot Conductor",
+      "otherSeries": [
+        "The Boot Conductor"
       ]
     },
     {
@@ -1547,7 +1579,9 @@
       "releaseNote": "旧所蔵サイトにRoyaltyの2010年作品として記録。OUTPUTSTUDIO 05232010は作品の表記。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "DJ KIYO",
+      "creditBasis": "DJ Naoyaman（所蔵者確認）"
     },
     {
       "id": "bootleggers-paradise-22fe6d79",
@@ -1686,7 +1720,8 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "DJ KIYO"
     },
     {
       "id": "ichiro-trademark-sound-mix-535ac59d",
@@ -1887,7 +1922,11 @@
       "releaseNote": "THE BOOT CONDUCTOR名義のMIX CD RYTMC-022。",
       "review": false,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor",
+      "otherSeries": [
+        "The Boot Conductor"
+      ]
     },
     {
       "id": "heavysick-zero-10th-anniversary-live-mix-4b4ff86d",
@@ -2397,7 +2436,11 @@
       "releaseNote": "ディスクユニオン掲載のCD版",
       "review": false,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor",
+      "otherSeries": [
+        "The Boot Conductor"
+      ]
     },
     {
       "id": "knxwledge-mixed-by-dj-kiyo-f644c7be",
@@ -2524,7 +2567,7 @@
     {
       "id": "random-ep-607707a8",
       "title": "RANDOM EP",
-      "series": "RELATED WORKS",
+      "series": "DULO/KILO a.k.a DJ KIYO",
       "recordType": "related",
       "coverStatus": "missing",
       "cover": null,
@@ -2536,7 +2579,9 @@
       "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "creditBasis": "DJ Naoyaman（所蔵者確認）",
+      "artist": "KILO a.k.a DJ KIYO"
     },
     {
       "id": "spring-madness-8122cbc6",
@@ -3353,7 +3398,11 @@
       "releaseNote": "THE BOOT CONDUCTOR名義のMIX CD RCMC005。",
       "review": false,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor",
+      "otherSeries": [
+        "The Boot Conductor"
+      ]
     },
     {
       "id": "j-dilla-dedication-mix-were-yancy-children-re-issue-45393340",
@@ -3743,7 +3792,11 @@
       "releaseNote": "WENOD掲載のMIX CDR版ジャケット",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "The Boot Conductor",
+      "otherSeries": [
+        "The Boot Conductor"
+      ]
     },
     {
       "id": "mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744",
@@ -3930,7 +3983,7 @@
     {
       "id": "joey-beat-tape-7649df91",
       "title": "JOEY BEAT TAPE",
-      "series": "RELATED WORKS",
+      "series": "DULO/KILO a.k.a DJ KIYO",
       "recordType": "related",
       "coverStatus": "photo_or_original",
       "cover": "/assets/artwork/joey-beat-tape-7649df91-87d2572f38d2.jpg",
@@ -3945,12 +3998,13 @@
       "releaseNote": "Dulo Beats名義のデジタル版ジャケット",
       "review": true,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "DULO BEATS"
     },
     {
       "id": "sv-beat-tape-bfc44d52",
       "title": "SV BEAT TAPE",
-      "series": "RELATED WORKS",
+      "series": "DULO/KILO a.k.a DJ KIYO",
       "recordType": "related",
       "coverStatus": "photo_or_original",
       "cover": "/assets/artwork/sv-beat-tape-bfc44d52-09b46afe92f5.jpg",
@@ -3965,7 +4019,8 @@
       "releaseNote": "Dulo Beats名義のデジタル版ジャケット",
       "review": true,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "artist": "DULO BEATS"
     },
     {
       "id": "fresh-push-breakin-693b7ddb",
@@ -4123,6 +4178,209 @@
       "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_cd"
+    },
+    {
+      "id": "lost-found-vol-01",
+      "title": "LOST & FOUND VOL.01",
+      "series": "OTHER MIXES",
+      "recordType": "mix",
+      "artist": "DJ KIYO",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/lost-found-vol-01-ba838ab52e6e.jpg",
+      "pixels": [
+        800,
+        774
+      ],
+      "coverSource": "https://ameblo.jp/kmdepmd/entry-12850631176.html",
+      "release": null,
+      "releasePrecision": "inscription",
+      "releaseSource": null,
+      "releaseNote": "ジャケットと盤面の日付。発売日は未確認です。",
+      "review": false,
+      "officialProductLinks": 0,
+      "trackSource": "unconfirmed",
+      "releaseLabel": "1999.09.11（盤面表記）",
+      "releaseSources": [
+        "https://ameblo.jp/kmdepmd/entry-12850631176.html"
+      ],
+      "inscription": "1999-09-11"
+    },
+    {
+      "id": "oreno-classic",
+      "title": "ORENO...CLASSIC",
+      "series": "OTHER MIXES",
+      "recordType": "mix",
+      "artist": "DJ KIYO",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/oreno-classic-a5b645b9c3ee.webp",
+      "pixels": [
+        598,
+        571
+      ],
+      "coverSource": "https://ameblo.jp/kmdepmd/entry-12758444146.html",
+      "release": null,
+      "releasePrecision": "unconfirmed",
+      "releaseSource": null,
+      "releaseNote": "盤面とジャケットに発売日の記載は見当たりません。",
+      "review": false,
+      "officialProductLinks": 0,
+      "trackSource": "unconfirmed",
+      "releaseLabel": "発売時期未確認",
+      "releaseSources": [
+        "https://ameblo.jp/kmdepmd/entry-12758444146.html"
+      ]
+    },
+    {
+      "id": "million-way-of-listen",
+      "title": "MILLION WAY OF LISTEN",
+      "series": "DULO/KILO a.k.a DJ KIYO",
+      "recordType": "related",
+      "artist": "DULO a.k.a DJ KIYO",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/million-way-of-listen-25b881a373bf.jpeg",
+      "pixels": [
+        1080,
+        938
+      ],
+      "coverSource": "https://jp.mercari.com/item/m97904122752",
+      "release": "2007-03-24",
+      "releasePrecision": "day",
+      "releaseSource": "https://hiphopguide.jp/cgi-local/archives/080japan/409dj/000493.html",
+      "releaseNote": "CDの発売日。",
+      "review": false,
+      "officialProductLinks": 0,
+      "trackSource": "printed_tracklist"
+    },
+    {
+      "id": "billion-way-of-listen",
+      "title": "BILLION WAY OF LISTEN",
+      "series": "DULO/KILO a.k.a DJ KIYO",
+      "recordType": "related",
+      "artist": "DULO a.k.a DJ KIYO",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/billion-way-of-listen-c56e443bb469.jpeg",
+      "pixels": [
+        810,
+        1080
+      ],
+      "coverSource": "https://jp.mercari.com/item/m80801517679",
+      "release": "2007-09-22",
+      "releasePrecision": "day",
+      "releaseSource": "https://hiphopguide.jp/cgi-local/archives/080japan/409dj/000493.html",
+      "releaseNote": "CDの発売日。",
+      "review": false,
+      "officialProductLinks": 0,
+      "trackSource": "printed_tracklist"
+    },
+    {
+      "id": "higher-than-ever",
+      "title": "Higher Than Ever",
+      "series": "DULO/KILO a.k.a DJ KIYO",
+      "recordType": "related",
+      "artist": "DULO a.k.a DJ KIYO",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/higher-than-ever-402af62956ac.jpg",
+      "pixels": [
+        3024,
+        3046
+      ],
+      "coverSource": "https://morebounce.thebase.in/items/118311190",
+      "release": "2008",
+      "releasePrecision": "year",
+      "releaseSource": "https://takechas.com/?pid=15045081",
+      "releaseNote": "7インチ盤の発売年。",
+      "review": false,
+      "officialProductLinks": 0,
+      "trackSource": "printed_tracklist"
+    },
+    {
+      "id": "jazz-loves-dub-ep",
+      "title": "JAZZ LOVES DUB EP",
+      "series": "DULO/KILO a.k.a DJ KIYO",
+      "recordType": "related",
+      "artist": "Coffee & Cigarettes Band / DULO a.k.a DJ KIYO",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/jazz-loves-dub-ep-32a7fbf58e22.jpg",
+      "pixels": [
+        2509,
+        2477
+      ],
+      "coverSource": "https://ticro.com/products/c00004253",
+      "release": "2009-04",
+      "releasePrecision": "month",
+      "releaseSource": "https://diskunion.net/detail/1000480420",
+      "releaseNote": "販売店2店の記録が一致する発売月。",
+      "review": false,
+      "officialProductLinks": 0,
+      "trackSource": "store"
+    },
+    {
+      "id": "asamoya-mr-sunset",
+      "title": "Asamoya / Mr.Sunset",
+      "series": "RELATED WORKS",
+      "recordType": "related",
+      "artist": "DJ KIYO",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/asamoya-mr-sunset-6b37bd8c3fb8.jpg",
+      "pixels": [
+        200,
+        200
+      ],
+      "coverSource": "https://www.trooprecords.net/?pid=37640388",
+      "release": "2011-12",
+      "releasePrecision": "month",
+      "releaseSource": "https://tower.jp/artist/413630",
+      "releaseNote": "タワーレコードの記録では2011年12月中旬。",
+      "review": false,
+      "officialProductLinks": 0,
+      "trackSource": "store"
+    },
+    {
+      "id": "lucky-cat-special",
+      "title": "LUCKY CAT SPECIAL",
+      "series": "DULO/KILO a.k.a DJ KIYO",
+      "recordType": "related",
+      "artist": "ROWAN & DULO BEATS",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/lucky-cat-special-c3f95432942e.jpg",
+      "pixels": [
+        1800,
+        1800
+      ],
+      "coverSource": "https://royalcollective.stores.jp/items/6af34a7df0410e8795e16335",
+      "release": null,
+      "releasePrecision": "announced",
+      "releaseSource": null,
+      "releaseNote": "Royal Collectiveは2026年11月末発売予定と告知。実際の発売日は未確認です。",
+      "review": false,
+      "officialProductLinks": 1,
+      "trackSource": "printed_tracklist",
+      "releaseLabel": "2026.11末（発売予定と告知）",
+      "releaseSources": [
+        "https://royalcollective.stores.jp/items/6af34a7df0410e8795e16335"
+      ],
+      "announcedMonth": "2026-11"
+    },
+    {
+      "id": "blendy",
+      "title": "BLENDY",
+      "series": "The Boot Conductor",
+      "recordType": "related",
+      "artist": "The Boot Conductor",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/blendy-982aefd4fc5c.jpg",
+      "pixels": [
+        1200,
+        1200
+      ],
+      "coverSource": "https://royalcollective.bandcamp.com/album/blendy",
+      "release": "2026-10-30",
+      "releasePrecision": "day",
+      "releaseSource": "https://royalcollective.bandcamp.com/album/blendy",
+      "releaseNote": "Royal CollectiveのBandcamp配信日。",
+      "review": false,
+      "officialProductLinks": 1,
+      "trackSource": "label"
     }
   ]
 }

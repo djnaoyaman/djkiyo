@@ -2,7 +2,7 @@
 
 > DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。
 
-197件の掲載記録。ミックス186件、関連作品11件。所蔵リストの全3,862行を記録として扱い、楽曲数とは区別しています。
+206件の掲載記録。ミックス188件、関連作品18件。所蔵リストの全3,862行を記録として扱い、楽曲数とは区別しています。
 
 ## 主なページ
 
@@ -11,6 +11,11 @@
 - [シリーズ一覧](https://djnaoyaman.github.io/djkiyo/series/)
 - [収録曲索引](https://djnaoyaman.github.io/djkiyo/tracks/)
 - [このアーカイブについて](https://djnaoyaman.github.io/djkiyo/about/)
+
+## 別名義の作品
+
+- [DULO/KILO a.k.a DJ KIYO](https://djnaoyaman.github.io/djkiyo/archive/?series=DULO%2FKILO%20a.k.a%20DJ%20KIYO)
+- [The Boot Conductor](https://djnaoyaman.github.io/djkiyo/archive/?series=The%20Boot%20Conductor)
 
 ## 編集上の注意
 
@@ -28,6 +33,60 @@
 - [RSS](https://djnaoyaman.github.io/djkiyo/feed.xml)
 
 ## 全作品
+
+### LUCKY CAT SPECIAL
+
+https://djnaoyaman.github.io/djkiyo/mixes/lucky-cat-special/
+
+2026.11末（発売予定と告知）　ROWAN & DULO BEATS。A面は娘のROWAN、B面は父のDULO BEATSことDJ KIYO。親子がそれぞれのR&Bを片面ずつにまとめた、全16曲のカセットです。
+
+### BLENDY
+
+https://djnaoyaman.github.io/djkiyo/mixes/blendy/
+
+2026.10.30　The Boot Conductor。JamalとSlum Village、OutkastとThe Alchemist、J DillaとAngela Winbush。The Boot Conductorが3組のブレンドを1曲ずつ、BPMを添えて公開しました。
+
+### Asamoya / Mr.Sunset
+
+https://djnaoyaman.github.io/djkiyo/mixes/asamoya-mr-sunset/
+
+2011.12　DJ KIYO。朝もやで始まり、ひっくり返すと日が沈む。Lazy Woman Musicから300枚限定で出た、DJ KIYOの7インチです。
+
+### JAZZ LOVES DUB EP
+
+https://djnaoyaman.github.io/djkiyo/mixes/jazz-loves-dub-ep/
+
+2009.04　Coffee & Cigarettes Band / DULO a.k.a DJ KIYO。ジャケットに大きく刷られた「LIGHTS」は、Coffee & Cigarettes Bandの曲名です。裏返すとDULO a.k.a DJ KIYOの「Activation Meditation」と「Field Of The Sun」が並ぶ、両A面のスプリット盤。
+
+### Higher Than Ever
+
+https://djnaoyaman.github.io/djkiyo/mixes/higher-than-ever/
+
+2008　DULO a.k.a DJ KIYO。DULO a.k.a DJ KIYOが2007年に出した2枚のアルバムから、片面に1曲ずつ。TRIBEの限定7インチで、裏面はAzzurroが「Through The Chaos」をリミックスしたものです。
+
+### BILLION WAY OF LISTEN
+
+https://djnaoyaman.github.io/djkiyo/mixes/billion-way-of-listen/
+
+2007.09.22　DULO a.k.a DJ KIYO。前作『MILLION WAY OF LISTEN』から半年。DULO a.k.a DJ KIYOの2作目は「Through the chaos」で始まり、「Dreamer」で終わる全10曲です。
+
+### MILLION WAY OF LISTEN
+
+https://djnaoyaman.github.io/djkiyo/mixes/million-way-of-listen/
+
+2007.03.24　DULO a.k.a DJ KIYO。「Truth Finder」で始まるDULO a.k.a DJ KIYOのファーストアルバム。全11曲のインストゥルメンタルを自ら制作し、Output Studioでミックスしました。
+
+### LOST & FOUND VOL.01
+
+https://djnaoyaman.github.io/djkiyo/mixes/lost-found-vol-01/
+
+1999.09.11（盤面表記）　DJ KIYO。DJ KIYOがミックスを手がけたROYALTYのプロモCD。ジャケットと盤面には、タイトルに続いて「1999-09-11」と印刷されています。
+
+### ORENO...CLASSIC
+
+https://djnaoyaman.github.io/djkiyo/mixes/oreno-classic/
+
+発売時期未確認　DJ KIYO。握った手に「ORENO...」、Cの形に開いた手に「CLASSIC」と、ジャケットの表裏でひとつのタイトルになるミックスCD。盤面には、手の輪郭に沿って「MIXED BY DJ KIYO」と記されています。
 
 ### UNBELIEVABLE
 
@@ -81,7 +140,7 @@ STEPSの第3作。J Dilla、Madlib、D’Angelo、Commonなどの名前が公表
 
 https://djnaoyaman.github.io/djkiyo/mixes/cristmas-ep-9a6c1ea3/
 
-2017年12月12日配信。DJ KIYOの別名義、duloが発表したクリスマスEP。冒頭の「angels sing」から最後の「goodnight」まで、6曲を合わせて11分08秒。
+DULO a.k.a DJ KIYOのクリスマスEP。「angels sing」で始まり、最後の曲は「goodnight」。
 
 ### Da Cypher
 
@@ -297,13 +356,13 @@ https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef
 
 https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157/
 
-DJ Naoyamanの所蔵リストに残る「The Boot Conductor-BLEND EXCLUSIVE 1994-2004」。2004年の記録として、曲単位のエントリ21件を掲載しています。
+The Boot Conductor『The Boot Conductor-BLEND EXCLUSIVE 1994-2004』。「It Ain’t Hard to Tell」のナズに、ケヴ・ブラウンの「Changes」を合わせる。ブレンドものの曲目表は、声を借りたレコードと、オケを借りたレコードが一行に並ぶので、買い物のメモに使うとえら
 
 ### The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004
 
 https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29/
 
-DJ Naoyamanの所蔵リストに残る「The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004」。2004年の記録として、曲単位のエントリ27件を掲載しています。うち3件は曲名の照合が必要です。
+The Boot Conductor『The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004』。『BOOTLEG EXCLUSIVE』の再発のとき、ディスクユニオンが、これでレコード屋に駆け込んだ人もいたのでは、と名前を挙げた一曲がArtifactsの「Hot」。どこに入っているかというと、全27曲の26
 
 ### FOUR-MAT STUDIO 04302004
 
@@ -315,13 +374,13 @@ DJ Naoyamanの所蔵リストに残る「FOUR-MAT STUDIO 04302004」。2004年�
 
 https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-46ed1093/
 
-DJ Naoyamanの所蔵リストに残る「Healing Basics」。2004年の記録として、曲単位のエントリ23件を掲載しています。
+The Boot Conductor『Healing Basics』。「アレサ、僕のために一曲歌ってくれないか」
 
 ### Healing Basics 2
 
 https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-fbcbbf85/
 
-DJ Naoyamanの所蔵リストに残る「Healing Basics 2」。2004年の記録として、曲単位のエントリ18件を掲載しています。
+The Boot Conductor『Healing Basics 2』。1枚目の「My Flame」に続いて、またボビー・コールドウェルです。今度は「Open Your Eyes」が一曲目。J Dillaがコモンの「The Light」に使った、あの曲です。前の巻でアレサからモス・
 
 ### RECD
 
@@ -339,7 +398,7 @@ DJ Naoyamanの聴き取りに残る「Freedom Dub」と「Undying Dub」。ワ�
 
 https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-5-aae11b59/
 
-DJ Naoyamanの所蔵リストに残る「Healing Basics 2.5」。2005年の記録として、曲単位のエントリ22件を掲載しています。
+The Boot Conductor『Healing Basics 2.5』。『Healing Basics』、最初の三枚をお持ちの方は、ちょっと一緒に最後の曲だけ見てください。
 
 ### It's A New Standard Of The Underground
 
@@ -351,7 +410,7 @@ Up Above Recordsの音源をDJ KIYOが選んだ、2005年のCD＋DVD限定盤。
 
 https://djnaoyaman.github.io/djkiyo/mixes/my-keys-18d8264c/
 
-DULO（DJ KIYO）『My Keys』の配布時期は2004年7月5日頃（推定）。DULO（DJ KIYO）がFOUR-MAT STUDIOで録音したプロモ盤。A面の「Makeda」からB面の「Kiss Of Life」まで、ジャケットに記された全25曲を掲載しています。
+DULO a.k.a DJ KIYO『My Keys』の配布時期は2004年7月5日頃（推定）。ジャケットに記されたA面13曲、B面12曲の全25曲を掲載しています。
 
 ### No School Rules
 
@@ -405,7 +464,7 @@ https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-388448e3/
 
 https://djnaoyaman.github.io/djkiyo/mixes/output-studio-03122008-7e0f15bb/
 
-黄地に水色の図案が入る2008年の配布盤。DJ Naoyamanの旧記事には、現在の所蔵表にないFour Tet「Hands」が14番に挙がっています。
+DULO a.k.a DJ KIYO『Various Situation Pt.1』と同じミックスです。黄色の地に水色の図案を配した2008年の配布盤で、旧記事の曲目にはFour Tet「Hands」の名が残っています。
 
 ### Smooth Operator
 
@@ -441,7 +500,7 @@ DJ Naoyamanの所蔵リストに残る「The BASIS」。2009年の記録とし�
 
 https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-3-5-e4dad1a0/
 
-THE BOOT CONDUCTOR（DJ KIYO）「Healing Basics 3.5 − Funky Jam Edition」。リリースは2011.5以降（推定）。所蔵記録と収録曲の発表時期から年代をたどります。
+The Boot Conductor『Healing Basics 3.5』。ブッカー・T・ジョーンズ「Down in Memphis」。曲名のあとに、わざわざ〈feat. Booker T. on vocals〉とあるんです。そりゃあ、あのオルガンの人が歌うんだから、ひとこと断っておい
 
 ### Night Shift -Keep In Music Project Vol.1
 
@@ -501,7 +560,7 @@ DJ Naoyamanの所蔵リストに残る「THEY COMEOUT FROM THEIR SPACE」。2010
 
 https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-2-remixes-b5301d54/
 
-DJ Naoyamanの所蔵リストに残る「The Beatles Beatlogy 2 Remixes」。2011年の記録として、曲単位のエントリ32件を掲載しています。うち2件は曲名の照合が必要です。
+DJ KIYOによるThe Beatlesのリミックス集。CD版の17曲目「Honey Pie (Interlude)」は、カセット版の曲目表には見当たりません。
 
 ### ICHIRO TRADEMARK SOUND MIX
 
@@ -561,7 +620,7 @@ https://djnaoyaman.github.io/djkiyo/mixes/freak-10th-anniversary-mix-a62e4c41/
 
 https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/
 
-DJ Naoyamanの所蔵リストに残る「Healing Basics 4」。2012年の記録として、曲単位のエントリ14件を掲載しています。
+The Boot Conductor『Healing Basics 4』。DJ Naoyamanの所蔵リストに残る「Healing Basics 4」。2012年の記録として、曲単位のエントリ14件を掲載しています。
 
 ### HEAVYSICK ZERO 10th Anniversary Live Mix
 
@@ -711,7 +770,7 @@ DJ Naoyamanの所蔵リストに残る「BEFORE AFTER」。2014年の記録と�
 
 https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/
 
-DJ Naoyamanの所蔵リストに残る「Healing Basics 4.5」。2014年の記録として、曲単位のエントリ18件を掲載しています。
+The Boot Conductor『Healing Basics 4.5』。DJ Naoyamanの所蔵リストに残る「Healing Basics 4.5」。2014年の記録として、曲単位のエントリ18件を掲載しています。
 
 ### Knxwledge - Mixed By DJ Kiyo -
 
@@ -753,7 +812,7 @@ https://djnaoyaman.github.io/djkiyo/mixes/nyc-06a1907d/
 
 https://djnaoyaman.github.io/djkiyo/mixes/random-ep-607707a8/
 
-DJ Naoyamanの所蔵リストに残る「RANDOM EP」。2015年の記録として、曲単位のエントリ6件を掲載しています。
+KILO a.k.a DJ KIYOによる6曲入りのEP。「calling」から「2bc」まで、所蔵表の順に掲載しています。
 
 ### SPRING MADNESS
 
@@ -981,7 +1040,7 @@ DJ Naoyamanの所蔵リストに残る「FRESH&DIRTY 4」。2021年の記録と�
 
 https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/
 
-DJ Naoyamanの所蔵リストに残る「Healing Basics 5」。2021年の記録として、曲単位のエントリ19件を掲載しています。
+The Boot Conductor『Healing Basics 5』。DJ Naoyamanの所蔵リストに残る「Healing Basics 5」。2021年の記録として、曲単位のエントリ19件を掲載しています。
 
 ### J DILLA DEDICATION MIX ʻWEʼRE YANCY CHILDRENʼ (RE-ISSUE)
 
@@ -1095,7 +1154,7 @@ DJ Naoyamanの所蔵リストに残る「ERICK SERMON TRADEMARKSOUND SERIES VOL.
 
 https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-6-7add04b4/
 
-THE BOOT CONDUCTORによる80〜90年代のスロージャム・ミックス。所蔵音源の順に全16曲を掲載し、曲順をCD-R版の資料と照合しています。
+The Boot Conductor『Healing Basics 6』。97年の『R&B Joint Day & Night』、夜の部の曲目の、最後の三行が好きです。ボビー・ブラウン「Rock Wit’cha」、ベイビーフェイス「You Make Me Feel Brand New
 
 ### Mighty 90's Beatlogy Vol.5 -R&B EDITION-
 
@@ -1155,13 +1214,13 @@ https://djnaoyaman.github.io/djkiyo/mixes/a-takahiro-morita-film-original-motion
 
 https://djnaoyaman.github.io/djkiyo/mixes/joey-beat-tape-7649df91/
 
-DJ Naoyamanの所蔵リストに残る「JOEY BEAT TAPE」。2026年の記録として、曲単位のエントリ13件を掲載しています。
+DULO BEATSがJoey Bada$$のラップにビートを付けた全13曲。最後の4曲にはインストを収録。
 
 ### SV BEAT TAPE
 
 https://djnaoyaman.github.io/djkiyo/mixes/sv-beat-tape-bfc44d52/
 
-DJ Naoyamanの所蔵リストに残る「SV BEAT TAPE」。2026年の記録として、曲単位のエントリ10件を掲載しています。
+DULO BEATSがSlum Villageのラップにビートを付けた全10曲。冒頭の2曲は、最後にインストでもう一度登場します。
 
 ### Fresh Push Breakin'
 

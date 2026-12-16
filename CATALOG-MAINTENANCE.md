@@ -108,3 +108,11 @@
 
 - DULO（A.K.A DJ KIYO）『My Keys』の配布時期は「2004.07.05頃（推定）」。ジャケット原画像の 07/05/2004 はFOUR-MAT STUDIOの録音日。[epmdの配布日説](https://ameblo.jp/kmdepmd/entry-12727424799.html)と[両面の2004.7表記](https://ameblo.jp/mixmania1208/entry-12669198819.html)を参照。所蔵表の登録年は2005年のまま残す。KIYO_RELEASE_DATE_NOTES の estimatedDate は推定時期の並び順にだけ用いる。確定した発売日や datePublished には使わない。
 - 『My Keys』の曲名・面・曲順はジャケット原画像（printedList）を正とする。名義はepmdさんのメモ（listenLog.role が artist_reference）を手がかりに、各曲の creditSources で個別に照合。メモの候補一覧を本編や索引に転記しない。A4「Interlude」は所蔵表655行目とメモがともにSlum Village「Go Ladies」を挙げるため推定として表示し、索引・構造化データの名義から除く。残る24曲は参照盤の名義で索引化。使用版は未確認。A6はCommon名義でJay Dee（J Dilla）が制作、B2の客演はBilal。
+
+### 追加9作品と別名義の整理（2026-12-16）
+
+- 206作品（ミックス188、関連作品18）。所蔵リスト192件、3,862行はそのまま保持。新規9件は catalog-updates.json の works[id].work に掲載し、追加曲目は7作品48曲。ジャケット原画像と盤面を優先し、販売店記載と異なる場合は出典を添える。
+- 「DULO/KILO a.k.a DJ KIYO」と「The Boot Conductor」は名義を横断するシリーズ。otherSeries で STUDIO MIXES、HEALING BASICS と併記可能。全件数は固有IDで数える。名義の表示は DULO a.k.a DJ KIYO、KILO a.k.a DJ KIYO、DULO BEATS を区別する。引用と原資料の表記は保管する。
+- 所蔵者の確認に基づき RANDOM EP は KILO a.k.a DJ KIYO、Multiplex、'94 tape、BLUES BLUES は DJ KIYO。OUTPUT STUDIO 03122008 と DULO a.k.a DJ KIYO『Various Situation Pt.1』は同一作品で1件。JOEY BEAT TAPE と SV BEAT TAPE は DULO BEATS、The Beatles Beatlogy 2 Remixes は DJ KIYO。各曲の参加者は作品名義とは別に扱う。
+- LOST & FOUND VOL.01 の 1999-09-11 は印刷表記、LUCKY CAT SPECIAL の 2026年11月末は告知。sortReference は時系列の参照に限り datePublished には使用しない。ORENO...CLASSIC は時期不明。Classics Vol.1 との同一性は未確認。LOST & FOUND と ORENO...CLASSIC の曲名・曲順は未確認のまま保持。
+- 9作品の画像は掲載資料に基づき、CD2作は表紙を画面上で正面補正。出典と実寸を artwork-hires.js、四隅を artwork-fronts.js に記録。各ページの静的本文・構造化データ・サイトマップ・RSS・索引の件数と名義も同期する。

@@ -925,6 +925,8 @@ fronts["it-s-a-new-standard-of-the-underground-a6fb755f-back"]={"asset":"/assets
 fronts["good-vibes-only-b93684f6"]={"asset":"/assets/artwork-hires/good-vibes-only-belyni-6adcce318495.jpeg","sourceSize":[1080,1076],"frame":[1071,1071],"corners":[[5,1],[1077,0],[1073,1072],[2,1071]],"alt":"Good Vibes Only　上部にbelyniのシール、赤と黄の盤面"};
 fronts["good-vibes-only-b93684f6-vinyl-magic"]={"asset":"/assets/artwork-hires/good-vibes-only-vinyl-magic-88aca3ff8d05.jpeg","sourceSize":[2000,1994],"frame":[1993,1993],"corners":[[5,2],[1999,0],[1995,1994],[3,1994]],"alt":"Good Vibes Only　上部にVINYL MAGICのシール、緑と黄の盤面"};
 fronts["r-b-joint-day-night-5a79df08-original"]={"asset":"/assets/artwork-hires/day-night-4cd-photo-48282275ae62.jpeg","sourceSize":[810,1080],"frame":[603,817],"corners":[[119,110],[665,115],[719,918],[83,931]],"alt":"4CD版の実物を正面から見た表示"};
+fronts["million-way-of-listen"]={"asset":"/assets/artwork-hires/million-way-of-listen-25b881a373bf.jpeg","sourceSize":[1080,938],"frame":[900,900],"corners":[[118,16],[1027,20],[1040,915],[128,922]],"alt":"MILLION WAY OF LISTEN　金色に細い線で描かれた模様とDULOの文字"};
+fronts["billion-way-of-listen"]={"asset":"/assets/artwork-hires/billion-way-of-listen-c56e443bb469.jpeg","sourceSize":[810,1080],"frame":[900,900],"corners":[[124,242],[787,242],[777,909],[120,901]],"alt":"BILLION WAY OF LISTEN　金色の地に緑のペイズリー柄"};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

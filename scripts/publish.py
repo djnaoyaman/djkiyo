@@ -48,6 +48,7 @@ def describe(m):
     formats=m['formats']
     fmt=('Mix Tape' if any(f in ['カセット','Cassette'] for f in formats) else
         'Mix CD' if any('CD' in f for f in formats) and m['recordType']!='related' else '')
+    if m.get('reissue') and 'CD' in m['reissue']['format']:fmt='Mix Tape・Mix CD'
     category=fmt or ('収録曲' if items else '作品情報')
     suffix=('DJ KIYO' if 'dj kiyo' not in title.lower() else 'Mixtape Archive')
     page_title=title+'｜'+suffix+(' '+category if len(title)<58 else '')
@@ -132,6 +133,11 @@ def work_graph(m,url,desc,page):
     if m['formats']:o['description']=desc+'　掲載形式　'+' ／ '.join(m['formats'])
     if m.get('catalogNumber'):o['identifier']=m['catalogNumber']
     if m['date'] and not m.get('qualifier'):o['datePublished']=m['date']
+    if m.get('reissue'):
+        r=m['reissue']
+        o['workExample']={'@type':'MusicRelease','name':m['title']+' ('+r['format']+')',
+            'datePublished':str(r['year']),'catalogNumber':r['catalogNumber'],'musicReleaseFormat':'https://schema.org/CDFormat',
+            'recordLabel':{'@type':'Organization','name':r['label']},'url':r['source']}
     if m.get('review'):
         page['hasPart']={'@type':'Article','@id':url+'#review','url':url+'#review','headline':m['review'],'author':person,'inLanguage':'ja','about':{'@id':o['@id']}}
     art=m['art']

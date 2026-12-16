@@ -94,7 +94,7 @@
 - 音楽評31本を追加、03122008を改稿。概要46件を更新。Through The Seasons、Pillow Talk、Up Above Records、My Keys、Dream Match、HEADGEARを含め全197件で音楽評127本。次回は台帳の画像未収録7件、時期未確定14件、音楽評未掲載70件の重なる作品と、小画像・関連盤のみの作品を優先。発売予定、頒布当日の告知、原盤の年、別版の発売日を突き合わせる。未発売の録音に便宜上の発売日を付けない。
 
 ### STUDIO MIXES の表示
-全5作の外側の台紙は白（#fff）に統一。版ごとの印刷面、図案の向き、位置、配色、元写真へのリンクを維持する。04302004は写真の印刷面を studioPanel で切り抜いて白に重ねる。他の4作は共通図案の描画時に台紙のみ白で塗る。studioRestoration.paper は参照写真の記録として保管。静的ページの assets/studio/ は通常表示のキャンバスを原寸で書き出し、共有画像にも同じ表示を使う。台紙を白く見せるために原写真を加工しない。
+全5作の外側の台紙は白（#fff）に統一。三つの丸が上、太陽と月が下になるように表示する。03252003 は撮影時に上下が逆だったため、台紙を含めて180度回転。表示用のPNGと描画座標を揃え、元写真は referencePhoto から参照する。ほかの4作の位置と配色は維持する。04302004は写真の印刷面を studioPanel で切り抜いて白に重ねる。他の4作は共通図案の描画時に台紙のみ白で塗る。studioRestoration.paper は参照写真の記録として保管。静的ページの assets/studio/ は通常表示のキャンバスを原寸で書き出し、共有画像にも同じ表示を使う。台紙を白く見せるために原写真を加工しない。
 
 ### MIX'mas Tape（2026-12-16）
 
@@ -119,7 +119,7 @@
 
 ### 版の修正と配信設定　2026-12-16
 
-- END OF SUMMER 99 はオレンジ色の実物写真のラベル、所蔵者の確認とカセット登録資料を優先し1999年のカセットを基準にする。旧URLを維持。2012年のCD-Rと2023年のリマスター配信は再発資料。End OF SUMMER 2023 は独立作品。
+- END OF SUMMER 99 はオレンジ色の実物写真のラベル、所蔵者の確認とカセット登録資料を優先し1999年のカセットを基準にする。旧URLを維持。メイン画像は2012年の再発CD-R。1999年の原テープは切替表示とし、カセット初出とCD-R再発の両年を併記する。2023年のリマスター配信は別版。End OF SUMMER 2023 は独立作品。
 - Five Blunt Burning は3本組の外箱を作品一覧・ギャラリー・SNSの先頭にする。4枚の参考復元、3枚の提供写真、付属の曲目表を区別し、第2巻A面だけをDJ KIYOの当該曲目として索引化する。J0731001。作品数は追加しない。
 - 公開の原本は docs/data.js、版別の2つのJSON、catalog-updates.json、artwork-hires.js、artwork-fronts.js、release-dates.js、app.js。公開時は launch-config.json の更新日を確認し、リポジトリ直下から python -B scripts/build.py、python -B scripts/validate_launch.py を順に実行する。Node.jsとPython 3を使用する。配信HTML、RSS、サイトマップ、AI向けテキストは同じカタログから出力する。一次資料は content/ に残す。
 - 共有画像を更新したら src/social-revisions.json のキーにベース名、値にJPEGのSHA-256先頭12文字を記録する。固有の規格番号や出典URLなどは src/work-attributes.json。公開前に画像と版を比べる。

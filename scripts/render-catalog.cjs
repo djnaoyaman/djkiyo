@@ -26,7 +26,7 @@ async function render(route){
    let art=t.highArtwork(m);
    return {id:m.id,title:m.title,subtitle:m.subtitle,artist:m.artist,aliases:m.aliases||[],series:t.seriesOf(m),
     recordType:m.recordType,formats:m.formats||[],variant:m.catalogVariantOf,summary:m.synopsis,
-    date:t.releaseSortKey(m),label:t.releaseLabel(m),qualifier:t.releaseDates[m.id]?.qualifier,edition:t.releaseDates[m.id]?.edition,
+    date:t.releaseSortKey(m),label:t.releaseLabel(m),reissue:t.releaseDates[m.id]?.reissue,qualifier:t.releaseDates[m.id]?.qualifier,edition:t.releaseDates[m.id]?.edition,
     timeInfo:t.releaseDateNotes[m.id]?.text,complete:!!t.completeTracklistLabel(m),
     art:art||{cover:m.cover,width:m.imageWidth,height:m.imageHeight,alt:m.imageAlt,sourceName:m.imageSourceName},
     artworkReferenceOnly:m.artworkReferenceOnly,review:m.review?.headline,official:m.official||[],catalogNumber:m.catalogNumber,

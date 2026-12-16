@@ -896,6 +896,7 @@ fronts["good-vibes-only-b93684f6-vinyl-magic"]={"asset":"/assets/artwork-hires/g
 fronts["r-b-joint-day-night-5a79df08-original"]={"asset":"/assets/artwork-hires/day-night-4cd-photo-48282275ae62.jpeg","sourceSize":[810,1080],"frame":[603,817],"corners":[[119,110],[665,115],[719,918],[83,931]],"alt":"4CD版の実物を正面から見た表示"};
 fronts["million-way-of-listen"]={"asset":"/assets/artwork-hires/million-way-of-listen-25b881a373bf.jpeg","sourceSize":[1080,938],"frame":[900,900],"corners":[[118,16],[1027,20],[1040,915],[128,922]],"alt":"MILLION WAY OF LISTEN　金色に細い線で描かれた模様とDULOの文字"};
 fronts["billion-way-of-listen"]={"asset":"/assets/artwork-hires/billion-way-of-listen-c56e443bb469.jpeg","sourceSize":[810,1080],"frame":[900,900],"corners":[[124,242],[787,242],[777,909],[120,901]],"alt":"BILLION WAY OF LISTEN　金色の地に緑のペイズリー柄"};
+fronts["end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4"]={"asset":"/assets/artwork-hires/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-royal-5125452db16f.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[384,439],[1423,433],[1590,1517],[225,1521]],"alt":"END OF SUMMER ’99　2012年再発CD-Rのジャケット（正面補正）"};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

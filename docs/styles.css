@@ -62,7 +62,9 @@
 .artwork-fallback img {display:block;width:min(100%, 40rem);height:auto;object-fit:contain;margin-bottom:.45rem}
 .artwork-fallback a {display:inline-block}
 
-.card-meta time,.mix-release-month{font-variant-numeric:tabular-nums}.mix-release-month{display:block;color:var(--muted);margin:.35rem 0 .8rem;font-size:.94rem;letter-spacing:.06em}
+.card-meta time,.mix-release-month{font-variant-numeric:tabular-nums}
+:is(.card-meta,.gallery-title-date,.mix-release-month) time{white-space:nowrap}
+.mix-release-month:has(time){text-wrap:balance;letter-spacing:.025em}.mix-release-month{display:block;color:var(--muted);margin:.35rem 0 .8rem;font-size:.94rem;letter-spacing:.06em}
 
 /* Preserve the jacket's own edge and proportions, not the dimensions of a square mat. */
 .cover-wrap:has(>img), .detail-cover:has(>img),

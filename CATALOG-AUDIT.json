@@ -487,23 +487,30 @@
     },
     {
       "id": "end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4",
-      "title": "END OF SUMMER 99",
+      "title": "END OF SUMMER ’99",
       "series": "END OF SUMMER",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/end-of-summer-99-original.png",
+      "cover": "/assets/artwork-hires/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-royal-5125452db16f.jpg",
       "pixels": [
-        480,
-        360
+        1800,
+        1800
       ],
-      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/end-of-summer-99-original.png",
+      "coverSource": "https://royalcollective.stores.jp/items/5e43f866c78a533971ed9405",
       "release": "1999",
       "releasePrecision": "year",
       "releaseSource": "https://www.discogs.com/release/33799191",
-      "releaseNote": "HIPPON SUMMIT 1999のオリジナルカセット。ラベルに印刷された年とカセット版の登録資料を照合しました。",
+      "releaseNote": "1999年のカセットが初出。2012年にCD-Rで再発されました。曲順はオリジナルテープのA面、B面の順です。",
       "review": true,
       "officialProductLinks": 2,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "reissue": {
+        "year": 2012,
+        "format": "CD-R",
+        "label": "Royalty",
+        "catalogNumber": "RYTFP-005",
+        "source": "https://musicbase.net/end-of-summer-99"
+      }
     },
     {
       "id": "freshmode-ed26ab1b",
@@ -814,10 +821,10 @@
       "series": "STUDIO MIXES",
       "recordType": "mix",
       "coverStatus": "reference_reconstruction",
-      "cover": "/assets/artwork/four-mat-studio-03252003-39ec13b4-f5b39c451c3f.webp",
+      "cover": "/assets/studio/four-mat-studio-03252003-39ec13b4.png",
       "pixels": [
-        200,
-        200
+        800,
+        800
       ],
       "coverSource": "https://diskunion.net/detail/1001257618",
       "release": "2010-08-19",

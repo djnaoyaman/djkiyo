@@ -103,3 +103,7 @@
 ### Healing Basics 3.5（2026-12-16）
 
 - Funky Jam Edition（ROYALTYMC35）のリリース時期は「2011.5以降（推定）」。所蔵表の2009年とepmdさんの推定は記録として残す。11曲目の Booker T. Jones「Down in Memphis」収録盤が2011年5月発売。市販盤を使ったとの仮定に基づく配布時期の目安。KIYO_RELEASE_DATE_NOTES の estimatedFrom は並び順に用い、表示は displayLabel とする。2010年代に分類し、発売日や datePublished に2011-05を転記しない。
+
+### My Keys（2026-12-16）
+
+- DULO（A.K.A DJ KIYO）『My Keys』の配布時期は「2004.07.05頃（推定）」。ジャケット原画像の 07/05/2004 はFOUR-MAT STUDIOの録音日。[epmdの配布日説](https://ameblo.jp/kmdepmd/entry-12727424799.html)と[両面の2004.7表記](https://ameblo.jp/mixmania1208/entry-12669198819.html)を参照。所蔵表の登録年は2005年のまま残す。KIYO_RELEASE_DATE_NOTES の estimatedDate は推定時期の並び順にだけ用いる。確定した発売日や datePublished には使わない。

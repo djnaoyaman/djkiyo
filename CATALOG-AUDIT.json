@@ -10,9 +10,10 @@
     "release": {
       "day": 118,
       "year": 59,
-      "unconfirmed": 13,
+      "unconfirmed": 12,
       "month": 6,
-      "estimated_from": 1
+      "estimated_from": 1,
+      "estimated_date": 1
     },
     "reviews": 127,
     "withoutReview": 70
@@ -1114,9 +1115,9 @@
       ],
       "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/my-keys-original-0f3798a856f2.webp",
       "release": null,
-      "releasePrecision": "unconfirmed",
+      "releasePrecision": "estimated_date",
       "releaseSource": null,
-      "releaseNote": "録音表記07/05/2004。所蔵表の2005年とは区別。発売日は未確認。",
+      "releaseNote": "ジャケットの「07/05/2004」はFOUR-MAT STUDIOでの録音日です。epmdさんは7月5日配布の可能性を挙げ、mixmania1208さんの所蔵リストでもA・B両面に「2004.7」とあります。正確な配布日は未確認です。",
       "review": true,
       "officialProductLinks": 0,
       "trackSource": "printed_tracklist",
@@ -1140,7 +1141,14 @@
           "credit": "DJ Naoyaman 提供"
         }
       ],
-      "listeningCandidates": 25
+      "listeningCandidates": 25,
+      "releaseEstimatedDate": "2004-07-05",
+      "releaseLabel": "2004.07.05頃（推定）",
+      "releaseSources": [
+        "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/my-keys-original-0f3798a856f2.webp",
+        "https://ameblo.jp/kmdepmd/entry-12727424799.html",
+        "https://ameblo.jp/mixmania1208/entry-12669198819.html"
+      ]
     },
     {
       "id": "no-school-rules-9b99c6ec",

@@ -131,3 +131,8 @@
 - 所蔵者の指定で GIVE ME A BREAK（VOLUME FIVE）、Primitivism（ROYALTY007）、Inspiration Box（ROYALTY009）を ROYALTY に分類。SUBSTREAM はカセット版と後年の2CD版を区別する。
 - GIVE ME A BREAK は所蔵者の依頼により提供写真をもとにしたAI参考復元（1480×1062）を表示。元写真（480×360）を別に保持。正面補正は元写真だけに適用。人物・細かい文字の照合や転記には復元画像を使わない。
 - HONEY RECORDS 10TH ANNIVERSARY MIX は Honey Records 公式の[CD版](https://www.honeyrecords.net/items/71934647)と[配信版](https://www.honeyrecords.net/items/71936629)を照合。全35曲をCD版の表記で収録。32番は公式のKeishoを採用。epmdさんのK-SHOW表記を含む35件のメモは元のまま残し、索引に重ねて入れない。
+
+## 2026-12-17　カセットの初出年とシシュウブギウギの公式写真
+
+- UNSTOPPABLE は [Royal Collective](https://royalcollective.stores.jp/items/5e43f991cf327f67d7b8feaf) の1998年。UNBELIEVABLE の表示とソートには[編者の原稿](https://note.com/djnaoyaman/n/n3012dd8ad808)で明示的に採用した1997年を使う。販売資料と『Mix Tape Troopers』では1998年のため、所蔵記録と明示し、確定した発売年として構造化しない。両作とも2010年は復刻2CDの年。CDの品番・発売日を初版に転用しない。元の所蔵台帳と音楽評は保持。
+- シシュウブギウギMIX は指定の公式写真（1644×1644、WebP）をそのまま保存。左の縦縞の布の四隅を artwork-fronts.js で指定して表示し、オレンジのカセットを含む全景と従来のケース写真に切り替えられる。刺繍の向きと縦横比を保つ。旧JPEGの全景は previous に保存。

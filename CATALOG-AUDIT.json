@@ -8,8 +8,9 @@
       "reference_reconstruction": 15
     },
     "release": {
-      "day": 121,
-      "year": 60,
+      "collection_year": 1,
+      "day": 119,
+      "year": 61,
       "unconfirmed": 13,
       "month": 8,
       "estimated_date": 1,
@@ -33,13 +34,21 @@
         670
       ],
       "coverSource": "https://note.com/djnaoyaman/n/n3012dd8ad808",
-      "release": "2010-04-30",
-      "releasePrecision": "day",
-      "releaseSource": "https://diskunion.net/detail/1001225176",
-      "releaseNote": "掲載画像と同じMONEYMAKERのCD復刻版の発売日。初出カセットは1997年説と1998年説があり未確定。",
+      "release": "1997",
+      "releasePrecision": "collection_year",
+      "releaseSource": "https://note.com/djnaoyaman/n/n3012dd8ad808",
+      "releaseNote": "カセットの年はDJ Naoyamanの所蔵記録と元記事に合わせ、1997年を採用しました。ディスクユニオンと『Mix Tape Troopers』は1998年としています。復刻2CDの発売日はディスクユニオンの登録で2010年4月30日。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "reissue": {
+        "year": 2010,
+        "date": "2010-04-30",
+        "format": "2CD",
+        "label": "MONEYMAKER",
+        "catalogNumber": "RE0001",
+        "source": "https://diskunion.net/detail/1001225176"
+      }
     },
     {
       "id": "neo-comfort-14",
@@ -73,13 +82,21 @@
         670
       ],
       "coverSource": "https://note.com/djnaoyaman/n/n383c9b2f509f",
-      "release": "2010-07-02",
-      "releasePrecision": "day",
-      "releaseSource": "https://diskunion.net/detail/1001240838",
-      "releaseNote": "掲載画像と同じMONEYMAKERのCD復刻版の発売日。初出カセットはRoyal Collective掲載の1998年。",
+      "release": "1998",
+      "releasePrecision": "year",
+      "releaseSource": "https://royalcollective.stores.jp/items/5e43f991cf327f67d7b8feaf",
+      "releaseNote": "Royal Collectiveのカセット版に記載された1998年が初出です。復刻2CDの発売日はディスクユニオンの登録で2010年7月2日。",
       "review": true,
       "officialProductLinks": 1,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "reissue": {
+        "year": 2010,
+        "date": "2010-07-02",
+        "format": "2CD",
+        "label": "MONEYMAKER",
+        "catalogNumber": "RE0002",
+        "source": "https://diskunion.net/detail/1001240838"
+      }
     },
     {
       "id": "royalty-30th-anniv",
@@ -3933,16 +3950,16 @@
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/mix-6b92bb98-case-4fb8166fb80f.jpg",
+      "cover": "/assets/artwork-hires/shishuu-boogie-woogie-2nd-1c39c4129a0a.webp",
       "pixels": [
-        1080,
-        764
+        1644,
+        1644
       ],
       "coverSource": "https://www.s-boogiewoogie.com/items/115286225",
       "release": "2025",
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/689459159ecd349d33bc6d11",
-      "releaseNote": "Royal Collectiveの2周年カセット",
+      "releaseNote": "シシュウブギウギの2周年を記念して2025年に制作されたカセットです。",
       "review": true,
       "officialProductLinks": 1,
       "trackSource": "catalog_or_edition"

@@ -1,17 +1,15 @@
 'use strict';
 (() => {
-  if (window.__kiyoAnalyticsStarted || location.hostname !== 'djnaoyaman.github.io' || !document.querySelector('script[data-mina-ga]')) return;
+  if (window.__kiyoAnalyticsStarted || location.hostname !== 'djnaoyaman.github.io' || !document.querySelector('script[data-kiyo-ga]')) return;
   window.__kiyoAnalyticsStarted = true;
-  const measurementId = 'G-PT03XG7KQR';
+  const measurementId = 'G-S4MXG0VK42';
   if (window['ga-disable-' + measurementId]) return;
   window.dataLayer = window.dataLayer || [];
   function track() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || track;
   const canonical = document.querySelector('link[rel="canonical"]')?.href || 'https://djnaoyaman.github.io/djkiyo/';
   const cleanReferrer = (() => { try { const u = new URL(document.referrer); return u.origin + u.pathname; } catch { return ''; } })();
-  track('js', new Date());
-  track('config', measurementId, {send_page_view:false,page_location:canonical,page_referrer:cleanReferrer,allow_google_signals:false,allow_ad_personalization_signals:false});
-  track('event','page_view',{send_to:measurementId,page_location:canonical,page_referrer:cleanReferrer,page_title:document.title,site_name:'djkiyo'});
+  // The Google tag initializes once in the document head. No second config or page_view.
   const names = new Set(['share','select_content','outbound_click','archive_filter']);
   window.kiyoTrack = (name, params = {}) => {
     if (!names.has(name) || window['ga-disable-' + measurementId]) return;

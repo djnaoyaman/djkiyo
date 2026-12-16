@@ -2,7 +2,13 @@
 
 DJ Naoyaman's independent DJ KIYO collection archive. GitHub Pages deployment files are committed under `docs/`.
 
-## Collection coverage
+## Current publishing workflow
+
+The December 16 catalog has 206 distinct works and five collection pages. The 404 page stays out of the index. The deployed data and edition overrides in `docs/` drive both the interactive site and the HTML renderer. See `CATALOG-MAINTENANCE.md` for inputs, per-edition decisions and publication steps.
+
+Run `python -B scripts/build.py` and `python -B scripts/validate_launch.py` with Node.js available. The catalog renderer refreshes the pages, song anchors, feed, sitemap and text indexes. Keep the supplied and restored artwork credits distinct. Check the live Pages deployment after publishing.
+
+## Original collection coverage
 
 The 2026-12-12 collection edition includes **194 individual catalog pages** plus the homepage, archive, series, track index and about pages.
 
@@ -13,9 +19,9 @@ The 2026-12-12 collection edition includes **194 individual catalog pages** plus
 - 149 pages have real source-attributed artwork. The remaining 45 pages show a clearly labeled typography placeholder.
 - 3,016 named artist/title entries are eligible for the track index and WhoSampled search. Unknown tracks, structural entries and whole-mix files remain visible on their individual pages.
 
-## Source and build
+## Original source and import
 
-- `content/mixes.json` is the canonical, complete catalog including tracklists, recording logs, editorial notes, source rows and attribution.
+- `content/mixes.json` is the original collection import including tracklists, recording logs, editorial notes, source rows and attribution.
 - `content/catalog-provenance.json` contains original workbook identity and coverage audit records. The workbook itself and its unrelated personal metadata are not shipped.
 - `content/researched-mixes.json` preserves the original eight-record researched baseline.
 - `content/early-mix-sources.json`, `content/artwork-sources.json` and `content/expanded-artwork-sources.json` retain public research and artwork provenance.
@@ -61,7 +67,7 @@ Archive pages show 40 records at a time. The track index shows 60 artist/title c
 
 Validation completed for 192/192 source album labels and 3,862/3,862 rows, all 194 detail routes, unique track anchors, and every referenced local artwork asset. Browser review covered archive pagination through the final page, recording-credit search, track-index deep links and WhoSampled controls, gallery endpoints and pause, 390-pixel mobile layouts and long-title fit. The later horizontal-gallery revision has its separate checks described above. 
 
-## Launch package
+## Initial launch package (historical)
 
 Published site: https://djnaoyaman.github.io/djkiyo/
 
@@ -72,12 +78,12 @@ The live launch audit checked 578 URLs against the committed source with no mism
 The header's DJ Naoyaman credit, the homepage and mobile menus, reading-page footers and no-JavaScript content link back to MINA. The MINA project listing is recorded in [integration PR #32](https://github.com/djnaoyaman/djnaoyaman.github.io/pull/32). The original preparation patch under `integration/mina/` is retained as a historical record and must not be reapplied to the current MINA source.
 
 - Every indexable page has a unique title, description, canonical URL, OGP/X Card and JSON-LD.
-- All 199 social cards are 1200×630 JPEGs. Recreate them with `python scripts/generate_og.py`; this optional asset task uses Pillow, Inkscape, Inter and Noto Sans CJK JP.
+- The 199 initial social cards were 1200×630 JPEGs. Their legacy generator is `scripts/generate_og.py`; this optional asset task uses Pillow, Inkscape, Inter and Noto Sans CJK JP.
 - SVG/ICO favicons, Apple Touch Icon, Android and maskable icons, and a scoped manifest use the approved C identity.
 - Safari pinned tabs use the approved transparent monochrome symbol. The manifest includes a description, and About offers a brief bookmark/home-screen guide.
 - Every HTML page, including 404, declares CSP and a referrer policy. Local assets and the required Google Analytics endpoints are allowed; viewport and safe-area spacing cover reading pages and gallery controls.
 - `sitemap.xml`, `robots.txt`, `feed.xml`, `llms.txt`, `llms-full.txt` and an independent `noindex,follow` 404 page are included.
-- The common MINA GA4 measurement ID is `G-PT03XG7KQR`. Page views and bounded interaction events use canonical page locations. Live GA4 receipt has not been verified.
+- The archive now uses the dedicated Google tag `G-S4MXG0VK42` in the shared head. The custom interaction events use canonical URLs and omit search input. Verify receipt in the corresponding GA4 property separately.
 - Individual works offer native sharing with a copy-link fallback. Sharing occurs only when a visitor clicks the button.
 - Runtime routes, static links, CSS fonts and metadata support the `/djkiyo/` subpath.
 - Search Console submission and social-network card cache retrieval have not been performed.

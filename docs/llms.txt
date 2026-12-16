@@ -1,33 +1,32 @@
 # DJ KIYO MIXTAPE ARCHIVE
 
-> DJ Naoyamanによる非公式DJ KIYOミックス専門アーカイブ。
+> DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-206件の掲載記録。ミックス188件、関連作品18件。所蔵リストの全3,862行を記録として扱い、楽曲数とは区別しています。
+2026-12-16 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,586件、同じ表記をまとめると3,488項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
-- [DJ KIYO MIXTAPE ARCHIVE](https://djnaoyaman.github.io/djkiyo/)
+- [ホーム](https://djnaoyaman.github.io/djkiyo/)
 - [作品一覧](https://djnaoyaman.github.io/djkiyo/archive/)
-- [シリーズ一覧](https://djnaoyaman.github.io/djkiyo/series/)
-- [収録曲索引](https://djnaoyaman.github.io/djkiyo/tracks/)
-- [このアーカイブについて](https://djnaoyaman.github.io/djkiyo/about/)
+- [シリーズと別名義](https://djnaoyaman.github.io/djkiyo/series/)
+- [アーティスト別・曲名索引](https://djnaoyaman.github.io/djkiyo/tracks/#artist-directory)
+- [編集者と資料の扱い](https://djnaoyaman.github.io/djkiyo/about/)
 
-## 別名義の作品
+## 関連名義
 
-- [DULO/KILO a.k.a DJ KIYO](https://djnaoyaman.github.io/djkiyo/archive/?series=DULO%2FKILO%20a.k.a%20DJ%20KIYO)
-- [The Boot Conductor](https://djnaoyaman.github.io/djkiyo/archive/?series=The%20Boot%20Conductor)
+- [DULO/KILO a.k.a DJ KIYO](https://djnaoyaman.github.io/djkiyo/archive/?series=DULO%2FKILO%20a.k.a%20DJ%20KIYO) にはDULO BEATSや共作も含みます。
+- [The Boot Conductor](https://djnaoyaman.github.io/djkiyo/archive/?series=The%20Boot%20Conductor) にはHEALING BASICSも含みます。
 
-## 編集上の注意
+## 記録の読み方
 
-- 所蔵記録の年と、確認された発売年は区別します。
-- トラックリスト、全編音源の記録、関連作品は区別します。
-- WhoSampledの検索リンクはサンプリング関係を証明するものではありません。
-- ジャケットの出典と確認した版を各作品ページに掲載しています。
-- このサイトは音源の配信・ダウンロードを提供しません。
-- 記述の出典は各作品ページとAboutを確認してください。
+- 作品名義と収録曲のアーティストを区別しています。各作品ページに掲載した版、出典、日付の根拠があります。
+- 所蔵リストへの登録年、盤面に印刷された年、再発年、発売予定と初出は区別しています。「頃」「以降」は推定です。
+- ★はその版の全曲掲載を確認できた作品です。録音ファイルや聴き取り候補は曲目索引から除いています。
+- 音楽評には公開資料と曲順に基づく記事があります。WhoSampledの検索リンクはサンプリング関係を証明しません。
+- ジャケットの参考復元と実物資料を区別しています。音源のダウンロードは提供していません。
 
-## 機械可読情報
+## データ
 
-- [全作品案内](https://djnaoyaman.github.io/djkiyo/llms-full.txt)
+- [全作品の名義・収録曲・出典](https://djnaoyaman.github.io/djkiyo/llms-full.txt)
 - [サイトマップ](https://djnaoyaman.github.io/djkiyo/sitemap.xml)
 - [RSS](https://djnaoyaman.github.io/djkiyo/feed.xml)

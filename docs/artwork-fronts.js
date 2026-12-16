@@ -401,35 +401,6 @@ const fronts={
    ]
   ]
  },
- "end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4": {
-  "asset": "/assets/artwork/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-b37f289f00db.webp",
-  "sourceSize": [
-   300,
-   300
-  ],
-  "frame": [
-   263,
-   250
-  ],
-  "corners": [
-   [
-    24,
-    49
-   ],
-   [
-    287,
-    49
-   ],
-   [
-    287,
-    299
-   ],
-   [
-    24,
-    299
-   ]
-  ]
- },
  "substream-8400a912": {
   "asset": "/assets/artwork/substream-8400a912-3d243fc749de.webp",
   "sourceSize": [
@@ -893,7 +864,6 @@ fronts["rotf-return-of-the-fat-030313-1-a993ef30"]={"asset":"/assets/artwork-hir
 fronts["94-tape-21d339cb"]={"asset":"/assets/artwork-hires/94-tape-21d339cb-collection-a2d587d589b9.jpg","sourceSize":[280,186],"frame":[1000,638],"corners":[[109,95],[211,95],[222,165],[102,165]]};
 fronts["beatstrumental-contemporary-vol-1-890a4631"]={"asset":"/assets/artwork-hires/beatstrumental-contemporary-vol-1-890a4631-royal-109c234d29b6.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[325,358],[1444,347],[1558,1525],[211,1524]]};
 fronts["boot-leggin-dj-kiyo-remixes-c276466d"]={"asset":"/assets/artwork-hires/boot-leggin-dj-kiyo-remixes-c276466d-royal-a69e635bc13d.jpg","sourceSize":[1800,1800],"frame":[1350,1200],"corners":[[242,279],[1573,238],[1746,1505],[84,1519]]};
-fronts["end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4"]={"asset":"/assets/artwork-hires/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-royal-5125452db16f.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[384,439],[1423,433],[1590,1517],[225,1521]]};
 fronts["headgear-b72e4a57"]={"asset":"/assets/artwork-hires/headgear-b72e4a57-royal-1a928340d557.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[257,211],[1497,212],[1723,1504],[65,1523]]};
 fronts["healing-basics-2-5-aae11b59-royal"]={"asset":"/assets/artwork-hires/healing-basics-2-5-aae11b59-royal-5fd111781f07.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[276,229],[1528,244],[1728,1530],[126,1544]]};
 fronts["healing-basics-4-5-9bb00519"]={"asset":"/assets/artwork-hires/healing-basics-4-5-9bb00519-royal-6516e9b271dc.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[356,411],[1478,407],[1619,1591],[257,1607]]};
@@ -910,7 +880,6 @@ fronts["the-boot-conductor-blend-exclusive-1994-2004-0fe1f157"]={"asset":"/asset
 fronts["time-files-11493c46"]={"asset":"/assets/artwork-hires/time-files-11493c46-royal-3f6ea27f402e.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[344,409],[1447,403],[1609,1581],[206,1592]]};
 fronts["we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8"]={"asset":"/assets/artwork-hires/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8-royal-23063ac6e419.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[305,375],[1486,374],[1619,1639],[175,1639]]};
 fronts["cisco-r-b-fair-98-760dbaaf"]={"asset":"/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-rnbsource-8f3a9e3e90fa.jpg","sourceSize":[868,1345],"frame":[800,1250],"corners":[[33,54],[831,51],[838,1305],[34,1302]]};
-fronts["five-blunt-burning-side-a-db4863a5"]={"asset":"/assets/artwork-hires/five-blunt-burning-side-a-db4863a5-vol2-8d24965525cc.jpg","sourceSize":[810,1080],"frame":[650,410],"corners":[[89,269],[698,280],[736,654],[37,650]]};
 fronts["instinct-rep-d91ef3b4"]={"asset":"/assets/artwork-hires/instinct-rep-d91ef3b4-troopers-b1a420cbe10f.jpg","sourceSize":[640,480],"frame":[550,350],"corners":[[42,57],[603,60],[600,409],[50,408]]};
 fronts["multiplex-d0170485-front"]={"asset":"/assets/artwork-hires/multiplex-d0170485-troopers-6527b355e6e6.jpg","sourceSize":[480,640],"frame":[335,534],"corners":[[48,31],[378,37],[383,566],[47,576]]};
 fronts["zacro-lounge-sampler-c7449986"]={"asset":"/assets/artwork-hires/zacro-lounge-sampler-c7449986-troopers-070e4bc15454.jpg","sourceSize":[640,480],"frame":[190,300],"corners":[[212,100],[384,42],[476,329],[267,384]]};

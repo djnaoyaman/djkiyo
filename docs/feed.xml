@@ -3,14 +3,14 @@
   <channel>
     <title>DJ KIYO MIXTAPE ARCHIVE</title>
     <link>https://djnaoyaman.github.io/djkiyo/</link>
-    <description>DJ NaoyamanによるDJ KIYOの作品アーカイブ。作品の発売速報ではなく、掲載ページの一覧です。</description>
+    <description>DJ NaoyamanによるDJ KIYOの作品アーカイブ。掲載順は発売時期を目安にしています。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:04:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>LUCKY CAT SPECIAL</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/lucky-cat-special/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/lucky-cat-special/</guid>
-      <description>ROWAN &amp; DULO BEATS『LUCKY CAT SPECIAL』。A面は娘のROWAN、B面は父のDULO BEATSことDJ KIYO。親子がそれぞれのR&amp;Bを片面ずつにまとめた、全16曲のカセットです。</description>
+      <description>A面は娘のROWAN、B面は父のDULO BEATSことDJ KIYO。親子がそれぞれのR&amp;Bを片面ずつにまとめた、全16曲のカセットです。</description>
     </item>
     <item>
       <title>BLENDY</title>
@@ -19,22 +19,910 @@
       <description>JamalとSlum Village、OutkastとThe Alchemist、J DillaとAngela Winbush。The Boot Conductorが3組のブレンドを1曲ずつ、BPMを添えて公開しました。</description>
     </item>
     <item>
+      <title>NEO COMFORT 14</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/</guid>
+      <description>RC &amp; The GritzとThe Alchemist。二組の音をつなぐエリカ・バドゥの声から、初代『Neo Comfort』までを辿る。</description>
+    </item>
+    <item>
+      <title>CLUTTER PACK Vol.2 '26 Summer Edition</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-vol-2-26-summer-edition/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-vol-2-26-summer-edition/</guid>
+      <description>夏のドライブをテーマにしたCLUTTER PACK第2作。ヒップホップ、R&amp;B、ビート作品をつなぐミックスを、提供された所蔵表の順番でたどります。</description>
+    </item>
+    <item>
+      <title>ROYALTY 30TH ANNIV. MIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/royalty-30th-anniv/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/royalty-30th-anniv/</guid>
+      <description>ROYALTYの30周年を冠した2026年のミックス。A Tribe Called Quest、Black Moon、Pete Rock &amp; C.L. Smoothなどの名が並ぶ、90年代ヒップホップへの入口。</description>
+    </item>
+    <item>
+      <title>JOEY BEAT TAPE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/joey-beat-tape-7649df91/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/joey-beat-tape-7649df91/</guid>
+      <description>DULO BEATSがJoey Bada$$のラップにビートを付けた全13曲。最後の4曲にはインストを収録。</description>
+    </item>
+    <item>
+      <title>SV BEAT TAPE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/sv-beat-tape-bfc44d52/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/sv-beat-tape-bfc44d52/</guid>
+      <description>DULO BEATSがSlum Villageのラップにビートを付けた全10曲。冒頭の2曲は、最後にインストでもう一度登場します。</description>
+    </item>
+    <item>
+      <title>NEO COMFORT 13.8</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/</guid>
+      <description>Christmas Editionとして案内されたNEO COMFORT 13.8のCD版。Devin Morrison、Mndsgn、Robert Glasperなど、公開された名前から辿る冬の一枚。</description>
+    </item>
+    <item>
+      <title>AUTUMN MADNESS 5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-5-a2484c84/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-5-a2484c84/</guid>
+      <description>2012年の『Quiet Night』と2025年の秋の巻に、トレードマーク・ダ・スカイダイヴァーの「Nothing Less」。インスト表記とジェット・ライフ名義の違いから選曲を辿ります。</description>
+    </item>
+    <item>
+      <title>STEPS 3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/steps-3/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/steps-3/</guid>
+      <description>STEPSの第3作。J Dilla、Madlib、D’Angelo、Commonなどの名前が公表されている、2025年のミックスCD。</description>
+    </item>
+    <item>
+      <title>NOTTZ TRADEMARKSOUND SERIES VOL.9</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/nottz-trademarksound-series-vol-9-d4da0337/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/nottz-trademarksound-series-vol-9-d4da0337/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NOTTZ TRADEMARKSOUND SERIES VOL.9」。2025年の記録として、曲単位のエントリ22件を掲載しています。</description>
+    </item>
+    <item>
+      <title>SUMMER MADNESS VOL.6</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/</guid>
+      <description>季節の名を冠するSUMMER MADNESSの第6作。Sade、Terrace Martin、Butcher Brownなどを収録アーティストに掲げる2025年のミックス。</description>
+    </item>
+    <item>
+      <title>シシュウブギウギMIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/mix-6b92bb98/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mix-6b92bb98/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「シシュウブギウギMIX」。2025年の記録として、曲単位のエントリ21件を掲載しています。</description>
+    </item>
+    <item>
+      <title>ONSEN MIX #2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「ONSEN MIX #2」。2025年の記録として、曲単位のエントリ22件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Healing Basics 6</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-6-7add04b4/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-6-7add04b4/</guid>
+      <description>THE BOOT CONDUCTORによる80〜90年代のスロージャム・ミックス。所蔵音源の順に全16曲を掲載し、曲順をCD-R版の資料と照合しています。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.13.8</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/</guid>
+      <description>『NEO Comfort』のクリスマス編。配信とCDの公式情報に、epmdさんの記録にある19曲の候補を加えました。</description>
+    </item>
+    <item>
+      <title>Mighty 90's Beatlogy Vol.5 -R&amp;B EDITION-</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy Vol.5 -R&amp;B EDITION-」。2024年の記録として、曲単位のエントリ17件を掲載しています。提供された曲目情報で15件を特定し、第2・12曲は未確認です。</description>
+    </item>
+    <item>
+      <title>CLUTTER PACK Volume One</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-volume-one-6a73fdab/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-volume-one-6a73fdab/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「CLUTTER PACK Volume One」。2024年の記録として、曲単位のエントリ24件を掲載しています。うち2件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>DAILY THINGS [ jazzy sport x beams t ]</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「DAILY THINGS [ jazzy sport x beams t ]」。2022年の記録として、曲単位のエントリ26件を掲載しています。うち5件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.13</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-3ebc66a1/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-3ebc66a1/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.13」。2024年の記録として、曲単位のエントリ25件を掲載しています。うち1件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>SPRING MADNESS 4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-4-f77c7ca2/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-4-f77c7ca2/</guid>
+      <description>J・ディラ『The Shining』で隣り合う「Baby」と「So Far to Go」。2024年の春の巻で、この二曲の間に入ったデ・ラ・ソウルの「Dilla Plugged In」を掘ります。</description>
+    </item>
+    <item>
+      <title>ERICK SERMON TRADEMARKSOUND SERIES VOL.8</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/erick-sermon-trademarksound-series-vol-8-b28a75e7/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/erick-sermon-trademarksound-series-vol-8-b28a75e7/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「ERICK SERMON TRADEMARKSOUND SERIES VOL.8」。2024年の記録として、曲単位のエントリ25件を掲載しています。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.13.5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/</guid>
+      <description>配信版の作品情報と、聴取記録から拾った18曲の候補を掲載。公式の曲順は未確認です。</description>
+    </item>
+    <item>
+      <title>AUTUMN MADNESS 4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-4-7dbfb074/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-4-7dbfb074/</guid>
+      <description>D-Stylesの名前をスクラッチ、グループ、プロデュースの三か所で発見。2023年の秋を、Big Ghost LtdとConway、545、J Scienideの原盤から辿ります。</description>
+    </item>
+    <item>
+      <title>End OF SUMMER 2023</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-2023-2d1aa483/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-2023-2d1aa483/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「End OF SUMMER 2023」。2023年の記録として、曲単位のエントリ28件を掲載しています。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.12</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-12-866193f5/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-12-866193f5/</guid>
+      <description>浮遊感をテーマにしたDJ KIYOのシリーズ第12弾。2023年のMIX CD（RYTMC-062）。所蔵表から24項目の曲名・アーティスト・時間を掲載しています。</description>
+    </item>
+    <item>
+      <title>SPRING MADNESS 3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/</guid>
+      <description>春のMADNESSシリーズ第3弾。2023年のRoyalty ProductionのMIX CD。DJ Naoyamanの提供表から20件の曲名、収録アーティスト、所蔵ファイルの時間を掲載しました。</description>
+    </item>
+    <item>
+      <title>HONEY RECORDS 10TH ANNIVERSARY MIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/</guid>
+      <description>HONEY RECORDSの10周年を記念したミックス。epmdさんの曲目メモにはYotaroからYasu-Pacinoまで35項目が並びます。</description>
+    </item>
+    <item>
+      <title>TRADEMARKSOUND VOL.7</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/tms07-pete-rock/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/tms07-pete-rock/</guid>
+      <description>TRADEMARKSOUNDの第7作はPETE ROCK。公式商品名はTMS07 - PETE ROCK。InI、CL Smooth、Camp Loなどの収録アーティストが公表されています。</description>
+    </item>
+    <item>
+      <title>AUTUMN MADNESS 3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-3-08a5f84b/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-3-08a5f84b/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS 3」。2022年の記録として、曲単位のエントリ25件を掲載しています。うち15件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.11</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-11-91f4d013/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-11-91f4d013/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.11」。2022年の記録として、曲単位のエントリ20件を掲載しています。うち2件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>SUMMER MADNESS 5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-5-7390dac5/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-5-7390dac5/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 5」。2022年の記録として、曲単位のエントリ26件を掲載しています。うち1件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>SPRING MADNESS 2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-2-ae6842e8/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-2-ae6842e8/</guid>
+      <description>Illa J「Photosynthesis」のプロデューサー、Calvin Valentineを追うと、2022年の春の選曲に二人の仕事場が見えてきます。5曲目から8曲目の話。</description>
+    </item>
+    <item>
+      <title>STATIK SELEKTAH TRADEMARKSOUND SERIES VOL.6</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/statik-selektah-trademarksound-series-vol-6-a81e78c6/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/statik-selektah-trademarksound-series-vol-6-a81e78c6/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「STATIK SELEKTAH TRADEMARKSOUND SERIES VOL.6」。2022年の記録として、曲単位のエントリ28件を掲載しています。</description>
+    </item>
+    <item>
+      <title>BARBER SHOP FLAVOR</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/barbar-shop-flavor-95b7740c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/barbar-shop-flavor-95b7740c/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「BARBER SHOP FLAVOR」。2021年の記録として、曲単位のエントリ23件を掲載しています。うち2件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.10</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-10-8b415b05/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-10-8b415b05/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.10」。2021年の記録として、曲単位のエントリ25件を掲載しています。うち2件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>SUMMER MADNESS 4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-4-cc892657/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-4-cc892657/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 4」。2021年の記録として、曲単位のエントリ25件を掲載しています。うち3件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Melting Body Music Vol.4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-4-7f6b51d1/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-4-7f6b51d1/</guid>
+      <description>『Melting Body Music』の第4作。所蔵表で21番に記された「Stay A While」の名義を、Fred The Godsonのアルバム『Gordo』で確かめました。</description>
+    </item>
+    <item>
+      <title>FRESH&amp;DIRTY 4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-4-5a07af05/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-4-5a07af05/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「FRESH&amp;DIRTY 4」。2021年の記録として、曲単位のエントリ25件を掲載しています。</description>
+    </item>
+    <item>
+      <title>J DILLA DEDICATION MIX ʻWEʼRE YANCY CHILDRENʼ (RE-ISSUE)</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「J DILLA DEDICATION MIX ʻWEʼRE YANCY CHILDRENʼ (RE-ISSUE)」。2021年の記録として、曲単位のエントリ27件を掲載しています。うち20件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>THE ALCHEMIST TRADEMARKSOUND SERIES VOL.5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-alchemist-trademarksound-series-vol-5-aeccb965/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-alchemist-trademarksound-series-vol-5-aeccb965/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「THE ALCHEMIST TRADEMARKSOUND SERIES VOL.5」。2021年の記録として、曲単位のエントリ27件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Melting Body Music Vol.3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-3-ea752f0b/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-3-ea752f0b/</guid>
+      <description>『Melting Body Music』第3作。配信版とCD版の公式資料に、ミント・コンディション、ジョニー・ギルら17曲の聴き取り候補を添えました。</description>
+    </item>
+    <item>
+      <title>Healing Basics 5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Healing Basics 5」。2021年の記録として、曲単位のエントリ19件を掲載しています。</description>
+    </item>
+    <item>
+      <title>STEPS 2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/</guid>
+      <description>『STEPS』第2作。公式発表の参加者名と、epmdさんが聴き取った27項目を別々に掲載しています。</description>
+    </item>
+    <item>
+      <title>Back On The Trail 1993-1995</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1993-1995-fe179651/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1993-1995-fe179651/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Back On The Trail 1993-1995」。2020年の記録として、曲単位のエントリ33件を掲載しています。</description>
+    </item>
+    <item>
+      <title>FUGUMIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/fugumix-d4ad4f45/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fugumix-d4ad4f45/</guid>
+      <description>2020年10月、ESOWとのコラボイヤホンについてきたミックス。所蔵表の前半で顔を出したStyles Pが、16番で自分の曲を持って戻ってきます。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.9</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-9-a443f2fc/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-9-a443f2fc/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.9」。2020年の記録として、曲単位のエントリ21件を掲載しています。</description>
+    </item>
+    <item>
+      <title>SUMMER MADNESS 3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-3-71fdb29b/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-3-71fdb29b/</guid>
+      <description>Wiz KhalifaとCurren$yの「Revenge and Cake」から、ボビー・ハンフリーの『Fancy Dancer』へ。2020年の夏の終盤に選ばれた、七年前のEPの一曲です。</description>
+    </item>
+    <item>
+      <title>Back On The Trail 1990-1992</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1990-1992-4a5b5674/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1990-1992-4a5b5674/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Back On The Trail 1990-1992」。2020年の記録として、曲単位のエントリ34件を掲載しています。</description>
+    </item>
+    <item>
+      <title>9TH WONDER TRADEMARKSOUND SERIES VOL.4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/9th-wonder-trademarksound-series-vol-4-5d4f7b10/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/9th-wonder-trademarksound-series-vol-4-5d4f7b10/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「9TH WONDER TRADEMARKSOUND SERIES VOL.4」。2020年の記録として、曲単位のエントリ35件を掲載しています。</description>
+    </item>
+    <item>
+      <title>MATTE PLANTS Selected &amp; Mixed by DJ KIYO</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/matte-plants-selected-mixed-by-dj-kiyo-3982341c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/matte-plants-selected-mixed-by-dj-kiyo-3982341c/</guid>
+      <description>2020年の所蔵曲目に並ぶSmino、Larry June、Curren$y。客演を手がかりに新譜ヒップホップの選曲を辿ります。</description>
+    </item>
+    <item>
+      <title>STEPS</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/steps-979cfabc/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/steps-979cfabc/</guid>
+      <description>2020年の『STEPS』。Royal Collectiveの参加者一覧と、T3からPotatohead Peopleまで26項目を挙げたepmdさんの曲目記録を照合しました。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.8</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-8-0049b5a6/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-8-0049b5a6/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.8」。2019年の記録として、曲単位のエントリ21件を掲載しています。</description>
+    </item>
+    <item>
+      <title>SUMMER MADNESS 2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 2」。2019年の記録として、曲単位のエントリ27件を掲載しています。うち3件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>HI-TEK TRADEMARKSOUND SERIES VOL.3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/hi-tek-trademarksound-series-vol-3-df3576a4/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/hi-tek-trademarksound-series-vol-3-df3576a4/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「HI-TEK TRADEMARKSOUND SERIES VOL.3」。2019年の記録として、曲単位のエントリ25件を掲載しています。</description>
+    </item>
+    <item>
+      <title>The Boot Conductor-BLEND EXCLUSIVE 1994-2004</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「The Boot Conductor-BLEND EXCLUSIVE 1994-2004」。2004年の記録として、曲単位のエントリ21件を掲載しています。</description>
+    </item>
+    <item>
+      <title>AUTUMN MADNESS 2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-2-cf56206f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-2-cf56206f/</guid>
+      <description>初代『AUTUMN MADNESS』の16曲目と第2作の冒頭。KanKickの『From Artz Unknown』を開くと、両方の秋に出てくる西海岸の一枚が見つかります。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.7</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-7-0af31797/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-7-0af31797/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.7」。2018年の記録として、曲単位のエントリ21件を掲載しています。うち3件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>MADLIB TRADEMARKSOUND SERIES VOL.2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-2-47da718c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-2-47da718c/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「MADLIB TRADEMARKSOUND SERIES VOL.2」。2018年の記録として、曲単位のエントリ26件を掲載しています。うち20件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>MADLIB TRADEMARKSOUND SERIES VOL.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-1-2fa83e59/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-1-2fa83e59/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「MADLIB TRADEMARKSOUND SERIES VOL.1」。2018年の記録として、曲単位のエントリ38件を掲載しています。うち3件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Good Vibes Only</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/good-vibes-only-b93684f6/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/good-vibes-only-b93684f6/</guid>
+      <description>沖縄のbelyniとVINYL MAGICの周年を記念して、DJ KIYOが手がけた2018年のミックス。紙スリーヴの丸窓から、赤と黄、もう一方は緑と黄のラベルがのぞきます。</description>
+    </item>
+    <item>
+      <title>FRESH&amp;DIRTY 3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-3-7e693e01/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-3-7e693e01/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「FRESH&amp;DIRTY 3」。2017年の記録として、曲単位のエントリ29件を掲載しています。</description>
+    </item>
+    <item>
+      <title>IWAWAKI FM #18</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/iwawaki-fm-18-fc3541a1/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/iwawaki-fm-18-fc3541a1/</guid>
+      <description>IWAWAKI FMの第18弾。WENODの入荷案内とディスクユニオンの発売記録は2017年12月、Royal Collectiveの作品表記は2018年。CDの発売時期と公式の年表記を併記しています。</description>
+    </item>
+    <item>
+      <title>Christmas Tree EP</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/cristmas-ep-9a6c1ea3/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/cristmas-ep-9a6c1ea3/</guid>
+      <description>DULO a.k.a DJ KIYOのクリスマスEP。「angels sing」で始まり、最後の曲は「goodnight」。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.6 Twilight Moon</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-6-twilight-moon-0e093a12/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-6-twilight-moon-0e093a12/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.6 Twilight Moon」。2017年の記録として、曲単位のエントリ21件を掲載しています。</description>
+    </item>
+    <item>
+      <title>DUSK TILL DAWN</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「DUSK TILL DAWN」。2017年の記録として、曲単位のエントリ23件を掲載しています。うち8件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Smooth Sailing</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/smooth-sailing-c4d79517/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/smooth-sailing-c4d79517/</guid>
+      <description>A June &amp; J Beat「Into The New World」から始まる全21曲。冒頭の五曲は、レーベルの10周年特典盤『Through The Seasons』にも、順番を変えて15〜19曲目に収録されています。</description>
+    </item>
+    <item>
+      <title>Through The Seasons</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/through-the-seasons-be87a8d3/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/through-the-seasons-be87a8d3/</guid>
+      <description>スケートボードに乗る人と、その後ろを走る犬。『Smooth Sailing』の発売とintroducing! productionsの10周年を記念した特典Mix CDです。緑のシールには全26曲、62分とあります。</description>
+    </item>
+    <item>
+      <title>The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004」。2004年の記録として、曲単位のエントリ27件を掲載しています。うち3件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-」。2017年の記録として、曲単位のエントリ32件を掲載しています。うち32件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Mighty 90's Beatlogy Vol.4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-4-4852e686/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-4-4852e686/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy Vol.4」。2017年の記録として、曲単位のエントリ22件を掲載しています。</description>
+    </item>
+    <item>
+      <title>TONE AND TUNE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/tone-and-tune-91bd923b/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/tone-and-tune-91bd923b/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「TONE AND TUNE」。2016年の記録として、曲単位のエントリ22件を掲載しています。うち6件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>HEADGEAR</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/</guid>
+      <description>黒い紙スリーヴに金の「HEADGEAR」。2016年11月29日発売のミックスCDです。J Dilla「Dillatronic 02」の前後を、所蔵表と「maniax キドアイラク」の曲目からたどります。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.5 Good Morning Sunshine</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.5 Good Morning Sunshine」。2016年の記録として、曲単位のエントリ21件を掲載しています。うち1件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-4-6deef38e/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-4-6deef38e/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.4」。2016年の記録として、曲単位のエントリ21件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Mighty 90's Beatlogy Vol.3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-3-adc19845/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-3-adc19845/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy Vol.3」。2016年の記録として、曲単位のエントリ22件を掲載しています。うち1件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>NYC</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/nyc-06a1907d/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/nyc-06a1907d/</guid>
+      <description>2015年の暮れに熊本や小倉で配られた『NYC』。カーク・ナイトのアルバムから二曲、そのあいだで彼はビートを作り、ジョーイ・バッドアスの客演に回ります。</description>
+    </item>
+    <item>
+      <title>AUTUMN MADNESS</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS」。2015年の記録として、曲単位のエントリ22件を掲載しています。うち3件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>IMA #17 Latest Hip Hop Mix Mixed by DJ KIYO</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「IMA #17 Latest Hip Hop Mix Mixed by DJ KIYO」。2015年の記録として、曲単位のエントリ31件を掲載しています。</description>
+    </item>
+    <item>
+      <title>SUMMER MADNESS</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-7836a55f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-7836a55f/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS」。2015年の記録として、曲単位のエントリ25件を掲載しています。うち11件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>3 YEARS ANNIVERSARY MIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/3-years-anniversary-mix-72b91f7c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/3-years-anniversary-mix-72b91f7c/</guid>
+      <description>DJ KIYOとDJ FUJIに30分ずつ。Novel Attraction Recordsが3周年に用意した100枚限定のミックスCD。2人ともレコードを使い、DJ KIYOの冒頭にはThe Poets of Rhythm「Summerdays」が挙がります。</description>
+    </item>
+    <item>
+      <title>FRESH&amp;DIRTY 2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-2-63f469cd/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-2-63f469cd/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「FRESH&amp;DIRTY 2」。2015年の記録として、曲単位のエントリ24件を掲載しています。</description>
+    </item>
+    <item>
+      <title>SPRING MADNESS</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「SPRING MADNESS」。2015年の記録として、曲単位のエントリ24件を掲載しています。うち3件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>WINTER MADNESS</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/winter-madness-2c0a96d3/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/winter-madness-2c0a96d3/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「WINTER MADNESS」。2015年の記録として、曲単位のエントリ25件を掲載しています。うち4件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Knxwledge - Mixed By DJ Kiyo -</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/knxwledge-mixed-by-dj-kiyo-f644c7be/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/knxwledge-mixed-by-dj-kiyo-f644c7be/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Knxwledge - Mixed By DJ Kiyo -」。2014年の記録として、曲単位のエントリ54件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Healing Basics 4.5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Healing Basics 4.5」。2014年の記録として、曲単位のエントリ18件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Time Flies</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/time-files-11493c46/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/time-files-11493c46/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Time Flies」。2014年の記録として、曲単位のエントリ25件を掲載しています。うち9件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>BEFORE AFTER</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/before-after-d17668c5/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/before-after-d17668c5/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「BEFORE AFTER」。2014年の記録として、曲単位のエントリ22件を掲載しています。うち2件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>NIPPON RAW CUISINE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NIPPON RAW CUISINE」。2013年の記録として、曲単位のエントリ40件を掲載しています。うち16件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>SLUM VILLAGE &amp; J DILLA a.k.a. JAY DEE Mix</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267/</guid>
+      <description>DJ KIYOとDJ KENTAが参加した2013年来日公演の記念盤。旧記事の15項目と、後年の『30 Minutes Of Slum Village』を重ねてみます。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.3.5 Dawn</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.3.5 Dawn」。2013年の記録として、曲単位のエントリ28件を掲載しています。うち8件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Live at The Do-Over Tokyo 2013.10.13</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/live-at-the-do-over-tokyo-2013-10-13-b1faed24/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/live-at-the-do-over-tokyo-2013-10-13-b1faed24/</guid>
+      <description>2013年10月13日の東京公演から、DJ KIYOのセットを主催者が翌月に公開。東京の名入りの赤いMixcloud版と、緑のロゴのSoundCloud版で、配信画像にも違いがあります。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.3 Moon Light</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-moon-light-32491477/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-moon-light-32491477/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.3 Moon Light」。2013年の記録として、曲単位のエントリ29件を掲載しています。うち5件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Pillow Talk</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/pillow-talk/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/pillow-talk/</guid>
+      <description>DJ Cam Quartetで始まり、DJ Cam Quartetで終わる。DJ KIYOがintroducing! productionsの音源から選んだ全21曲。2013年9月発売の紙ジャケット限定盤です。</description>
+    </item>
+    <item>
+      <title>IMA #07 Latest Hip Hop Mix Mixed by DJ KIYO</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「IMA #07 Latest Hip Hop Mix Mixed by DJ KIYO」。2013年の記録として、曲単位のエントリ31件を掲載しています。</description>
+    </item>
+    <item>
+      <title>BEATSTRUMENTAL CONTEMPORARY VOL.2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY VOL.2」。2014年の記録として、曲単位のエントリ35件を掲載しています。うち35件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>JIPANG BEATS</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/jipang-beats-28a42637/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/jipang-beats-28a42637/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「JIPANG BEATS」。2013年の記録として、曲単位のエントリ50件を掲載しています。うち44件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Lazy Replay</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-149d5673/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-149d5673/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Lazy Replay」。2013年の記録として、曲単位のエントリ1件を掲載しています。</description>
+    </item>
+    <item>
+      <title>LAZY REPLAY mixed by DJ KIYO</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-mixed-by-dj-kiyo-b70b0755/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-mixed-by-dj-kiyo-b70b0755/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「LAZY REPLAY mixed by DJ KIYO」。2013年の記録として、曲単位のエントリ34件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Plug Researcher</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/plug-researcher-9e4ccdb7/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/plug-researcher-9e4ccdb7/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Plug Researcher」。2013年の記録として、曲単位のエントリ39件を掲載しています。</description>
+    </item>
+    <item>
+      <title>OILWORKS TECHNICS MIX 2012</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「OILWORKS TECHNICS MIX 2012」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち21件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>belyni 9th ANNIVERSARY 2013 SUMMER JAM MIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「belyni 9th ANNIVERSARY 2013 SUMMER JAM MIX」。2013年の記録として、曲単位のエントリ20件を掲載しています。うち2件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Moriocan Bootleg Mix</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/moriocan-bootleg-mix-9c2f712f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/moriocan-bootleg-mix-9c2f712f/</guid>
+      <description>2013年7月14日、盛岡MOTHERの「ALL STAR」で配布されたミックス。ト音記号の盤面と当日のフライヤー、epmdさんが挙げた16曲の候補を掲載しています。</description>
+    </item>
+    <item>
+      <title>WE'RE YANCY CHILDREN DEDICATED TO J DILLA MIX Vol.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「WE'RE YANCY CHILDREN DEDICATED TO J DILLA MIX Vol.1」。2013年の記録として、曲単位のエントリ27件を掲載しています。</description>
+    </item>
+    <item>
+      <title>30 Minutes Of Slum Village</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/30-minutes-of-slum-village-b47f6c4e/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/30-minutes-of-slum-village-b47f6c4e/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「30 Minutes Of Slum Village」。2013年の記録として、曲単位のエントリ15件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Melting Body Music Vol.2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-2-bcb0312c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-2-bcb0312c/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Melting Body Music Vol.2」。2012年の記録として、曲単位のエントリ25件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Melting Body Music Vol.1.5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-5-0e6699fa/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-5-0e6699fa/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Melting Body Music Vol.1.5」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち5件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Melting Body Music Vol.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-336fe7c3/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-336fe7c3/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Melting Body Music Vol.1」。2012年の記録として、曲単位のエントリ20件を掲載しています。</description>
+    </item>
+    <item>
+      <title>BEATSTRUMENTAL CONTEMPORARY VOL.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY VOL.1」。2012年の記録として、曲単位のエントリ32件を掲載しています。うち31件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.3」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち10件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>NEO Comfort Vol.2 Quiet Night</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-2-quiet-night-8336e4cb/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-2-quiet-night-8336e4cb/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.2 Quiet Night」。2011年の記録として、曲単位のエントリ26件を掲載しています。</description>
+    </item>
+    <item>
+      <title>FREAK 10TH ANNIVERSARY MIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/freak-10th-anniversary-mix-a62e4c41/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/freak-10th-anniversary-mix-a62e4c41/</guid>
+      <description>2012年7月の初回盤と、曲ごとに頭出しができるようになった翌年3月の再プレス。『FREAK』10周年のミックスには二つの仕様が残っています。</description>
+    </item>
+    <item>
+      <title>Boot Leggin' DJ Kiyo Remixes</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/boot-leggin-dj-kiyo-remixes-c276466d/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/boot-leggin-dj-kiyo-remixes-c276466d/</guid>
+      <description>「The Look of Love」の名義はJ-88か、スラム・ヴィレッジか。ドイツ盤12インチの裏面と、DJ KIYOが手掛けた「Get Dis Money」の三つの形をたどります。</description>
+    </item>
+    <item>
+      <title>Healing Basics 4</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Healing Basics 4」。2012年の記録として、曲単位のエントリ14件を掲載しています。</description>
+    </item>
+    <item>
+      <title>HEAVYSICK ZERO 10th Anniversary Live Mix</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/</guid>
+      <description>中野のheavysick ZEROで2012年8月24日に収録。地元のショップFATBROSが10周年記念CDの特典として配布したDJ KIYOのライブ音源です。</description>
+    </item>
+    <item>
+      <title>LINK PREMIERE PARTY LIVE MIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/link-premiere-party-live-mix-73635c2a/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/link-premiere-party-live-mix-73635c2a/</guid>
+      <description>那覇のLOVEBALLで2012年8月18日に行われた『LINK』のプレミアパーティー。ライブ音源がDVDの先行発売特典としてCD-Rになりました。</description>
+    </item>
+    <item>
+      <title>TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち6件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.2」。2012年の記録として、曲単位のエントリ21件を掲載しています。うち11件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>YEAR OF THE DRAGON</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/year-of-the-dragon-1fb9efe0/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/year-of-the-dragon-1fb9efe0/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「YEAR OF THE DRAGON」。2012年の記録として、曲単位のエントリ49件を掲載しています。うち4件は曲名の照合が必要です。</description>
+    </item>
+    <item>
       <title>Asamoya / Mr.Sunset</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/asamoya-mr-sunset/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/asamoya-mr-sunset/</guid>
       <description>朝もやで始まり、ひっくり返すと日が沈む。Lazy Woman Musicから300枚限定で出た、DJ KIYOの7インチです。</description>
     </item>
     <item>
+      <title>The Beatles Beatlogy 2 Remixes</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-2-remixes-b5301d54/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-2-remixes-b5301d54/</guid>
+      <description>DJ KIYOによるThe Beatlesのリミックス集。CD版の17曲目「Honey Pie (Interlude)」は、カセット版の曲目表には見当たりません。</description>
+    </item>
+    <item>
+      <title>Urban Next</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/urban-next-d24b12a5/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/urban-next-d24b12a5/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Urban Next」。2011年の記録として、曲単位のエントリ28件を掲載しています。</description>
+    </item>
+    <item>
+      <title>ICHIRO TRADEMARK SOUND MIX</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/ichiro-trademark-sound-mix-535ac59d/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/ichiro-trademark-sound-mix-535ac59d/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「ICHIRO TRADEMARK SOUND MIX」。2011年の記録として、曲単位のエントリ26件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Remix Ep Fresh &amp; Dirty Vol.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/remix-ep-fresh-dirty-vol-1-a615e2bc/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/remix-ep-fresh-dirty-vol-1-a615e2bc/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Remix Ep Fresh &amp; Dirty Vol.1」。2011年の記録として、曲単位のエントリ10件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Healing Basics 3.5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-3-5-e4dad1a0/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-3-5-e4dad1a0/</guid>
+      <description>THE BOOT CONDUCTOR名義の「Funky Jam Edition」。赤いシールには「100 COPIES ONLY!」の文字。11曲目はブッカー・T・ジョーンズ本人が歌う「Down in Memphis」。原盤の顔ぶれを調べると、『2.5』と『4』で二度かかるあのフィリー・ソウルに行き着きます。</description>
+    </item>
+    <item>
+      <title>Next Heritage Pt.2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-pt-2-4735f42e/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-pt-2-4735f42e/</guid>
+      <description>2011年のCD版。Royal Collectiveの曲順で、KIYOのイントロからジェイ・Z「Roc Boys」のリミックスまで全28曲を掲載しています。</description>
+    </item>
+    <item>
+      <title>Neo Comfort</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-5e58b49e/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-5e58b49e/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Neo Comfort」。2011年の記録として、曲単位のエントリ42件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Dream Match</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/</guid>
+      <description>2010年12月11日、福岡・club BASEの「DADAISM」8周年で配布。DJ KIYOの28分36秒とDJ MITSU THE BEATSの46分08秒を収めた記念盤です。</description>
+    </item>
+    <item>
+      <title>THEY COMEOUT FROM THEIR SPACE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/they-comeout-from-their-space-8d340cff/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/they-comeout-from-their-space-8d340cff/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「THEY COMEOUT FROM THEIR SPACE」。2010年の記録として、全編・面別などの音源ファイル1件を掲載しています。</description>
+    </item>
+    <item>
+      <title>SEPTEMBER CHILL</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/september-chill-204241b1/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/september-chill-204241b1/</guid>
+      <description>2010年の『September Chill』。Kona TriangleとLoneのあいだに、出どころの違うTOKiMONSTAの二曲が並びます。</description>
+    </item>
+    <item>
+      <title>Urban-Eskimo</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/urban-eskimo-79aa306c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/urban-eskimo-79aa306c/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Urban-Eskimo」。1998年の記録として、曲単位のエントリ23件を掲載しています。</description>
+    </item>
+    <item>
+      <title>FOUR-MAT STUDIO 03252003</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-03252003-39ec13b4/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-03252003-39ec13b4/</guid>
+      <description>2003年3月の日付を持つスタジオ録音。Ian O’BrienからPrefuse 73、Mike Laddへ至る所蔵曲目を、同年五月録音や後年のビート選曲と比較します。</description>
+    </item>
+    <item>
+      <title>FOUR-MAT STUDIO 05152003</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-05152003-feeb778a/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-05152003-feeb778a/</guid>
+      <description>Beatnuts、Slick Rick、Tribe、Gang Starr。2003年五月の録音に残る90年代の選曲を、別タイトル版と2020年の選曲から辿ります。</description>
+    </item>
+    <item>
+      <title>Maintain The Focus</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/maintain-the-focus-104638e9/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/maintain-the-focus-104638e9/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Maintain The Focus」。2003年の記録として、曲単位のエントリ26件を掲載しています。うち1件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>FOUR-MAT STUDIO 04302004</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-04302004-fb87c02d/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-04302004-fb87c02d/</guid>
+      <description>2004年4月30日の録音。インストゥルメンタルのみという公式資料と所蔵曲目から、Pete RockやJay Dee、後年のプロデューサー特集との関係を辿ります。</description>
+    </item>
+    <item>
+      <title>OUTPUT STUDIO 09112009</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/</guid>
+      <description>2009年9月の日付を持つスタジオ録音。所有者の記録で関係が示されたOILWORKS版と、未確認の31項目を区別して追います。</description>
+    </item>
+    <item>
+      <title>The Beatles Beatlogy</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-78463b84/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-78463b84/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「The Beatles Beatlogy」。2010年の記録として、曲単位のエントリ27件を掲載しています。</description>
+    </item>
+    <item>
+      <title>UNSTOPPABLE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/unstoppable/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/unstoppable/</guid>
+      <description>スクラッチと曲のつなぎ目に耳を向けたくなる一本。Jazzy Jeff &amp; Fresh Princeから走り出し、UMC'sへ着地する全32曲。</description>
+    </item>
+    <item>
+      <title>UNBELIEVABLE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/unbelievable/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/unbelievable/</guid>
+      <description>Common SenseからPete Rock &amp; C.L. Smoothへ。90年代ヒップホップの曲順と、短い切り返しの面白さを辿るROYALTYの初期作品。</description>
+    </item>
+    <item>
+      <title>BLUES BLUES</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/blues-blues-8e432ce8/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/blues-blues-8e432ce8/</guid>
+      <description>アール・フッカーの「Blue Guitar」にマディ・ウォーターズが歌を入れたのは1962年。DJ KIYOのブルース篇を、その歌がまだ入っていない11曲目から。</description>
+    </item>
+    <item>
+      <title>BRAZIL BRAZIL</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/brazil-brazil-9f688eec/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/brazil-brazil-9f688eec/</guid>
+      <description>ソン・クアトロの「Consolação」とバーデン・パウエルの「Deixa」。二枚のLPにそれぞれ二曲とも入っています。では、もう一組のほうは？</description>
+    </item>
+    <item>
+      <title>Night Shift -Keep In Music Project Vol.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/night-shift-keep-in-music-project-vol-1-d1681259/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/night-shift-keep-in-music-project-vol-1-d1681259/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Night Shift -Keep In Music Project Vol.1」。2009年の記録として、曲単位のエントリ29件を掲載しています。うち2件は曲名の照合が必要です。</description>
+    </item>
+    <item>
       <title>JAZZ LOVES DUB EP</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/jazz-loves-dub-ep/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/jazz-loves-dub-ep/</guid>
-      <description>Coffee &amp; Cigarettes Band / DULO a.k.a DJ KIYO『JAZZ LOVES DUB EP』。ジャケットに大きく刷られた「LIGHTS」は、Coffee &amp; Cigarettes Bandの曲名です。裏返すとDULO a.k.a DJ KIYOの「Activation Meditation」と「Field Of The Sun」が並ぶ、両A面のスプリット盤。</description>
+      <description>ジャケットに大きく刷られた「LIGHTS」は、Coffee &amp; Cigarettes Bandの曲名です。裏返すとDULO a.k.a DJ KIYOの「Activation Meditation」と「Field Of The Sun」が並ぶ、両A面のスプリット盤。</description>
+    </item>
+    <item>
+      <title>The BASIS</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-basis-fe04a32f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-basis-fe04a32f/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「The BASIS」。2009年の記録として、曲単位のエントリ25件を掲載しています。</description>
+    </item>
+    <item>
+      <title>SUBSTREAM</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/substream-8400a912/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/substream-8400a912/</guid>
+      <description>DJ KIYO「SUBSTREAM」の2009年2CD再発版。Royal Collectiveの掲載順でCD 1の14曲・CD 2の12曲を収録し、カセット版とは別に記録しています。</description>
+    </item>
+    <item>
+      <title>Underground Railroad 4 "East Coastin'"</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/underground-railroad-4-east-coastin-0e7de963/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/underground-railroad-4-east-coastin-0e7de963/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Underground Railroad 4 "East Coastin'"」。2008年の記録として、曲単位のエントリ23件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Next Heritage</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-388448e3/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-388448e3/</guid>
+      <description>ジェルー・ザ・ダマジャで始まり、ジェイ・エレクトロニカで終わる2008年の第一作。所蔵リストに残る21曲を掲載しています。</description>
+    </item>
+    <item>
+      <title>OUTPUT STUDIO 03122008</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-03122008-7e0f15bb/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-03122008-7e0f15bb/</guid>
+      <description>DULO a.k.a DJ KIYO『Various Situation Pt.1』と同じミックスです。黄色の地に水色の図案を配した2008年の配布盤で、旧記事の曲目にはFour Tet「Hands」の名が残っています。</description>
+    </item>
+    <item>
+      <title>Smooth Operator</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/smooth-operator-ef572605/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/smooth-operator-ef572605/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Smooth Operator」。2008年の記録として、曲単位のエントリ32件を掲載しています。</description>
+    </item>
+    <item>
+      <title>90s Heritage Pt.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-1-a9d5378d/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-1-a9d5378d/</guid>
+      <description>イントロの次はギャング・スター、最後はナズ。2008年のCDと2023年のリマスター配信版（RYTMD-020）を紹介します。</description>
+    </item>
+    <item>
+      <title>90s Heritage Pt.2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-2-217c55d6/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-2-217c55d6/</guid>
+      <description>ア・トライブ・コールド・クエストの「Lyrics to Go」から始まる第二弾。2008年のCDと2023年のリマスター配信版（RYTMD-021）。</description>
     </item>
     <item>
       <title>Higher Than Ever</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/higher-than-ever/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/higher-than-ever/</guid>
       <description>DULO a.k.a DJ KIYOが2007年に出した2枚のアルバムから、片面に1曲ずつ。TRIBEの限定7インチで、裏面はAzzurroが「Through The Chaos」をリミックスしたものです。</description>
+    </item>
+    <item>
+      <title>Bastard Jazz Presents... "hear no evil, see no evil, speak no evil."</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Bastard Jazz Presents... "hear no evil, see no evil, speak no evil."」。2007年の記録として、曲単位のエントリ17件を掲載しています。</description>
     </item>
     <item>
       <title>BILLION WAY OF LISTEN</title>
@@ -49,70 +937,232 @@
       <description>「Truth Finder」で始まるDULO a.k.a DJ KIYOのファーストアルバム。全11曲のインストゥルメンタルを自ら制作し、Output Studioでミックスしました。</description>
     </item>
     <item>
+      <title>Mighty 90's Beatlogy -Chill-</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-chill-773b6078/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-chill-773b6078/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy -Chill-」。2007年の記録として、曲単位のエントリ23件を掲載しています。うち2件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>Mighty 90's Beatlogy -ILL-</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-ill-ead5c163/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-ill-ead5c163/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy -ILL-」。2007年の記録として、曲単位のエントリ28件を掲載しています。うち1件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>A TAKAHIRO MORITA FILM ORIGINAL MOTION PICTURE SOUNDTRACK : UNDERGROUND BROADCASTING</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd/</guid>
+      <description>森田貴宏のスケートビデオ『UNDERGROUND BROADCASTING』のサントラ。2枚組の「Under CD」2曲目が、DJ KIYO名義の「Spirit Up Above」です。</description>
+    </item>
+    <item>
+      <title>Part Time Rockers</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/part-time-rockers-9b25991f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/part-time-rockers-9b25991f/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Part Time Rockers」。2006年の記録として、曲単位のエントリ34件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Healing Basics 2</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-fbcbbf85/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-fbcbbf85/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Healing Basics 2」。2004年の記録として、曲単位のエントリ18件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Healing Basics 2.5</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-5-aae11b59/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-5-aae11b59/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Healing Basics 2.5」。2005年の記録として、曲単位のエントリ22件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Tight Vol.12 / DJ KIYO</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/tight-vol-12-dj-kiyo-1d28e086/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/tight-vol-12-dj-kiyo-1d28e086/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Tight Vol.12 / DJ KIYO」。2006年の記録として、曲単位のエントリ25件を掲載しています。うち4件は曲名の照合が必要です。</description>
+    </item>
+    <item>
+      <title>It's A New Standard Of The Underground</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/it-s-a-new-standard-of-the-underground-a6fb755f/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/it-s-a-new-standard-of-the-underground-a6fb755f/</guid>
+      <description>Up Above Recordsの音源をDJ KIYOが選んだ、2005年のCD＋DVD限定盤。CMA「Tactics」からThe Grouch &amp; Eligh「Picture This」へ。CD全29曲の曲順とクレジットを裏ジャケットで確認できます。</description>
+    </item>
+    <item>
+      <title>No School Rules</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/no-school-rules-9b99c6ec/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/no-school-rules-9b99c6ec/</guid>
+      <description>2005年の2CD版。両ディスクに現れるMobb DeepやCommon、Q-Tip客演のStevie Wonderを手がかりに、当時の選曲を読む。</description>
+    </item>
+    <item>
+      <title>Healing Basics</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-46ed1093/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-46ed1093/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Healing Basics」。2004年の記録として、曲単位のエントリ23件を掲載しています。</description>
+    </item>
+    <item>
+      <title>My Keys</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/my-keys-18d8264c/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/my-keys-18d8264c/</guid>
+      <description>DULO a.k.a DJ KIYOがFOUR-MAT STUDIOで録音したプロモ盤。A面の「Makeda」からB面の「Kiss Of Life」まで、ジャケットに記された全25曲を掲載しています。</description>
+    </item>
+    <item>
+      <title>SAL</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/sal-95ee0d3a/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/sal-95ee0d3a/</guid>
+      <description>高円寺のセレクトショップ「SAL」のオープン記念に配られた一枚。所蔵表では2006年、ディスクユニオンの解説では開店した2004年の配布です。</description>
+    </item>
+    <item>
+      <title>Fresh Push Breakin'</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/fresh-push-breakin-693b7ddb/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fresh-push-breakin-693b7ddb/</guid>
+      <description>HIFANAのアルバムに収まった1分43秒。12曲目「S.P.C (Stupidcut)」の客演欄にMar★BinとDJ KIYOが並びます。</description>
+    </item>
+    <item>
+      <title>Chill Out Jazzy Breaks</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/</guid>
+      <description>タイトルを書いた罫線入りのシールと、赤いROYALTYのロゴ。所蔵者によると、この2003年の配布盤は曲ごとの頭出しができない仕様です。</description>
+    </item>
+    <item>
+      <title>DEEP ROOTED</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/deep-rooted-4ef9d6c8/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/deep-rooted-4ef9d6c8/</guid>
+      <description>16番と18番の両方にGang Starr「Mass Appeal」。間に挟まれたLarge Professorから、冒頭の「For My People」へ戻ってみます。</description>
+    </item>
+    <item>
+      <title>Live at HOME</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/</guid>
+      <description>会場で配られた1トラックの『Live At Home』。所蔵者が同内容と記した『FOUR-MAT STUDIO 03252003』と比べてみると、三曲続けて番号がずれます。</description>
+    </item>
+    <item>
+      <title>LOUNGIN</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/</guid>
+      <description>青いケースの「HELLO my name is」に手書きでLOUNGIN。2003年のイベント限定CD-Rです。所蔵表では「lougin」、音源名には末尾のnが残っています。</description>
+    </item>
+    <item>
+      <title>ROTF Return Of The Fat 030313-1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/</guid>
+      <description>中野のイベント「Return Of The Fat」のスプリットテープ第1弾。A面はDJ ACKKY、裏返すとDJ KIYO。所蔵記事によると、当日のプレイを編集せずに収録しています。</description>
+    </item>
+    <item>
+      <title>CONCEPTION</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/conception-460af379/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/conception-460af379/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「CONCEPTION」。2002年の記録として、全編・面別などの音源ファイル4件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Inspiration Box</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Inspiration Box」。2002年の記録として、全編・面別などの音源ファイル2件を掲載しています。</description>
+    </item>
+    <item>
+      <title>HydeOut Sound Lab. 11/30(sat) @ Loop</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/</guid>
+      <description>Nujabes、DJ Ryow、DJ KIYOの名が並ぶ『Hydeout Sound Lab』。LOOPでの11月30日公演を記した版で、CDの資料年は2002年です。</description>
+    </item>
+    <item>
+      <title>BREAKESTRA LIMITED EDITION</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/breakestra-limited-edition-b1e3ba05/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/breakestra-limited-edition-b1e3ba05/</guid>
+      <description>日本盤12インチのB面を丸ごと使った「Breakestra Suite #1」。AzzurroとDJ KIYOの名が並ぶ、2001年の共同仕事です。</description>
+    </item>
+    <item>
+      <title>Multiplex</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/multiplex-d0170485/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/multiplex-d0170485/</guid>
+      <description>黒地に青い格子の『Multiplex』。STAY UP LATEとCLEVER CRIMEの名を刷ったカセットを、『Give Me A Break』のA面と並べて考えます。</description>
+    </item>
+    <item>
+      <title>Primitivism</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/primitivism-81a059dd/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/primitivism-81a059dd/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「Primitivism」。2001年の記録として、全編・面別などの音源ファイル8件を掲載しています。</description>
+    </item>
+    <item>
+      <title>Towa Tei Megamix</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/towa-tei-megamix-9d621805/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/towa-tei-megamix-9d621805/</guid>
+      <description>『Towa Tei Best』購入者向けの抽選カセット。市販CDでは冒頭を飾る「Happy」が、KIYOの曲順ではQ-Tipのダブと隣り合わせになります。</description>
+    </item>
+    <item>
+      <title>SUBSTREAM（カセット版）</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/</guid>
+      <description>Royalty 006の「SUBSTREAM」をカセット版として収録。A面13曲、B面12曲を、この版の曲順でたどれます。</description>
+    </item>
+    <item>
+      <title>Five Blunt Burning</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/five-blunt-burning-side-a-db4863a5/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/five-blunt-burning-side-a-db4863a5/</guid>
+      <description>『Five Blunt Burning』3本組の青い第2巻。DJ KIYOが担当したA面「MUSIC」の印刷曲表から、Tommy Guerrero &amp; Gadget、Bullitnuts、People Under the Stairsを辿ります。</description>
+    </item>
+    <item>
+      <title>zacro Lounge Sampler</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/zacro-lounge-sampler-c7449986/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/zacro-lounge-sampler-c7449986/</guid>
+      <description>zacroの非売品カセット。表紙の下に小さく「compiled by DJ KIYO」。『N°(numero)』の発売告知も印刷されています。</description>
+    </item>
+    <item>
+      <title>FRESHMODE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「FRESHMODE」。1999年の記録として、曲単位のエントリ26件と、全編・面別などの音源ファイル1件を掲載しています。うち1件は曲名の照合が必要です。</description>
+    </item>
+    <item>
       <title>LOST &amp; FOUND VOL.01</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/lost-found-vol-01/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/lost-found-vol-01/</guid>
       <description>DJ KIYOがミックスを手がけたROYALTYのプロモCD。ジャケットと盤面には、タイトルに続いて「1999-09-11」と印刷されています。</description>
     </item>
     <item>
-      <title>ORENO...CLASSIC</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/oreno-classic/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/oreno-classic/</guid>
-      <description>握った手に「ORENO...」、Cの形に開いた手に「CLASSIC」と、ジャケットの表裏でひとつのタイトルになるミックスCD。盤面には、手の輪郭に沿って「MIXED BY DJ KIYO」と記されています。</description>
+      <title>END OF SUMMER 99</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/</guid>
+      <description>1999年のオレンジ色のミックステープ。A面はThe Rootsの「Mellow My Man」から。ラベルに「HIPPON SUMMIT 1999」とあるオリジナル版の曲順で、両面20曲を掲載しています。</description>
     </item>
     <item>
-      <title>UNBELIEVABLE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/unbelievable/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/unbelievable/</guid>
-      <description>Common SenseからPete Rock &amp; C.L. Smoothへ。90年代ヒップホップの曲順と、短い切り返しの面白さを辿るROYALTYの初期作品。</description>
+      <title>GIVE ME A BREAK</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/</guid>
+      <description>1999年のRoyalty第5作。カセットB面、Jungle Brothersの二曲でBoogie Down Productionsを挟んだところに、二通りのミックス仕事が並びます。</description>
     </item>
     <item>
-      <title>NEO COMFORT 14</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/</guid>
-      <description>NEO COMFORTの第14作。Erykah Badu &amp; The Alchemist、Thundercat、Tuxedoなど、公開されたアーティスト一覧から現在の選曲を辿る一枚。</description>
+      <title>Cisco R&amp;B Fair '98</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/</guid>
+      <description>1998年3月のCISCO購入特典。国内の歌い手が参加した「End of the Road」と、『Urban Eskimo』にも登場するThe Affairの12インチを辿ります。</description>
     </item>
     <item>
-      <title>UNSTOPPABLE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/unstoppable/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/unstoppable/</guid>
-      <description>スクラッチと曲のつなぎ目に耳を向けたくなる一本。Jazzy Jeff &amp; Fresh Princeから走り出し、UMC'sへ着地する全32曲。</description>
+      <title>HIGH SCHOOL HIGH</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/high-school-high-251cab16/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/high-school-high-251cab16/</guid>
+      <description>A面はDJ KIYO、B面はDJ HAZIME。所蔵音源はA面のみ。両面各21曲の曲順はRoyal Collectiveのカセット版に基づく。</description>
     </item>
     <item>
-      <title>ROYALTY 30TH ANNIV. MIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/royalty-30th-anniv/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/royalty-30th-anniv/</guid>
-      <description>ROYALTYの30周年を冠した2026年のミックス。A Tribe Called Quest、Black Moon、Pete Rock &amp; C.L. Smoothなどの名が並ぶ、90年代ヒップホップへの入口。</description>
+      <title>R&amp;B Joint Day &amp; Night</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/r-b-joint-day-night-5a79df08/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/r-b-joint-day-night-5a79df08/</guid>
+      <description>DJ KIYO『HIGHER LEVEL』のR&amp;B Joint。昼と夜のカセット2本組と、左上に「AS 4 CD SET!!!」のシールが付いた4CD版。掲載年はカセット版の記録です。</description>
     </item>
     <item>
-      <title>NEO COMFORT 13.8</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/</guid>
-      <description>Christmas Editionとして案内されたNEO COMFORT 13.8のCD版。Devin Morrison、Mndsgn、Robert Glasperなど、公開された名前から辿る冬の一枚。</description>
+      <title>BLEND SOURCE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/blend-source-cb5a9802/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/blend-source-cb5a9802/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「BLEND SOURCE」。1996年の記録として、全編・面別などの音源ファイル6件を掲載しています。</description>
     </item>
     <item>
-      <title>SUMMER MADNESS VOL.6</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/</guid>
-      <description>季節の名を冠するSUMMER MADNESSの第6作。Sade、Terrace Martin、Butcher Brownなどを収録アーティストに掲げる2025年のミックス。</description>
+      <title>HIGHER LEVEL VOL.1</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-1-4c1fc873/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-1-4c1fc873/</guid>
+      <description>Royal Collectiveがカセットから配信したDJ KIYO担当分。A面8曲、B面6曲。2本組のもう一方はDJ CELORYが担当。</description>
     </item>
     <item>
-      <title>TRADEMARKSOUND VOL.7</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/tms07-pete-rock/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/tms07-pete-rock/</guid>
-      <description>TRADEMARKSOUNDの第7作はPETE ROCK。公式商品名はTMS07 - PETE ROCK。InI、CL Smooth、Camp Loなどの収録アーティストが公表されています。</description>
-    </item>
-    <item>
-      <title>STEPS 3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/steps-3/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/steps-3/</guid>
-      <description>STEPSの第3作。J Dilla、Madlib、D’Angelo、Commonなどの名前が公表されている、2025年のミックスCD。</description>
-    </item>
-    <item>
-      <title>Christmas Tree EP</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/cristmas-ep-9a6c1ea3/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/cristmas-ep-9a6c1ea3/</guid>
-      <description>DULO a.k.a DJ KIYOのクリスマスEP。「angels sing」で始まり、最後の曲は「goodnight」。</description>
+      <title>HIGHER LEVEL VOL.3</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/</guid>
+      <description>Royal Collectiveが1996年の作品として紹介する第3巻。カセットの両面に加えて、原テープから直接録音した配信版もあり、所蔵表にはA面、B面ごとに複数の音源が残っています。</description>
     </item>
     <item>
       <title>Da Cypher</title>
@@ -139,18 +1189,6 @@
       <description>DJ Naoyamanの所蔵リストに残る「R&amp;B FLAVA MIX '95 (BONUS MIX)」。1995年の記録として、曲単位のエントリ10件と、全編・面別などの音源ファイル1件を掲載しています。うち2件は曲名の照合が必要です。</description>
     </item>
     <item>
-      <title>BLEND SOURCE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/blend-source-cb5a9802/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/blend-source-cb5a9802/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「BLEND SOURCE」。1996年の記録として、全編・面別などの音源ファイル6件を掲載しています。</description>
-    </item>
-    <item>
-      <title>HIGHER LEVEL VOL.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-1-4c1fc873/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-1-4c1fc873/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「HIGHER LEVEL VOL.1」。1996年の記録として、全編・面別などの音源ファイル4件を掲載しています。</description>
-    </item>
-    <item>
       <title>ONCE UPON A TIME IN THE EAST</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/once-upon-a-time-in-the-east-fbcbcf1e/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/once-upon-a-time-in-the-east-fbcbcf1e/</guid>
@@ -163,196 +1201,16 @@
       <description>『Healing Basics 6』の通販特典になった1996年のスローミックス。公式のアーティスト一覧とepmdさんの10曲の聴き取りを照合しました。</description>
     </item>
     <item>
-      <title>HIGHER LEVEL VOL.3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/</guid>
-      <description>Royal Collectiveが1996年の作品として紹介する第3巻。カセットの両面に加えて、原テープから直接録音した配信版もあり、所蔵表にはA面、B面ごとに複数の音源が残っています。</description>
-    </item>
-    <item>
-      <title>R&amp;B Joint Day &amp; Night</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/r-b-joint-day-night-5a79df08/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/r-b-joint-day-night-5a79df08/</guid>
-      <description>DJ KIYO『HIGHER LEVEL』のR&amp;B Joint。昼と夜のカセット2本組と、左上に「AS 4 CD SET!!!」のシールが付いた4CD版。掲載年はカセット版の記録です。</description>
-    </item>
-    <item>
-      <title>Cisco R&amp;B Fair '98</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/</guid>
-      <description>1998年3月のCISCO購入特典。国内の歌い手が参加した「End of the Road」と、『Urban Eskimo』にも登場するThe Affairの12インチを辿ります。</description>
-    </item>
-    <item>
-      <title>HIGH SCHOOL HIGH</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/high-school-high-251cab16/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/high-school-high-251cab16/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「HIGH SCHOOL HIGH」。1998年の記録として、全編・面別などの音源ファイル1件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Urban-Eskimo</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/urban-eskimo-79aa306c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/urban-eskimo-79aa306c/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Urban-Eskimo」。1998年の記録として、曲単位のエントリ23件を掲載しています。</description>
-    </item>
-    <item>
-      <title>END OF SUMMER 1999 (RAW RIP FROM ORIGINAL CASSETTE TAPE)</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/</guid>
-      <description>1999年のカセットで隣り合うロブ・スウィフトとスクリッティ・ポリッティ。リミックスを手がけた人の名前を追って、コモンとルーツの並びへ。</description>
-    </item>
-    <item>
-      <title>FRESHMODE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「FRESHMODE」。1999年の記録として、曲単位のエントリ26件と、全編・面別などの音源ファイル1件を掲載しています。うち1件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>GIVE ME A BREAK</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/</guid>
-      <description>1999年のRoyalty第5作。カセットB面、Jungle Brothersの二曲でBoogie Down Productionsを挟んだところに、二通りのミックス仕事が並びます。</description>
-    </item>
-    <item>
-      <title>Five Blunt Burning side A</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/five-blunt-burning-side-a-db4863a5/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/five-blunt-burning-side-a-db4863a5/</guid>
-      <description>『Five Blunt Burning』3本組の青い第2巻。DJ KIYOが担当したA面「MUSIC」の印刷曲表から、Tommy Guerrero &amp; Gadget、Bullitnuts、People Under the Stairsを辿ります。</description>
-    </item>
-    <item>
       <title>MIX'mas Tape</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/mix-mas-tape-1c8c8fa6/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/mix-mas-tape-1c8c8fa6/</guid>
       <description>吉祥寺のS.P.C NITEで配布されたと伝わるカセット。赤い曲目カードで、Jurassic 5から始まるA面13曲とBlack Eyed PeasからのB面10曲を確認しました。</description>
     </item>
     <item>
-      <title>SUBSTREAM</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/substream-8400a912/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/substream-8400a912/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「SUBSTREAM」。2000年の記録として、全編・面別などの音源ファイル2件を掲載しています。</description>
-    </item>
-    <item>
-      <title>zacro Lounge Sampler</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/zacro-lounge-sampler-c7449986/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/zacro-lounge-sampler-c7449986/</guid>
-      <description>zacroの非売品カセット。表紙の下に小さく「compiled by DJ KIYO」。『N°(numero)』の発売告知も印刷されています。</description>
-    </item>
-    <item>
-      <title>BREAKESTRA LIMITED EDITION</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/breakestra-limited-edition-b1e3ba05/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/breakestra-limited-edition-b1e3ba05/</guid>
-      <description>日本盤12インチのB面を丸ごと使った「Breakestra Suite #1」。AzzurroとDJ KIYOの名が並ぶ、2001年の共同仕事です。</description>
-    </item>
-    <item>
       <title>GUIDELINE</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/guideline-46f62598/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/guideline-46f62598/</guid>
       <description>DJ Naoyamanの所蔵リストに残る「GUIDELINE」。2001年の記録として、曲単位のエントリ21件と、全編・面別などの音源ファイル2件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Multiplex</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/multiplex-d0170485/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/multiplex-d0170485/</guid>
-      <description>黒地に青い格子の『Multiplex』。STAY UP LATEとCLEVER CRIMEの名を刷ったカセットを、『Give Me A Break』のA面と並べて考えます。</description>
-    </item>
-    <item>
-      <title>Primitivism</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/primitivism-81a059dd/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/primitivism-81a059dd/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Primitivism」。2001年の記録として、全編・面別などの音源ファイル8件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Towa Tei Megamix</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/towa-tei-megamix-9d621805/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/towa-tei-megamix-9d621805/</guid>
-      <description>『Towa Tei Best』購入者向けの抽選カセット。市販CDでは冒頭を飾る「Happy」が、KIYOの曲順ではQ-Tipのダブと隣り合わせになります。</description>
-    </item>
-    <item>
-      <title>CONCEPTION</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/conception-460af379/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/conception-460af379/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「CONCEPTION」。2002年の記録として、全編・面別などの音源ファイル4件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Inspiration Box</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Inspiration Box」。2002年の記録として、全編・面別などの音源ファイル2件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Chill Out Jazzy Breaks</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/</guid>
-      <description>タイトルを書いた罫線入りのシールと、赤いROYALTYのロゴ。所蔵者によると、この2003年の配布盤は曲ごとの頭出しができない仕様です。</description>
-    </item>
-    <item>
-      <title>DEEP ROOTED</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/deep-rooted-4ef9d6c8/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/deep-rooted-4ef9d6c8/</guid>
-      <description>16番と18番の両方にGang Starr「Mass Appeal」。間に挟まれたLarge Professorから、冒頭の「For My People」へ戻ってみます。</description>
-    </item>
-    <item>
-      <title>FOUR-MAT STUDIO 03252003</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-03252003-39ec13b4/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-03252003-39ec13b4/</guid>
-      <description>2003年3月の日付を持つスタジオ録音。Ian O’BrienからPrefuse 73、Mike Laddへ至る所蔵曲目を、同年五月録音や後年のビート選曲と比較します。</description>
-    </item>
-    <item>
-      <title>FOUR-MAT STUDIO 05152003</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-05152003-feeb778a/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-05152003-feeb778a/</guid>
-      <description>Beatnuts、Slick Rick、Tribe、Gang Starr。2003年五月の録音に残る90年代の選曲を、別タイトル版と2020年の選曲から辿ります。</description>
-    </item>
-    <item>
-      <title>Live at HOME</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/</guid>
-      <description>会場で配られた1トラックの『Live At Home』。所蔵者が同内容と記した『FOUR-MAT STUDIO 03252003』と比べてみると、三曲続けて番号がずれます。</description>
-    </item>
-    <item>
-      <title>LOUNGIN</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/</guid>
-      <description>青いケースの「HELLO my name is」に手書きでLOUNGIN。2003年のイベント限定CD-Rです。所蔵表では「lougin」、音源名には末尾のnが残っています。</description>
-    </item>
-    <item>
-      <title>Maintain The Focus</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/maintain-the-focus-104638e9/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/maintain-the-focus-104638e9/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Maintain The Focus」。2003年の記録として、曲単位のエントリ26件を掲載しています。うち1件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>ROTF Return Of The Fat 030313-1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/</guid>
-      <description>中野のイベント「Return Of The Fat」のスプリットテープ第1弾。A面はDJ ACKKY、裏返すとDJ KIYO。所蔵記事によると、当日のプレイを編集せずに収録しています。</description>
-    </item>
-    <item>
-      <title>The Boot Conductor-BLEND EXCLUSIVE 1994-2004</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157/</guid>
-      <description>The Boot Conductor『The Boot Conductor-BLEND EXCLUSIVE 1994-2004』。「It Ain’t Hard to Tell」のナズに、ケヴ・ブラウンの「Changes」を合わせる。ブレンドものの曲目表は、声を借りたレコードと、オケを借りたレコードが一行に並ぶので、買い物のメモに使うとえら</description>
-    </item>
-    <item>
-      <title>The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29/</guid>
-      <description>The Boot Conductor『The Boot Conductor-BOOTLEG EXCLUSIVE 1994-2004』。『BOOTLEG EXCLUSIVE』の再発のとき、ディスクユニオンが、これでレコード屋に駆け込んだ人もいたのでは、と名前を挙げた一曲がArtifactsの「Hot」。どこに入っているかというと、全27曲の26</description>
-    </item>
-    <item>
-      <title>FOUR-MAT STUDIO 04302004</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-04302004-fb87c02d/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-04302004-fb87c02d/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「FOUR-MAT STUDIO 04302004」。2004年の記録として、曲単位のエントリ19件を掲載しています。うち8件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Healing Basics</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-46ed1093/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-46ed1093/</guid>
-      <description>The Boot Conductor『Healing Basics』。「アレサ、僕のために一曲歌ってくれないか」</description>
-    </item>
-    <item>
-      <title>Healing Basics 2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-fbcbbf85/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-fbcbbf85/</guid>
-      <description>The Boot Conductor『Healing Basics 2』。1枚目の「My Flame」に続いて、またボビー・コールドウェルです。今度は「Open Your Eyes」が一曲目。J Dillaがコモンの「The Light」に使った、あの曲です。前の巻でアレサからモス・</description>
     </item>
     <item>
       <title>RECD</title>
@@ -367,418 +1225,10 @@
       <description>DJ Naoyamanの聴き取りに残る「Freedom Dub」と「Undying Dub」。ワッキーズのLPを調べると、その間に入るクライヴ・フィールド・マーシャルにも同じレーベルの印がありました。</description>
     </item>
     <item>
-      <title>Healing Basics 2.5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-5-aae11b59/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-5-aae11b59/</guid>
-      <description>The Boot Conductor『Healing Basics 2.5』。『Healing Basics』、最初の三枚をお持ちの方は、ちょっと一緒に最後の曲だけ見てください。</description>
-    </item>
-    <item>
-      <title>It's A New Standard Of The Underground</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/it-s-a-new-standard-of-the-underground-a6fb755f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/it-s-a-new-standard-of-the-underground-a6fb755f/</guid>
-      <description>Up Above Recordsの音源をDJ KIYOが選んだ、2005年のCD＋DVD限定盤。CMA「Tactics」からThe Grouch &amp; Eligh「Picture This」へ。CD全29曲の曲順とクレジットを裏ジャケットで確認できます。</description>
-    </item>
-    <item>
-      <title>My Keys</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/my-keys-18d8264c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/my-keys-18d8264c/</guid>
-      <description>DULO a.k.a DJ KIYO『My Keys』の配布時期は2004年7月5日頃（推定）。ジャケットに記されたA面13曲、B面12曲の全25曲を掲載しています。</description>
-    </item>
-    <item>
-      <title>No School Rules</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/no-school-rules-9b99c6ec/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/no-school-rules-9b99c6ec/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「No School Rules」。2005年の記録として、曲単位のエントリ49件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Part Time Rockers</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/part-time-rockers-9b25991f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/part-time-rockers-9b25991f/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Part Time Rockers」。2006年の記録として、曲単位のエントリ34件を掲載しています。</description>
-    </item>
-    <item>
-      <title>SAL</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/sal-95ee0d3a/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/sal-95ee0d3a/</guid>
-      <description>高円寺のセレクトショップ「SAL」のオープン記念に配られた一枚。所蔵表では2006年、ディスクユニオンの解説では開店した2004年の配布です。</description>
-    </item>
-    <item>
-      <title>Tight Vol.12 / DJ KIYO</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/tight-vol-12-dj-kiyo-1d28e086/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/tight-vol-12-dj-kiyo-1d28e086/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Tight Vol.12 / DJ KIYO」。2006年の記録として、曲単位のエントリ25件を掲載しています。うち4件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Bastard Jazz Presents... "hear no evil, see no evil, speak no evil."</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Bastard Jazz Presents... "hear no evil, see no evil, speak no evil."」。2007年の記録として、曲単位のエントリ17件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Mighty 90's Beatlogy -Chill-</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-chill-773b6078/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-chill-773b6078/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy -Chill-」。2007年の記録として、曲単位のエントリ23件を掲載しています。うち2件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Mighty 90's Beatlogy -ILL-</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-ill-ead5c163/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-ill-ead5c163/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy -ILL-」。2007年の記録として、曲単位のエントリ28件を掲載しています。うち1件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Next Heritage</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-388448e3/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-388448e3/</guid>
-      <description>ジェルー・ザ・ダマジャで始まり、ジェイ・エレクトロニカで終わる2008年の第一作。所蔵リストに残る21曲を掲載しています。</description>
-    </item>
-    <item>
-      <title>OUTPUT STUDIO 03122008</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-03122008-7e0f15bb/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-03122008-7e0f15bb/</guid>
-      <description>DULO a.k.a DJ KIYO『Various Situation Pt.1』と同じミックスです。黄色の地に水色の図案を配した2008年の配布盤で、旧記事の曲目にはFour Tet「Hands」の名が残っています。</description>
-    </item>
-    <item>
-      <title>Smooth Operator</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/smooth-operator-ef572605/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/smooth-operator-ef572605/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Smooth Operator」。2008年の記録として、曲単位のエントリ32件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Underground Railroad 4 "East Coastin'"</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/underground-railroad-4-east-coastin-0e7de963/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/underground-railroad-4-east-coastin-0e7de963/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Underground Railroad 4 "East Coastin'"」。2008年の記録として、曲単位のエントリ23件を掲載しています。</description>
-    </item>
-    <item>
-      <title>90s Heritage Pt.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-1-a9d5378d/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-1-a9d5378d/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「90s Heritage Pt.1」。2008年の記録として、曲単位のエントリ21件を掲載しています。</description>
-    </item>
-    <item>
-      <title>90s Heritage Pt.2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-2-217c55d6/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-2-217c55d6/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「90s Heritage Pt.2」。2008年の記録として、曲単位のエントリ20件を掲載しています。</description>
-    </item>
-    <item>
-      <title>The BASIS</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-basis-fe04a32f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-basis-fe04a32f/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「The BASIS」。2009年の記録として、曲単位のエントリ25件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Healing Basics 3.5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-3-5-e4dad1a0/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-3-5-e4dad1a0/</guid>
-      <description>The Boot Conductor『Healing Basics 3.5』。ブッカー・T・ジョーンズ「Down in Memphis」。曲名のあとに、わざわざ〈feat. Booker T. on vocals〉とあるんです。そりゃあ、あのオルガンの人が歌うんだから、ひとこと断っておい</description>
-    </item>
-    <item>
-      <title>Night Shift -Keep In Music Project Vol.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/night-shift-keep-in-music-project-vol-1-d1681259/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/night-shift-keep-in-music-project-vol-1-d1681259/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Night Shift -Keep In Music Project Vol.1」。2009年の記録として、曲単位のエントリ29件を掲載しています。うち2件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>OUTPUT STUDIO 09112009</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「OUTPUT STUDIO 09112009」。2009年の記録として、曲単位のエントリ31件を掲載しています。うち31件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>The Beatles Beatlogy</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-78463b84/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-78463b84/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「The Beatles Beatlogy」。2010年の記録として、曲単位のエントリ27件を掲載しています。</description>
-    </item>
-    <item>
-      <title>BLUES BLUES</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/blues-blues-8e432ce8/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/blues-blues-8e432ce8/</guid>
-      <description>アール・フッカーの「Blue Guitar」にマディ・ウォーターズが歌を入れたのは1962年。DJ KIYOのブルース篇を、その歌がまだ入っていない11曲目から。</description>
-    </item>
-    <item>
       <title>BOOTLEGGERS PARADISE</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/bootleggers-paradise-22fe6d79/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/bootleggers-paradise-22fe6d79/</guid>
       <description>DJ Naoyamanの所蔵リストに残る「BOOTLEGGERS PARADISE」。2010年の記録として、曲単位のエントリ14件を掲載しています。うち12件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>BRAZIL BRAZIL</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/brazil-brazil-9f688eec/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/brazil-brazil-9f688eec/</guid>
-      <description>ソン・クアトロの「Consolação」とバーデン・パウエルの「Deixa」。二枚のLPにそれぞれ二曲とも入っています。では、もう一組のほうは？</description>
-    </item>
-    <item>
-      <title>Dream Match</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/</guid>
-      <description>2010年12月11日、福岡・club BASEの「DADAISM」8周年で配布。DJ KIYOの28分36秒とDJ MITSU THE BEATSの46分08秒を収めた記念盤です。</description>
-    </item>
-    <item>
-      <title>SEPTEMBER CHILL</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/september-chill-204241b1/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/september-chill-204241b1/</guid>
-      <description>2010年の『September Chill』。Kona TriangleとLoneのあいだに、出どころの違うTOKiMONSTAの二曲が並びます。</description>
-    </item>
-    <item>
-      <title>THEY COMEOUT FROM THEIR SPACE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/they-comeout-from-their-space-8d340cff/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/they-comeout-from-their-space-8d340cff/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「THEY COMEOUT FROM THEIR SPACE」。2010年の記録として、全編・面別などの音源ファイル1件を掲載しています。</description>
-    </item>
-    <item>
-      <title>The Beatles Beatlogy 2 Remixes</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-2-remixes-b5301d54/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-2-remixes-b5301d54/</guid>
-      <description>DJ KIYOによるThe Beatlesのリミックス集。CD版の17曲目「Honey Pie (Interlude)」は、カセット版の曲目表には見当たりません。</description>
-    </item>
-    <item>
-      <title>ICHIRO TRADEMARK SOUND MIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/ichiro-trademark-sound-mix-535ac59d/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/ichiro-trademark-sound-mix-535ac59d/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「ICHIRO TRADEMARK SOUND MIX」。2011年の記録として、曲単位のエントリ26件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Neo Comfort</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-5e58b49e/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-5e58b49e/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Neo Comfort」。2011年の記録として、曲単位のエントリ42件を掲載しています。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.2 Quiet Night</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-2-quiet-night-8336e4cb/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-2-quiet-night-8336e4cb/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.2 Quiet Night」。2011年の記録として、曲単位のエントリ26件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Next Heritage Pt.2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-pt-2-4735f42e/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-pt-2-4735f42e/</guid>
-      <description>2011年のCD版。Royal Collectiveの曲順で、KIYOのイントロからジェイ・Z「Roc Boys」のリミックスまで全28曲を掲載しています。</description>
-    </item>
-    <item>
-      <title>Remix Ep Fresh &amp; Dirty Vol.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/remix-ep-fresh-dirty-vol-1-a615e2bc/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/remix-ep-fresh-dirty-vol-1-a615e2bc/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Remix Ep Fresh &amp; Dirty Vol.1」。2011年の記録として、曲単位のエントリ10件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Urban Next</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/urban-next-d24b12a5/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/urban-next-d24b12a5/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Urban Next」。2011年の記録として、曲単位のエントリ28件を掲載しています。</description>
-    </item>
-    <item>
-      <title>BEATSTRUMENTAL CONTEMPORARY VOL.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY VOL.1」。2012年の記録として、曲単位のエントリ32件を掲載しています。うち31件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Boot Leggin' DJ Kiyo Remixes</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/boot-leggin-dj-kiyo-remixes-c276466d/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/boot-leggin-dj-kiyo-remixes-c276466d/</guid>
-      <description>「The Look of Love」の名義はJ-88か、スラム・ヴィレッジか。ドイツ盤12インチの裏面と、DJ KIYOが手掛けた「Get Dis Money」の三つの形をたどります。</description>
-    </item>
-    <item>
-      <title>FREAK 10TH ANNIVERSARY MIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/freak-10th-anniversary-mix-a62e4c41/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/freak-10th-anniversary-mix-a62e4c41/</guid>
-      <description>2012年7月の初回盤と、曲ごとに頭出しができるようになった翌年3月の再プレス。『FREAK』10周年のミックスには二つの仕様が残っています。</description>
-    </item>
-    <item>
-      <title>Healing Basics 4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/</guid>
-      <description>The Boot Conductor『Healing Basics 4』。DJ Naoyamanの所蔵リストに残る「Healing Basics 4」。2012年の記録として、曲単位のエントリ14件を掲載しています。</description>
-    </item>
-    <item>
-      <title>HEAVYSICK ZERO 10th Anniversary Live Mix</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/</guid>
-      <description>中野のheavysick ZEROで2012年8月24日に収録。地元のショップFATBROSが10周年記念CDの特典として配布したDJ KIYOのライブ音源です。</description>
-    </item>
-    <item>
-      <title>LINK PREMIERE PARTY LIVE MIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/link-premiere-party-live-mix-73635c2a/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/link-premiere-party-live-mix-73635c2a/</guid>
-      <description>那覇のLOVEBALLで2012年8月18日に行われた『LINK』のプレミアパーティー。ライブ音源がDVDの先行発売特典としてCD-Rになりました。</description>
-    </item>
-    <item>
-      <title>Melting Body Music Vol.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-336fe7c3/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-336fe7c3/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Melting Body Music Vol.1」。2012年の記録として、曲単位のエントリ20件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Melting Body Music Vol.1.5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-5-0e6699fa/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-5-0e6699fa/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Melting Body Music Vol.1.5」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち5件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Melting Body Music Vol.2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-2-bcb0312c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-2-bcb0312c/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Melting Body Music Vol.2」。2012年の記録として、曲単位のエントリ25件を掲載しています。</description>
-    </item>
-    <item>
-      <title>OILWORKS TECHNICS MIX 2012</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「OILWORKS TECHNICS MIX 2012」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち21件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち6件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.2」。2012年の記録として、曲単位のエントリ21件を掲載しています。うち11件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.3」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち10件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>YEAR OF THE DRAGON</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/year-of-the-dragon-1fb9efe0/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/year-of-the-dragon-1fb9efe0/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「YEAR OF THE DRAGON」。2012年の記録として、曲単位のエントリ49件を掲載しています。うち4件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>belyni 9th ANNIVERSARY 2013 SUMMER JAM MIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「belyni 9th ANNIVERSARY 2013 SUMMER JAM MIX」。2013年の記録として、曲単位のエントリ20件を掲載しています。うち2件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>IMA #07 Latest Hip Hop Mix Mixed by DJ KIYO</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「IMA #07 Latest Hip Hop Mix Mixed by DJ KIYO」。2013年の記録として、曲単位のエントリ31件を掲載しています。</description>
-    </item>
-    <item>
-      <title>JIPANG BEATS</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/jipang-beats-28a42637/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/jipang-beats-28a42637/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「JIPANG BEATS」。2013年の記録として、曲単位のエントリ50件を掲載しています。うち44件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Lazy Replay</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-149d5673/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-149d5673/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Lazy Replay」。2013年の記録として、曲単位のエントリ1件を掲載しています。</description>
-    </item>
-    <item>
-      <title>LAZY REPLAY mixed by DJ KIYO</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-mixed-by-dj-kiyo-b70b0755/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-mixed-by-dj-kiyo-b70b0755/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「LAZY REPLAY mixed by DJ KIYO」。2013年の記録として、曲単位のエントリ34件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Live at The Do-Over Tokyo 2013.10.13</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/live-at-the-do-over-tokyo-2013-10-13-b1faed24/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/live-at-the-do-over-tokyo-2013-10-13-b1faed24/</guid>
-      <description>2013年10月13日の東京公演から、DJ KIYOのセットを主催者が翌月に公開。東京の名入りの赤いMixcloud版と、緑のロゴのSoundCloud版で、配信画像にも違いがあります。</description>
-    </item>
-    <item>
-      <title>Moriocan Bootleg Mix</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/moriocan-bootleg-mix-9c2f712f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/moriocan-bootleg-mix-9c2f712f/</guid>
-      <description>2013年7月14日、盛岡MOTHERの「ALL STAR」で配布されたミックス。ト音記号の盤面と当日のフライヤー、epmdさんが挙げた16曲の候補を掲載しています。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.3 Moon Light</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-moon-light-32491477/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-moon-light-32491477/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.3 Moon Light」。2013年の記録として、曲単位のエントリ29件を掲載しています。うち5件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.3.5 Dawn</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.3.5 Dawn」。2013年の記録として、曲単位のエントリ28件を掲載しています。うち8件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>NIPPON RAW CUISINE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NIPPON RAW CUISINE」。2013年の記録として、曲単位のエントリ40件を掲載しています。うち16件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Plug Researcher</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/plug-researcher-9e4ccdb7/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/plug-researcher-9e4ccdb7/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Plug Researcher」。2013年の記録として、曲単位のエントリ39件を掲載しています。</description>
-    </item>
-    <item>
-      <title>WE'RE YANCEY CHILDREN DEDICATED TO J DILLA MIX Vol.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「WE'RE YANCEY CHILDREN DEDICATED TO J DILLA MIX Vol.1」。2013年の記録として、曲単位のエントリ27件を掲載しています。</description>
-    </item>
-    <item>
-      <title>BEATSTRUMENTAL CONTEMPORARY VOL.2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY VOL.2」。2014年の記録として、曲単位のエントリ35件を掲載しています。うち35件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>BEFORE AFTER</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/before-after-d17668c5/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/before-after-d17668c5/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「BEFORE AFTER」。2014年の記録として、曲単位のエントリ22件を掲載しています。うち2件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Healing Basics 4.5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/</guid>
-      <description>The Boot Conductor『Healing Basics 4.5』。DJ Naoyamanの所蔵リストに残る「Healing Basics 4.5」。2014年の記録として、曲単位のエントリ18件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Knxwledge - Mixed By DJ Kiyo -</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/knxwledge-mixed-by-dj-kiyo-f644c7be/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/knxwledge-mixed-by-dj-kiyo-f644c7be/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Knxwledge - Mixed By DJ Kiyo -」。2014年の記録として、曲単位のエントリ54件を掲載しています。</description>
-    </item>
-    <item>
-      <title>time files</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/time-files-11493c46/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/time-files-11493c46/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「time files」。2014年の記録として、曲単位のエントリ25件を掲載しています。うち9件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>AUTUMN MADNESS</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS」。2015年の記録として、曲単位のエントリ22件を掲載しています。うち3件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>FRESH&amp;DIRTY 2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-2-63f469cd/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-2-63f469cd/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「FRESH&amp;DIRTY 2」。2015年の記録として、曲単位のエントリ24件を掲載しています。</description>
-    </item>
-    <item>
-      <title>IMA #17 Latest Hip Hop Mix Mixed by DJ KIYO</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「IMA #17 Latest Hip Hop Mix Mixed by DJ KIYO」。2015年の記録として、曲単位のエントリ31件を掲載しています。</description>
-    </item>
-    <item>
-      <title>NYC</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/nyc-06a1907d/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/nyc-06a1907d/</guid>
-      <description>2015年の暮れに熊本や小倉で配られた『NYC』。カーク・ナイトのアルバムから二曲、そのあいだで彼はビートを作り、ジョーイ・バッドアスの客演に回ります。</description>
     </item>
     <item>
       <title>RANDOM EP</title>
@@ -787,460 +1237,10 @@
       <description>KILO a.k.a DJ KIYOによる6曲入りのEP。「calling」から「2bc」まで、所蔵表の順に掲載しています。</description>
     </item>
     <item>
-      <title>SPRING MADNESS</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「SPRING MADNESS」。2015年の記録として、曲単位のエントリ24件を掲載しています。うち3件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>SUMMER MADNESS</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-7836a55f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-7836a55f/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS」。2015年の記録として、曲単位のエントリ25件を掲載しています。うち11件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>WINTER MADNESS</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/winter-madness-2c0a96d3/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/winter-madness-2c0a96d3/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「WINTER MADNESS」。2015年の記録として、曲単位のエントリ25件を掲載しています。うち4件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>3 YEARS ANNIVERSARY MIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/3-years-anniversary-mix-72b91f7c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/3-years-anniversary-mix-72b91f7c/</guid>
-      <description>DJ KIYOとDJ FUJIに30分ずつ。Novel Attraction Recordsが3周年に用意した100枚限定のミックスCD。2人ともレコードを使い、DJ KIYOの冒頭にはThe Poets of Rhythm「Summerdays」が挙がります。</description>
-    </item>
-    <item>
-      <title>HEADGEAR</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/</guid>
-      <description>黒い紙スリーヴに金の「HEADGEAR」。2016年11月29日発売のミックスCDです。J Dilla「Dillatronic 02」の前後を、所蔵表と「maniax キドアイラク」の曲目からたどります。</description>
-    </item>
-    <item>
-      <title>Mighty 90's Beatlogy Vol.3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-3-adc19845/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-3-adc19845/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy Vol.3」。2016年の記録として、曲単位のエントリ22件を掲載しています。うち1件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-4-6deef38e/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-4-6deef38e/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.4」。2016年の記録として、曲単位のエントリ21件を掲載しています。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.5 Good Morning Sunshine</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.5 Good Morning Sunshine」。2016年の記録として、曲単位のエントリ21件を掲載しています。うち1件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>TONE AND TUNE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/tone-and-tune-91bd923b/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/tone-and-tune-91bd923b/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「TONE AND TUNE」。2016年の記録として、曲単位のエントリ22件を掲載しています。うち6件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-」。2017年の記録として、曲単位のエントリ32件を掲載しています。うち32件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>DUSK TILL DAWN</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「DUSK TILL DAWN」。2017年の記録として、曲単位のエントリ23件を掲載しています。うち8件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>FRESH&amp;DIRTY 3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-3-7e693e01/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-3-7e693e01/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「FRESH&amp;DIRTY 3」。2017年の記録として、曲単位のエントリ29件を掲載しています。</description>
-    </item>
-    <item>
-      <title>IWAWAKI FM #18</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/iwawaki-fm-18-fc3541a1/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/iwawaki-fm-18-fc3541a1/</guid>
-      <description>IWAWAKI FMの第18弾。WENODの入荷案内とディスクユニオンの発売記録は2017年12月、Royal Collectiveの作品表記は2018年。CDの発売時期と公式の年表記を併記しています。</description>
-    </item>
-    <item>
-      <title>Mighty 90's Beatlogy Vol.4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-4-4852e686/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-4-4852e686/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy Vol.4」。2017年の記録として、曲単位のエントリ22件を掲載しています。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.6 Twilight Moon</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-6-twilight-moon-0e093a12/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-6-twilight-moon-0e093a12/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.6 Twilight Moon」。2017年の記録として、曲単位のエントリ21件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Smooth Sailing</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/smooth-sailing-c4d79517/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/smooth-sailing-c4d79517/</guid>
-      <description>A June &amp; J Beat「Into The New World」から始まる全21曲。冒頭の五曲は、レーベルの10周年特典盤『Through The Seasons』にも、順番を変えて15〜19曲目に収録されています。</description>
-    </item>
-    <item>
-      <title>Through The Seasons</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/through-the-seasons-be87a8d3/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/through-the-seasons-be87a8d3/</guid>
-      <description>スケートボードに乗る人と、その後ろを走る犬。『Smooth Sailing』の発売とintroducing! productionsの10周年を記念した特典Mix CDです。緑のシールには全26曲、62分とあります。</description>
-    </item>
-    <item>
-      <title>AUTUMN MADNESS 2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-2-cf56206f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-2-cf56206f/</guid>
-      <description>初代『AUTUMN MADNESS』の16曲目と第2作の冒頭。KanKickの『From Artz Unknown』を開くと、両方の秋に出てくる西海岸の一枚が見つかります。</description>
-    </item>
-    <item>
-      <title>Good Vibes Only</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/good-vibes-only-b93684f6/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/good-vibes-only-b93684f6/</guid>
-      <description>沖縄のbelyniとVINYL MAGICの周年を記念して、DJ KIYOが手がけた2018年のミックス。紙スリーヴの丸窓から、赤と黄、もう一方は緑と黄のラベルがのぞきます。</description>
-    </item>
-    <item>
-      <title>MADLIB TRADEMARKSOUND SERIES VOL.1</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-1-2fa83e59/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-1-2fa83e59/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「MADLIB TRADEMARKSOUND SERIES VOL.1」。2018年の記録として、曲単位のエントリ38件を掲載しています。うち3件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>MADLIB TRADEMARKSOUND SERIES VOL.2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-2-47da718c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-2-47da718c/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「MADLIB TRADEMARKSOUND SERIES VOL.2」。2018年の記録として、曲単位のエントリ26件を掲載しています。うち20件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.7</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-7-0af31797/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-7-0af31797/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.7」。2018年の記録として、曲単位のエントリ21件を掲載しています。うち3件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>HI-TEK TRADEMARKSOUND SERIES VOL.3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/hi-tek-trademarksound-series-vol-3-df3576a4/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/hi-tek-trademarksound-series-vol-3-df3576a4/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「HI-TEK TRADEMARKSOUND SERIES VOL.3」。2019年の記録として、曲単位のエントリ25件を掲載しています。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.8</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-8-0049b5a6/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-8-0049b5a6/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.8」。2019年の記録として、曲単位のエントリ21件を掲載しています。</description>
-    </item>
-    <item>
-      <title>SUMMER MADNESS 2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 2」。2019年の記録として、曲単位のエントリ27件を掲載しています。うち3件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Back On The Trail 1990-1992</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1990-1992-4a5b5674/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1990-1992-4a5b5674/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Back On The Trail 1990-1992」。2020年の記録として、曲単位のエントリ34件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Back On The Trail 1993-1995</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1993-1995-fe179651/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1993-1995-fe179651/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Back On The Trail 1993-1995」。2020年の記録として、曲単位のエントリ33件を掲載しています。</description>
-    </item>
-    <item>
-      <title>FUGUMIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/fugumix-d4ad4f45/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fugumix-d4ad4f45/</guid>
-      <description>2020年10月、ESOWとのコラボイヤホンについてきたミックス。所蔵表の前半で顔を出したStyles Pが、16番で自分の曲を持って戻ってきます。</description>
-    </item>
-    <item>
-      <title>MATTE PLANTS Selected &amp; Mixed by DJ KIYO</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/matte-plants-selected-mixed-by-dj-kiyo-3982341c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/matte-plants-selected-mixed-by-dj-kiyo-3982341c/</guid>
-      <description>2020年の所蔵曲目に並ぶSmino、Larry June、Curren$y。客演を手がかりに新譜ヒップホップの選曲を辿ります。</description>
-    </item>
-    <item>
-      <title>Melting Body Music Vol.3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-3-ea752f0b/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-3-ea752f0b/</guid>
-      <description>『Melting Body Music』第3作。配信版とCD版の公式資料に、ミント・コンディション、ジョニー・ギルら17曲の聴き取り候補を添えました。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.9</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-9-a443f2fc/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-9-a443f2fc/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.9」。2020年の記録として、曲単位のエントリ21件を掲載しています。</description>
-    </item>
-    <item>
-      <title>STEPS</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/steps-979cfabc/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/steps-979cfabc/</guid>
-      <description>2020年の『STEPS』。Royal Collectiveの参加者一覧と、T3からPotatohead Peopleまで26項目を挙げたepmdさんの曲目記録を照合しました。</description>
-    </item>
-    <item>
-      <title>SUMMER MADNESS 3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-3-71fdb29b/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-3-71fdb29b/</guid>
-      <description>Wiz KhalifaとCurren$yの「Revenge and Cake」から、ボビー・ハンフリーの『Fancy Dancer』へ。2020年の夏の終盤に選ばれた、七年前のEPの一曲です。</description>
-    </item>
-    <item>
-      <title>9TH WONDER TRADEMARKSOUND SERIES VOL.4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/9th-wonder-trademarksound-series-vol-4-5d4f7b10/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/9th-wonder-trademarksound-series-vol-4-5d4f7b10/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「9TH WONDER TRADEMARKSOUND SERIES VOL.4」。2020年の記録として、曲単位のエントリ35件を掲載しています。</description>
-    </item>
-    <item>
-      <title>THE ALCHEMIST TRADEMARKSOUND SERIES VOL.5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/the-alchemist-trademarksound-series-vol-5-aeccb965/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/the-alchemist-trademarksound-series-vol-5-aeccb965/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「THE ALCHEMIST TRADEMARKSOUND SERIES VOL.5」。2021年の記録として、曲単位のエントリ27件を掲載しています。</description>
-    </item>
-    <item>
-      <title>BARBAR SHOP FLAVOR</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/barbar-shop-flavor-95b7740c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/barbar-shop-flavor-95b7740c/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「BARBAR SHOP FLAVOR」。2021年の記録として、曲単位のエントリ23件を掲載しています。うち2件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>FRESH&amp;DIRTY 4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-4-5a07af05/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-4-5a07af05/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「FRESH&amp;DIRTY 4」。2021年の記録として、曲単位のエントリ25件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Healing Basics 5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/</guid>
-      <description>The Boot Conductor『Healing Basics 5』。DJ Naoyamanの所蔵リストに残る「Healing Basics 5」。2021年の記録として、曲単位のエントリ19件を掲載しています。</description>
-    </item>
-    <item>
-      <title>J DILLA DEDICATION MIX ʻWEʼRE YANCY CHILDRENʼ (RE-ISSUE)</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「J DILLA DEDICATION MIX ʻWEʼRE YANCY CHILDRENʼ (RE-ISSUE)」。2021年の記録として、曲単位のエントリ27件を掲載しています。うち20件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>Melting Body Music Vol.4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-4-7f6b51d1/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-4-7f6b51d1/</guid>
-      <description>『Melting Body Music』の第4作。所蔵表で21番に記された「Stay A While」の名義を、Fred The Godsonのアルバム『Gordo』で確かめました。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.10</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-10-8b415b05/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-10-8b415b05/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.10」。2021年の記録として、曲単位のエントリ25件を掲載しています。うち2件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>STEPS2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/</guid>
-      <description>『STEPS』第2作。公式発表の参加者名と、epmdさんが聴き取った27項目を別々に掲載しています。</description>
-    </item>
-    <item>
-      <title>SUMMER MADNESS 4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-4-cc892657/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-4-cc892657/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 4」。2021年の記録として、曲単位のエントリ25件を掲載しています。うち3件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>AUTUMN MADNESS 3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-3-08a5f84b/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-3-08a5f84b/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS 3」。2022年の記録として、曲単位のエントリ25件を掲載しています。うち15件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>DAILY THINGS [ jazzy sport x beams t ]</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「DAILY THINGS [ jazzy sport x beams t ]」。2022年の記録として、曲単位のエントリ26件を掲載しています。うち5件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.11</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-11-91f4d013/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-11-91f4d013/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.11」。2022年の記録として、曲単位のエントリ20件を掲載しています。うち2件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>SPRING MADNESS 2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-2-ae6842e8/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-2-ae6842e8/</guid>
-      <description>Illa J「Photosynthesis」のプロデューサー、Calvin Valentineを追うと、2022年の春の選曲に二人の仕事場が見えてきます。5曲目から8曲目の話。</description>
-    </item>
-    <item>
-      <title>STATIK SELEKTAH TRADEMARKSOUND SERIES VOL.6</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/statik-selektah-trademarksound-series-vol-6-a81e78c6/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/statik-selektah-trademarksound-series-vol-6-a81e78c6/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「STATIK SELEKTAH TRADEMARKSOUND SERIES VOL.6」。2022年の記録として、曲単位のエントリ28件を掲載しています。</description>
-    </item>
-    <item>
-      <title>SUMMER MADNESS 5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-5-7390dac5/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-5-7390dac5/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 5」。2022年の記録として、曲単位のエントリ26件を掲載しています。うち1件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>AUTUMN MADNESS 4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-4-7dbfb074/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-4-7dbfb074/</guid>
-      <description>D-Stylesの名前をスクラッチ、グループ、プロデュースの三か所で発見。2023年の秋を、Big Ghost LtdとConway、545、J Scienideの原盤から辿ります。</description>
-    </item>
-    <item>
-      <title>End OF SUMMER 2023</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-2023-2d1aa483/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-2023-2d1aa483/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「End OF SUMMER 2023」。2023年の記録として、曲単位のエントリ28件を掲載しています。</description>
-    </item>
-    <item>
-      <title>HONEY RECORDS 10TH ANNIVERSARY MIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/</guid>
-      <description>HONEY RECORDSの10周年を記念したミックス。epmdさんの曲目メモにはYotaroからYasu-Pacinoまで35項目が並びます。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.12</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-12-866193f5/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-12-866193f5/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.12」。2023年の記録として、曲単位のエントリ24件を掲載しています。うち20件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>SPRING MADNESS 3</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「SPRING MADNESS 3」。2023年の記録として、曲単位のエントリ20件を掲載しています。うち20件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>CLUTTER PACK Volume One</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-volume-one-6a73fdab/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-volume-one-6a73fdab/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「CLUTTER PACK Volume One」。2024年の記録として、曲単位のエントリ24件を掲載しています。うち2件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>ERICK SERMON TRADEMARKSOUND SERIES VOL.8</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/erick-sermon-trademarksound-series-vol-8-b28a75e7/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/erick-sermon-trademarksound-series-vol-8-b28a75e7/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「ERICK SERMON TRADEMARKSOUND SERIES VOL.8」。2024年の記録として、曲単位のエントリ25件を掲載しています。</description>
-    </item>
-    <item>
-      <title>Healing Basics 6</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-6-7add04b4/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-6-7add04b4/</guid>
-      <description>The Boot Conductor『Healing Basics 6』。97年の『R&amp;B Joint Day &amp; Night』、夜の部の曲目の、最後の三行が好きです。ボビー・ブラウン「Rock Wit’cha」、ベイビーフェイス「You Make Me Feel Brand New</description>
-    </item>
-    <item>
-      <title>Mighty 90's Beatlogy Vol.5 -R&amp;B EDITION-</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「Mighty 90's Beatlogy Vol.5 -R&amp;B EDITION-」。2024年の記録として、曲単位のエントリ17件を掲載しています。提供された曲目情報で15件を特定し、第2・12曲は未確認です。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.13</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-3ebc66a1/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-3ebc66a1/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.13」。2024年の記録として、曲単位のエントリ25件を掲載しています。うち1件は曲名の照合が必要です。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.13.5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NEO Comfort Vol.13.5」。2024年の記録として、全編・面別などの音源ファイル1件を掲載しています。</description>
-    </item>
-    <item>
-      <title>NEO Comfort Vol.13.8</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/</guid>
-      <description>『NEO Comfort』のクリスマス編。配信とCDの公式情報に、epmdさんの記録にある19曲の候補を加えました。</description>
-    </item>
-    <item>
-      <title>SPRING MADNESS 4</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-4-f77c7ca2/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-4-f77c7ca2/</guid>
-      <description>J・ディラ『The Shining』で隣り合う「Baby」と「So Far to Go」。2024年の春の巻で、この二曲の間に入ったデ・ラ・ソウルの「Dilla Plugged In」を掘ります。</description>
-    </item>
-    <item>
-      <title>NOTTZ TRADEMARKSOUND SERIES VOL.9</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/nottz-trademarksound-series-vol-9-d4da0337/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/nottz-trademarksound-series-vol-9-d4da0337/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「NOTTZ TRADEMARKSOUND SERIES VOL.9」。2025年の記録として、曲単位のエントリ22件を掲載しています。</description>
-    </item>
-    <item>
-      <title>シシュウブギウギMIX</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/mix-6b92bb98/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/mix-6b92bb98/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「シシュウブギウギMIX」。2025年の記録として、曲単位のエントリ21件を掲載しています。</description>
-    </item>
-    <item>
-      <title>SLUM VILLAGE &amp; J DILLA a.k.a. JAY DEE Mix</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267/</guid>
-      <description>DJ KIYOとDJ KENTAが参加した2013年来日公演の記念盤。旧記事の15項目と、後年の『30 Minutes Of Slum Village』を重ねてみます。</description>
-    </item>
-    <item>
-      <title>A TAKAHIRO MORITA FILM ORIGINAL MOTION PICTURE SOUNDTRACK : UNDERGROUND BROADCASTING</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd/</guid>
-      <description>森田貴宏のスケートビデオ『UNDERGROUND BROADCASTING』のサントラ。2枚組の「Under CD」2曲目が、DJ KIYO名義の「Spirit Up Above」です。</description>
-    </item>
-    <item>
-      <title>JOEY BEAT TAPE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/joey-beat-tape-7649df91/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/joey-beat-tape-7649df91/</guid>
-      <description>DULO BEATSがJoey Bada$$のラップにビートを付けた全13曲。最後の4曲にはインストを収録。</description>
-    </item>
-    <item>
-      <title>SV BEAT TAPE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/sv-beat-tape-bfc44d52/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/sv-beat-tape-bfc44d52/</guid>
-      <description>DULO BEATSがSlum Villageのラップにビートを付けた全10曲。冒頭の2曲は、最後にインストでもう一度登場します。</description>
-    </item>
-    <item>
-      <title>Fresh Push Breakin'</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/fresh-push-breakin-693b7ddb/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/fresh-push-breakin-693b7ddb/</guid>
-      <description>HIFANAのアルバムに収まった1分43秒。12曲目「S.P.C (Stupidcut)」の客演欄にMar★BinとDJ KIYOが並びます。</description>
-    </item>
-    <item>
-      <title>HydeOut Sound Lab. 11/30(sat) @ Loop</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/</guid>
-      <description>Nujabes、DJ Ryow、DJ KIYOの名が並ぶ『Hydeout Sound Lab』。LOOPでの11月30日公演を記した版で、CDの資料年は2002年です。</description>
-    </item>
-    <item>
-      <title>30 Minutes Of Slum Village</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/30-minutes-of-slum-village-b47f6c4e/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/30-minutes-of-slum-village-b47f6c4e/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「30 Minutes Of Slum Village」。2013年の記録として、曲単位のエントリ15件を掲載しています。</description>
-    </item>
-    <item>
-      <title>AUTUMN MADNESS 5</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-5-a2484c84/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-5-a2484c84/</guid>
-      <description>2012年の『Quiet Night』と2025年の秋の巻に、トレードマーク・ダ・スカイダイヴァーの「Nothing Less」。インスト表記とジェット・ライフ名義の違いから選曲を辿ります。</description>
-    </item>
-    <item>
-      <title>ONSEN MIX #2</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「ONSEN MIX #2」。2025年の記録として、曲単位のエントリ22件を掲載しています。</description>
-    </item>
-    <item>
-      <title>SUBSTREAM</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/</guid>
-      <description>Royalty 006の「SUBSTREAM」をカセット版として収録。A面13曲、B面12曲を、この版の曲順でたどれます。</description>
-    </item>
-    <item>
-      <title>CLUTTER PACK Vol.2 '26 Summer Edition</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-vol-2-26-summer-edition/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-vol-2-26-summer-edition/</guid>
-      <description>夏のドライブをテーマにしたCLUTTER PACK第2作。ヒップホップ、R&amp;B、ビート作品をつなぐミックスを、提供された所蔵表の順番でたどります。</description>
-    </item>
-    <item>
-      <title>Pillow Talk</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/pillow-talk/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/pillow-talk/</guid>
-      <description>DJ Cam Quartetで始まり、DJ Cam Quartetで終わる。DJ KIYOがintroducing! productionsの音源から選んだ全21曲。2013年9月発売の紙ジャケット限定盤です。</description>
+      <title>ORENO...CLASSIC</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/oreno-classic/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/oreno-classic/</guid>
+      <description>握った手に「ORENO...」、Cの形に開いた手に「CLASSIC」と、ジャケットの表裏でひとつのタイトルになるミックスCD。盤面には、手の輪郭に沿って「MIXED BY DJ KIYO」と記されています。</description>
     </item>
   </channel>
 </rss>

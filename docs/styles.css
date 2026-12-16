@@ -286,3 +286,29 @@
 .listen-log li strong{display:block;font-size:1.06em}
 .listen-log time{display:inline-block;margin-right:.55em}
 .jacket-switch:has([aria-controls="cover-tape"]) button{padding-inline:clamp(6px,2vw,13px);font-size:clamp(12px,3.4vw,14px)}
+
+/* Reader-accessible artist index. Links point at edition-specific track rows. */
+.artist-directory{margin:0 0 22px;border-block:1px solid var(--line);overflow-wrap:anywhere}
+.artist-directory summary{padding:16px 0;cursor:pointer;font-weight:700}
+.artist-directory nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+.artist-directory nav a{display:grid;place-items:center;border:1px solid var(--line);min-width:40px;min-height:40px;padding:6px 10px;font:600 16px var(--mono)}
+.artist-directory a:hover,.artist-directory a:focus-visible{color:var(--accent);text-decoration:underline}
+.artist-directory section{padding:0 0 30px;scroll-margin:90px}
+.artist-directory h2{border-bottom:2px solid var(--ink);font-size:32px}
+.artist-directory h3{font-size:19px;margin:18px 0 6px}
+.artist-directory ul,.plain-works{list-style:none;padding:0}
+.artist-directory li{display:grid;grid-template-columns:1fr 1.15fr;border-top:1px solid var(--line);gap:15px;padding:9px 0;font-size:15px}
+.artist-directory li a,.artist-directory section>a,.plain-works a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.artist-directory[open]~.block-search,.artist-directory[open]~.track-index-results,.artist-directory[open]~.index-count,.artist-directory[open]~#track-pages{display:none}
+.artist-directory[open]{margin-bottom:60px}
+.plain-works{grid-column:1/-1;line-height:2;overflow-wrap:anywhere}
+@media(max-width:680px){.artist-directory li{grid-template-columns:minmax(0,1fr);gap:3px}}
+@media(scripting:none){.front-on img{transform:none!important;width:100%!important;height:100%!important;object-fit:contain!important}.menu-toggle,.gallery-controls,.mix-intro [data-share],.jacket-switch,.series-controls,.block-search,.filters{display:none!important}.jacket-pane[hidden]{display:block!important}.series-art{display:none}.gallery-mode .gallery-viewport{top:100px}.gallery-mode .search-link{display:flex}}
+
+.box-switch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.box-switch button{padding-inline:3px}
+.box-switch~.jacket-pane .detail-cover{aspect-ratio:auto}
+.box-switch~.jacket-pane .detail-cover>img{height:auto;width:100%;max-height:min(61svh,32rem);object-fit:contain}
+.box-switch~.jacket-pane .image-credit strong{display:block;color:var(--ink);font-size:14px}
+.box-evidence figure{margin-bottom:20px}
+.box-evidence img:not([hidden]){aspect-ratio:auto;max-height:460px}

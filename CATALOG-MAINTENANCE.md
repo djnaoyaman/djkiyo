@@ -116,3 +116,11 @@
 - 所蔵者の確認に基づき RANDOM EP は KILO a.k.a DJ KIYO、Multiplex、'94 tape、BLUES BLUES は DJ KIYO。OUTPUT STUDIO 03122008 と DULO a.k.a DJ KIYO『Various Situation Pt.1』は同一作品で1件。JOEY BEAT TAPE と SV BEAT TAPE は DULO BEATS、The Beatles Beatlogy 2 Remixes は DJ KIYO。各曲の参加者は作品名義とは別に扱う。
 - LOST & FOUND VOL.01 の 1999-09-11 は印刷表記、LUCKY CAT SPECIAL の 2026年11月末は告知。sortReference は時系列の参照に限り datePublished には使用しない。ORENO...CLASSIC は時期不明。Classics Vol.1 との同一性は未確認。LOST & FOUND と ORENO...CLASSIC の曲名・曲順は未確認のまま保持。
 - 9作品の画像は掲載資料に基づき、CD2作は表紙を画面上で正面補正。出典と実寸を artwork-hires.js、四隅を artwork-fronts.js に記録。各ページの静的本文・構造化データ・サイトマップ・RSS・索引の件数と名義も同期する。
+
+### 版の修正と配信設定　2026-12-16
+
+- END OF SUMMER 99 はオレンジ色の実物写真のラベル、所蔵者の確認とカセット登録資料を優先し1999年のカセットを基準にする。旧URLを維持。2012年のCD-Rと2023年のリマスター配信は再発資料。End OF SUMMER 2023 は独立作品。
+- Five Blunt Burning は3本組の外箱を作品一覧・ギャラリー・SNSの先頭にする。4枚の参考復元、3枚の提供写真、付属の曲目表を区別し、第2巻A面だけをDJ KIYOの当該曲目として索引化する。J0731001。作品数は追加しない。
+- 公開の原本は docs/data.js、版別の2つのJSON、catalog-updates.json、artwork-hires.js、artwork-fronts.js、release-dates.js、app.js。公開時は launch-config.json の更新日を確認し、リポジトリ直下から python -B scripts/build.py、python -B scripts/validate_launch.py を順に実行する。Node.jsとPython 3を使用する。配信HTML、RSS、サイトマップ、AI向けテキストは同じカタログから出力する。一次資料は content/ に残す。
+- 共有画像を更新したら src/social-revisions.json のキーにベース名、値にJPEGのSHA-256先頭12文字を記録する。固有の規格番号や出典URLなどは src/work-attributes.json。公開前に画像と版を比べる。
+- 現行Googleタグは G-S4MXG0VK42。古いMINA共通タグと別のコンテナは併設しない。src/shell.html の初期化部分に合わせてCSPのハッシュが自動生成される。独自イベントからは検索語を除外。計測先を移行する場合は launch-config.json と docs/analytics.js の両方を更新する。サイトの確認は URL プレフィックス https://djnaoyaman.github.io/djkiyo/ 単位で行う。ホスト直下の robots.txt には sitemap.xml の掲載あり。

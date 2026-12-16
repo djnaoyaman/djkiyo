@@ -13,6 +13,13 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / 'docs'
 CONFIG = json.loads((ROOT / 'launch-config.json').read_text())
+# The collection edition merges catalog patches and per-edition metadata at runtime.
+# Publish that same catalog, leaving the source-only importer available for archival builds.
+if CONFIG.get('renderer') == 'catalog':
+    import runpy
+    runpy.run_path(str(ROOT / 'scripts/publish.py'), run_name='__main__')
+    raise SystemExit(0)
+
 ORIGIN = CONFIG['site_url'].rstrip('/')
 BASE = urlsplit(CONFIG['site_url']).path.rstrip('/') + '/'
 UPDATED = CONFIG['updated_date']

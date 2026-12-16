@@ -3,9 +3,9 @@
   "summary": {
     "works": 206,
     "cover": {
-      "photo_or_original": 187,
+      "photo_or_original": 186,
       "missing": 6,
-      "reference_reconstruction": 13
+      "reference_reconstruction": 14
     },
     "release": {
       "day": 121,
@@ -487,20 +487,20 @@
     },
     {
       "id": "end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4",
-      "title": "END OF SUMMER 1999 (RAW RIP FROM ORIGINAL CASSETTE TAPE)",
+      "title": "END OF SUMMER 99",
       "series": "END OF SUMMER",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-royal-5125452db16f.jpg",
+      "cover": "/assets/artwork-hires/end-of-summer-99-original.png",
       "pixels": [
-        1800,
-        1800
+        480,
+        360
       ],
-      "coverSource": "https://royalcollective.stores.jp/items/5e43f866c78a533971ed9405",
-      "release": "2012",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/end-of-summer-99-original.png",
+      "release": "1999",
       "releasePrecision": "year",
-      "releaseSource": "https://diskunion.net/detail/1002803749",
-      "releaseNote": "掲載画像のCD-R再発版は2012年。1999年に東北のイベントで販売されたカセットを収録。再発の告知は2012年10月に確認できる。",
+      "releaseSource": "https://www.discogs.com/release/33799191",
+      "releaseNote": "HIPPON SUMMIT 1999のオリジナルカセット。ラベルに印刷された年とカセット版の登録資料を照合しました。",
       "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition"
@@ -547,16 +547,16 @@
     },
     {
       "id": "five-blunt-burning-side-a-db4863a5",
-      "title": "Five Blunt Burning side A",
+      "title": "Five Blunt Burning",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/five-blunt-burning-side-a-db4863a5-vol2-8d24965525cc.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/five-blunt-box.webp",
       "pixels": [
-        810,
-        1080
+        1024,
+        1536
       ],
-      "coverSource": "https://jp.mercari.com/item/m70739326515",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-source-box.webp",
       "release": "2000-08-02",
       "releasePrecision": "day",
       "releaseSource": "https://diskunion.net/artist/6065?nors=1&pageno=7",

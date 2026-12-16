@@ -139,6 +139,9 @@ def raster_info(path):
 def main():
     audit = Audit()
     config = json.loads((ROOT / "launch-config.json").read_text(encoding="utf-8"))
+    if config.get("renderer") == "catalog":
+        import runpy
+        return runpy.run_path(str(ROOT / "scripts/check-pages.py"))["main"]()
     base_mixes = json.loads((ROOT / "content/mixes.json").read_text(encoding="utf-8"))
     editions = json.loads((DOCS / "collection-editions.json").read_text(encoding="utf-8"))
     cassette = json.loads((DOCS / "cassette-editions.json").read_text(encoding="utf-8"))

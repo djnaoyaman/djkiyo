@@ -136,6 +136,9 @@
   const highArtwork = m => window.KIYO_ARTWORK?.[m.id];
   function artwork(m,opts={}) {
     const hi = highArtwork(m);
+    if(hi?.studioPanel){
+      return `<span class="studio-jacket studio-photo"><img src="${e(appUrl(hi.cover))}" style="clip-path:polygon(${e(hi.studioPanel)})" alt="${opts.decorative?'':e(m.title+'の実物写真（白い台紙で表示）')}" width="${hi.width}" height="${hi.height}" ${opts.priority?'fetchpriority="high"':'loading="lazy"'}></span>`;
+    }
     if(hi?.studioRestoration){
       return `<span class="studio-jacket" data-studio-key="${e(m.id)}"><img src="${e(appUrl(hi.cover))}" alt="${opts.decorative?'':e(m.title+'の実物画像に基づく復元表示')}" width="${hi.width}" height="${hi.height}" ${opts.priority?'fetchpriority="high"':'loading="lazy"'}></span>`;
     }
@@ -250,7 +253,8 @@
       const c=document.createElement('canvas');c.width=c.height=800;
       const cx=c.getContext('2d');if(!cx)return;
       const rgb=v=>`rgb(${v.join(',')})`;cx.scale(4,4);
-      cx.fillStyle=rgb(info.paper);cx.fillRect(0,0,200,200);
+      // The archive presents the series on white. Keep the photographed paper values in the source data.
+      cx.fillStyle='#fff';cx.fillRect(0,0,200,200);
       cx.fillStyle=rgb(info.panelColor);cx.fillRect(...info.panel);
       const [x,y,w,h]=info.motif;
       if(info.rotate){cx.save();cx.translate(x+w/2,y+h/2);cx.rotate(Math.PI);cx.drawImage(mask,-w/2,-h/2,w,h);cx.restore();}
@@ -259,7 +263,7 @@
     }).catch(()=>{}); // original image is the safe fallback
   }
   function fitJackets(root){
-    for(const frame of root.querySelectorAll('.studio-jacket'))paintStudio(frame);
+    for(const frame of root.querySelectorAll('[data-studio-key]'))paintStudio(frame);
     for(const frame of root.querySelectorAll('.front-on')){
       paintFront(frame);
       if(jacketObserver) jacketObserver.observe(frame);
@@ -338,7 +342,7 @@
     const zoom=external(appUrl(enlarged), '画像を原寸で開く','artwork-zoom');
     if(m.artworkReferenceOnly) return `カセット版 · ${external(m.imageSourceUrl,'版の資料（Discogs）','')}<br>${zoom}`;
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;
-    if(hi.studioRestoration) return `実物資料の配色と共通図案の写真を用いた復元表示（色は写真からの推定。原画像ではありません）<br>${external(hi.sourceUrl,'この版の画像出典','')}　${external(appUrl(hi.cover),'復元前の実物画像を見る','artwork-zoom')}<br>${external(hi.studioRestoration.maskSource,'共通図案の実物資料','')}`;
+    if(hi.studioRestoration) return `実物写真をもとに共通図案と配色を復元し、白い台紙で表示しています。色は写真からの推定です。<br>${external(hi.sourceUrl,'この版の画像出典','')}　${external(appUrl(hi.cover),'復元前の実物画像を見る','artwork-zoom')}<br>${external(hi.studioRestoration.maskSource,'共通図案の実物資料','')}`;
     const edition=hi.kind==='reconstruction'&&!hi.showEdition?'':e(hi.edition)+'<br>';
     if(hi.kind==='photograph') return `${e(hi.edition)}<br>元写真　${external(hi.sourceUrl,e(hi.sourceName),'')}　${zoom}${hi.referencePhoto?'　'+external(appUrl(hi.referencePhoto),e(hi.referencePhotoLabel || '元の写真を見る'),'artwork-zoom'):''}`;
     const original=hi.referencePhoto||hi.previous ? external(appUrl(hi.referencePhoto || hi.previous), hi.referencePhoto?e(hi.referencePhotoLabel || '元の写真を見る'):'従来の画像を見る','artwork-zoom') : '';

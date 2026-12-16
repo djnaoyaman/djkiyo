@@ -208,7 +208,9 @@
 .review-reference{display:block;padding:9px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 
 /* The shared studio stencil is displayed as a labeled photo-based color restoration. */
-.studio-jacket{display:block;position:relative;aspect-ratio:1;width:100%;min-width:0;overflow:hidden}
+.studio-jacket{display:block;position:relative;background:#fff;aspect-ratio:1;width:100%;min-width:0;overflow:hidden}
 .studio-jacket img,.studio-jacket canvas{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
 .studio-jacket.studio-rendered img{opacity:0;pointer-events:none}
 :is(.detail-cover,.series-art):has(>.studio-jacket){display:block;padding:0;background:none}
+/* The 04302004 print sits on white without stretching the photograph. */
+.studio-jacket.studio-photo{aspect-ratio:747/744}

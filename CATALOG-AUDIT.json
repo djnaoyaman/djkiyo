@@ -3,9 +3,9 @@
   "summary": {
     "works": 196,
     "cover": {
-      "photo_or_original": 181,
+      "photo_or_original": 180,
       "missing": 11,
-      "reference_reconstruction": 4
+      "reference_reconstruction": 5
     },
     "release": {
       "day": 116,
@@ -607,11 +607,11 @@
       "title": "GUIDELINE",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/catalog/guideline-cassette-original.png",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/guideline-cassette-front-hd.webp",
       "pixels": [
-        270,
-        360
+        1024,
+        1536
       ],
       "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/catalog/guideline-cassette-original.png",
       "release": null,
@@ -968,12 +968,12 @@
       "series": "HEALING BASICS",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork/healing-basics-2-fbcbbf85-38c4b0176586.webp",
+      "cover": "/assets/artwork-hires/healing-basics-2-black-f6f565e88603.jpg",
       "pixels": [
-        120,
-        120
+        300,
+        298
       ],
-      "coverSource": "https://diskunion.net/detail/1000434694",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-2-black-f6f565e88603.jpg",
       "release": "2006",
       "releasePrecision": "year",
       "releaseSource": "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592",

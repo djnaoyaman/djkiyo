@@ -314,35 +314,6 @@ const fronts={
    ]
   ]
  },
- "guideline-46f62598": {
-  "asset": "/assets/catalog/guideline-cassette-original.png",
-  "sourceSize": [
-   270,
-   360
-  ],
-  "frame": [
-   640,
-   1000
-  ],
-  "corners": [
-   [
-    35,
-    27
-   ],
-   [
-    236,
-    26
-   ],
-   [
-    236,
-    339
-   ],
-   [
-    41,
-    341
-   ]
-  ]
- },
  "mighty-90-s-beatlogy-vol-4-4852e686": {
   "asset": "/assets/catalog/mighty-90-s-beatlogy-vol-4-4852e686.jpg",
   "sourceSize": [
@@ -895,6 +866,7 @@ const fronts={
   ]
  }
 };
+fronts["healing-basics-2-fbcbbf85"]={"asset":"/assets/artwork-hires/healing-basics-2-black-f6f565e88603.jpg","sourceSize":[300,298],"frame":[291,291],"corners":[[5,4],[296,4],[296,295],[5,295]]};
 fronts["healing-basics-2-fbcbbf85-royal"]={"asset":"/assets/artwork-hires/healing-basics-2-royal-834dd4fa.avif","sourceSize":[920,920],"frame":[1000,1000],"corners":[[141,106],[766,109],[888,747],[36,755]]};
 fronts["mix-6b92bb98"]={"asset":"/assets/artwork-hires/mix-6b92bb98-case-4fb8166fb80f.jpg","sourceSize":[1080,764],"frame":[890,566],"corners":[[94,107],[978,102],[984,662],[91,671]]};
 fronts["onsen-mix-2-cded8db3"]={"asset":"/assets/artwork-hires/onsen-mix-2-cded8db3-royal-807c8db144a5.png","sourceSize":[1222,1280],"frame":[1000,1000],"corners":[[118,134],[1088,128],[1168,1127],[52,1127]]};

@@ -91,7 +91,8 @@
   const releaseTime = (m,className='') => {
     const value=releaseSortKey(m);
     const cls=className?' class="'+className+'"':'';
-    return value ? `<time${cls} datetime="${e(value)}">${e(releaseLabel(m))}</time>` : `<span${cls}>発売時期未確認</span>`;
+    const reference=releaseDateNotes[m.id]?.displayDate;
+    return value ? `<time${cls} datetime="${e(value)}">${e(releaseLabel(m))}</time>` : reference ? `<span${cls} title="発売日ではありません">${e(reference.replaceAll('-','.'))}（作品名）</span>` : `<span${cls}>発売時期未確認</span>`;
   };
   const STATS = window.KIYO_STATS || {};
   const declaredBase = document.querySelector('meta[name="app-base"]')?.content?.trim() || '/';
@@ -131,6 +132,9 @@
   const highArtwork = m => window.KIYO_ARTWORK?.[m.id];
   function artwork(m,opts={}) {
     const hi = highArtwork(m);
+    if(hi?.studioRestoration){
+      return `<span class="studio-jacket" data-studio-key="${e(m.id)}"><img src="${e(appUrl(hi.cover))}" alt="${opts.decorative?'':e(m.title+'の実物画像に基づく復元表示')}" width="${hi.width}" height="${hi.height}" ${opts.priority?'fetchpriority="high"':'loading="lazy"'}></span>`;
+    }
     const tape = (hi?.artworkFormat === 'Cassette' || (m.formats?.includes('Cassette') && !m.formats.includes('CD'))) ? ' data-tape-jacket' : '';
     const front=window.KIYO_ARTWORK_FRONTS?.[m.id];
     if(front){
@@ -206,7 +210,52 @@
     if(img.complete)render();
     else img.addEventListener('load',render,{once:true});
   }
+  // Studio cover colorways share a photographed printing stencil. Recolor that
+  // exact photographed contour; never use AI-drawn lines or substitute motifs.
+  // The source photo is unchanged and stays visible if the reference fails.
+  const studioTemplates=new Map(),studioCanvases=new Map();
+  function paintStudio(frame){
+    const id=frame.dataset.studioKey,info=window.KIYO_ARTWORK?.[id]?.studioRestoration;
+    if(!info||frame.dataset.restoring)return;
+    frame.dataset.restoring='true';
+    const show=master=>{
+      if(!frame.isConnected)return;
+      const canvas=document.createElement('canvas');canvas.width=master.width;canvas.height=master.height;
+      const ctx=canvas.getContext('2d');if(!ctx)return;
+      ctx.drawImage(master,0,0);canvas.setAttribute('aria-hidden','true');frame.append(canvas);frame.classList.add('studio-rendered');
+    };
+    if(studioCanvases.has(id)){show(studioCanvases.get(id));return;}
+    const src=appUrl(info.template);
+    if(!studioTemplates.has(src)){
+      const image=new Image();
+      studioTemplates.set(src,new Promise((resolve,reject)=>{image.onload=()=>resolve(image);image.onerror=reject;image.src=src;}));
+    }
+    studioTemplates.get(src).then(image=>{
+      if(studioCanvases.has(id)){show(studioCanvases.get(id));return;}
+      const [sx,sy,sw,sh]=info.sourceRect,mask=document.createElement('canvas');
+      mask.width=sw;mask.height=sh;
+      const mc=mask.getContext('2d',{willReadFrequently:true});if(!mc)return;
+      mc.drawImage(image,sx,sy,sw,sh,0,0,sw,sh);
+      const pix=mc.getImageData(0,0,sw,sh);
+      for(let i=0;i<pix.data.length;i+=4){
+        // RGB from the actual photograph: dark ink R≈38, pink stencil R≈167.
+        const t=Math.max(0,Math.min(1,(pix.data[i]-48)/(157-48)));
+        pix.data[i]=info.motifColor[0];pix.data[i+1]=info.motifColor[1];pix.data[i+2]=info.motifColor[2];pix.data[i+3]=255*t;
+      }
+      mc.putImageData(pix,0,0);
+      const c=document.createElement('canvas');c.width=c.height=800;
+      const cx=c.getContext('2d');if(!cx)return;
+      const rgb=v=>`rgb(${v.join(',')})`;cx.scale(4,4);
+      cx.fillStyle=rgb(info.paper);cx.fillRect(0,0,200,200);
+      cx.fillStyle=rgb(info.panelColor);cx.fillRect(...info.panel);
+      const [x,y,w,h]=info.motif;
+      if(info.rotate){cx.save();cx.translate(x+w/2,y+h/2);cx.rotate(Math.PI);cx.drawImage(mask,-w/2,-h/2,w,h);cx.restore();}
+      else cx.drawImage(mask,x,y,w,h);
+      studioCanvases.set(id,c);show(c);
+    }).catch(()=>{}); // original image is the safe fallback
+  }
   function fitJackets(root){
+    for(const frame of root.querySelectorAll('.studio-jacket'))paintStudio(frame);
     for(const frame of root.querySelectorAll('.front-on')){
       paintFront(frame);
       if(jacketObserver) jacketObserver.observe(frame);
@@ -283,6 +332,7 @@
     const zoom=external(appUrl(enlarged), '画像を原寸で開く','artwork-zoom');
     if(m.artworkReferenceOnly) return `カセット版 · ${external(m.imageSourceUrl,'版の資料（Discogs）','')}<br>${zoom}`;
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;
+    if(hi.studioRestoration) return `実物資料の配色と共通図案の写真を用いた復元表示（色は写真からの推定。原画像ではありません）<br>${external(hi.sourceUrl,'この版の画像出典','')}　${external(appUrl(hi.cover),'復元前の実物画像を見る','artwork-zoom')}<br>${external(hi.studioRestoration.maskSource,'共通図案の実物資料','')}`;
     const edition=hi.kind==='reconstruction'&&!hi.showEdition?'':e(hi.edition)+'<br>';
     if(hi.kind==='photograph') return `${e(hi.edition)}<br>元写真　${external(hi.sourceUrl,e(hi.sourceName),'')}　${zoom}${hi.referencePhoto?'　'+external(appUrl(hi.referencePhoto),e(hi.referencePhotoLabel || '元の写真を見る'),'artwork-zoom'):''}`;
     const original=external(appUrl(hi.referencePhoto || hi.previous), hi.referencePhoto?e(hi.referencePhotoLabel || '元の写真を見る'):'従来の画像を見る','artwork-zoom');
@@ -293,7 +343,7 @@
   function photoSection(m){
     const standard=`<div class="detail-cover">${artwork(m,{priority:true})}</div><p class="image-credit">${artworkCredit(m)}</p>`;
     const extraInfo=highArtwork(m), extra=extraInfo?.additionalPhoto;
-    const extraView=extra?`<details class="store-photo"><summary>${e(extraInfo.additionalPhotoLabel || "ケースとカセットを並べた写真を見る")}</summary><figure><img src="${e(appUrl(extra))}" alt="${e(m.title)}　${e(extraInfo.additionalPhotoAlt || "ケースとカセット")}" loading="lazy" decoding="async"><figcaption>DJ Naoyaman提供写真　${external(appUrl(extra),'画像を原寸で開く','text-link')}${extraInfo.additionalPhotoSourceUrl?'　'+external(extraInfo.additionalPhotoSourceUrl,e(extraInfo.additionalPhotoSourceLabel || '公式商品情報'),'text-link'):''}${extraInfo.additionalPhotoCaption?'<p>'+e(extraInfo.additionalPhotoCaption)+'</p>':''}</figcaption></figure></details>`:'';
+    const extraView=extra?`<details class="store-photo"><summary>${e(extraInfo.additionalPhotoLabel || "ケースとカセットを並べた写真を見る")}</summary><figure><img src="${e(appUrl(extra))}" alt="${e(m.title)}　${e(extraInfo.additionalPhotoAlt || "ケースとカセット")}" loading="lazy" decoding="async"><figcaption>${e(extraInfo.additionalPhotoCredit || "DJ Naoyaman提供写真")}　${external(appUrl(extra),'画像を原寸で開く','text-link')}${extraInfo.additionalPhotoSourceUrl?'　'+external(extraInfo.additionalPhotoSourceUrl,e(extraInfo.additionalPhotoSourceLabel || '公式商品情報'),'text-link'):''}${extraInfo.additionalPhotoCaption?'<p>'+e(extraInfo.additionalPhotoCaption)+'</p>':''}</figcaption></figure></details>`:'';
     const other=window.KIYO_ARTWORK_FRONTS?.[m.photoView?.front];
     if(!other)return standard+extraView+officialPhotograph(m);
     return `<div class="jacket-switch" role="group" aria-label="ジャケット写真を選ぶ">

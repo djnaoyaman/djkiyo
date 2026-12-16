@@ -903,6 +903,15 @@ fronts["night-shift-keep-in-music-project-vol-1-d1681259"]={"asset":"/assets/art
 fronts["90s-heritage-pt-2-217c55d6"]={"asset":"/assets/artwork-hires/90s-heritage-pt-2-217c55d6-royal-9a294c70c44b.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[277,216],[1499,214],[1712,1504],[70,1510]]};
 fronts["part-time-rockers-9b25991f"]={"asset":"/assets/artwork-hires/part-time-rockers-9b25991f-royal-e3e349b0243e.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[263,315],[1544,298],[1720,1431],[105,1448]]};
 fronts["ichiro-trademark-sound-mix-535ac59d"]={"asset":"/assets/artwork-hires/ichiro-trademark-sound-mix-535ac59d-naoyaman-9c59eb6f5483.jpg","sourceSize":[300,300],"frame":[270,270],"corners":[[31,16],[299,16],[299,286],[31,286]]};
+fronts["no-school-rules-9b99c6ec"]={"asset":"/assets/artwork-hires/no-school-rules-9b99c6ec-royal-81876a36e64e.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[316,212],[1471,218],[1693,1488],[101,1502]]};
+fronts["steps-979cfabc"]={"asset":"/assets/artwork-hires/steps-979cfabc-royal-af393dc09e52.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[314,308],[1500,301],[1651,1539],[179,1541]]};
+fronts["melting-body-music-vol-3-ea752f0b"]={"asset":"/assets/artwork-hires/melting-body-music-vol-3-ea752f0b-royal-24118455bd31.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[279,210],[1569,191],[1739,1542],[142,1551]]};
+fronts["matte-plants-selected-mixed-by-dj-kiyo-3982341c"]={"asset":"/assets/artwork-hires/matte-plants-selected-mixed-by-dj-kiyo-3982341c-royal-6d14e7fc5fbe.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[273,217],[1553,202],[1754,1583],[80,1584]]};
+fronts["high-school-high-251cab16"]={"asset":"/assets/artwork-hires/high-school-high-251cab16-royal-1d8c82f2d0b9.jpg","sourceSize":[1800,1800],"frame":[650,1000],"corners":[[502,187],[1292,191],[1401,1465],[431,1474]]};
+delete fronts["four-mat-studio-04302004-fb87c02d"];
+delete fronts["four-mat-studio-03252003-39ec13b4"];
+delete fronts["four-mat-studio-05152003-feeb778a"];
+delete fronts["output-studio-09112009-08536b6d"];
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

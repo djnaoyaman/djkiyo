@@ -206,3 +206,9 @@
 .review-evidence ul{list-style:none;margin:0;padding:0}
 .review-evidence li+li{border-top:1px dotted var(--line)}
 .review-reference{display:block;padding:9px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+
+/* The shared studio stencil is displayed as a labeled photo-based color restoration. */
+.studio-jacket{display:block;position:relative;aspect-ratio:1;width:100%;min-width:0;overflow:hidden}
+.studio-jacket img,.studio-jacket canvas{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.studio-jacket.studio-rendered img{opacity:0;pointer-events:none}
+:is(.detail-cover,.series-art):has(>.studio-jacket){display:block;padding:0;background:none}

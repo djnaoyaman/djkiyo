@@ -153,6 +153,10 @@
 .jacket-switch button[aria-pressed="true"]{color:var(--ink);border-color:var(--accent)}
 .jacket-switch button:hover,.jacket-switch button:focus-visible{color:var(--accent)}
 .jacket-switch small{display:inline-block;color:var(--muted);font:400 13px Barlow,sans-serif;letter-spacing:.06em}
+/* Keep the cassette portrait at the same height across all three views. */
+.detail-cover > .front-on[data-art-key="multiplex-d0170485-front"] {
+  max-width:min(40.78svh,18.82rem,calc((100vw - 48px) * .8783));
+}
 .jacket-pane[hidden]{display:none!important}
 .jacket-compare{font-size:13px;line-height:1.85;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
 

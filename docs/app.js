@@ -342,6 +342,7 @@
     const zoom=external(appUrl(enlarged), '画像を原寸で開く','artwork-zoom');
     if(m.artworkReferenceOnly) return `カセット版 · ${external(m.imageSourceUrl,'版の資料（Discogs）','')}<br>${zoom}`;
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;
+    if(hi.referenceViews && hi.artworkFormat==='Cassette') return `カセット版の参考復元　${zoom}`;
     if(hi.referenceViews) return `実物資料をもとにした参考復元　${zoom}${hi.previous?'　'+external(hi.previousSourceUrl,'旧掲載元','text-link')+'　'+external(appUrl(hi.previous),'旧画像','artwork-zoom'):''}`;
     if(hi.studioRestoration) return `実物写真をもとに共通図案と配色を復元し、白い台紙で表示しています。色は写真からの推定です。<br>${external(hi.sourceUrl,'この版の画像出典','')}　${external(appUrl(hi.cover),'復元前の実物画像を見る','artwork-zoom')}<br>${external(hi.studioRestoration.maskSource,'共通図案の実物資料','')}`;
     const edition=hi.kind==='reconstruction'&&!hi.showEdition?'':e(hi.edition)+'<br>';
@@ -362,9 +363,12 @@
       `<button type="button" aria-pressed="${i===0}" aria-controls="cover-${e(key)}">${e(label)}</button>`).join('');
     const originals=views.map(v=>{
       const photo={...m,id:v.front || m.id+'-'+v.key,cover:v.asset,imageWidth:v.width,imageHeight:v.height,imageAlt:m.title+'の'+v.label};
+      const credit=v.download
+        ? `${e(v.name)}　<a class="artwork-zoom" href="${e(appUrl(v.asset))}" download="${e(v.download)}">原写真を保存（${v.width}×${v.height}）</a>`
+        : `${external(v.url,e(v.name),'text-link')}　${external(appUrl(v.asset),'元画像を開く（'+v.width+' px）','artwork-zoom')}`;
       return `<div class="jacket-pane" id="cover-${e(v.key)}" hidden>
         <div class="detail-cover">${artwork(photo)}</div>
-        <p class="image-credit">${external(v.url,e(v.name),'text-link')}　${external(appUrl(v.asset),'元画像を開く（'+v.width+' px）','artwork-zoom')}</p>
+        <p class="image-credit">${credit}</p>
       </div>`;
     }).join('');
     return `<div class="jacket-switch" role="group" aria-label="ジャケットを見比べる">${controls}</div>

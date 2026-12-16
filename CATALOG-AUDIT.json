@@ -3,9 +3,9 @@
   "summary": {
     "works": 196,
     "cover": {
-      "photo_or_original": 176,
+      "photo_or_original": 175,
       "missing": 11,
-      "reference_reconstruction": 9
+      "reference_reconstruction": 10
     },
     "release": {
       "day": 116,
@@ -627,13 +627,13 @@
       "title": "Multiplex",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/multiplex-d0170485-troopers-6527b355e6e6.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/multiplex-reference.webp",
       "pixels": [
-        480,
-        640
+        993,
+        1584
       ],
-      "coverSource": "https://mixtapetroopers.blog.fc2.com/blog-entry-531.html",
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/multiplex-cassette-f314c9b2157e.jpeg",
       "release": "2001",
       "releasePrecision": "year",
       "releaseSource": "https://ameblo.jp/naoyaman/entry-11448160361.html",

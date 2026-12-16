@@ -55,7 +55,7 @@
           titleStatus:'source_catalog_title',artistStatus:'checked'};
       });
     const renamed=title||m.title;
-    const formats=m.formats?.length?m.formats:[...new Set((official||[]).map(s=>s.label))];
+    const formats=m.formats?.length?m.formats:patch.formats||[...new Set((official||[]).map(s=>s.label))];
     const cited=(official||[]).map(s=>({url:s.url,label:'Royal Collective · '+s.label}));
     const cleanedNotes=(m.editorNotes||[]).map(n=>{
       if(!corrections.length||n.title!=='曲目を辿るために'||!n.text.startsWith('原本には'))return n;
@@ -293,7 +293,7 @@
   function photoSection(m){
     const standard=`<div class="detail-cover">${artwork(m,{priority:true})}</div><p class="image-credit">${artworkCredit(m)}</p>`;
     const extraInfo=highArtwork(m), extra=extraInfo?.additionalPhoto;
-    const extraView=extra?`<details class="store-photo"><summary>${e(extraInfo.additionalPhotoLabel || "ケースとカセットを並べた写真を見る")}</summary><figure><img src="${e(appUrl(extra))}" alt="${e(m.title)}　${e(extraInfo.additionalPhotoAlt || "ケースとカセット")}" loading="lazy" decoding="async"><figcaption>DJ Naoyaman提供写真　${external(appUrl(extra),'画像を原寸で開く','text-link')}${extraInfo.additionalPhotoSourceUrl?'　'+external(extraInfo.additionalPhotoSourceUrl,'公式商品情報','text-link'):''}</figcaption></figure></details>`:'';
+    const extraView=extra?`<details class="store-photo"><summary>${e(extraInfo.additionalPhotoLabel || "ケースとカセットを並べた写真を見る")}</summary><figure><img src="${e(appUrl(extra))}" alt="${e(m.title)}　${e(extraInfo.additionalPhotoAlt || "ケースとカセット")}" loading="lazy" decoding="async"><figcaption>DJ Naoyaman提供写真　${external(appUrl(extra),'画像を原寸で開く','text-link')}${extraInfo.additionalPhotoSourceUrl?'　'+external(extraInfo.additionalPhotoSourceUrl,e(extraInfo.additionalPhotoSourceLabel || '公式商品情報'),'text-link'):''}${extraInfo.additionalPhotoCaption?'<p>'+e(extraInfo.additionalPhotoCaption)+'</p>':''}</figcaption></figure></details>`:'';
     const other=window.KIYO_ARTWORK_FRONTS?.[m.photoView?.front];
     if(!other)return standard+extraView+officialPhotograph(m);
     return `<div class="jacket-switch" role="group" aria-label="ジャケット写真を選ぶ">

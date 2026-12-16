@@ -154,7 +154,7 @@
     if(front){
       const [w,h]=front.sourceSize.map(Number);
       const [fw,fh]=front.frame||[1000,1000];
-      return `<span class="front-on" data-art-key="${e(m.id)}" data-frame-width="${fw}" style="aspect-ratio:${fw}/${fh};--fit-width:${Math.min(100,100*fw/fh)}%"><img src="${e(appUrl(front.asset))}" alt="${opts.decorative?'':e(m.title+'のジャケット（正面補正）')}" width="${w}" height="${h}" style="width:${w}px;height:${h}px;transform:scale(var(--front-scale,0)) matrix3d(${e(front.transform)})" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}></span>`;
+      return `<span class="front-on" data-art-key="${e(m.id)}" data-frame-width="${fw}" style="aspect-ratio:${fw}/${fh};--fit-width:${Math.min(100,100*fw/fh)}%"><img src="${e(appUrl(front.asset))}" alt="${opts.decorative?'':e(front.alt || m.title+'のジャケット（正面補正）')}" width="${w}" height="${h}" style="width:${w}px;height:${h}px;transform:scale(var(--front-scale,0)) matrix3d(${e(front.transform)})" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}></span>`;
     }
 
     const widths=hi?.preview && !opts.priority
@@ -443,6 +443,7 @@
     const zoom=external(appUrl(enlarged), '画像を原寸で開く','artwork-zoom');
     if(m.artworkReferenceOnly) return `カセット版 · ${external(m.imageSourceUrl,'版の資料（Discogs）','')}<br>${zoom}`;
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;
+    if(hi.pairedCovers)return `${e(hi.sourceName)}　${external(appUrl(enlarged),'原画像を開く（'+hi.width+'×'+hi.height+'）','artwork-zoom')}`;
     if(hi.referenceViews && hi.artworkFormat==='Cassette') return `カセット版の参考復元　${zoom}`;
     if(hi.referenceViews) return `実物資料をもとにした参考復元　${zoom}${hi.previous?'　'+external(hi.previousSourceUrl,'旧掲載元','text-link')+'　'+external(appUrl(hi.previous),'旧画像','artwork-zoom'):''}`;
     if(hi.studioRestoration) return `実物写真をもとに共通図案と配色を復元し、白い台紙で表示しています。色は写真からの推定です。<br>${external(hi.sourceUrl,'この版の画像出典','')}　${external(appUrl(hi.cover),'復元前の実物画像を見る','artwork-zoom')}<br>${external(hi.studioRestoration.maskSource,'共通図案の実物資料','')}`;
@@ -460,19 +461,21 @@
     const views=extraInfo?.photoViews || extraInfo?.referenceViews;
     if(!views?.length)return standard+extraView+officialPhotograph(m);
     const items=[{key:'reference',label:extraInfo.primaryLabel || (extraInfo.photoViews?'表ジャケット':'参考復元')}, ...views];
+    const preview=i=>extraInfo.pairedCovers
+      ? `<img src="${e(appUrl(i ? items[i].asset : extraInfo.cover))}" alt="" width="48" height="48">` : '';
     const controls=items.map(({key,label},i)=>
-      `<button type="button" aria-pressed="${i===0}" aria-controls="cover-${e(key)}">${e(label)}</button>`).join('');
+      `<button type="button" aria-pressed="${i===0}" aria-controls="cover-${e(key)}">${preview(i)}${e(label)}</button>`).join('');
     const originals=views.map(v=>{
       const photo={...m,id:v.front || m.id+'-'+v.key,cover:v.asset,imageWidth:v.width,imageHeight:v.height,imageAlt:m.title+'の'+v.label};
       const credit=v.download
         ? `${e(v.name)}　<a class="artwork-zoom" href="${e(appUrl(v.asset))}" download="${e(v.download)}">原写真を保存（${v.width}×${v.height}）</a>`
-        : `${external(v.url,e(v.name),'text-link')}　${external(appUrl(v.asset),'元画像を開く（'+v.width+' px）','artwork-zoom')}`;
+        : `${external(v.url,e(v.name),'text-link')}　${external(appUrl(v.asset),extraInfo.pairedCovers?'原画像を開く（'+v.width+'×'+v.height+'）':'元画像を開く（'+v.width+' px）','artwork-zoom')}`;
       return `<div class="jacket-pane" id="cover-${e(v.key)}" hidden>
         <div class="detail-cover">${artwork(photo)}</div>
         <p class="image-credit">${credit}</p>
       </div>`;
     }).join('');
-    return `<div class="jacket-switch" role="group" aria-label="ジャケットを見比べる">${controls}</div>
+    return `<div class="jacket-switch${extraInfo.pairedCovers?' jacket-pair':''}" role="group" aria-label="ジャケットを見比べる">${controls}</div>
       <div class="jacket-pane" id="cover-reference">${standard}</div>${originals}
       <p class="jacket-compare">${e(m.photoView?.caption || extraInfo.compareNote)}</p>`;
   }
@@ -486,6 +489,8 @@
       b.setAttribute('aria-pressed',String(active));
       pane(b).hidden=!active;
     });
+    const linked=buttons.find(b=>'#'+pane(b).id===location.hash);
+    if(linked)activate(linked);
     buttons.forEach(button=>{
       button.addEventListener('click',()=>activate(button));
       const image=pane(button).querySelector('img');
@@ -571,7 +576,7 @@
     const series=document.getElementById('series-filter'),format=document.getElementById('format-filter'),type=document.getElementById('type-filter'),sort=document.getElementById('sort-filter'),grid=document.getElementById('mix-grid'),qs=new URLSearchParams(location.search);
     let decade=qs.get('decade')||'',view=qs.get('view')==='list'?'list':'grid',page=Math.max(1,Number(qs.get('page'))||1);const pageSize=40;
     input.value=qs.get('q')||'';series.value=qs.get('series')||'';format.value=qs.get('format')||'';type.value=qs.get('type')||'';sort.value=qs.get('sort')||DEFAULT_SORT;if(!sort.value)sort.value=DEFAULT_SORT;if(!decades.includes(decade))decade='';
-    const haystacks=new Map(MIXES.map(m=>[m.id,[m.title,m.originalTitle,m.review?.headline,m.subtitle,m.sourceAlbumLabel,m.artist,m.series,...(m.artistRoster||[]),...m.tracks.map(t=>t.artist+' '+t.title),...(m.recordings||[]).map(r=>r.artist+' '+r.title)].join(' ')]));
+    const haystacks=new Map(MIXES.map(m=>[m.id,[m.title,m.originalTitle,...(highArtwork(m)?.pairedCovers?[highArtwork(m).primaryLabel,...highArtwork(m).photoViews.map(v=>v.label)]:[]),m.review?.headline,m.subtitle,m.sourceAlbumLabel,m.artist,m.series,...(m.artistRoster||[]),...m.tracks.map(t=>t.artist+' '+t.title),...(m.recordings||[]).map(r=>r.artist+' '+r.title)].join(' ')]));
     function refresh(reset=false){
       if(reset)page=1;
       let found=MIXES.filter(m=>matches(haystacks.get(m.id),input.value)&&(!series.value||m.series===series.value)&&(!type.value||m.recordType===type.value)&&(!decade||m.decade===decade)&&(!format.value||(format.value==='unknown'?!m.formats?.length:m.formats.some(f=>f.toLowerCase().includes(format.value.toLowerCase())))));

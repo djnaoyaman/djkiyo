@@ -21,6 +21,7 @@
 
 ## 2026-12-16
 
+- Good Vibes Only は1作品にジャケット2種。DJ Naoyaman提供の原画像をそのまま保存し、表示時のみスリーヴ外側を除く。上部のシールがbelyniの赤と黄（1080×1076）と、VINYL MAGICの緑と黄（2000×1994）。盤面に両方のロゴあり。音源の同一性や配布先は未確認。所蔵表22項目は各版の確定曲順にしない。artwork-hires.js の pairedCovers で見本を並べ、両店名を検索対象にする。
 - It's A New Standard Of The Underground（OTCD-2099）は表紙・裏面を実物写真のまま保存し、表示時だけ四隅を補正。提供画像も比較用に保存。紋章の細線と地紋が異なる生成案は掲載しない。裏面に印刷された05.11.26とタワーレコードが一致。ディスクユニオンは11月24日、4曲目は別の曲名で掲載。CD裏面の全29曲を collection-editions.json の catalog_cd に収録し、元の行と名義・曲名を保持。時間の記載がない盤では timeSource と duration を省略。所蔵表の原行に差が出たら再照合する。
 - CLUTTER PACK は Volume One と Vol.2 ’26 Summer Edition の2作。Volume One は catalog-updates.json の series で OTHER MIXES から移動。以降の取り込みでも CLUTTER PACK に分類し、一覧・シリーズ・各詳細で2作が一致するか確認する。
 - Pillow Talk（FAMC-119）は collection-editions.json の catalog_cd に掲載。裏面とCD目録を照合した全21曲。公式ストアは introducing!、ジャケットは同店の1548×1513pxの元画像。白枠外も含む。提供写真は画面上のみ正面補正。生成画像はロゴと落ち葉の位置に差があるため使わない。曲別時間は楽天ブックスの表示、合計と商品記載の総時間は9秒異なる。
@@ -83,7 +84,7 @@
 - OUTPUT STUDIO 03122008は[DJ Naoyamanの旧記事](https://web.archive.org/web/20201125214324/http://djkiyo.naoyaman.jp/output-studio-03122008-dj-kiyo-novelty-2003/)掲載の写真（280×186px）で黄地と水色を確認。端が一部写っていないため、共通図案による表示は参考復元。原写真へのリンクを維持する。これで参考復元は4作。記事のパス末尾に2003とあるが、記事見出しの資料年は2008年。3月12日を初回頒布日と決めない。14番の曲名も所蔵表と異なる。
 - 発売・頒布・公開時期を29件追加、2件を精密化。『’94 tape』は未発売。『RECD』『Creation Rockers』『Healing Basics 3.5』は資料の食い違いを release-dates.js の注記に残し、年を断定しない。
 - Royal CollectiveのCD版『Boot Leggin’』17項目、『Melting Body Music Vol.1』20項目を officialList に収録。『Five Blunt Burning』第2巻A面の12項目はカセット付属曲目表で確認した insertList。付属の印刷表記と所蔵表記の両方を残す。旧所蔵記事7件の計78項目は collectionNotes に分離し、曲数、正式曲順、楽曲検索には入れない。recordingCredits はファイル単位の担当者と尺を補う欄。
-- 音楽評31本を追加、03122008を改稿。概要46件を更新。Through The Seasons、Pillow Talkを加えUp Above Recordsの1本も含め全197件で音楽評124本。次回は台帳の画像未収録10件、時期未確定15件、音楽評未掲載73件の重なる作品と、小画像・関連盤のみの作品を優先。発売予定、頒布当日の告知、原盤の年、別版の発売日を突き合わせる。未発売の録音に便宜上の発売日を付けない。
+- 音楽評31本を追加、03122008を改稿。概要46件を更新。Through The Seasons、Pillow Talkを加えUp Above Recordsの1本も含め全197件で音楽評124本。次回は台帳の画像未収録9件、時期未確定15件、音楽評未掲載73件の重なる作品と、小画像・関連盤のみの作品を優先。発売予定、頒布当日の告知、原盤の年、別版の発売日を突き合わせる。未発売の録音に便宜上の発売日を付けない。
 
 ### STUDIO MIXES の表示
 全5作の外側の台紙は白（#fff）に統一。版ごとの印刷面、図案の向き、位置、配色、元写真へのリンクを維持する。04302004は写真の印刷面を studioPanel で切り抜いて白に重ねる。他の4作は共通図案の描画時に台紙のみ白で塗る。studioRestoration.paper は参照写真の記録として保管。静的ページの assets/studio/ は通常表示のキャンバスを原寸で書き出し、共有画像にも同じ表示を使う。台紙を白く見せるために原写真を加工しない。

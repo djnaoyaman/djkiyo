@@ -3,8 +3,8 @@
   "summary": {
     "works": 197,
     "cover": {
-      "photo_or_original": 177,
-      "missing": 10,
+      "photo_or_original": 178,
+      "missing": 9,
       "reference_reconstruction": 10
     },
     "release": {
@@ -2778,17 +2778,40 @@
       "title": "Good Vibes Only",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/good-vibes-only-belyni-6adcce318495.jpeg",
+      "pixels": [
+        1080,
+        1076
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/good-vibes-only-belyni-6adcce318495.jpeg",
       "release": "2018",
       "releasePrecision": "year",
       "releaseSource": "https://cratealmanac.com/labels/royalty/",
       "releaseNote": "Royalty盤CDの資料年。コレクターの記録でも2018年のbelyniとvinyl magicの周年記念盤として紹介される。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "coverVariants": [
+        {
+          "label": "belyni",
+          "cover": "/assets/artwork-hires/good-vibes-only-belyni-6adcce318495.jpeg",
+          "pixels": [
+            1080,
+            1076
+          ],
+          "credit": "DJ Naoyaman 提供"
+        },
+        {
+          "label": "VINYL MAGIC",
+          "cover": "/assets/artwork-hires/good-vibes-only-vinyl-magic-88aca3ff8d05.jpeg",
+          "pixels": [
+            2000,
+            1994
+          ],
+          "credit": "DJ Naoyaman 提供"
+        }
+      ]
     },
     {
       "id": "madlib-trademarksound-series-vol-1-2fa83e59",

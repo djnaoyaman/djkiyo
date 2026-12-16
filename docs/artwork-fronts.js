@@ -923,6 +923,8 @@ fronts["statik-selektah-trademarksound-series-vol-6-a81e78c6-back"]={"asset":"/a
 fronts["pillow-talk-sleeve"]={"asset":"/assets/artwork-hires/pillow-talk-sleeve-a56e493da9de.jpeg","sourceSize":[1080,1036],"frame":[1548,1513],"corners":[[58,18],[1018,2],[1071,990],[27,991]]};
 fronts["it-s-a-new-standard-of-the-underground-a6fb755f"]={"asset":"/assets/artwork-hires/up-above-booklet-33d783b35f0f.jpg","sourceSize":[1200,900],"corners":[[296,100],[1007,95],[1006,813],[289,796]],"frame":[714,702]};
 fronts["it-s-a-new-standard-of-the-underground-a6fb755f-back"]={"asset":"/assets/artwork-hires/up-above-back-fef8f0277345.jpg","sourceSize":[1200,900],"corners":[[207,76],[1037,77],[1039,802],[177,777]],"frame":[846,720]};
+fronts["good-vibes-only-b93684f6"]={"asset":"/assets/artwork-hires/good-vibes-only-belyni-6adcce318495.jpeg","sourceSize":[1080,1076],"frame":[1071,1071],"corners":[[5,1],[1077,0],[1073,1072],[2,1071]],"alt":"Good Vibes Only　上部にbelyniのシール、赤と黄の盤面"};
+fronts["good-vibes-only-b93684f6-vinyl-magic"]={"asset":"/assets/artwork-hires/good-vibes-only-vinyl-magic-88aca3ff8d05.jpeg","sourceSize":[2000,1994],"frame":[1993,1993],"corners":[[5,2],[1999,0],[1995,1994],[3,1994]],"alt":"Good Vibes Only　上部にVINYL MAGICのシール、緑と黄の盤面"};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

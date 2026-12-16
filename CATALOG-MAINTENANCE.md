@@ -107,3 +107,4 @@
 ### My Keys（2026-12-16）
 
 - DULO（A.K.A DJ KIYO）『My Keys』の配布時期は「2004.07.05頃（推定）」。ジャケット原画像の 07/05/2004 はFOUR-MAT STUDIOの録音日。[epmdの配布日説](https://ameblo.jp/kmdepmd/entry-12727424799.html)と[両面の2004.7表記](https://ameblo.jp/mixmania1208/entry-12669198819.html)を参照。所蔵表の登録年は2005年のまま残す。KIYO_RELEASE_DATE_NOTES の estimatedDate は推定時期の並び順にだけ用いる。確定した発売日や datePublished には使わない。
+- 『My Keys』の曲名・面・曲順はジャケット原画像（printedList）を正とする。名義はepmdさんのメモ（listenLog.role が artist_reference）を手がかりに、各曲の creditSources で個別に照合。メモの候補一覧を本編や索引に転記しない。A4「Interlude」は所蔵表655行目とメモがともにSlum Village「Go Ladies」を挙げるため推定として表示し、索引・構造化データの名義から除く。残る24曲は参照盤の名義で索引化。使用版は未確認。A6はCommon名義でJay Dee（J Dilla）が制作、B2の客演はBilal。

@@ -1148,7 +1148,15 @@
         "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/my-keys-original-0f3798a856f2.webp",
         "https://ameblo.jp/kmdepmd/entry-12727424799.html",
         "https://ameblo.jp/mixmania1208/entry-12669198819.html"
-      ]
+      ],
+      "artistCredits": {
+        "reference": "https://ameblo.jp/kmdepmd/entry-12727424799.html",
+        "matched": 24,
+        "estimated": [
+          "A4"
+        ],
+        "audioVerified": false
+      }
     },
     {
       "id": "no-school-rules-9b99c6ec",

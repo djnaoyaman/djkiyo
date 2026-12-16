@@ -4,8 +4,8 @@
     "works": 197,
     "cover": {
       "photo_or_original": 178,
-      "missing": 7,
-      "reference_reconstruction": 12
+      "missing": 6,
+      "reference_reconstruction": 13
     },
     "release": {
       "day": 118,
@@ -563,10 +563,13 @@
       "title": "MIX'mas Tape",
       "series": "OTHER MIXES",
       "recordType": "mix",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/mix-mas-reference-8bb2a4291df9.webp",
+      "pixels": [
+        1402,
+        1122
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mix-mas-case-2362d491c533.jpeg",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,

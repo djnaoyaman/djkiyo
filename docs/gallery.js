@@ -155,7 +155,7 @@
         const x = Math.sin(angle) * radius;
         const z = (Math.cos(angle) - 1) * radius * 0.55;
         const yaw = -angle * 180 / Math.PI;
-        const opacity = clamp(1 - Math.abs(distance) * 0.59,0.12,1);
+        const opacity = clamp(0.94 - Math.abs(distance) * 0.13,0.30,0.94);
         element.style.visibility = 'visible';
         element.style.opacity = String(opacity);
         element.style.transform = `translate(-50%,-50%) translate3d(${x.toFixed(3)}px,0px,${z.toFixed(3)}px) rotateY(${yaw.toFixed(3)}deg)`;

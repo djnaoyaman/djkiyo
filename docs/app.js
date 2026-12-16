@@ -341,7 +341,7 @@
     const first=GALLERY[initialIndex];
     return `<main id="main" class="gallery-home"><h1 class="visually-hidden">DJ KIYO MIXTAPE ARCHIVE</h1><section class="gallery-shell" aria-label="作品名をスクロールしてミックスを探す">
       <div class="gallery-grid" aria-hidden="true"></div>
-      <div class="gallery-stage" id="gallery-stage" aria-hidden="true"><div class="gallery-backdrop"><div class="jacket-orbit">${Array.from({length:7},(_,i)=>`<div class="orbit-sleeve" data-slot="${i}"></div>`).join('')}</div></div></div>
+      <div class="gallery-stage" id="gallery-stage" aria-hidden="true"><div class="gallery-backdrop"><div class="jacket-orbit">${Array.from({length:7},(_,i)=>`<div class="orbit-sleeve" data-slot="${i}"></div>`).join('')}</div><div class="gallery-vignette"></div></div></div>
       <div class="gallery-viewport" id="gallery-viewport" data-initial-index="${initialIndex}" tabindex="0" aria-label="作品名の一覧。縦スクロール、横スワイプ、方向キーで作品を選べます"><ol class="gallery-titles">${GALLERY.map((m,i)=>{
         const fullTitle=m.title+(m.subtitle?' · '+m.subtitle:'');
         return `<li class="gallery-title-row ${i===initialIndex?'is-active':''}" data-mix-index="${i}"><a href="${mixUrl(m)}" class="gallery-title-link" data-gallery-link="${i}" title="${e(fullTitle)}" aria-label="${e(fullTitle+(releaseLabel(m)?'、'+releaseLabel(m):'')+(completeTracklistLabel(m)?'、'+completeTracklistLabel(m):'')+'。作品を読む')}" ${i===initialIndex?'aria-current="true"':''}><span class="gallery-title">${e(fullTitle)}${completeTracklistMark(m)}</span>${releaseTime(m,'gallery-title-date')}</a></li>`;

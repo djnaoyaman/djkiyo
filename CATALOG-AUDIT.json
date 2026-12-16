@@ -9,9 +9,11 @@
     },
     "release": {
       "collection_year": 1,
-      "day": 119,
-      "year": 61,
-      "unconfirmed": 13,
+      "day": 121,
+      "year": 60,
+      "unconfirmed": 9,
+      "limited_download": 1,
+      "bonus_download": 2,
       "month": 8,
       "estimated_date": 1,
       "estimated_from": 1,
@@ -233,10 +235,15 @@
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
-      "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
+      "releaseNote": "J-WAVEのオンエア記録と所蔵曲順が前半と後半で一致します。36番には曲名の食い違いがあり、放送回の特定には至っていません。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "releaseLabel": "1999.03.07 放送分か",
+      "releaseSources": [
+        "https://www.j-wave.co.jp/cgi-bin/soundsearch_result.cgi",
+        "https://ameblo.jp/mixmania1208/entry-12669198819.html"
+      ]
     },
     {
       "id": "instinct-rep-d91ef3b4",
@@ -271,14 +278,20 @@
       ],
       "coverSource": "https://web.archive.org/web/20210125002735/http://djkiyo.naoyaman.jp/94-tape-dj-kiyo-no-label-1994/",
       "release": null,
-      "releasePrecision": "unconfirmed",
+      "releasePrecision": "limited_download",
       "releaseSource": null,
-      "releaseNote": "旧記事が引用するDJ KIYO本人の告知による制作時期。公開された音源は2本で、ダウンロード期間は1週間。",
+      "releaseNote": "実家の屋根裏から出てきた自作テープ。DJ KIYOが2015年にPart 1とPart 2に分け、1週間限定でダウンロードできるようにしました。市販盤の発売記録はありません。",
       "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_with_separate_notes",
       "artist": "DJ KIYO",
-      "creditBasis": "DJ Naoyaman（所蔵者確認）"
+      "creditBasis": "DJ Naoyaman（所蔵者確認）",
+      "releaseLabel": "1994年頃制作・2015年公開",
+      "releaseSources": [
+        "https://web.archive.org/web/20210125002735/http://djkiyo.naoyaman.jp/94-tape-dj-kiyo-no-label-1994/",
+        "https://note.com/djnaoyaman/n/ne074f298b00c"
+      ],
+      "publishedOnlineYear": 2015
     },
     {
       "id": "r-b-flava-mix-95-bonus-mix-bcaf53c8",
@@ -293,12 +306,18 @@
       ],
       "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/r-b-flava-mix-95-bonus-mix-bcaf53c8-source-c68f5023e19f.jpg",
       "release": null,
-      "releasePrecision": "unconfirmed",
+      "releasePrecision": "bonus_download",
       "releaseSource": null,
-      "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
+      "releaseNote": "Royal Collectiveの通販で『Mighty 90’s Beatlogy Vol.5 -R&B EDITION-』（RYTMC-070）に付いた30分のダウンロード音源です。元のカセットは1995年の録音。特典の配布開始日は未確認です。",
       "review": true,
-      "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "officialProductLinks": 1,
+      "trackSource": "catalog_or_edition",
+      "releaseLabel": "1995年録音・2024年特典",
+      "releaseSources": [
+        "https://royalcollective.stores.jp/items/6741b9071ef43000c1861d5f"
+      ],
+      "recordingYear": 1995,
+      "bonusYear": 2024
     },
     {
       "id": "blend-source-cb5a9802",
@@ -374,13 +393,19 @@
       ],
       "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/slow-mood-96-bonus-mix-32066566-source-eeb5aba5b3a6.webp",
       "release": null,
-      "releasePrecision": "unconfirmed",
+      "releasePrecision": "bonus_download",
       "releaseSource": null,
-      "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
+      "releaseNote": "Royal Collectiveの通販で『Healing Basics 6』（RYTMC-071）に付いた45分のダウンロード音源です。元のカセットは1996年の録音。特典の配布開始日は未確認です。",
       "review": true,
-      "officialProductLinks": 0,
+      "officialProductLinks": 1,
       "trackSource": "catalog_or_edition",
-      "listeningCandidates": 10
+      "listeningCandidates": 10,
+      "releaseLabel": "1996年録音・2024年特典",
+      "releaseSources": [
+        "https://royalcollective.stores.jp/items/6741ba969b0fd513875d6473"
+      ],
+      "recordingYear": 1996,
+      "bonusYear": 2024
     },
     {
       "id": "higher-level-vol-3-1cbb1e1d",
@@ -690,10 +715,16 @@
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
-      "releaseNote": "市販盤ではなくVirgin Megastoreの配布カセット。配布年はコレクターの版資料で1999年、DJ Naoyamanの記録では2001年と異なり、未確定。",
+      "releaseNote": "Virgin Megastoreで配布されたカセットです。1999年とする資料がある一方、DJ Naoyamanの記録は2001年。B面10曲目のKOHEI JAPAN「Young & Foolish」を収めたアルバムは2000年8月31日発売です。発売前の音源が使われた可能性も残るため、配布年は保留しました。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "releaseLabel": "配布年未確定",
+      "releaseSources": [
+        "https://mixtapetroopers.blog49.fc2.com/blog-entry-824.html",
+        "https://ameblo.jp/naoyaman/entry-11448160361.html",
+        "https://filerecords.com/archives/400"
+      ]
     },
     {
       "id": "multiplex-d0170485",
@@ -1081,10 +1112,10 @@
         1267
       ],
       "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/recd-8dc8e91f-source-98886f1b7dcc.webp",
-      "release": null,
-      "releasePrecision": "unconfirmed",
-      "releaseSource": null,
-      "releaseNote": "所蔵表は2004年。旧サイトの記事とCrate Almanacは2005年。柏店での販売日は特定できません。",
+      "release": "2005-01-15",
+      "releasePrecision": "day",
+      "releaseSource": "https://diskunion.net/hiphop/sub/303?nors=1&pageno=34",
+      "releaseNote": "ディスクユニオンの商品欄に「１／１５限定ＣＤ」とあり、日付は2005年1月15日。インストアライブで販売した35枚限定のCD-Rです。所蔵リストの2004年は登録年として残しています。",
       "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
@@ -1628,10 +1659,15 @@
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
-      "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
+      "releaseNote": "DJ Naoyamanの所蔵リストでは非売品の欄に2010年とあります。ジャケットの「2000〜2009」は、ここに集めたリミックスの制作期間を指します。配布日は未確認です。",
       "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_or_edition",
+      "releaseLabel": "2010年（所蔵記録）",
+      "releaseSources": [
+        "https://ameblo.jp/naoyaman/entry-11448565931.html",
+        "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/bootleggers-paradise-22fe6d79-source-b8cd4e441c8a.webp"
+      ]
     },
     {
       "id": "brazil-brazil-9f688eec",
@@ -2074,10 +2110,10 @@
         1254
       ],
       "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/oilworks-technics-mix-2012-9e9a12ee-source-6bb34084c3f8.webp",
-      "release": "2013",
-      "releasePrecision": "year",
-      "releaseSource": "https://www.wenod.com/?pid=54264203",
-      "releaseNote": "WENOD掲載CD版の年。作品名の2012年はイベントの年として区別。",
+      "release": "2012-12-10",
+      "releasePrecision": "day",
+      "releaseSource": "https://diskunion.net/detail/1001832740",
+      "releaseNote": "2012年12月10日、ミックスCD付きの前売券が300枚限定で発売されました。西麻布elevenでの公演は12月29日。WENODが掲載したCD単体版は2013年です。",
       "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition"
@@ -2609,12 +2645,16 @@
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,
-      "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
+      "releaseNote": "WENODの『IMA #17』紹介文にも、DJ KIYOがKilo名義でビートを配信していたという記述があります。この6曲入りEPの配信日は未確認です。",
       "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "creditBasis": "DJ Naoyaman（所蔵者確認）",
-      "artist": "KILO a.k.a DJ KIYO"
+      "artist": "KILO a.k.a DJ KIYO",
+      "releaseLabel": "2015年（所蔵記録）",
+      "releaseSources": [
+        "https://www.wenod.com/?pid=93485650"
+      ]
     },
     {
       "id": "spring-madness-8122cbc6",

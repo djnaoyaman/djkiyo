@@ -3,9 +3,9 @@
   "summary": {
     "works": 196,
     "cover": {
-      "photo_or_original": 180,
+      "photo_or_original": 176,
       "missing": 11,
-      "reference_reconstruction": 5
+      "reference_reconstruction": 9
     },
     "release": {
       "day": 116,
@@ -947,11 +947,11 @@
       "title": "Healing Basics",
       "series": "HEALING BASICS",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork/healing-basics-46ed1093-d1499a583965.webp",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/healing-basics-1-reference.webp",
       "pixels": [
-        200,
-        200
+        1254,
+        1254
       ],
       "coverSource": "https://diskunion.net/detail/1000433994",
       "release": "2005",
@@ -967,11 +967,11 @@
       "title": "Healing Basics 2",
       "series": "HEALING BASICS",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/healing-basics-2-black-f6f565e88603.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/healing-basics-2-reference.webp",
       "pixels": [
-        300,
-        298
+        1254,
+        1254
       ],
       "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-2-black-f6f565e88603.jpg",
       "release": "2006",
@@ -1027,11 +1027,11 @@
       "title": "Healing Basics 2.5",
       "series": "HEALING BASICS",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork-hires/healing-basics-2-5-aae11b59-royal-5fd111781f07.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/healing-basics-2-5-reference.webp",
       "pixels": [
-        1800,
-        1800
+        1254,
+        1254
       ],
       "coverSource": "https://royalcollective.stores.jp/items/5e43f2bac78a536473ed9bae",
       "release": "2006",
@@ -1364,11 +1364,11 @@
       "title": "Healing Basics 3.5",
       "series": "HEALING BASICS",
       "recordType": "mix",
-      "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork/healing-basics-3-5-e4dad1a0-ee8a3e2741db.jpg",
+      "coverStatus": "reference_reconstruction",
+      "cover": "/assets/artwork-hires/healing-basics-3-5-reference.webp",
       "pixels": [
-        1500,
-        1500
+        1254,
+        1254
       ],
       "coverSource": "https://ameblo.jp/kmdepmd/entry-12792183691.html",
       "release": null,

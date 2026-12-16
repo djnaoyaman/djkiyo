@@ -146,8 +146,10 @@
 .store-photo figcaption{padding-top:8px;font-size:12px;line-height:1.8}
 
 
-.jacket-switch{display:flex;gap:0;border-bottom:1px solid var(--line);margin-bottom:16px}
+.jacket-switch{display:flex;flex-wrap:wrap;gap:0;border-bottom:1px solid var(--line);margin-bottom:16px}
 .jacket-switch button{font:600 14px/1.35 sans-serif;padding:12px 15px;cursor:pointer;color:var(--muted);border:0;background:transparent;border-bottom:2px solid transparent}
+@media(max-width:430px){.jacket-switch button{flex:1 1 auto;padding-inline:5px;font-size:13px}}
+.jacket-switch button:disabled{opacity:.55;cursor:default}
 .jacket-switch button[aria-pressed="true"]{color:var(--ink);border-color:var(--accent)}
 .jacket-switch button:hover,.jacket-switch button:focus-visible{color:var(--accent)}
 .jacket-switch small{display:inline-block;color:var(--muted);font:400 13px Barlow,sans-serif;letter-spacing:.06em}

@@ -866,7 +866,8 @@ const fronts={
   ]
  }
 };
-fronts["healing-basics-2-fbcbbf85"]={"asset":"/assets/artwork-hires/healing-basics-2-black-f6f565e88603.jpg","sourceSize":[300,298],"frame":[291,291],"corners":[[5,4],[296,4],[296,295],[5,295]]};
+fronts["healing-basics-46ed1093-royal"]={"asset":"/assets/artwork-hires/healing-basics-1-royal-0549be2d74d4.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[257,239],[1527,226],[1719,1542],[92,1560]]};
+fronts["healing-basics-2-fbcbbf85-black"]={"asset":"/assets/artwork-hires/healing-basics-2-black-f6f565e88603.jpg","sourceSize":[300,298],"frame":[291,291],"corners":[[5,4],[296,4],[296,295],[5,295]]};
 fronts["healing-basics-2-fbcbbf85-royal"]={"asset":"/assets/artwork-hires/healing-basics-2-royal-834dd4fa.avif","sourceSize":[920,920],"frame":[1000,1000],"corners":[[141,106],[766,109],[888,747],[36,755]]};
 fronts["mix-6b92bb98"]={"asset":"/assets/artwork-hires/mix-6b92bb98-case-4fb8166fb80f.jpg","sourceSize":[1080,764],"frame":[890,566],"corners":[[94,107],[978,102],[984,662],[91,671]]};
 fronts["onsen-mix-2-cded8db3"]={"asset":"/assets/artwork-hires/onsen-mix-2-cded8db3-royal-807c8db144a5.png","sourceSize":[1222,1280],"frame":[1000,1000],"corners":[[118,134],[1088,128],[1168,1127],[52,1127]]};
@@ -895,7 +896,7 @@ fronts["beatstrumental-contemporary-vol-1-890a4631"]={"asset":"/assets/artwork-h
 fronts["boot-leggin-dj-kiyo-remixes-c276466d"]={"asset":"/assets/artwork-hires/boot-leggin-dj-kiyo-remixes-c276466d-royal-a69e635bc13d.jpg","sourceSize":[1800,1800],"frame":[1350,1200],"corners":[[242,279],[1573,238],[1746,1505],[84,1519]]};
 fronts["end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4"]={"asset":"/assets/artwork-hires/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-royal-5125452db16f.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[384,439],[1423,433],[1590,1517],[225,1521]]};
 fronts["headgear-b72e4a57"]={"asset":"/assets/artwork-hires/headgear-b72e4a57-royal-1a928340d557.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[257,211],[1497,212],[1723,1504],[65,1523]]};
-fronts["healing-basics-2-5-aae11b59"]={"asset":"/assets/artwork-hires/healing-basics-2-5-aae11b59-royal-5fd111781f07.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[276,229],[1528,244],[1728,1530],[126,1544]]};
+fronts["healing-basics-2-5-aae11b59-royal"]={"asset":"/assets/artwork-hires/healing-basics-2-5-aae11b59-royal-5fd111781f07.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[276,229],[1528,244],[1728,1530],[126,1544]]};
 fronts["healing-basics-4-5-9bb00519"]={"asset":"/assets/artwork-hires/healing-basics-4-5-9bb00519-royal-6516e9b271dc.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[356,411],[1478,407],[1619,1591],[257,1607]]};
 fronts["higher-level-vol-3-1cbb1e1d"]={"asset":"/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-royal-3ae169a1836a.jpg","sourceSize":[1800,1800],"frame":[1560,1000],"corners":[[208,368],[1601,368],[1625,1264],[198,1267]]};
 fronts["melting-body-music-vol-1-336fe7c3"]={"asset":"/assets/artwork-hires/melting-body-music-vol-1-336fe7c3-royal-fe181b92b111.jpg","sourceSize":[1800,1800],"frame":[1350,1200],"corners":[[283,273],[1515,271],[1662,1404],[144,1406]]};

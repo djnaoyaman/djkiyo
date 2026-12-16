@@ -12,7 +12,7 @@
       "year": 59,
       "unconfirmed": 13,
       "month": 6,
-      "estimated_range": 1
+      "estimated_from": 1
     },
     "reviews": 127,
     "withoutReview": 70
@@ -1435,24 +1435,22 @@
       ],
       "coverSource": "https://ameblo.jp/kmdepmd/entry-12792183691.html",
       "release": null,
-      "releasePrecision": "estimated_range",
+      "releasePrecision": "estimated_from",
       "releaseSource": null,
-      "releaseNote": "DJ Naoyamanの所蔵リストでは、非売品の欄に2009年とあります。epmdさんの見立ても2009年頃。一方、11曲目と12曲目を収めた原盤は、それぞれ2011年と2010年12月に出ています。レーベルが記す『4』の発売年は2012年。『3.5』の正確な配布日はわかっていません。",
+      "releaseNote": "11曲目に記録されているのは、Booker T. Jonesの「Down in Memphis」。この曲を収めた『The Road from Memphis』が2011年5月に発売されたため、市販音源を使ったと仮定して『3.5』の配布時期を推定しました。所蔵リストの2009年は当時の記録として残しています。",
       "review": true,
       "officialProductLinks": 0,
       "trackSource": "catalog_or_edition",
       "listeningCandidates": 2,
-      "releaseEstimate": [
-        2009,
-        2011
-      ],
-      "releaseLabel": "2009〜2011年頃（推定）",
+      "releaseEstimatedFrom": "2011-05",
+      "releaseLabel": "2011.5以降（推定）",
       "releaseSources": [
         "https://ameblo.jp/naoyaman/entry-11448565931.html",
         "https://ameblo.jp/kmdepmd/entry-12792183691.html",
         "https://bookert.com/music/the-road-from-memphis/",
         "https://brownoutmusic.bandcamp.com/album/aguilas-cobras-remixed-and-regrooved",
-        "https://royalcollective.stores.jp/items/5e3ead0094cf7b7b8574efc3"
+        "https://royalcollective.stores.jp/items/5e3ead0094cf7b7b8574efc3",
+        "https://music.apple.com/us/album/the-road-from-memphis-deluxe-edition/1485052804"
       ]
     },
     {

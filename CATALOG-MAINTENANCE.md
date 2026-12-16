@@ -102,4 +102,4 @@
 
 ### Healing Basics 3.5（2026-12-16）
 
-- Funky Jam Edition（ROYALTYMC35）のリリース時期は「2009〜2011年頃（推定）」。所蔵表の2009年、epmdさんの推定、11・12曲目の収録盤の発表時期、次作『4』の2012年を併記。発売日や配布年は未確定。KIYO_RELEASE_DATE_NOTES の estimatedYears と displayLabel を使い、2009年を並び順にのみ使用する。年代検索では2000年代・2010年代の両方に出す。確定した単年や datePublished として出力しない。所蔵記録、旧記事と曲順は残す。
+- Funky Jam Edition（ROYALTYMC35）のリリース時期は「2011.5以降（推定）」。所蔵表の2009年とepmdさんの推定は記録として残す。11曲目の Booker T. Jones「Down in Memphis」収録盤が2011年5月発売。市販盤を使ったとの仮定に基づく配布時期の目安。KIYO_RELEASE_DATE_NOTES の estimatedFrom は並び順に用い、表示は displayLabel とする。2010年代に分類し、発売日や datePublished に2011-05を転記しない。

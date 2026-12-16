@@ -1158,5 +1158,220 @@
         "artist": "Slum Village"
       }
     ]
+  },
+  "pillow-talk": {
+    "work": {
+      "id": "pillow-talk",
+      "slug": "pillow-talk",
+      "title": "Pillow Talk",
+      "artist": "DJ KIYO",
+      "label": "introducing! productions",
+      "catalogNumber": "FAMC-119",
+      "formats": [
+        "MIX CD"
+      ],
+      "series": "OTHER MIXES",
+      "yearBasis": "verified",
+      "yearDisplay": "2013",
+      "sortYear": 2013,
+      "decade": "2010s",
+      "releaseYear": 2013,
+      "releaseDate": "2013-09-11",
+      "releaseNote": "紙ジャケット仕様の完全限定盤。品番 FAMC-119、JAN 4935228133314。",
+      "recordType": "mix",
+      "editorialKind": "release_info",
+      "synopsis": "DJ Cam Quartetで始まり、DJ Cam Quartetで終わる。DJ KIYOがintroducing! productionsの音源から選んだ全21曲。2013年9月発売の紙ジャケット限定盤です。",
+      "tracks": [],
+      "tracklistComplete": true,
+      "trackCount": 21,
+      "recordings": [],
+      "tags": [],
+      "sourceAlbumLabel": null,
+      "sourceRows": [],
+      "sourceRowCount": 0,
+      "sourceYears": [],
+      "sources": [
+        {
+          "label": "introducing! ｜ 完全限定盤の仕様とジャケット",
+          "url": "https://introducing.thebase.in/items/104100"
+        },
+        {
+          "label": "CDJournal ｜ FAMC-119の発売日・全21曲の名義と曲順",
+          "url": "https://artist.cdjournal.com/d/pillow-talk/4113070340"
+        },
+        {
+          "label": "ディスクユニオン ｜ CDの曲順とJANコード",
+          "url": "https://diskunion.net/detail/1005294534"
+        },
+        {
+          "label": "楽天ブックス ｜ CDの総収録時間と各曲の時間",
+          "url": "https://books.rakuten.co.jp/rb/12369024/"
+        },
+        {
+          "label": "紙ジャケットの裏面 ｜ 曲目の印刷と写真（出品画像2枚目）",
+          "url": "https://jp.mercari.com/item/m70416543369"
+        }
+      ],
+      "editorNotes": [
+        {
+          "title": "ジャケットをひっくり返すと",
+          "text": "表に写っているのは、落ち葉がたまった無人のボウル。裏の曲目欄のすぐ横には「NO SKATEBOARDING OR BICYCLING」の看板が写っています。四年後の『Through The Seasons』の表では、スケートボードに乗った人の後ろを犬が走っています。",
+          "sourceUrl": "https://jp.mercari.com/item/m70416543369"
+        }
+      ],
+      "cover": "/assets/artwork-hires/pillow-talk-label-817ddcca4505.jpg",
+      "imageSourceName": "introducing!",
+      "imageSourceUrl": "https://introducing.thebase.in/items/104100",
+      "imageWidth": 1548,
+      "imageHeight": 1513,
+      "imageAlt": "Pillow Talkの表ジャケット。落ち葉の散るボウルと左側に並ぶ11の名義",
+      "publishedDuration": "69分53秒（商品情報）",
+      "durationNote": "楽天ブックスの総収録時間は69分53秒。曲別表記の合計は69分44秒で、9秒の差があります。実測値は未確認です。",
+      "labelShop": {
+        "name": "introducing!",
+        "url": "https://introducing.thebase.in/items/104100",
+        "label": "限定盤CD"
+      }
+    },
+    "source": "紙ジャケット裏面の記載をCDJournal、ディスクユニオンと照合",
+    "orderBasis": "catalog_cd",
+    "formatSource": "https://artist.cdjournal.com/d/pillow-talk/4113070340",
+    "formatLabel": "CDJournal",
+    "timeSource": "https://books.rakuten.co.jp/rb/12369024/",
+    "tracklistNote": "紙ジャケット裏面に印刷された順に、全21曲を掲載しています。曲ごとの時間は楽天ブックスの記載です。",
+    "reviewedOn": "2026-12-16",
+    "entryCount": 21,
+    "tracks": [
+      {
+        "number": 1,
+        "artist": "DJ Cam Quartet",
+        "title": "Do For Love",
+        "duration": "2:59"
+      },
+      {
+        "number": 2,
+        "artist": "Disco2",
+        "title": "Light In Darkness",
+        "duration": "2:35"
+      },
+      {
+        "number": 3,
+        "artist": "INO hidefumi",
+        "title": "Never can say goodbye",
+        "duration": "3:22"
+      },
+      {
+        "number": 4,
+        "artist": "Soul Village",
+        "title": "Everybody Loves The Sunshine",
+        "duration": "3:07"
+      },
+      {
+        "number": 5,
+        "artist": "Kenichiro Nishihara",
+        "title": "Inside Your Love",
+        "duration": "2:26"
+      },
+      {
+        "number": 6,
+        "artist": "Blazo",
+        "title": "The Influence",
+        "duration": "1:43"
+      },
+      {
+        "number": 7,
+        "artist": "Kenichiro Nishihara",
+        "title": "Yellow Summer",
+        "duration": "2:55"
+      },
+      {
+        "number": 8,
+        "artist": "Blazo",
+        "title": "Notes (Instrumental)",
+        "duration": "1:21"
+      },
+      {
+        "number": 9,
+        "artist": "DJ Cam Quartet",
+        "title": "Sweetest Pain",
+        "duration": "4:17"
+      },
+      {
+        "number": 10,
+        "artist": "DJ Cam Quartet",
+        "title": "Come Running To Me",
+        "duration": "3:35"
+      },
+      {
+        "number": 11,
+        "artist": "Soul Village",
+        "title": "Funkin' For Jamaica",
+        "duration": "3:29"
+      },
+      {
+        "number": 12,
+        "artist": "Disco2",
+        "title": "Butterfly",
+        "duration": "2:36"
+      },
+      {
+        "number": 13,
+        "artist": "Solea",
+        "title": "Go Minakushi",
+        "duration": "2:36"
+      },
+      {
+        "number": 14,
+        "artist": "YAMAAN",
+        "title": "Dawn",
+        "duration": "4:43"
+      },
+      {
+        "number": 15,
+        "artist": "YAMAAN",
+        "title": "Sea",
+        "duration": "5:06"
+      },
+      {
+        "number": 16,
+        "artist": "DJ Whitesmith",
+        "title": "Por",
+        "duration": "3:27"
+      },
+      {
+        "number": 17,
+        "artist": "[.que]",
+        "title": "early morning",
+        "duration": "2:13"
+      },
+      {
+        "number": 18,
+        "artist": "[.que]",
+        "title": "draw",
+        "duration": "4:11"
+      },
+      {
+        "number": 19,
+        "artist": "yutaka hirasaka",
+        "title": "絵葉書みたいな街の午後",
+        "duration": "4:43"
+      },
+      {
+        "number": 20,
+        "artist": "yutaka hirasaka",
+        "title": "a day.",
+        "duration": "3:19",
+        "entryNote": "裏面とCDJournalの表記は「a day.」。ディスクユニオンでは末尾のピリオドを省いた「a day」です。",
+        "creditSources": [
+          "https://diskunion.net/detail/1005294534"
+        ]
+      },
+      {
+        "number": 21,
+        "artist": "DJ Cam Quartet",
+        "title": "Funny (For Janet)",
+        "duration": "5:01"
+      }
+    ]
   }
 }

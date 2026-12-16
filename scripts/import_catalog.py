@@ -153,6 +153,7 @@ def series_for(title, related):
         return 'RELATED WORKS'
     t = title.upper()
     patterns = [
+        ('CLUTTER PACK', r'^CLUTTER\s+PACK\b'),
         ('NEO COMFORT', r'NEO\s+COMFORT'),
         ('HEALING BASICS', r'HEALING\s+BASICS'),
         ('MADNESS', r'\bMADNESS\b'),

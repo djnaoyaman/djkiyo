@@ -1,19 +1,19 @@
 {
   "scope": "公開データと版別追加レコードの棚卸し。画像の存在は来歴・版の最終確認を意味しない。資料を追加した場合のみ変更。",
   "summary": {
-    "works": 196,
+    "works": 197,
     "cover": {
-      "photo_or_original": 176,
+      "photo_or_original": 177,
       "missing": 10,
       "reference_reconstruction": 10
     },
     "release": {
-      "day": 116,
+      "day": 117,
       "year": 59,
       "unconfirmed": 15,
       "month": 6
     },
-    "reviews": 122,
+    "reviews": 123,
     "withoutReview": 74
   },
   "works": [
@@ -3493,7 +3493,7 @@
     {
       "id": "clutter-pack-volume-one-6a73fdab",
       "title": "CLUTTER PACK Volume One",
-      "series": "OTHER MIXES",
+      "series": "CLUTTER PACK",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
       "cover": "/assets/artwork/clutter-pack-volume-one-6a73fdab-4d045cb508e4.png",
@@ -3906,6 +3906,26 @@
       "review": true,
       "officialProductLinks": 2,
       "trackSource": "catalog_or_edition"
+    },
+    {
+      "id": "pillow-talk",
+      "title": "Pillow Talk",
+      "series": "OTHER MIXES",
+      "recordType": "mix",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/pillow-talk-label-817ddcca4505.jpg",
+      "pixels": [
+        1548,
+        1513
+      ],
+      "coverSource": "https://introducing.thebase.in/items/104100",
+      "release": "2013-09-11",
+      "releasePrecision": "day",
+      "releaseSource": "https://artist.cdjournal.com/d/pillow-talk/4113070340",
+      "releaseNote": "紙ジャケット仕様の完全限定盤。品番 FAMC-119、JAN 4935228133314。",
+      "review": true,
+      "officialProductLinks": 1,
+      "trackSource": "catalog_cd"
     }
   ]
 }

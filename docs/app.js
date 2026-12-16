@@ -292,8 +292,10 @@
   }
   function photoSection(m){
     const standard=`<div class="detail-cover">${artwork(m,{priority:true})}</div><p class="image-credit">${artworkCredit(m)}</p>`;
+    const extraInfo=highArtwork(m), extra=extraInfo?.additionalPhoto;
+    const extraView=extra?`<details class="store-photo"><summary>${e(extraInfo.additionalPhotoLabel || "ケースとカセットを並べた写真を見る")}</summary><figure><img src="${e(appUrl(extra))}" alt="${e(m.title)}　${e(extraInfo.additionalPhotoAlt || "ケースとカセット")}" loading="lazy" decoding="async"><figcaption>DJ Naoyaman提供写真　${external(appUrl(extra),'画像を原寸で開く','text-link')}${extraInfo.additionalPhotoSourceUrl?'　'+external(extraInfo.additionalPhotoSourceUrl,'公式商品情報','text-link'):''}</figcaption></figure></details>`:'';
     const other=window.KIYO_ARTWORK_FRONTS?.[m.photoView?.front];
-    if(!other)return standard+officialPhotograph(m);
+    if(!other)return standard+extraView+officialPhotograph(m);
     return `<div class="jacket-switch" role="group" aria-label="ジャケット写真を選ぶ">
       <button type="button" aria-pressed="true" aria-controls="cover-shop">黒文字</button>
       <button type="button" aria-pressed="false" aria-controls="cover-royal">公式写真 <small>920 px</small></button>
@@ -330,7 +332,7 @@
       <figcaption><span role="status"></span>${external(m.official[0].url,'公式商品ページを開く ↗','text-link')}</figcaption></figure></details>`;
   }
   function wireStorePhoto(){
-    const disclosure=document.querySelector('.store-photo');
+    const disclosure=document.querySelector('.store-photo [data-store-photo]')?.closest('details');
     if(!disclosure)return;
     disclosure.addEventListener('toggle',()=>{
       const img=disclosure.querySelector('img'), status=disclosure.querySelector('[role="status"]');

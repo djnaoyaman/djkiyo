@@ -111,35 +111,6 @@ const fronts={
    ]
   ]
  },
- "steps-3": {
-  "asset": "/assets/artwork-hires/steps-3-c2c651d43db1.webp",
-  "sourceSize": [
-   1258,
-   1280
-  ],
-  "frame": [
-   1000,
-   1000
-  ],
-  "corners": [
-   [
-    182,
-    166
-   ],
-   [
-    1101,
-    148
-   ],
-   [
-    1165,
-    1113
-   ],
-   [
-    138,
-    1121
-   ]
-  ]
- },
  "healing-basics-4-8384634f": {
   "asset": "/assets/artwork-hires/healing-basics-4-gold-reference.webp",
   "sourceSize": [
@@ -925,6 +896,8 @@ const fronts={
  }
 };
 fronts["healing-basics-2-fbcbbf85-royal"]={"asset":"/assets/artwork-hires/healing-basics-2-royal-834dd4fa.avif","sourceSize":[920,920],"frame":[1000,1000],"corners":[[141,106],[766,109],[888,747],[36,755]]};
+fronts["mix-6b92bb98"]={"asset":"/assets/artwork-hires/mix-6b92bb98-case-4fb8166fb80f.jpg","sourceSize":[1080,764],"frame":[890,566],"corners":[[94,107],[978,102],[984,662],[91,671]]};
+fronts["onsen-mix-2-cded8db3"]={"asset":"/assets/artwork-hires/onsen-mix-2-cded8db3-royal-807c8db144a5.png","sourceSize":[1222,1280],"frame":[1000,1000],"corners":[[118,134],[1088,128],[1168,1127],[52,1127]]};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

@@ -54,3 +54,5 @@
 - Moriocan Bootleg Mixは提供盤面写真（800×790px）と2013年7月14日「ALL STAR」フライヤー（1245×1734px）を掲載。当時のMAD BRIDGE/SKD MUSIC告知と一致。盤面はジャケット図案と区別し、イベントの80名限定表示をCD制作枚数と混同しない。
 - THEY COMEOUT FROM THEIR SPACEは提供画像（600×600px）を従来のディスクユニオン資料（200×200px）と照合し既定表示を更新。右端の小さな図柄を含む提供図案は無加工で保存し、旧画像も残す。
 - The Beatles Beatlogy（2010年CD版）は提供写真と同一図案の1800×1800px Royal Collective公式実物写真を採用。表示時に四隅を正面補正して撮影背景を除き、提供写真・従来画像も参照可能。
+- Night Shift - Keep In Music Project Vol.1（CD版）は提供写真と同一図案の1800×1800px Royal Collective公式実物写真を採用。表示時に四隅を正面補正して撮影背景を除き、提供写真・従来画像も参照可能。
+- THE BASISは提供画像（1000×1000px）を従来のWENOD資料（150×150px）と照合し既定表示を更新。外縁を含む提供図案は無加工で保存し、旧画像も残す。

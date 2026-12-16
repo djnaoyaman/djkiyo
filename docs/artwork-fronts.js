@@ -899,6 +899,7 @@ fronts["healing-basics-2-fbcbbf85-royal"]={"asset":"/assets/artwork-hires/healin
 fronts["mix-6b92bb98"]={"asset":"/assets/artwork-hires/mix-6b92bb98-case-4fb8166fb80f.jpg","sourceSize":[1080,764],"frame":[890,566],"corners":[[94,107],[978,102],[984,662],[91,671]]};
 fronts["onsen-mix-2-cded8db3"]={"asset":"/assets/artwork-hires/onsen-mix-2-cded8db3-royal-807c8db144a5.png","sourceSize":[1222,1280],"frame":[1000,1000],"corners":[[118,134],[1088,128],[1168,1127],[52,1127]]};
 fronts["the-beatles-beatlogy-78463b84"]={"asset":"/assets/artwork-hires/the-beatles-beatlogy-78463b84-royal-544d7dfc42df.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[269,310],[1526,322],[1745,1448],[77,1459]]};
+fronts["night-shift-keep-in-music-project-vol-1-d1681259"]={"asset":"/assets/artwork-hires/night-shift-keep-in-music-project-vol-1-d1681259-royal-cfc77a99ad37.jpg","sourceSize":[1800,1800],"frame":[1200,1200],"corners":[[270,194],[1536,194],[1713,1512],[117,1518]]};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

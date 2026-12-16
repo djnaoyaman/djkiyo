@@ -3,14 +3,14 @@
   "summary": {
     "works": 197,
     "cover": {
-      "photo_or_original": 177,
-      "missing": 8,
+      "photo_or_original": 178,
+      "missing": 7,
       "reference_reconstruction": 12
     },
     "release": {
-      "day": 117,
+      "day": 118,
       "year": 59,
-      "unconfirmed": 15,
+      "unconfirmed": 14,
       "month": 6
     },
     "reviews": 127,
@@ -181,20 +181,23 @@
     },
     {
       "id": "cristmas-ep-9a6c1ea3",
-      "title": "Cristmas EP",
+      "title": "Christmas Tree EP",
       "series": "RELATED WORKS",
       "recordType": "related",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
-      "release": null,
-      "releasePrecision": "unconfirmed",
-      "releaseSource": null,
-      "releaseNote": "掲載年はDJ Naoyamanの所蔵リストに記された年です。正式な発売日・版・フォーマットは確認後に追加します。",
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/dulo-christmas-tree-ep-fbd2c6387f5e.jpg",
+      "pixels": [
+        700,
+        700
+      ],
+      "coverSource": "https://ameblo.jp/kmdepmd/entry-12337074449.html",
+      "release": "2017-12-12",
+      "releasePrecision": "day",
+      "releaseSource": "https://ameblo.jp/kmdepmd/entry-12337074449.html",
+      "releaseNote": "epmdさんが掲載した配信画面のリリース日。記事の投稿日とは分けています。",
       "review": false,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "digital_listing_and_catalog"
     },
     {
       "id": "da-cypher-a7230316",

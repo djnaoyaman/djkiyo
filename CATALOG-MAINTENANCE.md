@@ -56,3 +56,4 @@
 - The Beatles Beatlogy（2010年CD版）は提供写真と同一図案の1800×1800px Royal Collective公式実物写真を採用。表示時に四隅を正面補正して撮影背景を除き、提供写真・従来画像も参照可能。
 - Night Shift - Keep In Music Project Vol.1（CD版）は提供写真と同一図案の1800×1800px Royal Collective公式実物写真を採用。表示時に四隅を正面補正して撮影背景を除き、提供写真・従来画像も参照可能。
 - THE BASISは提供画像（1000×1000px）を従来のWENOD資料（150×150px）と照合し既定表示を更新。外縁を含む提供図案は無加工で保存し、旧画像も残す。
+- 90’s Heritage Pt.Ⅱ（CD版）は提供写真と同一図案の1800×1800px Royal Collective公式実物写真を採用。表示時に四隅を正面補正して撮影背景を除き、提供写真・従来画像も参照可能。

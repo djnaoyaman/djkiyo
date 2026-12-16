@@ -13,8 +13,8 @@
       "unconfirmed": 15,
       "month": 6
     },
-    "reviews": 123,
-    "withoutReview": 74
+    "reviews": 124,
+    "withoutReview": 73
   },
   "works": [
     {
@@ -1048,19 +1048,19 @@
       "series": "OTHER MIXES",
       "recordType": "mix",
       "coverStatus": "photo_or_original",
-      "cover": "/assets/artwork/it-s-a-new-standard-of-the-underground-a6fb755f-e02a01e2da63.webp",
+      "cover": "/assets/artwork-hires/up-above-booklet-33d783b35f0f.jpg",
       "pixels": [
-        130,
-        130
+        1200,
+        900
       ],
-      "coverSource": "https://diskunion.net/detail/1000632137",
-      "release": "2005-11-24",
+      "coverSource": "https://auctions.yahoo.co.jp/jp/auction/n1013866564",
+      "release": "2005-11-26",
       "releasePrecision": "day",
-      "releaseSource": "https://diskunion.net/detail/1000632137",
-      "releaseNote": "ディスクユニオン掲載のCD版",
-      "review": false,
+      "releaseSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/up-above-back-fef8f0277345.jpg",
+      "releaseNote": "OTCD-2099の裏面に「05.11.26」と印刷。タワーレコードの発売日と一致。ディスクユニオンの掲載日は11月24日です。",
+      "review": true,
       "officialProductLinks": 0,
-      "trackSource": "catalog_or_edition"
+      "trackSource": "catalog_cd"
     },
     {
       "id": "my-keys-18d8264c",

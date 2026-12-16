@@ -1373,5 +1373,297 @@
         "duration": "5:01"
       }
     ]
+  },
+  "it-s-a-new-standard-of-the-underground-a6fb755f": {
+    "source": "CDの裏ジャケットと所蔵リストの29項目を照合",
+    "orderBasis": "catalog_cd",
+    "formatSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/up-above-back-fef8f0277345.jpg",
+    "formatLabel": "CD裏ジャケット",
+    "tracklistNote": "CDの裏ジャケットにある番号順です。名義や曲名が所蔵リストと違う場合は、各曲を開くと元の表記を読めます。",
+    "reviewedOn": "2026-12-16",
+    "entryCount": 29,
+    "tracks": [
+      {
+        "number": 1,
+        "artist": "Mum's The Word",
+        "title": "Intro / Constant Evolution (Inst.)",
+        "sourceRow": 623,
+        "sourceTitle": "Intro",
+        "sourceArtist": "Mum's The Word"
+      },
+      {
+        "number": 2,
+        "artist": "LMNO",
+        "title": "Hit",
+        "sourceRow": 624,
+        "sourceTitle": "Hit",
+        "sourceArtist": "LMNO Of Visionaries"
+      },
+      {
+        "number": 3,
+        "artist": "Jay Dee",
+        "title": "Move",
+        "sourceRow": 625,
+        "sourceTitle": "Move",
+        "sourceArtist": "J Dilla",
+        "entryNote": "所蔵リストではJ Dilla。裏面の名義はJay Deeです。",
+        "creditSources": [
+          "https://diskunion.net/detail/1000632137"
+        ]
+      },
+      {
+        "number": 4,
+        "artist": "Declaime",
+        "title": "Signs (Inst.)",
+        "sourceRow": 626,
+        "sourceTitle": "Signs",
+        "sourceArtist": "Declaime",
+        "entryNote": "販売店の曲目に「Dearest Desiree」とある箇所。CD裏面と所蔵リストの「Signs」を採用しました。",
+        "creditSources": [
+          "https://diskunion.net/detail/1000632137"
+        ]
+      },
+      {
+        "number": 5,
+        "artist": "Living Legends",
+        "title": "Brand New",
+        "sourceRow": 627,
+        "sourceTitle": "Brand New",
+        "sourceArtist": "Living Legends"
+      },
+      {
+        "number": 6,
+        "artist": "Kev Brown",
+        "title": "Work In Progress",
+        "sourceRow": 628,
+        "sourceTitle": "Work In Progress",
+        "sourceArtist": "Kev Brown"
+      },
+      {
+        "number": 7,
+        "artist": "Kankick",
+        "title": "Hashish Hop",
+        "sourceRow": 629,
+        "sourceTitle": "Hashish Hop",
+        "sourceArtist": "Kan Kick"
+      },
+      {
+        "number": 8,
+        "artist": "Community Service",
+        "title": "Don't Snooze",
+        "sourceRow": 630,
+        "sourceTitle": "Don't Snooze",
+        "sourceArtist": "Community Service"
+      },
+      {
+        "number": 9,
+        "artist": "CMA",
+        "title": "Tactics",
+        "sourceRow": 631,
+        "sourceTitle": "Tactics",
+        "sourceArtist": "DJ KIYO",
+        "entryNote": "CMAはThe GrouchとLuckyiamのユニット。「Windows」のB面にはこの曲の複数のバージョンがあります。",
+        "creditSources": [
+          "https://thegrouch.bandcamp.com/music",
+          "https://diskunion.net/detail/1000205233"
+        ]
+      },
+      {
+        "number": 10,
+        "artist": "The Grouch & Eligh",
+        "title": "Picture This",
+        "sourceRow": 632,
+        "sourceTitle": "Picture This",
+        "sourceArtist": "The Grouch & Eligh"
+      },
+      {
+        "number": 11,
+        "artist": "Kombo feat. Grap Luva",
+        "title": "Time 4 New Horizon",
+        "sourceRow": 633,
+        "sourceTitle": "New Horizon",
+        "sourceArtist": "KENBO"
+      },
+      {
+        "number": 12,
+        "artist": "Kankick",
+        "title": "Untitled 3",
+        "sourceRow": 634,
+        "sourceTitle": "UNTITLED 3",
+        "sourceArtist": "Kan Kick"
+      },
+      {
+        "number": 13,
+        "artist": "Kool G Rap feat. Ma Barker",
+        "title": "Bout That (D-Smooth Remix)",
+        "sourceRow": 635,
+        "sourceTitle": "Bout That",
+        "sourceArtist": "Kool G. Rap",
+        "entryNote": "裏面にD-Smooth Remixと明記。",
+        "creditSources": [
+          "https://jp.mercari.com/item/m25405973210"
+        ]
+      },
+      {
+        "number": 14,
+        "artist": "Visionaries",
+        "title": "Blessing",
+        "sourceRow": 636,
+        "sourceTitle": "Blessings",
+        "sourceArtist": "The Visionaries"
+      },
+      {
+        "number": 15,
+        "artist": "Visionaries feat. DJ Melo D",
+        "title": "Lacerations",
+        "sourceRow": 637,
+        "sourceTitle": "Lacerations",
+        "sourceArtist": "DJ Rhettmatic"
+      },
+      {
+        "number": 16,
+        "artist": "Visionaries",
+        "title": "Sight For Sore Eyes",
+        "sourceRow": 638,
+        "sourceTitle": "Sight For Sore Eyes",
+        "sourceArtist": "The Visionaries"
+      },
+      {
+        "number": 17,
+        "artist": "Living Legends",
+        "title": "Blast Your Radio",
+        "sourceRow": 639,
+        "sourceTitle": "Blast Your Radio",
+        "sourceArtist": "Living Legends"
+      },
+      {
+        "number": 18,
+        "artist": "Kankick",
+        "title": "Kan, Logic, Biz, Kan",
+        "sourceRow": 640,
+        "sourceTitle": "Kan,Logic,Biz,Kan",
+        "sourceArtist": "Kankick"
+      },
+      {
+        "number": 19,
+        "artist": "Royce Da 5'9\", Common & Chino XL",
+        "title": "Enough Beef",
+        "sourceRow": 641,
+        "sourceTitle": "Enough Bed",
+        "sourceArtist": "DJ Premier",
+        "entryNote": "裏面にはRoyce Da 5'9\"、Common、Chino XLの3名が並びます。",
+        "creditSources": [
+          "https://jp.mercari.com/item/m25405973210"
+        ]
+      },
+      {
+        "number": 20,
+        "artist": "Double Edge",
+        "title": "Larger Than Life (Inst.)",
+        "sourceRow": 642,
+        "sourceTitle": "Larger Than Life",
+        "sourceArtist": "Double Edge"
+      },
+      {
+        "number": 21,
+        "artist": "Tre Hardson",
+        "title": "Ayomyman",
+        "sourceRow": 643,
+        "sourceTitle": "Ayomyman",
+        "sourceArtist": "Tre Hardson"
+      },
+      {
+        "number": 22,
+        "artist": "Living Legends",
+        "title": "Even Though",
+        "sourceRow": 644,
+        "sourceTitle": "Even Though",
+        "sourceArtist": "Living Legends"
+      },
+      {
+        "number": 23,
+        "artist": "DJ Roddy Rod feat. Cy Young & Kev Brown",
+        "title": "Take Notice",
+        "sourceRow": 645,
+        "sourceTitle": "Take Notice",
+        "sourceArtist": "DJ Roddy Rod"
+      },
+      {
+        "number": 24,
+        "artist": "LMNO",
+        "title": "Thankster Boogie",
+        "sourceRow": 646,
+        "sourceTitle": "Thankster Boogie",
+        "sourceArtist": "LMNO"
+      },
+      {
+        "number": 25,
+        "artist": "2Mex",
+        "title": "It's All 4 You",
+        "sourceRow": 647,
+        "sourceTitle": "It's All 4 You",
+        "sourceArtist": "2Mex"
+      },
+      {
+        "number": 26,
+        "artist": "Que D",
+        "title": "Serious",
+        "sourceRow": 648,
+        "sourceTitle": "Serious",
+        "sourceArtist": "Que D"
+      },
+      {
+        "number": 27,
+        "artist": "Living Legends",
+        "title": "Never Fallin'",
+        "sourceRow": 649,
+        "sourceTitle": "Never Fallin'",
+        "sourceArtist": "Living Legends"
+      },
+      {
+        "number": 28,
+        "artist": "DJ Nu-Mark & Pomo",
+        "title": "Imagine",
+        "sourceRow": 650,
+        "sourceTitle": "Imagine",
+        "sourceArtist": "DJ Nu-Mark & Pomo"
+      },
+      {
+        "number": 29,
+        "artist": "Visionaries",
+        "title": "Outro / If You Can't Say Love (Inst.)",
+        "sourceRow": 651,
+        "sourceTitle": "Outro",
+        "sourceArtist": "The Visionaries"
+      }
+    ],
+    "release": {
+      "tracklistComplete": true,
+      "formats": [
+        "CD",
+        "DVD"
+      ],
+      "label": "OCTAVE / ROYALTY PRODUCTION",
+      "catalogNumber": "OTCD-2099",
+      "editorialKind": "release_info",
+      "sources": [
+        {
+          "label": "OTCD-2099 ｜ ブックレットと裏面の出品写真",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/n1013866564"
+        },
+        {
+          "label": "別の個体で帯、CD、DVDを確認 ｜ メルカリ",
+          "url": "https://jp.mercari.com/item/m25405973210"
+        },
+        {
+          "label": "タワーレコード ｜ OTCD-2099の発売日とレーベル",
+          "url": "https://tower.jp/artist/413630"
+        },
+        {
+          "label": "ディスクユニオン ｜ CDの販売記録と曲名の違い",
+          "url": "https://diskunion.net/detail/1000632137"
+        }
+      ]
+    }
   }
 }

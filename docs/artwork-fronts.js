@@ -921,6 +921,8 @@ fronts["through-the-seasons-be87a8d3"]={"asset":"/assets/artwork-hires/through-t
 fronts["statik-selektah-trademarksound-series-vol-6-a81e78c6"]={"asset":"/assets/artwork-hires/statik-6-front-b7571f85474d.png","sourceSize":[1184,1280],"frame":[1000,1000],"corners":[[157,175],[1045,166],[1128,1107],[74,1108]]};
 fronts["statik-selektah-trademarksound-series-vol-6-a81e78c6-back"]={"asset":"/assets/artwork-hires/statik-6-back-965d266265fe.png","sourceSize":[1800,1800],"frame":[1500,1500],"corners":[[241,220],[1534,215],[1741,1563],[34,1571]]};
 fronts["pillow-talk-sleeve"]={"asset":"/assets/artwork-hires/pillow-talk-sleeve-a56e493da9de.jpeg","sourceSize":[1080,1036],"frame":[1548,1513],"corners":[[58,18],[1018,2],[1071,990],[27,991]]};
+fronts["it-s-a-new-standard-of-the-underground-a6fb755f"]={"asset":"/assets/artwork-hires/up-above-booklet-33d783b35f0f.jpg","sourceSize":[1200,900],"corners":[[296,100],[1007,95],[1006,813],[289,796]],"frame":[714,702]};
+fronts["it-s-a-new-standard-of-the-underground-a6fb755f-back"]={"asset":"/assets/artwork-hires/up-above-back-fef8f0277345.jpg","sourceSize":[1200,900],"corners":[[207,76],[1037,77],[1039,802],[177,777]],"frame":[846,720]};
 for (const front of Object.values(fronts)) front.transform=projectJacket(front);
 window.KIYO_ARTWORK_FRONTS=fronts;
 })();

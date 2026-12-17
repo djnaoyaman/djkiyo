@@ -9,8 +9,9 @@
       return response.ok ? await response.json() : {};
     } catch { return {}; } // The original catalog remains available.
   };
-  const [editions, collectionEditions, updates] = await Promise.all([
-    readEditions('cassette-editions.json'), readEditions('collection-editions.json'), readEditions('catalog-updates.json')
+  const [editions, collectionEditions, updates, imageDescriptions] = await Promise.all([
+    readEditions('cassette-editions.json'), readEditions('collection-editions.json'), readEditions('catalog-updates.json'),
+    readEditions('image-descriptions.json')
   ]);
   const catalogIds = new Set(sourceMixes.map(m=>m.id));
   const additionalMixes = [...Object.entries(editions), ...Object.entries(collectionEditions), ...Object.entries(updates.works||{})].flatMap(([id,edition]) =>
@@ -179,27 +180,50 @@
   const external = (url,label,cls='small-link') => url ? `<a class="${cls}" href="${e(url)}" target="_blank" rel="noopener noreferrer">${label}<span class="visually-hidden">（別のタブで開く）</span></a>` : `<span>${label}</span>`;
   const icon = name => ({search:'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>',grid:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>',list:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></svg>',menu:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>'})[name] || '';
   const highArtwork = m => window.KIYO_ARTWORK?.[m.id];
+  // Keep the artist credit and title separate from the description of this particular scan.
+  function imageSubject(m) {
+    const title='『'+m.title+'』';
+    if (/DJ KIYO/i.test(m.title)) return title;
+    if (m.artist==='HIFANA') return 'HIFANA'+title+'（DJ KIYO参加）';
+    if (m.id.startsWith('five-blunt-burning-')) return title+'（DJ KIYOは第2巻A面を担当）';
+    if (m.artist==='The Boot Conductor' && m.title.startsWith(m.artist)) return title+'（DJ KIYO）';
+    const credit=m.artist||'DJ KIYO';
+    return credit+(/DJ KIYO/i.test(credit)?'':'（DJ KIYO）')+title;
+  }
+  function imageCaption(m,src,role='covers',fallback='ジャケット') {
+    const art=highArtwork(m);
+    const description=imageDescriptions[role]?.[src] || fallback;
+    const restored=role==='covers' && art?.kind==='reconstruction';
+    return imageSubject(m)+(restored?'（参考復元）':'')+'　'+description;
+  }
+  function imageLink(m,src,label) {
+    const note=imageDescriptions.linked?.[src];
+    const hint=note?'<span class="visually-hidden">　'+e(imageSubject(m)+'　'+note)+'</span>':'';
+    return external(appUrl(src),e(label)+hint,'artwork-zoom');
+  }
   function artwork(m,opts={}) {
     const hi = highArtwork(m);
+    const caption=opts.caption || imageCaption(m,hi?.cover || m.cover);
+    const alt=e(caption);
     if(hi?.studioPanel){
-      return `<span class="studio-jacket studio-photo"><img src="${e(appUrl(hi.cover))}" style="clip-path:polygon(${e(hi.studioPanel)})" alt="${opts.decorative?'':e(m.title+'の実物写真（白い台紙で表示）')}" width="${hi.width}" height="${hi.height}" ${opts.priority?'fetchpriority="high"':'loading="lazy"'}></span>`;
+      return `<span class="studio-jacket studio-photo"><img src="${e(appUrl(hi.cover))}" style="clip-path:polygon(${e(hi.studioPanel)})" alt="${alt}" width="${hi.width}" height="${hi.height}" ${opts.priority?'fetchpriority="high"':'loading="lazy"'}></span>`;
     }
     if(hi?.studioRestoration){
-      return `<span class="studio-jacket" data-studio-key="${e(m.id)}"><img src="${e(appUrl(hi.cover))}" alt="${opts.decorative?'':e(m.title+'の実物画像に基づく復元表示')}" width="${hi.width}" height="${hi.height}" ${opts.priority?'fetchpriority="high"':'loading="lazy"'}></span>`;
+      return `<span class="studio-jacket" data-studio-key="${e(m.id)}"><img src="${e(appUrl(hi.cover))}" alt="${alt}" width="${hi.width}" height="${hi.height}" ${opts.priority?'fetchpriority="high"':'loading="lazy"'}></span>`;
     }
     const tape = (hi?.artworkFormat === 'Cassette' || (m.formats?.includes('Cassette') && !m.formats.includes('CD'))) ? ' data-tape-jacket' : '';
     const front=window.KIYO_ARTWORK_FRONTS?.[m.id];
     if(front){
       const [w,h]=front.sourceSize.map(Number);
       const [fw,fh]=front.frame||[1000,1000];
-      return `<span class="front-on" data-art-key="${e(m.id)}" data-frame-width="${fw}" style="aspect-ratio:${fw}/${fh};--fit-width:${Math.min(100,100*fw/fh)}%"><img src="${e(appUrl(front.asset))}" alt="${opts.decorative?'':e(front.alt || m.title+'のジャケット（正面補正）')}" width="${w}" height="${h}" style="width:${w}px;height:${h}px;transform:scale(var(--front-scale,0)) matrix3d(${e(front.transform)})" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}></span>`;
+      return `<span class="front-on" data-art-key="${e(m.id)}" data-frame-width="${fw}" style="aspect-ratio:${fw}/${fh};--fit-width:${Math.min(100,100*fw/fh)}%"><img src="${e(appUrl(front.asset))}" alt="${alt}" width="${w}" height="${h}" style="width:${w}px;height:${h}px;transform:scale(var(--front-scale,0)) matrix3d(${e(front.transform)})" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}></span>`;
     }
 
     const widths=hi?.preview && !opts.priority
       ? ` srcset="${e(appUrl(hi.preview))} 640w, ${e(appUrl(hi.cover))} ${Number(hi.width)}w" sizes="${opts.decorative?'(max-width: 600px) 68vw, (min-width: 1390px) 500px, 36vw':'(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 25vw'}"`
       : '';
-    if(hi) return `<img${tape} src="${e(appUrl(hi.cover))}"${widths} alt="${opts.decorative?'':e(hi.alt || m.title+'の'+(hi.showEdition?hi.edition:hi.kind==='reconstruction'?'ジャケット参考画像':'ジャケット'))}" width="${Number(hi.width)}" height="${Number(hi.height)}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
-    if(m.cover) return `<img${tape} src="${e(appUrl(m.cover))}" alt="${opts.decorative?'':e(m.imageAlt || m.title+'のジャケット')}" width="${m.imageWidth || 600}" height="${m.imageHeight || 600}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
+    if(hi) return `<img${tape} src="${e(appUrl(hi.cover))}"${widths} alt="${alt}" width="${Number(hi.width)}" height="${Number(hi.height)}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
+    if(m.cover) return `<img${tape} src="${e(appUrl(m.cover))}" alt="${alt}" width="${m.imageWidth || 600}" height="${m.imageHeight || 600}" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}>`;
     const hue = [...m.id].reduce((n,c)=>n+c.charCodeAt(0),0) % 75 + 20;
     return `<div class="catalog-sleeve" style="--sleeve-hue:${hue}" ${opts.decorative?'aria-hidden="true"':'role="img" aria-label="'+e(m.title)+' — ジャケット未確認"'}><span class="sleeve-top">ジャケット未確認</span><strong>${e(m.title)}</strong><span class="sleeve-bottom"><span>NO. ${String(m.sourceAlbumOrdinal || MIXES.indexOf(m)+1).padStart(3,'0')}</span><span>DJ KIYO</span></span></div>`;
   }
@@ -507,7 +531,7 @@
     }
     const back = m.cassetteEdition?.backArtwork;
     const backSrc = back ? (back.largeSrc || back.src) : null;
-    const backPhoto = back ? `<figure class="cassette-back"><a href="${e(appUrl(backSrc))}"><img src="${e(appUrl(backSrc))}" width="${Number(back.largeWidth || back.width)}" height="${Number(back.largeHeight || back.height)}" loading="lazy" alt="${e(back.alt)}"></a><figcaption>${e(back.caption)}${back.largeSrc ? `　<a href="${e(appUrl(back.src))}">元写真を見る</a>` : ''}</figcaption></figure>` : '';
+    const backPhoto = back ? `<figure class="cassette-back"><a href="${e(appUrl(backSrc))}"><img src="${e(appUrl(backSrc))}" width="${Number(back.largeWidth || back.width)}" height="${Number(back.largeHeight || back.height)}" loading="lazy" alt="${e(imageCaption(m,backSrc,'photos',back.alt))}"></a><figcaption>${e(back.caption)}${back.largeSrc ? `　${imageLink(m,back.src,'元写真を見る')}` : ''}</figcaption></figure>` : '';
     return `<section class="detail-section" id="tracklist">${body}${m.tracks.length?'':listenerEvidence(m)}${collectionTrackNotes(m)}${provisionalList(m)}${backPhoto}</section>`;
   }
   function recordings(m){if(!m.recordings?.length)return '';const labels={mix_side_recording:'面の録音',mix_part_recording:'区間の録音',full_mix_recording:'ミックス全編',unidentified_recording:'音源の区分未確認'};return `<section class="detail-section" id="recordings"><div class="section-title-line"><h2>RECORDING LOG</h2><span class="track-total">${m.recordings.length} FILES</span></div><p class="section-description">元リストにある音源ファイルの記録です。A面・B面、全編、別バージョンのファイルを個別楽曲の数に含めていません。Remasterなどの表記は元ファイル名に基づきます。</p><ol class="recording-list">${m.recordings.map(r=>`<li><span class="recording-kind">${e(labels[r.kind] || '音源記録')}</span><h3>${e(r.title)}</h3><p>${e(r.artist || '担当者未確認')}${r.duration?' · '+e(r.duration):''}</p><small>元リスト ${r.sourceRow} 行目${r.variantLabels?.length?' · '+e(r.variantLabels.join(' / ')):''}</small></li>`).join('')}</ol></section>`;}
@@ -517,15 +541,16 @@
     const zoom=external(appUrl(enlarged), '画像を原寸で開く','artwork-zoom');
     if(m.artworkReferenceOnly) return `カセット版 · ${external(m.imageSourceUrl,'版の資料（Discogs）','')}<br>${zoom}`;
     if(!hi) return `画像出典　${external(m.imageSourceUrl,e(m.imageSourceName || '掲載資料'),'')}${m.artworkCredit?' ／ Artwork by '+e(m.artworkCredit):''}${m.artworkEdition?'<br>掲載画像　'+e(m.artworkEdition):''}<br>${zoom}`;
+    if(hi.ownerSupplied) return `画像提供　${e(hi.sourceName)}　${zoom}`;
     if(hi.boxSources)return `3本組ボックス　外箱（参考復元）　${zoom}`;
     if(hi.pairedCovers)return `${e(hi.sourceName)}　${external(appUrl(enlarged),'原画像を開く（'+hi.width+'×'+hi.height+'）','artwork-zoom')}`;
     if(hi.referenceViews && hi.artworkFormat==='Cassette') return `カセット版の参考復元　${zoom}`;
     if(hi.referenceViews && hi.kind==='reconstruction' && hi.alt) return `AIによる参考復元　${zoom}`;
-    if(hi.referenceViews) return `実物資料をもとにした参考復元　${zoom}${hi.previous?'　'+external(hi.previousSourceUrl,'旧掲載元','text-link')+'　'+external(appUrl(hi.previous),'旧画像','artwork-zoom'):''}`;
-    if(hi.studioRestoration) return `実物写真をもとに共通図案と配色を復元し、白い台紙で表示しています。色は写真からの推定です。<br>${external(hi.sourceUrl,'この版の画像出典','')}　${external(appUrl(hi.referencePhoto||hi.cover),'復元前の実物画像を見る','artwork-zoom')}<br>${external(hi.studioRestoration.maskSource,'共通図案の実物資料','')}`;
+    if(hi.referenceViews) return `実物資料をもとにした参考復元　${zoom}${hi.previous?'　'+external(hi.previousSourceUrl,'旧掲載元','text-link')+'　'+imageLink(m,hi.previous,'旧画像'):''}`;
+    if(hi.studioRestoration) return `実物写真をもとに共通図案と配色を復元し、白い台紙で表示しています。色は写真からの推定です。<br>${external(hi.sourceUrl,'この版の画像出典','')}　${imageLink(m,hi.referencePhoto||hi.cover,'復元前の実物画像を見る')}<br>${external(hi.studioRestoration.maskSource,'共通図案の実物資料','')}`;
     const edition=hi.kind==='reconstruction'&&!hi.showEdition?'':e(hi.edition)+'<br>';
-    if(hi.kind==='photograph') return `${e(hi.edition)}<br>元写真　${external(hi.sourceUrl,e(hi.sourceName),'')}　${zoom}${hi.referencePhoto?'　'+external(appUrl(hi.referencePhoto),e(hi.referencePhotoLabel || '元の写真を見る'),'artwork-zoom'):''}`;
-    const original=hi.referencePhoto||hi.previous ? external(appUrl(hi.referencePhoto || hi.previous), hi.referencePhoto?e(hi.referencePhotoLabel || '元の写真を見る'):'従来の画像を見る','artwork-zoom') : '';
+    if(hi.kind==='photograph') return `${e(hi.edition)}<br>元写真　${external(hi.sourceUrl,e(hi.sourceName),'')}　${zoom}${hi.referencePhoto?'　'+imageLink(m,hi.referencePhoto,hi.referencePhotoLabel || '元の写真を見る'):''}`;
+    const original=hi.referencePhoto||hi.previous ? imageLink(m,hi.referencePhoto || hi.previous,hi.referencePhoto?(hi.referencePhotoLabel || '元の写真を見る'):'従来の画像を見る') : '';
     const credit=e(hi.credit || m.artworkCredit || "");
     const status=hi.kind==='detail'?'実物写真からジャケット部分を抜粋。<br>':'';
     return `${status}${edition}${hi.showEdition?'版の資料':hi.kind==='reconstruction'?'参照写真':'画像出典'}　${external(hi.sourceUrl,e(hi.sourceName || (hi.sourceUrl.includes('discogs.com')?'Discogs':'Royal Collective')),'')}${credit?' ／ Artwork by '+credit:''}<br>${zoom}　${original}`;
@@ -533,14 +558,15 @@
   function photoSection(m){
     const standard=`<div class="detail-cover">${artwork(m,{priority:true})}</div><p class="image-credit">${artworkCredit(m)}</p>`;
     const extraInfo=highArtwork(m), extra=extraInfo?.additionalPhoto;
-    const extraView=extra?`<details class="store-photo"><summary>${e(extraInfo.additionalPhotoLabel || "ケースとカセットを並べた写真を見る")}</summary><figure><img src="${e(appUrl(extra))}" alt="${e(m.title)}　${e(extraInfo.additionalPhotoAlt || "ケースとカセット")}" loading="lazy" decoding="async"><figcaption>${e(extraInfo.additionalPhotoCredit || "DJ Naoyaman提供写真")}　${external(appUrl(extra),'画像を原寸で開く','text-link')}${extraInfo.additionalPhotoSourceUrl?'　'+external(extraInfo.additionalPhotoSourceUrl,e(extraInfo.additionalPhotoSourceLabel || '公式商品情報'),'text-link'):''}${extraInfo.additionalPhotoCaption?'<p>'+e(extraInfo.additionalPhotoCaption)+'</p>':''}</figcaption></figure></details>`:'';
+    const extraView=extra?`<details class="store-photo"><summary>${e(extraInfo.additionalPhotoLabel || "ケースとカセットを並べた写真を見る")}</summary><figure><img src="${e(appUrl(extra))}" alt="${e(imageCaption(m,extra,'photos',extraInfo.additionalPhotoAlt || 'ケースとカセット'))}" loading="lazy" decoding="async"><figcaption>${e(extraInfo.additionalPhotoCredit || "DJ Naoyaman提供写真")}　${external(appUrl(extra),'画像を原寸で開く','text-link')}${extraInfo.additionalPhotoSourceUrl?'　'+external(extraInfo.additionalPhotoSourceUrl,e(extraInfo.additionalPhotoSourceLabel || '公式商品情報'),'text-link'):''}${extraInfo.additionalPhotoCaption?'<p>'+e(extraInfo.additionalPhotoCaption)+'</p>':''}</figcaption></figure></details>`:'';
     const views=extraInfo?.photoViews || extraInfo?.referenceViews;
-    const archiveLink=extraInfo?.archivedPhoto ? external(appUrl(extraInfo.archivedPhoto),'以前の掲載画像を見る','artwork-zoom') : '';
+    const archiveLink=extraInfo?.archivedPhoto ? imageLink(m,extraInfo.archivedPhoto,'以前の掲載画像を見る') : '';
     if(!views?.length)return standard+extraView+officialPhotograph(m);
     const items=[{key:'reference',label:extraInfo.primaryLabel || (extraInfo.photoViews?'表ジャケット':'参考復元')}, ...views];
+    const viewCaption=v=>imageCaption(m,v.asset,'photos',v.label);
     const preview=i=>extraInfo.pairedCovers
-      ? `<img src="${e(appUrl(i ? items[i].asset : extraInfo.cover))}" alt="" width="48" height="48">` : '';
-    const sourceSet=extraInfo.boxSources ? `<details class="store-photo box-evidence"><summary>実物写真を見る（${extraInfo.boxSources.length}点）</summary>${extraInfo.boxSources.map(v=>`<figure><a href="${e(appUrl(v.asset))}" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="${e(appUrl(v.asset))}" width="${v.width}" height="${v.height}" alt="${e(v.label)}の実物写真"></a><figcaption>${e(v.label)}　DJ Naoyaman 提供</figcaption></figure>`).join('')}</details>${extraView}` : extraView;
+      ? `<img src="${e(appUrl(i ? items[i].asset : extraInfo.cover))}" alt="${e(i?viewCaption(items[i]):imageCaption(m,extraInfo.cover))}" aria-hidden="true" width="48" height="48">` : '';
+    const sourceSet=extraInfo.boxSources ? `<details class="store-photo box-evidence"><summary>実物写真を見る（${extraInfo.boxSources.length}点）</summary>${extraInfo.boxSources.map(v=>`<figure><a href="${e(appUrl(v.asset))}" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="${e(appUrl(v.asset))}" width="${v.width}" height="${v.height}" alt="${e(imageCaption(m,v.asset,'photos',v.label+'の実物写真'))}"></a><figcaption>${e(v.label)}　DJ Naoyaman 提供</figcaption></figure>`).join('')}</details>${extraView}` : extraView;
     const controls=items.map(({key,label},i)=>
       `<button type="button" aria-pressed="${i===0}" aria-controls="cover-${e(key)}">${preview(i)}${e(label)}</button>`).join('');
     const originals=views.map(v=>{
@@ -549,7 +575,7 @@
         ? `${e(v.name)}　<a class="artwork-zoom" href="${e(appUrl(v.asset))}" download="${e(v.download)}">原写真を保存（${v.width}×${v.height}）</a>`
         : `${external(v.url,e(v.name),'text-link')}　${external(appUrl(v.asset),extraInfo.pairedCovers?'原画像を開く（'+v.width+'×'+v.height+'）':'元画像を開く（'+v.width+' px）','artwork-zoom')}`;
       return `<div class="jacket-pane" id="cover-${e(v.key)}" hidden>
-        <div class="detail-cover">${artwork(photo)}</div>
+        <div class="detail-cover"${v.nativeSize?' style="max-width:'+Number(v.width)+'px;margin-inline:auto"':''}>${artwork(photo,{caption:viewCaption(v)})}</div>
         <p class="image-credit">${credit}</p>
       </div>`;
     }).join('');
@@ -586,7 +612,7 @@
     if(m.officialPhoto && highArtwork(m)?.sourceImageUrl?.split("/fit=")[0]===m.officialPhoto.split("/fit=")[0])return "";
     if(!m.officialPhoto?.startsWith("https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/")) return '';
     return `<details class="store-photo"><summary>Royal Collectiveの掲載写真を見る</summary>
-      <figure><img data-store-photo="${e(m.officialPhoto)}" referrerpolicy="no-referrer" alt="${e(m.title)}　公式ストアの掲載写真" width="920" height="920" decoding="async">
+      <figure><img data-store-photo="${e(m.officialPhoto)}" referrerpolicy="no-referrer" alt="${e(imageSubject(m))}　Royal Collectiveの公式ストア掲載写真" width="920" height="920" decoding="async">
       <figcaption><span role="status"></span>${external(m.official[0].url,'公式商品ページを開く ↗','text-link')}</figcaption></figure></details>`;
   }
   function wireStorePhoto(){

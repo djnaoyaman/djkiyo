@@ -25,11 +25,21 @@ class Page(HTMLParser):
         self.meta, self.links = defaultdict(list), defaultdict(list)
         self.head, self.capture = False, None
         self.scripts, self.anchors, self.ids, self.titles = [], [], [], []
+        self.pictures, self.picture_links = [], set()
+        self.in_work = True
         self.feed(html)
         self.close()
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if a.get("id") == "related":
+            self.in_work = False
+        if self.in_work and tag == "img":
+            src = a.get("src") or a.get("data-store-photo", "")
+            if "/assets/brand/" not in src and a.get("aria-hidden") != "true":
+                self.pictures.append((urljoin(SITE, src), a.get("alt", "")))
+        if self.in_work and tag == "a" and a.get("href", "").startswith(BASE + "assets/"):
+            self.picture_links.add(urljoin(SITE, a["href"]))
         if tag == "head":
             self.head = True
         if tag == "script":
@@ -82,6 +92,9 @@ def main():
     errors, index_links, schema_links = [], [], []
     titles, descriptions, images, track_ids, pages, works = {}, {}, {}, set(), set(), set()
     checked_images = 0
+    image_pages = {}
+    image_text = json.loads((DOCS / "image-descriptions.json").read_text(encoding="utf-8"))
+    described = {site_path for group in image_text.values() for site_path, label in group.items() if label.strip()}
 
     def check(ok, message):
         if not ok:
@@ -167,6 +180,27 @@ def main():
             track_ids.update(url + "#" + i for i in p.ids)
             work = next((n for n in nodes if n.get("@id") == url + "#work"), None)
             check(work and work.get("name"), "work schema")
+            title = (work or {}).get("name", "")
+            def matches(value):
+                return title in value and "dj kiyo" in value.casefold()
+            page = next((n for n in nodes if n.get("@id") == url + "#webpage"), {})
+            primary = page.get("primaryImageOfPage", {})
+            pictures = [primary] + [i for i in page.get("image", []) if i.get("contentUrl")] if primary else []
+            sources = [i.get("contentUrl", "") for i in pictures]
+            actual = {src for src, _ in p.pictures if src.startswith(SITE)} | p.picture_links
+            check(Counter(sources) == Counter(actual), "published files and structured images differ")
+            check(all(matches(alt) for _, alt in p.pictures), "missing image title or credit")
+            check(all(matches(i.get("caption", "")) for i in pictures), "image caption lacks title or credit")
+            check(m["og:image:alt"] == m["twitter:image:alt"] and all(matches(t) for t in m["og:image:alt"]), "social description")
+            if primary:
+                check(p.pictures and p.pictures[0] == (primary["contentUrl"], primary["caption"]), "wrong main picture")
+                check(m["og:image:alt"] == [primary["caption"]], "social description differs from cover")
+                if "参考復元" in primary["caption"]:
+                    check(not work.get("image"), "reconstruction used as authentic work image")
+            for src in actual:
+                asset(src)
+                check(urlsplit(src).path[len(BASE)-1:] in described, "missing visual description " + src)
+            image_pages[url] = actual
             for label in ("track", "hasPart"):
                 for item in (work or {}).get(label, []):
                     if not isinstance(item, dict):
@@ -185,6 +219,11 @@ def main():
     route = "sitemap.xml"
     entries = ET.parse(DOCS / route).findall("{*}url")
     check(Counter(x.findtext("{*}loc") for x in entries) == Counter(pages), "URL set must match all indexable pages once")
+    image_ns = "{http://www.google.com/schemas/sitemap-image/1.1}"
+    for entry in entries:
+        url = entry.findtext("{*}loc")
+        images_in_map = [item.findtext(image_ns + "loc") for item in entry.findall(image_ns + "image")]
+        check(Counter(images_in_map) == Counter(image_pages.get(url, set())), f"image sitemap mismatch {url}")
     route = "robots.txt"
     robots = (DOCS / route).read_text(encoding="utf-8")
     check("Sitemap: " + SITE + "sitemap.xml" in robots and "Allow: " + BASE in robots, "project sitemap/allow rule")
@@ -204,7 +243,8 @@ def main():
     check(CONFIG["ga4_measurement_id"] in events and not re.search(
         r"""G-PT03XG7KQR|GTM-KVMVTK4K|['"](?:config|page_view)['"]""", events), "event target or duplicate pageview")
     print(json.dumps(dict(indexable=len(pages), works=len(works), directory_links=len(index_links),
-                          schema_links=len(schema_links), local_social_images=checked_images, errors=len(errors))))
+                          schema_links=len(schema_links), local_social_images=checked_images, image_pages=sum(map(bool, image_pages.values())),
+                          sitemap_images=sum(map(len, image_pages.values())), errors=len(errors))))
     if errors:
         print("\n".join(errors[:25]), file=sys.stderr)
         return 1

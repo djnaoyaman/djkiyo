@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/</loc>
     <lastmod>2026-12-17</lastmod>
@@ -23,790 +23,1777 @@
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/lucky-cat-special/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lucky-cat-special-c3f95432942e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lucky-cat-special-reverse-ee7d654e4b7e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lucky-cat-special-disc-024424fb07c8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/blendy/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/blendy-982aefd4fc5c.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/neo-comfort-14-2bd529ff6293.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-vol-2-26-summer-edition/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/clutter-pack-vol-2-26-summer-edition-e7d0a47ae08e.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/royalty-30th-anniv/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/royalty-30th-anniv-cover.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/royalty-30th-anniv-2e6315c06931.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/joey-beat-tape-7649df91/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/joey-beat-tape-7649df91-87d2572f38d2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/sv-beat-tape-bfc44d52/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/sv-beat-tape-bfc44d52-09b46afe92f5.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/neo-comfort-13-8-front.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/neo-comfort-13-8-85587d4f975a.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-5-a2484c84/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/autumn-madness-5-a2484c84-e1dade4005a6.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/steps-3/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/steps-3-ef10aacff30e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/steps-3-c2c651d43db1.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/nottz-trademarksound-series-vol-9-d4da0337/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/nottz-trademarksound-series-vol-9-d4da0337-0618b064955c.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/summer-madness-6-naoyaman-bdc246f2704b.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/summer-madness-6-a4d8a92096d7.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/mix-6b92bb98/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/shishuu-boogie-woogie-2nd-1c39c4129a0a.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mix-6b92bb98-case-4fb8166fb80f.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/onsen-mix-2-cded8db3/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/onsen-mix-2-cded8db3-royal-807c8db144a5.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/onsen-mix-2-cded8db3-disc-738231389cd3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-6-7add04b4/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/healing-basics-6-7add04b4-e3040ab7fd34.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-13-8-1beab182-c7e301994a73.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744-2bec04122273.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/clutter-pack-volume-one-6a73fdab/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/clutter-pack-volume-one-6a73fdab-4d045cb508e4.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/daily-things-jazzy-sport-x-beams-t-e1f9e1ba-dfe53b96fe67.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-3ebc66a1/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-13-3ebc66a1-1ef2a787a38a.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-4-f77c7ca2/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/spring-madness-4-f77c7ca2-72252fa16020.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/erick-sermon-trademarksound-series-vol-8-b28a75e7/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/erick-sermon-trademarksound-series-vol-8-b28a75e7-b6b9b11d51bc.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/r-b-flava-mix-95-bonus-mix-bcaf53c8/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/r-b-flava-mix-95-bonus-mix-bcaf53c8-restored-7365460e8e48.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/r-b-flava-mix-95-bonus-mix-bcaf53c8-source-c68f5023e19f.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/slow-mood-96-bonus-mix-32066566/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/slow-mood-96-bonus-mix-32066566-restored-e82dc3f7c77d.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/slow-mood-96-bonus-mix-32066566-source-eeb5aba5b3a6.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-13-5-49dce19f-6798835877ba.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-4-7dbfb074/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/autumn-madness-4-7dbfb074-2dab8059b59c.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-2023-2d1aa483/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/end-of-summer-2023-2d1aa483-959ca781ba59.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-12-866193f5/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-12-866193f5-2c211bc57fb5.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/spring-madness-3-b78efaff-f4b27c01639b.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/honey-records-10th-anniversary-mix-ae4cef2c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/honey-records-10th-anniversary-mix-ae4cef2c-18818276b1c6.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/tms07-pete-rock/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/tms07-pete-rock-front.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/tms07-pete-rock-e5a88f597075.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-3-08a5f84b/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/autumn-madness-3-08a5f84b-e36f4a3976bb.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-11-91f4d013/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-11-91f4d013-494610f24ea2.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-5-7390dac5/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/summer-madness-5-7390dac5-0aac337080ab.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-2-ae6842e8/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/spring-madness-2-ae6842e8-3928a0d43821.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/statik-selektah-trademarksound-series-vol-6-a81e78c6/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/statik-6-front-b7571f85474d.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/statik-6-back-965d266265fe.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/statik-6-photo-fc80d731ba4d.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/statik-selektah-trademarksound-series-vol-6-a81e78c6-d415aa120217.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/barbar-shop-flavor-95b7740c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/barbar-shop-flavor-95b7740c-92c76f6b4cee.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-10-8b415b05/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-10-8b415b05-a92ed3d0e822.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-4-cc892657/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/summer-madness-4-cc892657-dd72b41bd041.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-4-7f6b51d1/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/melting-body-music-vol-4-7f6b51d1-6d90b6ecf839.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-4-5a07af05/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/fresh-dirty-4-5a07af05-da521a341dfa.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340-c73dd94635bc.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/the-alchemist-trademarksound-series-vol-5-aeccb965/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/the-alchemist-trademarksound-series-vol-5-aeccb965-dbb71bf0a840.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-3-ea752f0b/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/melting-body-music-vol-3-ea752f0b-royal-24118455bd31.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-5-11819117-front.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/healing-basics-5-11819117.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/steps2-f33812a1-a0381019df45.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1993-1995-fe179651/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/back-on-the-trail-1993-1995-fe179651-77bb9f3c88d6.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/fugumix-d4ad4f45/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/fugumix-d4ad4f45-fugu-00015f686ec1.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-9-a443f2fc/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-9-a443f2fc-800c3cf27005.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-3-71fdb29b/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/summer-madness-3-71fdb29b-5125ca5c518f.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/back-on-the-trail-1990-1992-4a5b5674/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/back-on-the-trail-1990-1992-4a5b5674-6cdd8eed4667.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/9th-wonder-trademarksound-series-vol-4-5d4f7b10/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/9th-wonder-trademarksound-series-vol-4-5d4f7b10-2abebb5f6690.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/matte-plants-selected-mixed-by-dj-kiyo-3982341c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/matte-plants-selected-mixed-by-dj-kiyo-3982341c-royal-6d14e7fc5fbe.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/steps-979cfabc/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/steps-979cfabc-royal-af393dc09e52.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-8-0049b5a6/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-8-0049b5a6-177d4493a9a1.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/summer-madness-2-d8f71b57-394d63a4409f.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/hi-tek-trademarksound-series-vol-3-df3576a4/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/hi-tek-trademarksound-series-vol-3-df3576a4-b88143c81d4f.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157-royal-4d91e8240315.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/the-boot-conductor-blend-exclusive-1994-2004-0fe1f157-18ce4ea9033d.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-2-cf56206f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/autumn-madness-2-cf56206f-ebd5e13fb8b5.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-7-0af31797/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-7-0af31797-678f6caa1b0b.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-2-47da718c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/madlib-trademarksound-series-vol-2-47da718c-12df5bc9d3fd.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-1-2fa83e59/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/madlib-trademarksound-series-vol-1-2fa83e59-7d463cb6a8ff.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/good-vibes-only-b93684f6/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/good-vibes-only-belyni-6adcce318495.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/good-vibes-only-vinyl-magic-88aca3ff8d05.jpeg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-3-7e693e01/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/fresh-dirty-3-7e693e01-3b4327f7c684.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/iwawaki-fm-18-fc3541a1/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/iwawaki-fm-18-fc3541a1-cef2d43b5fc9.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/cristmas-ep-9a6c1ea3/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/dulo-christmas-tree-ep-fbd2c6387f5e.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-6-twilight-moon-0e093a12/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-6-twilight-moon-0e093a12-f8ca33413308.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/dusk-till-dawn-8d0f3fe6-65be7664f09d.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/smooth-sailing-c4d79517/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/smooth-sailing-c4d79517-0991b3f57398.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/through-the-seasons-be87a8d3/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/through-the-seasons-9d837f280ff3.jpeg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/the-boot-conductor-bootleg-exclusive-1994-2004-3dd97a29-dca466629354.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2-6cf19ee2b0b5.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-4-4852e686/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/mighty-90-s-beatlogy-vol-4-4852e686.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/tone-and-tune-91bd923b/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/tone-and-tune-91bd923b-4d0f451f1c33.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-b72e4a57-royal-1a928340d557.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-collection-cc0ffae1423a.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-sleeve-65c26320260d.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-angle-04123c8e7fb6.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/headgear-b72e4a57-e7f725c44c95.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-5-good-morning-sunshine-cdb686ef-ed10a8d4ecc8.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-4-6deef38e/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-4-6deef38e-104641ee4785.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-vol-3-adc19845/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mighty-90-s-beatlogy-vol-3-adc19845-royal-9950e3d919bd.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/mighty-90-s-beatlogy-vol-3-adc19845-ff459625145f.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/nyc-06a1907d/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/nyc-06a1907d-restored-f51747dd76d2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/nyc-06a1907d-source-cc8422aa8dec.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/nyc-06a1907d-collection-b556a04454ed.gif</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/autumn-madness-9f5ea0be-3476b48ae514.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/ima-17-latest-hip-hop-mix-mixed-by-dj-kiyo-027803bf-bfed7cca959a.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-7836a55f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/summer-madness-7836a55f-5bebda53fe5d.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/3-years-anniversary-mix-72b91f7c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/3-years-anniversary-mix-72b91f7c-collection-91ea5a2320d5.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/fresh-dirty-2-63f469cd/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/fresh-dirty-2-63f469cd-3020f760a759.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/spring-madness-8122cbc6-0404dfca01ed.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/winter-madness-2c0a96d3/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/winter-madness-2c0a96d3-f71fdbe00ce3.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/94-tape-21d339cb/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/94-tape-21d339cb-collection-a2d587d589b9.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/knxwledge-mixed-by-dj-kiyo-f644c7be/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/knxwledge-mixed-by-dj-kiyo-f644c7be-a972b98d443a.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-4-5-9bb00519-royal-6516e9b271dc.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/healing-basics-4-5-9bb00519-24fd7f523d93.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/time-files-11493c46/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/time-files-11493c46-royal-3f6ea27f402e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/time-files-11493c46-185b87368ad5.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/before-after-d17668c5/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/before-after-d17668c5-557df5365d34.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/nippon-raw-cuisine-7b76ae93-e83dcbf37179.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-source-18a9e2d82b1a.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267-collection-63a1b9014074.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-3-5-dawn-4fc5fe44-7d15c98caea9.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/live-at-the-do-over-tokyo-2013-10-13-b1faed24/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/live-at-the-do-over-tokyo-2013-10-13-b1faed24-mixcloud-fc430c9a4e4e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/live-at-the-do-over-tokyo-2013-10-13-b1faed24-evidence-6601c93a4154.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-moon-light-32491477/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-3-moon-light-32491477-085015ab5473.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/pillow-talk/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/pillow-talk-label-817ddcca4505.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/pillow-talk-sleeve-a56e493da9de.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/pillow-talk-reference-5336b48128c8.jpeg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/ima-07-latest-hip-hop-mix-mixed-by-dj-kiyo-43a8490f-f5838b33f8a8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/beatstrumental-contemporary-vol-2-74acd5bd-d628a369415e.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/jipang-beats-28a42637/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/jipang-beats-28a42637-48f3169ab682.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-149d5673/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/lazy-replay-149d5673-f37c6c6d7766.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/lazy-replay-mixed-by-dj-kiyo-b70b0755/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/lazy-replay-mixed-by-dj-kiyo-b70b0755-f37c6c6d7766.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/plug-researcher-9e4ccdb7/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/plug-researcher-9e4ccdb7-bddfcdf22054.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7-naoyaman-f82db3574f54.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/belyni-9th-anniversary-2013-summer-jam-mix-7d5fd5f7-e3ea7cc42974.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/moriocan-bootleg-mix-9c2f712f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/moriocan-bootleg-mix-9c2f712f-disc-256b5b20893b.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/moriocan-bootleg-mix-9c2f712f-flyer-6ce7d9d1f8aa.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8-royal-23063ac6e419.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8-4075982fa327.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/30-minutes-of-slum-village-b47f6c4e/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/30-minutes-of-slum-village-b47f6c4e-5c2929e53e7e.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-2-bcb0312c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/melting-body-music-vol-2-bcb0312c-royal-380abc32ee31.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/melting-body-music-vol-2-bcb0312c-471bb04aad72.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/oilworks-technics-mix-2012-9e9a12ee-restored-124f52154312.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/oilworks-technics-mix-2012-9e9a12ee-source-6bb34084c3f8.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/oilworks-technics-mix-2012-9e9a12ee-a3cdbf4a19df.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-5-0e6699fa/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/melting-body-music-vol-1-5-0e6699fa-9638f066b1ff.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-1-336fe7c3/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/melting-body-music-vol-1-336fe7c3-royal-fe181b92b111.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/melting-body-music-vol-1-336fe7c3-f49d21162513.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/beatstrumental-contemporary-vol-1-890a4631-royal-109c234d29b6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/beatstrumental-contemporary-vol-1-890a4631-ac617c9c65f5.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/true-school-underground-contemporary-mix-vol-3-87a28efc-60e87b407547.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-2-quiet-night-8336e4cb/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-vol-2-quiet-night-8336e4cb-68a7c574d777.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/freak-10th-anniversary-mix-a62e4c41/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/freak-10th-anniversary-mix-a62e4c41-restored-c4f5e502ce07.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/freak-10th-anniversary-mix-a62e4c41-source-a4dacf2bec95.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/freak-10th-anniversary-mix-a62e4c41-bfbe97344ada.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/boot-leggin-dj-kiyo-remixes-c276466d/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/boot-leggin-dj-kiyo-remixes-c276466d-royal-a69e635bc13d.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/boot-leggin-dj-kiyo-remixes-c276466d-677451b9fb42.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-4-gold-reference.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/heavysick-zero-10th-anniversary-live-mix-4b4ff86d/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/heavysick-zero-10th-anniversary-live-mix-4b4ff86d-collection-5fd4a1aab077.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/link-premiere-party-live-mix-73635c2a/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/link-premiere-party-live-mix-73635c2a-4d452148c01f.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/true-school-underground-contemporary-mix-vol-1-18491b4c-8cc4dfa3d03b.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/true-school-underground-contemporary-mix-vol-2-609ebdac-64cf3b3e0dea.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/year-of-the-dragon-1fb9efe0/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/year-of-the-dragon-1fb9efe0-baa7ed5aa9e2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/asamoya-mr-sunset/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/asamoya-mr-sunset-6b37bd8c3fb8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-2-remixes-b5301d54/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/the-beatles-beatlogy-2-remixes-b5301d54-royal-a7fb10e43f43.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/the-beatles-beatlogy-2-remixes-b5301d54-5d15a6a4f4a2.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/urban-next-d24b12a5/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/urban-next-d24b12a5-naoyaman-f42f87d50b0a.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/urban-next-d24b12a5-87e74f4998f1.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/ichiro-trademark-sound-mix-535ac59d/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/ichiro-trademark-sound-mix-535ac59d-naoyaman-9c59eb6f5483.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/ichiro-trademark-sound-mix-535ac59d-050d30fd03a7.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/remix-ep-fresh-dirty-vol-1-a615e2bc/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/remix-ep-fresh-dirty-vol-1-a615e2bc-6af951fb1173.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-3-5-e4dad1a0/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-3-5-reference.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/healing-basics-3-5-e4dad1a0-ee8a3e2741db.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-pt-2-4735f42e/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/next-heritage-pt-2-4735f42e-royal-71f6014b55a0.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/next-heritage-pt-2-4735f42e-70a6bcdb4c3f.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-5e58b49e/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/neo-comfort-5e58b49e-8177bccf0977.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/dream-match-disc-fe8142407461.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/dream-match-dadaism-flyer-411c38f7ab20.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/dream-match-94dcf9e2-collection-f1accfbfd469.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/they-comeout-from-their-space-8d340cff/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/they-comeout-from-their-space-8d340cff-naoyaman-58fb38a2602f.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/they-comeout-from-their-space-8d340cff-ece55a5ecdcb.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/september-chill-204241b1/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/september-chill-204241b1-royal-fdbde2d3c35d.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/september-chill-204241b1-190f8554d470.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/urban-eskimo-79aa306c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/urban-eskimo-money-maker-reference.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-03252003-39ec13b4/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/studio/four-mat-studio-03252003-39ec13b4.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/four-mat-studio-03252003-39ec13b4-f5b39c451c3f.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-05152003-feeb778a/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/four-mat-studio-05152003-feeb778a-0d8845c8a0ef.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/four-mat-studio-05152003-feeb778a-ltbb-01328ab915af.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/maintain-the-focus-104638e9/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/maintain-the-focus-104638e9-535c177a2918.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-04302004-fb87c02d/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/four-mat-studio-04302004-fb87c02d-maniax-7a504c3dff4d.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/four-mat-studio-04302004-fb87c02d-disc-daaa34dbd06e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/four-mat-studio-04302004-fb87c02d-0044c9b4cfbc.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/output-studio-09112009-08536b6d-972b2aade8fb.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/the-beatles-beatlogy-78463b84/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/the-beatles-beatlogy-78463b84-royal-544d7dfc42df.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/the-beatles-beatlogy-78463b84-naoyaman-6d10b244de8b.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/the-beatles-beatlogy-78463b84-a2ffba070a49.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/blues-blues-8e432ce8/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/blues-blues-8e432ce8-restored-f5457f57268d.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/blues-blues-8e432ce8-source-790b4cef82f4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/blues-blues-8e432ce8-c5d918067fda.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/brazil-brazil-9f688eec/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/brazil-brazil-9f688eec-restored-5ad7647e3a8b.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/brazil-brazil-9f688eec-source-b92ff8419ca0.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/brazil-brazil-9f688eec-collection-3559a9bf64c8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/night-shift-keep-in-music-project-vol-1-d1681259/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/night-shift-keep-in-music-project-vol-1-d1681259-royal-cfc77a99ad37.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/night-shift-keep-in-music-project-vol-1-d1681259-naoyaman-9bcb44d6e6f4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/night-shift-keep-in-music-project-vol-1-d1681259-904febee2777.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/jazz-loves-dub-ep/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/jazz-loves-dub-ep-32a7fbf58e22.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/the-basis-fe04a32f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/the-basis-fe04a32f-naoyaman-e2de9a866437.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/the-basis-fe04a32f-a4b4ea23bf1c.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/substream-8400a912/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/substream-8400a912-royal-e8fed82f148d.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/substream-8400a912-3d243fc749de.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/underground-railroad-4-east-coastin-0e7de963/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/underground-railroad-4-east-coastin-0e7de963-0282e2830739.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/next-heritage-388448e3/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/next-heritage-388448e3-royal-13018f3e0a18.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/next-heritage-388448e3-88e40dcab30b.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/output-studio-03122008-7e0f15bb/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/output-studio-03122008-7e0f15bb-naoyaman-fc0b53bb77f2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/smooth-operator-ef572605/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/smooth-operator-ef572605-e729dfd85636.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-1-a9d5378d/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/90s-heritage-pt-1-a9d5378d.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/90s-heritage-pt-2-217c55d6/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/90s-heritage-pt-2-217c55d6-royal-9a294c70c44b.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/90s-heritage-pt-2-217c55d6-naoyaman-cac5f7d1cc0e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/90s-heritage-pt-2-217c55d6-98548a23c246.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/higher-than-ever/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/higher-than-ever-402af62956ac.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430-naoyaman-32cf59e4ad5a.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/bastard-jazz-presents-hear-no-evil-see-no-evil-speak-no-evil-33f8c430-royal-177cb1d09546.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/billion-way-of-listen/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/billion-way-of-listen-c56e443bb469.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/billion-way-of-listen-reverse-90c2e79eeb6e.jpeg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/million-way-of-listen/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/million-way-of-listen-25b881a373bf.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/million-way-of-listen-reverse-03d2b4210121.jpeg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-chill-773b6078/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mighty-90s-beatlogy-2007-chill-planb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/mighty-90-s-beatlogy-chill-773b6078-7efd5efacd8c.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-ill-ead5c163/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mighty-90s-beatlogy-2007-planb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/mighty-90-s-beatlogy-ill-ead5c163-7efd5efacd8c.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd-fesn-281a5db5ad95.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd-evidence-17fbb182ee89.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/part-time-rockers-9b25991f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/part-time-rockers-9b25991f-restored-00467475d240.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/part-time-rockers-9b25991f-source-8d8bc635c828.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/part-time-rockers-9b25991f-naoyaman-70f3e73bf49c.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/part-time-rockers-9b25991f-royal-e3e349b0243e.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-fbcbbf85/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-2-reference.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-2-black-f6f565e88603.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-2-royal-834dd4fa.avif</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/healing-basics-2-fbcbbf85-38c4b0176586.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-5-aae11b59/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-2-5-reference.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-2-5-aae11b59-royal-5fd111781f07.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/healing-basics-2-5-aae11b59-275f0e87f2c0.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/tight-vol-12-dj-kiyo-1d28e086/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/tight-vol-12-dj-kiyo-1d28e086-8e22556e0f82.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/tight-vol-12-dj-kiyo-1d28e086-bfdef3e30308.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/it-s-a-new-standard-of-the-underground-a6fb755f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/up-above-booklet-33d783b35f0f.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/up-above-back-fef8f0277345.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/up-above-reference-e56c61790ba3.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/up-above-front-3fb738566dde.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/no-school-rules-9b99c6ec/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/no-school-rules-9b99c6ec-royal-81876a36e64e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/no-school-rules-9b99c6ec-f45480c78649.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/recd-8dc8e91f/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/recd-8dc8e91f-restored-48a0e39866aa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/recd-8dc8e91f-source-98886f1b7dcc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/recd-8dc8e91f-collection-c8623a00be6c.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-46ed1093/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-1-reference.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/healing-basics-46ed1093-d1499a583965.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/healing-basics-1-royal-0549be2d74d4.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/my-keys-18d8264c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/my-keys-reference-fc63b5aa15b2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/my-keys-original-0f3798a856f2.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/sal-95ee0d3a/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/sal-95ee0d3a-7526504b44f8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/fresh-push-breakin-693b7ddb/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/fresh-push-breakin-693b7ddb-apple-2f00375244ce.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/fresh-push-breakin-693b7ddb-1c979cf2e87c.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-restored-51b1b3d5a744.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-source-a7d2afc8983b.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-collection-1adc6c2e67ae.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/deep-rooted-4ef9d6c8/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/deep-rooted-4ef9d6c8-restored-2b9518a40006.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/deep-rooted-4ef9d6c8-source-48984ba0be51.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/deep-rooted-4ef9d6c8-collection-2d0803c11c13.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/live-at-home-2d54a227-restored-6fdcc451fa8a.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/live-at-home-2d54a227-source-c915e4ecb3a6.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/live-at-home-2d54a227-collection-b83e131f0cfb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lougin-d9acb5a1-restored-38130e66baa1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lougin-d9acb5a1-source-dad9353543c9.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lougin-d9acb5a1-collection-175f33a5d52c.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-restored-4551424b2138.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-source-8453855130f8.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/rotf-return-of-the-fat-030313-1-a993ef30-collection-98d1ac9c55ea.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/conception-460af379/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/conception-460af379.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/inspiration-box-cbff62eb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/hydeout-sound-lab-11-30-sat-loop-d28ff5fe-restored-e35da17e1176.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/hydeout-sound-lab-11-30-sat-loop-d28ff5fe-source-469c4899e234.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/breakestra-limited-edition-b1e3ba05/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/breakestra-limited-edition-b1e3ba05-ticro-e2eb97dcb431.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/breakestra-limited-edition-b1e3ba05-evidence-71875ea51f2b.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/multiplex-d0170485/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/multiplex-reference.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/multiplex-cassette-f314c9b2157e.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/multiplex-d0170485-troopers-6527b355e6e6.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/primitivism-81a059dd/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/primitivism-81a059dd.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/towa-tei-megamix-9d621805/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/towa-tei-megamix-9d621805-deaec0bbb885.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/substream-cassette-royalty-006.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/substream-royalty-006-back-readable.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/substream-royalty-006-back.jpeg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/five-blunt-burning-side-a-db4863a5/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-box.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-vol1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-vol2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-vol3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-source-box.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-source-vol2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-source-set.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/five-blunt-burning-side-a-db4863a5-evidence-a42a0de12576.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/zacro-lounge-sampler-c7449986/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/zacro-lounge-sampler-c7449986-front-389f8946a3fd.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/zacro-lounge-sampler-c7449986-back-49c6d163bffa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/zacro-lounge-sampler-c7449986-source-f75c894df596.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/zacro-lounge-sampler-c7449986-evidence-7057ee4db435.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/zacro-lounge-sampler-c7449986-troopers-070e4bc15454.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/freshmode-ed26ab1b-c44bc4983a67.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/lost-found-vol-01/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lost-found-vol-01-ba838ab52e6e.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lost-found-vol-01-reverse-8fc922ab64bb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/lost-found-vol-01-disc-a5c2733044a5.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-royal-5125452db16f.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/end-of-summer-99-original.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4-b37f289f00db.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/give-me-a-break-royalty-reference-98c63bbadc4c.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/give-me-a-break-live-at-la-marchal-front.jpeg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-source-795a6f8a4ad3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-evidence-20fbfd539b8c.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/cisco-r-b-fair-98-760dbaaf-rnbsource-8f3a9e3e90fa.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/unstoppable/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/unstoppable-note.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/high-school-high-251cab16/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/high-school-high-251cab16-royal-1d8c82f2d0b9.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/unbelievable/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/unbelievable-note.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/r-b-joint-day-night-5a79df08/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/day-night-4cd-reference-3aada84d1020.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/day-night-4cd-photo-48282275ae62.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork/r-b-joint-day-night-5a79df08-a81c328d9746.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/blend-source-cb5a9802/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/blend-source-1996-reference.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-1-4c1fc873/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/higher-level-vol-1-4c1fc873-restored-efa4a51857c2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/higher-level-vol-1-4c1fc873-source-fcb3ba30cdda.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/higher-level-mixed-tape-vol-1-1996-reference.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-restored-ffe7d2221dba.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-source-08676c0ee58c.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-royal-3ae169a1836a.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/da-cypher-a7230316/</loc>
@@ -815,33 +1802,87 @@
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/instinct-rep-d91ef3b4/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/instinct-rep-d91ef3b4-troopers-b1a420cbe10f.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/once-upon-a-time-in-the-east-fbcbcf1e/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-restored-947e21e17959.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-source-7129916a68ff.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-collection-ac8c711ac0c2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/mix-mas-tape-1c8c8fa6/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mix-mas-reference-8bb2a4291df9.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mix-mas-case-2362d491c533.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mix-mas-cassette-6f0ca1477e51.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/mix-mas-insert-e974a7cc1809.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/guideline-46f62598/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/guideline-cassette-front-hd.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/catalog/guideline-cassette-original.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/creation-rockers-06d8c21c/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/creation-rockers-06d8c21c-source-a2f3349e41c6.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/creation-rockers-06d8c21c-collection-a5f4ba6df131.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/bootleggers-paradise-22fe6d79/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/bootleggers-paradise-22fe6d79-restored-4081e6b15776.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/bootleggers-paradise-22fe6d79-source-b8cd4e441c8a.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/random-ep-607707a8/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/dj-kiyo-kilo-random-ep-3fe16f9f97dc.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://djnaoyaman.github.io/djkiyo/mixes/oreno-classic/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/oreno-classic-a5b645b9c3ee.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/oreno-classic-reverse-7f8a8eaabec4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/oreno-classic-disc-8548961ecf9e.webp</image:loc>
+    </image:image>
   </url>
 </urlset>

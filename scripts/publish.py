@@ -4,6 +4,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
+from html.parser import HTMLParser
 from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree as ET
 
@@ -119,6 +120,54 @@ def static_page(route):
         body=body.replace('<label class="search-field block-search">',track_directory()+'<label class="search-field block-search">')
     return body
 
+# Use the server-rendered images as the source of truth. A work can have a rear
+# sleeve below the tracklist, alternate photos, and direct links to original scans.
+descriptions=json.loads((D/'image-descriptions.json').read_text())
+class WorkImages(HTMLParser):
+    def __init__(self,m):
+        super().__init__()
+        self.captions={}
+        self.links={}
+        self.subject=m['imageSubject']
+        self.feed(m['body'].split('<section class="section" id="related">',1)[0])
+        self.close()
+        for path,caption in self.links.items():
+            self.captions.setdefault(path,caption)
+        if m['art'].get('cover')!=next(iter(self.captions),None):
+            raise ValueError('Cover and rendered image disagree: '+m['id'])
+
+    def handle_starttag(self,tag,attrs):
+        if tag not in ('img','a'):return
+        a=dict(attrs)
+        path=a.get('src' if tag=='img' else 'href','')
+        if not path.startswith(base+'assets/') or path.startswith(base+'assets/brand/'):return
+        src=path[len(base)-1:]
+        if tag=='img' and a.get('aria-hidden')!='true':
+            if self.subject not in a.get('alt',''):raise ValueError('Missing credit or title for '+src)
+            self.captions.setdefault(src,a['alt'])
+        elif tag=='a' and src in descriptions['linked']:
+            self.links[src]=self.subject+'　'+descriptions['linked'][src]
+
+def work_images(m):
+    art=m['art']
+    captions=WorkImages(m).captions
+    credits={v['asset']:v.get('name') for v in (art.get('photoViews') or art.get('referenceViews') or [])}
+    for v in art.get('boxSources',[]):credits[v['asset']]=editor
+    if art.get('additionalPhoto'):credits[art['additionalPhoto']]=art.get('additionalPhotoCredit')
+    credits[art.get('cover')]=art.get('sourceName')
+    images=[]
+    for path,caption in captions.items():
+        src=site+path.lstrip('/')
+        pic={'@type':'ImageObject','@id':src+'#image','url':src,'contentUrl':src,
+             'name':m['imageSubject'],'caption':caption,'inLanguage':'ja'}
+        if path==art.get('cover') and art.get('width') and art.get('height'):
+            pic.update(width=art['width'],height=art['height'])
+        if credits.get(path):pic['creditText']=credits[path]
+        images.append(pic)
+    return images
+
+pictures={site+path_for(m):work_images(m) for m in works.values()}
+
 def work_graph(m,url,desc,page):
     ident=m['id']
     # Keep individually researched attributes (e.g. label codes and edition-specific citations).
@@ -140,17 +189,12 @@ def work_graph(m,url,desc,page):
             'recordLabel':{'@type':'Organization','name':r['label']},'url':r['source']}
     if m.get('review'):
         page['hasPart']={'@type':'Article','@id':url+'#review','url':url+'#review','headline':m['review'],'author':person,'inLanguage':'ja','about':{'@id':o['@id']}}
-    art=m['art']
-    if art.get('cover'):
-        src=site+art['cover'].lstrip('/')
-        pic={'@type':'ImageObject','url':src,'contentUrl':src,'caption':art.get('alt') or (m['title']+'の掲載画像')}
-        if art.get('width') and art.get('height'):pic.update(width=art['width'],height=art['height'])
-        if art.get('sourceName'):pic['creditText']=art['sourceName']
-        if art.get('kind')=='reconstruction' and '復元' not in pic['caption']:pic['caption']+='（参考復元）'
+    if pictures[url]:
+        pic=pictures[url][0]
         page['primaryImageOfPage']=pic
-        if not m.get('artworkReferenceOnly') and art.get('kind')!='reconstruction':o['image']=src
-        views=art.get('photoViews') or art.get('referenceViews')
-        if views:page['image']=[pic]+[{'@type':'ImageObject','url':site+v['asset'].lstrip('/'),'caption':v.get('alt') or v['label'],'creditText':v.get('name',editor)} for v in views]
+        page['image']=[{'@id':pic['@id']},*pictures[url][1:]]
+        if not m.get('artworkReferenceOnly') and m['art'].get('kind')!='reconstruction':
+            o['image']=pic['contentUrl']
     citations=list(dict.fromkeys(html.unescape(a) for a in re.findall(r'href="(https?://[^"]+)"',m['body'].split('id="sources"')[-1].split('</section>')[0]) if not a.startswith(site) and 'whosampled.com/search' not in a and not a.startswith(config['parent_url'])))
     if citations:page['citation']=citations
     tracks=[]
@@ -173,8 +217,9 @@ def metadata(route,url,title,desc,m):
     key=m['id'] if m else route or 'home'
     og=site+'assets/og/'+key+'.jpg'
     if key in cards:og+='?v='+cards[key]
-    alt=(display(m)+' ／ '+m['artist'] if m else title)+' — '+name if m else title
-    if m and m['art'].get('kind')=='reconstruction':alt+='（参考復元画像を使用）'
+    alt=title
+    if m:
+        alt=pictures[url][0]['caption'] if pictures[url] else m['imageSubject']+'　ジャケット未確認'
     ogs={'type':'website','title':title,'description':desc,'url':url,'locale':'ja_JP','image':og,
          'image:secure_url':og,'image:type':'image/jpeg','image:width':'1200','image:height':'630','image:alt':alt}
     x={'card':'summary_large_image','title':title,'description':desc,'image':og,'image:alt':alt}
@@ -225,11 +270,14 @@ def write_page(route,m=None):
 urls=[write_page(r) for r in landing]
 urls.extend(write_page(path_for(m).strip('/'),m) for m in works.values())
 write_page('404.html')
-sitemap=ET.Element('urlset',{'xmlns':'http://www.sitemaps.org/schemas/sitemap/0.9'})
+sitemap=ET.Element('urlset',{'xmlns':'http://www.sitemaps.org/schemas/sitemap/0.9',
+                             'xmlns:image':'http://www.google.com/schemas/sitemap-image/1.1'})
 for url in urls:
     u=ET.SubElement(sitemap,'url')
     ET.SubElement(u,'loc').text=url
     ET.SubElement(u,'lastmod').text=stamp
+    for pic in pictures.get(url,[]):
+        ET.SubElement(ET.SubElement(u,'image:image'),'image:loc').text=pic['contentUrl']
 rss=ET.Element('rss',version='2.0')
 channel=ET.SubElement(rss,'channel')
 for k,v in {'title':name,'link':site,'description':editor+'によるDJ KIYOの作品アーカイブ。掲載順は発売時期を目安にしています。',
@@ -297,5 +345,5 @@ for path,content in output.items():
     target=D/path
     target.parent.mkdir(exist_ok=True,parents=True)
     target.write_text(content,encoding='utf-8')
-print(json.dumps({'pages':len(urls),'works':count,'tracks':data['entries'],'index':len(data['index']),'boot':digest}))
+print(json.dumps({'pages':len(urls),'works':count,'images':sum(map(len,pictures.values())),'tracks':data['entries'],'index':len(data['index']),'boot':digest}))
 

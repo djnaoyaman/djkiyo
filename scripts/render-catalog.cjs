@@ -7,7 +7,7 @@ const origin='https://djnaoyaman.github.io/djkiyo/';
 const code=read('app.js').split('  // The artist directory is shipped')[0];
 if(code.length===read('app.js').length) throw Error('Missing render boundary');
 const script=new vm.Script(code+`
-  window.api={header,footer,seriesOf,home,archive,about,seriesPage,tracksPage,card,mixPage,highArtwork,
+  window.api={header,footer,seriesOf,home,archive,about,seriesPage,tracksPage,card,mixPage,highArtwork,imageSubject,
     MIXES,GALLERY,trackId,trackMap,namedTracks,eligibleTrack,releaseSortKey,releaseLabel,releaseDates,
     releaseDateNotes,completeTracklistLabel,compareReleaseDateNewest,sourceRows};
 })();`);
@@ -24,7 +24,7 @@ async function render(route){
  const t=await render('mixes/'),ordered=[...t.MIXES].sort(t.compareReleaseDateNewest);
  const all=ordered.map(m=>{
    let art=t.highArtwork(m);
-   return {id:m.id,title:m.title,subtitle:m.subtitle,artist:m.artist,aliases:m.aliases||[],series:t.seriesOf(m),
+   return {id:m.id,imageSubject:t.imageSubject(m),title:m.title,subtitle:m.subtitle,artist:m.artist,aliases:m.aliases||[],series:t.seriesOf(m),
     recordType:m.recordType,formats:m.formats||[],variant:m.catalogVariantOf,summary:m.synopsis,
     date:t.releaseSortKey(m),label:t.releaseLabel(m),reissue:t.releaseDates[m.id]?.reissue,qualifier:t.releaseDates[m.id]?.qualifier,edition:t.releaseDates[m.id]?.edition,
     timeInfo:t.releaseDateNotes[m.id]?.text,complete:!!t.completeTracklistLabel(m),

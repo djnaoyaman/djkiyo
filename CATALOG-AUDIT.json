@@ -3,8 +3,8 @@
   "summary": {
     "works": 206,
     "cover": {
-      "photo_or_original": 170,
-      "missing": 2,
+      "photo_or_original": 171,
+      "missing": 1,
       "reference_reconstruction": 34
     },
     "release": {
@@ -2638,10 +2638,13 @@
       "title": "RANDOM EP",
       "series": "DULO/KILO a.k.a DJ KIYO",
       "recordType": "related",
-      "coverStatus": "missing",
-      "cover": null,
-      "pixels": null,
-      "coverSource": null,
+      "coverStatus": "photo_or_original",
+      "cover": "/assets/artwork-hires/dj-kiyo-kilo-random-ep-3fe16f9f97dc.webp",
+      "pixels": [
+        656,
+        658
+      ],
+      "coverSource": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/dj-kiyo-kilo-random-ep-3fe16f9f97dc.webp",
       "release": null,
       "releasePrecision": "unconfirmed",
       "releaseSource": null,

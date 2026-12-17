@@ -28,7 +28,7 @@ async function render(route){
     recordType:m.recordType,formats:m.formats||[],variant:m.catalogVariantOf,summary:m.synopsis,
     date:t.releaseSortKey(m),label:t.releaseLabel(m),reissue:t.releaseDates[m.id]?.reissue,qualifier:t.releaseDates[m.id]?.qualifier,edition:t.releaseDates[m.id]?.edition,
     timeInfo:t.releaseDateNotes[m.id]?.text,complete:!!t.completeTracklistLabel(m),
-    art:art||{cover:m.cover,width:m.imageWidth,height:m.imageHeight,alt:m.imageAlt,sourceName:m.imageSourceName},
+    art:art||{cover:m.cover,width:m.imageWidth,height:m.imageHeight,alt:m.imageAlt,sourceName:m.imageSourceName,sourceUrl:m.imageSourceUrl},
     artworkReferenceOnly:m.artworkReferenceOnly,review:m.review?.headline,official:m.official||[],catalogNumber:m.catalogNumber,
     tracks:m.tracks.map((a,i)=>({artist:a.artist,title:a.title,no:a.displayNumber||a.number,n:i+1,side:a.side,
       anchor:t.trackId(a),eligible:!!t.eligibleTrack(a),estimated:a.artistStatus==='estimated'})),

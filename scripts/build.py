@@ -20,6 +20,9 @@ if CONFIG.get('renderer') == 'catalog':
     runpy.run_path(str(ROOT / 'scripts/publish.py'), run_name='__main__')
     raise SystemExit(0)
 
+from image_metadata import image_record, add_verified_metadata
+RIGHTS = json.loads((ROOT / 'image-rights.json').read_text())
+COLLECTION = RIGHTS['collection']['name']
 ORIGIN = CONFIG['site_url'].rstrip('/')
 BASE = urlsplit(CONFIG['site_url']).path.rstrip('/') + '/'
 UPDATED = CONFIG['updated_date']
@@ -229,6 +232,7 @@ for path, (title, description) in routes.items():
         'url': canonical, 'name': title, 'description': description, 'inLanguage': 'ja',
         'dateModified': UPDATED, 'isPartOf': {'@id': ORIGIN + '/#website'},
         'primaryImageOfPage': {'@type':'ImageObject','url':og_image,'width':1200,'height':630}}
+    add_verified_metadata(webpage['primaryImageOfPage'], image_record('/assets/og/'+og_key+'.jpg','self_made_ogp',overrides=RIGHTS['images']))
     graph = [
         {'@type':'WebSite','@id':ORIGIN+'/#website','url':ORIGIN+'/',
          'name':'DJ KIYO MIXTAPE ARCHIVE','inLanguage':'ja',
@@ -238,7 +242,7 @@ for path, (title, description) in routes.items():
     ]
     if mix:
         work = {'@type':'CreativeWork' if mix.get('recordType') == 'related' else 'MusicPlaylist',
-            '@id':canonical+'#work','name':mix['title'],'url':canonical,'description':mix['synopsis']}
+            '@id':canonical+'#work','name':mix['title'],'url':canonical,'description':mix['synopsis']+'　所蔵　'+COLLECTION}
         if mix.get('cover') and not mix.get('artworkReferenceOnly'):
             render_image = artwork_hires.get(mix['id'])
             # A reconstruction is not an archival image in structured discovery.
@@ -274,7 +278,7 @@ for path, (title, description) in routes.items():
         if variant:
             kind = 'テープ版' if 'Cassette' in variant.get('formats', []) else 'CD版'
             fallback += '<p><a href="/mixes/' + esc(variant['id']) + '/">' + kind + 'のページを見る</a></p>'
-        fallback += '<h2>基本情報</h2><p>' + esc(mix['yearDisplay']) + ('（所蔵リストの登録年）' if mix.get('yearBasis') == 'catalog' else '') + ' ／ ' + esc(' / '.join(mix.get('formats', [])) or 'フォーマット未確認') + '</p>'
+        fallback += '<h2>基本情報</h2><p>所蔵　'+esc(COLLECTION)+'</p><p>' + esc(mix['yearDisplay']) + ('（所蔵リストの登録年）' if mix.get('yearBasis') == 'catalog' else '') + ' ／ ' + esc(' / '.join(mix.get('formats', [])) or 'フォーマット未確認') + '</p>'
         hi = artwork_hires.get(mix['id'])
         cover = hi['cover'] if hi else mix.get('cover')
         if cover:

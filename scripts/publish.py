@@ -8,7 +8,11 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree as ET
 
+from image_metadata import image_record, add_verified_metadata
 ROOT=Path(__file__).resolve().parents[1]
+rights=json.loads((ROOT/'image-rights.json').read_text())
+collection_name=rights['collection']['name']
+inventory=[]
 D=ROOT/'docs'
 config=json.loads((ROOT/'launch-config.json').read_text())
 site=config['site_url']
@@ -148,6 +152,33 @@ class WorkImages(HTMLParser):
         elif tag=='a' and src in descriptions['linked']:
             self.links[src]=self.subject+'　'+descriptions['linked'][src]
 
+def classify(art,path):
+    if path==art.get('cover'):
+        return {'original':'original_artwork','photograph':'source_photo',
+                'detail':'source_photo','reconstruction':'reference_reconstruction'}.get(art.get('kind'),'unverified'),art.get('sourceName'),art.get('sourceUrl')
+    for v in art.get('boxSources',[]):
+        if v['asset']==path:return 'source_photo','DJ Naoyaman 提供',v.get('url')
+    for v in art.get('photoViews',[])+art.get('referenceViews',[]):
+        if v['asset']==path:
+            # A reference view is a source image, but not necessarily a photograph.
+            label=v.get('label','')
+            kind='source_photo' if v in art.get('photoViews',[]) or '写真' in label else 'unverified'
+            return kind,v.get('name'),v.get('url')
+    if path==art.get('additionalPhoto'):
+        return 'source_photo',art.get('additionalPhotoCredit'),art.get('additionalPhotoSourceUrl')
+    if path==art.get('referencePhoto'):
+        return 'source_photo',art.get('sourceName'),art.get('referencePhotoSourceUrl') or art.get('sourceUrl')
+    if path in (art.get('previous'),art.get('archivedPhoto')):
+        return 'unverified',None,art.get('previousSourceUrl')
+    return 'unverified',None,None
+
+def record_image(pic,path,kind,source_name=None,source_url=None,work_id=None,page_url=None):
+    record=image_record(path,kind,source_name=source_name,source_url=source_url,overrides=rights['images'])
+    inventory.append({**record,'contentUrl':pic.get('contentUrl',pic.get('url')),
+                      'workId':work_id,'pageUrl':page_url,
+                      'collection':collection_name if work_id else None})
+    return add_verified_metadata(pic,record)
+
 def work_images(m):
     art=m['art']
     captions=WorkImages(m).captions
@@ -163,7 +194,11 @@ def work_images(m):
         if path==art.get('cover') and art.get('width') and art.get('height'):
             pic.update(width=art['width'],height=art['height'])
         if credits.get(path):pic['creditText']=credits[path]
-        images.append(pic)
+        kind,source_name,source_url=classify(art,path)
+        pic['description']='掲載作品の所蔵　'+collection_name
+        if kind=='reference_reconstruction':pic['description']+='。ジャケットの参考復元（実物写真ではありません）。'
+        if source_name:pic['description']+=' 掲載画像の出典　'+source_name
+        images.append(record_image(pic,path,kind,source_name,source_url,m['id'],site+path_for(m)))
     return images
 
 pictures={site+path_for(m):work_images(m) for m in works.values()}
@@ -178,8 +213,10 @@ def work_graph(m,url,desc,page):
     artist=m['artist']
     who=({'@id':kiyo['@id'],'name':'DJ KIYO','@type':'Person'} if artist=='DJ KIYO' else {'@type':'Person','name':artist} if artist in ('DULO a.k.a DJ KIYO','KILO a.k.a DJ KIYO','DULO BEATS','The Boot Conductor') else {'@type':'MusicGroup','name':artist})
     o['byArtist' if kind=='MusicAlbum' else 'creator']=who
+    o['isPartOf']={'@id':site+'#collection'}
+    o['description']+='　所蔵　'+collection_name
     if m['aliases']:o['alternateName']=m['aliases']
-    if m['formats']:o['description']=desc+'　掲載形式　'+' ／ '.join(m['formats'])
+    if m['formats']:o['description']+='　掲載形式　'+' ／ '.join(m['formats'])
     if m.get('catalogNumber'):o['identifier']=m['catalogNumber']
     if m['date'] and not m.get('qualifier'):o['datePublished']=m['date']
     if m.get('reissue'):
@@ -228,14 +265,20 @@ def metadata(route,url,title,desc,m):
     p={'@type':'AboutPage' if route=='about' else 'CollectionPage' if route in ('archive','series','tracks') else 'WebPage',
        '@id':url+'#webpage','url':url,'name':title,'description':desc,'inLanguage':'ja','dateModified':stamp,
        'isPartOf':{'@id':site+'#website'},'author':{'@id':person['@id']},'about':{'@id':kiyo['@id']}}
-    graph=[website,p]
+    collection={'@type':'Collection','@id':site+'#collection','name':collection_name,
+                'description':'宮崎直哉（DJ Naoyaman）所蔵の掲載作品。画像の著作権・利用許諾とは別。'}
+    graph=[website,p,collection]
     if m:graph.append(work_graph(m,url,desc,p))
     elif route=='about':p['mainEntity']={'@id':person['@id']}
     elif route in ('archive','','series'):
         items=[{'@type':'ListItem','position':i,'name':display(a),'url':site+path_for(a)}
                for i,a in enumerate((a for a in works.values() if route or a['recordType']!='related'),1)]
         p['mainEntity']={'@type':'ItemList','numberOfItems':len(items),'itemListElement':items}
-    if not m:p['primaryImageOfPage']={'@type':'ImageObject','url':og,'width':1200,'height':630,'caption':alt}
+    social=record_image({'@type':'ImageObject','url':og,'contentUrl':og,'width':1200,'height':630,
+                         'caption':alt,'description':'アーカイブ制作の共有用画像。第三者の原画を含む場合があります。'},
+                        '/assets/og/'+key+'.jpg','self_made_ogp',work_id=m['id'] if m else None,page_url=url)
+    if not m:p['primaryImageOfPage']=social
+    else:p['thumbnailUrl']=og
     if route:p['breadcrumb']={'@id':url+'#breadcrumb'}
     tags.append(structured({'@graph':graph}))
     if route:
@@ -316,6 +359,7 @@ guide=f"""# {name}
 - 所蔵リストへの登録年、盤面に印刷された年、再発年、発売予定と初出は区別しています。「頃」「以降」は推定です。
 - ★はその版の全曲掲載を確認できた作品です。録音ファイルや聴き取り候補は曲目索引から除いています。
 - 音楽評には公開資料と曲順に基づく記事があります。WhoSampledの検索リンクはサンプリング関係を証明しません。
+- 掲載作品はすべてDJ Naoyaman Collection（宮崎直哉所蔵）です。掲載画像の権利・出典は作品の所蔵とは別に管理します。
 - ジャケットの参考復元と実物資料を区別しています。音源のダウンロードは提供していません。
 
 ## データ
@@ -340,6 +384,9 @@ for m in works.values():
     else:lines+=['','曲別索引への掲載なし。']
     lines+=['','[掲載資料・出典]('+url+'#sources)' if 'id="sources"' in m['body'] else '[基本情報]('+url+'#information)']
     full.append('\n'.join(lines))
+output['image-inventory.json']=json.dumps({'schemaVersion':1,'collection':rights['collection'],
+    'works':[{'id':m['id'],'title':m['title'],'collection':collection_name} for m in works.values()],
+    'images':inventory},ensure_ascii=False,indent=2)+'\n'
 output['llms-full.txt']='\n\n'.join(full)+'\n'
 for path,content in output.items():
     target=D/path

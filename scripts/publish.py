@@ -1,5 +1,5 @@
 """Publish the public, edition-aware runtime catalog with Node and Python 3. No network."""
-import base64, hashlib, html, json, re, subprocess
+import hashlib, html, json, re, subprocess
 from collections import defaultdict
 from datetime import datetime, timezone
 from email.utils import format_datetime
@@ -7,6 +7,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree as ET
+from mina_analytics import render_loader, consent_markup
 
 ROOT=Path(__file__).resolve().parents[1]
 D=ROOT/'docs'
@@ -32,9 +33,9 @@ def shell_tag(match):
     return a+'="'+base+key+('?v='+version(key) if key.endswith(('.css','.js','.webmanifest')) else '')+'"'
 shell=(ROOT/'src/shell.html').read_text()
 shell=re.sub(r'(href|src)="/([^"]+)"',shell_tag,shell)
-boot=re.search('<script>(.*?)</script>',shell,re.S)[1]
-digest='sha256-'+base64.b64encode(hashlib.sha256(boot.encode()).digest()).decode()
-shell=shell.replace('{{BOOT_HASH}}',digest).replace('{{APP_BASE}}',base).replace('{{GA_ID}}',config['ga4_measurement_id'])
+paths=[base]+[base+r+'/' for r in ('archive','series','tracks','about')]+[base+'mixes/'+m['id']+'/' for m in works.values()]
+render_loader(ROOT, config, paths)
+shell=shell.replace('{{APP_BASE}}',base)
 scripts='\n  '.join('<script src="'+base+p+'?v='+version(p)+'" defer></script>' for p in
     ('data.js','artwork-hires.js','gallery.js','artwork-fronts.js','release-dates.js','app.js'))
 def path_for(m):return 'mixes/'+m['id']+'/'
@@ -262,7 +263,9 @@ def write_page(route,m=None):
     parts={'CANONICAL':canon,'TITLE':esc(title),'DESCRIPTION':esc(desc),'SCRIPTS':'' if missing else scripts,
            'BODY_ATTRS':' class="gallery-mode"' if not route else '','BODY':body,
            'ROBOTS':'noindex,follow' if missing else 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1',
-           'METADATA':'' if missing else metadata(route,canon,title,desc,m)}
+           'METADATA':'' if missing else metadata(route,canon,title,desc,m),
+           'ANALYTICS':'' if missing else '<link rel="stylesheet" href="'+base+'mina-consent.css?v='+version('mina-consent.css')+'">\n  <script src="'+base+'analytics.js?v='+version('analytics.js')+'" defer></script>',
+           'CONSENT':'' if missing else consent_markup}
     page=re.sub(r'\{\{([A-Z_]+)\}\}',lambda z:parts[z[1]],shell)
     output[route if missing else (route+'/' if route else '')+'index.html']=page
     return canon
@@ -345,5 +348,5 @@ for path,content in output.items():
     target=D/path
     target.parent.mkdir(exist_ok=True,parents=True)
     target.write_text(content,encoding='utf-8')
-print(json.dumps({'pages':len(urls),'works':count,'images':sum(map(len,pictures.values())),'tracks':data['entries'],'index':len(data['index']),'boot':digest}))
+print(json.dumps({'pages':len(urls),'works':count,'images':sum(map(len,pictures.values())),'tracks':data['entries'],'index':len(data['index'])}))
 

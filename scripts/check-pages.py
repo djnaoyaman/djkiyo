@@ -16,7 +16,7 @@ DOCS = ROOT / "docs"
 CONFIG = json.loads((ROOT / "launch-config.json").read_text(encoding="utf-8"))
 SITE = CONFIG["site_url"]
 BASE = urlsplit(SITE).path
-TAG = "https://www.googletagmanager.com/gtm.js?id=" + CONFIG["ga4_measurement_id"]
+TAG = "https://www.googletagmanager.com/gtm.js?id=" + CONFIG["gtm_container_id"]
 
 
 class Page(HTMLParser):
@@ -121,18 +121,19 @@ def main():
         p = Page(html)
         m = p.meta
         loaders = [(a, head) for a, head, _ in p.scripts if "googletagmanager.com" in a.get("src", "")]
-        check(len(loaders) == 1 and loaders[0][0].get("src") == TAG and loaders[0][1] and "async" in loaders[0][0],
-              "expected one async Google tag in head")
+        check(not loaders, "No Google tag before consent")
         js = [(head, "".join(parts)) for a, head, parts in p.scripts if not a.get("src") and a.get("type") != "application/ld+json"]
-        initializers = [s for head, s in js if head and re.search(r"""gtag\(\s*['"]js['"]""", s)]
-        check(len(initializers) == 1, "Google tag initializer")
-        check(not re.search(r"""G-PT03XG7KQR|GTM-KVMVTK4K|gtag\(\s*['"]config['"]""", html), "legacy or duplicate configuration")
+        check(not any(re.search(r"gtag\s*\(|dataLayer",source) for _,source in js), "No inline GA bootstrap")
+        check(not re.search(r"G-S4MXG0VK42|G-PT03XG7KQR|GTM-KVMVTK4K|G-H8FLV1B8H1|GTM-5C8NB8QH", html), "No direct or legacy analytics ID in HTML")
         csp = ";".join(m["Content-Security-Policy"])
         policy = next((x.split() for x in csp.split(";") if x.strip().startswith("script-src ")), [])
-        check(set(policy).intersection({"https://www.googletagmanager.com", "https://*.googletagmanager.com"})
-              and "'unsafe-inline'" not in policy, "Google script CSP")
-        check(sum(urlsplit(a.get("src", "")).path == BASE + "analytics.js" for a, _, _ in p.scripts) == 1,
-              "one analytics event handler")
+        check("https://www.googletagmanager.com" in policy and "'unsafe-inline'" not in policy and "'unsafe-eval'" not in policy, "Scoped Google script CSP")
+        runtime=[(a,h) for a,h,_ in p.scripts if urlsplit(a.get("src","")).path == BASE+"analytics.js"]
+        check(len(runtime)==(0 if route=="404.html" else 1), "One deferred local consent loader, except 404")
+        if runtime:
+            check(runtime[0][1] and "defer" in runtime[0][0], "Deferred consent loader in head")
+            check(runtime[0][0]["src"]==BASE+"analytics.js?v="+hashlib.sha256((DOCS/"analytics.js").read_bytes()).hexdigest()[:12], "Consent loader asset revision")
+        check(html.count(" data-mina-consent ")== (0 if route=="404.html" else 1), "Consent affordance on public pages only")
         for _, source in js:
             digest = base64.b64encode(hashlib.sha256(source.encode()).digest()).decode()
             check(f"'sha256-{digest}'" in policy, "inline script blocked by CSP")
@@ -240,8 +241,10 @@ def main():
     check((DOCS / "404.html").is_file(), "missing 404")
     route = "analytics.js"
     events = (DOCS / route).read_text(encoding="utf-8")
-    check(CONFIG["ga4_measurement_id"] in events and not re.search(
-        r"""G-PT03XG7KQR|GTM-KVMVTK4K|['"](?:config|page_view)['"]""", events), "event target or duplicate pageview")
+    check(CONFIG["ga4_measurement_id"] == "G-H8FLV1B8H1" and CONFIG["gtm_container_id"] == "GTM-5C8NB8QH", "Common MINA target")
+    check(CONFIG["ga4_measurement_id"] in events and CONFIG["gtm_container_id"] in events and "send_page_view:false" in events, "Explicit consent-only PV target")
+    check("G-S4MXG0VK42" in events and "ga-disable-G-S4MXG0VK42" in events, "Old opt-out key preserved")
+    check("gtm.js?id=" in events and "gtag/js?id=" not in events, "No legacy direct loader")
     print(json.dumps(dict(indexable=len(pages), works=len(works), directory_links=len(index_links),
                           schema_links=len(schema_links), local_social_images=checked_images, image_pages=sum(map(bool, image_pages.values())),
                           sitemap_images=sum(map(len, image_pages.values())), errors=len(errors))))

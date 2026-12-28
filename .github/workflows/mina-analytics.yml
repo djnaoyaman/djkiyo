@@ -1,0 +1,30 @@
+name: Verify MINA consent and catalog generation
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild the current public catalog
+        run: |
+          python3 -B scripts/build.py
+          git diff --exit-code -- docs
+      - name: Validate all public pages, artwork and index
+        run: python3 -B scripts/check-pages.py
+      - name: Isolated consent and event checks
+        run: node scripts/test-tag.cjs
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.62.1
+          npx playwright install --with-deps chromium
+      - name: Isolated mobile browser test
+        run: node scripts/test-mina-browser.cjs

@@ -3,23 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rknH/Ex5tFVvQOwQk46NAxI8FUa/x05H0h9zi7eB12w=' https://*.googletagmanager.com; frame-src https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/ https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; font-src 'self'; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; frame-src https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/ https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; font-src 'self'; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="app-base" content="/djkiyo/">
   <link rel="canonical" href="https://djnaoyaman.github.io/djkiyo/">
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-S4MXG0VK42" data-kiyo-ga></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('set', {
-      page_location: document.querySelector('link[rel="canonical"]').href,
-      page_referrer: (function(){try{var u = new URL(document.referrer);return u.origin + u.pathname;}catch(e){return '';}})(),
-      site_name: 'djkiyo',
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false
-    });
-    gtag('js', new Date());
-  </script>
   <meta name="author" content="MINA a.k.a DJ Naoyaman">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="theme-color" content="#f4f2eb">
@@ -42,7 +29,8 @@
   <link rel="preload" href="/djkiyo/assets/barlow-condensed-bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/djkiyo/styles.css?v=971ede82f549">
   <link rel="stylesheet" href="/djkiyo/gallery.css?v=0cc50476480e">
-  <script src="/djkiyo/analytics.js?v=28871734d522" defer></script>
+  <link rel="stylesheet" href="/djkiyo/mina-consent.css?v=e246b94d8bd3">
+  <script src="/djkiyo/analytics.js?v=36114c7910c1" defer></script>
   <script src="/djkiyo/data.js?v=79be03d65ebf" defer></script>
   <script src="/djkiyo/artwork-hires.js?v=e403c29ff951" defer></script>
   <script src="/djkiyo/gallery.js?v=0f9e8c6b08a6" defer></script>
@@ -77,5 +65,6 @@
       <div class="gallery-bottom"><div class="gallery-current"><div class="gallery-count"><span id="gallery-number">001</span><span class="gallery-divider">/</span><span>188</span></div><p class="visually-hidden" id="gallery-current-caption">COLLECTION TRACKLIST</p></div><div class="gallery-controls"><button id="gallery-prev" aria-label="前の作品" disabled>Prev</button><button id="gallery-next" aria-label="次の作品">Next</button><button id="gallery-motion" aria-pressed="false">動きを止める</button></div><a class="gallery-open" id="gallery-open" href="/djkiyo/mixes/neo-comfort-14/">作品を読む</a></div>
       <p class="visually-hidden" id="gallery-live" aria-live="polite"></p>
     </section></main></div>
+  <aside class="wrap mina-consent" data-mina-consent aria-label="アクセス解析の設定"></aside>
 </body>
 </html>

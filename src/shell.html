@@ -3,23 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' '{{BOOT_HASH}}' https://*.googletagmanager.com; frame-src https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/ https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; font-src 'self'; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; frame-src https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/ https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; font-src 'self'; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="app-base" content="{{APP_BASE}}">
   <link rel="canonical" href="{{CANONICAL}}">
-  <script async src="https://www.googletagmanager.com/gtm.js?id={{GA_ID}}" data-kiyo-ga></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('set', {
-      page_location: document.querySelector('link[rel="canonical"]').href,
-      page_referrer: (function(){try{var u = new URL(document.referrer);return u.origin + u.pathname;}catch(e){return '';}})(),
-      site_name: 'djkiyo',
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false
-    });
-    gtag('js', new Date());
-  </script>
   <meta name="author" content="MINA a.k.a DJ Naoyaman">
   <meta name="robots" content="{{ROBOTS}}">
   <meta name="theme-color" content="#f4f2eb">
@@ -42,12 +29,13 @@
   <link rel="preload" href="/assets/barlow-condensed-bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/gallery.css">
-  <script src="/analytics.js" defer></script>
+  {{ANALYTICS}}
   {{SCRIPTS}}
   {{METADATA}}
 </head>
 <body{{BODY_ATTRS}}>
   <a class="skip-link" href="#main">本文へ移動</a>
   <div id="app" data-prerender>{{BODY}}</div>
+  {{CONSENT}}
 </body>
 </html>

@@ -1,0 +1,80 @@
+{
+  "version": "2.2.0",
+  "site_url": "https://djnaoyaman.github.io/djkiyo/",
+  "public_root": "docs",
+  "source_mode": "generated",
+  "analytics_mode": "consent",
+  "loader": "analytics.js",
+  "source": [
+    "content/mixes.json",
+    "content/artwork-fronts.json",
+    "src/mina-analytics.in.js",
+    "docs/cassette-editions.json",
+    "docs/collection-editions.json",
+    "scripts/build.py",
+    "launch-config.json"
+  ],
+  "authority": "Catalog and artwork sources plus reviewed editions under docs/; regenerate the public catalog using scripts/build.py.",
+  "exclude": [],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "404.html",
+    "robots.txt",
+    "analytics.js",
+    "archive/index.html",
+    "series/index.html",
+    "tracks/index.html",
+    "mixes/unbelievable/index.html",
+    "feed.xml",
+    "data.js",
+    "cassette-editions.json",
+    "assets/brand/kiyo-wordmark-white-transparent.svg"
+  ],
+  "required_repo_files": [
+    "content/mixes.json",
+    "content/artwork-fronts.json",
+    "src/mina-analytics.in.js",
+    "docs/cassette-editions.json",
+    "docs/collection-editions.json",
+    "scripts/build.py",
+    "launch-config.json",
+    ".github/workflows/mina-analytics.yml"
+  ],
+  "live_samples": [
+    "analytics.js",
+    "robots.txt",
+    "archive/index.html",
+    "series/index.html",
+    "tracks/index.html",
+    "mixes/unbelievable/index.html",
+    "feed.xml",
+    "data.js",
+    "cassette-editions.json",
+    "assets/brand/kiyo-wordmark-white-transparent.svg"
+  ],
+  "samples": [
+    "archive/index.html",
+    "series/index.html",
+    "tracks/index.html",
+    "mixes/unbelievable/index.html"
+  ],
+  "control": [
+    "archive/index.html",
+    "#catalog-search",
+    "UNBELIEVABLE"
+  ],
+  "catalog": "content/mixes.json",
+  "build_commands": [
+    [
+      "python3",
+      "-B",
+      "scripts/build.py"
+    ],
+    [
+      "python3",
+      "-B",
+      "scripts/check-pages.py"
+    ]
+  ]
+}

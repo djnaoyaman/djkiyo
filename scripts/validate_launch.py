@@ -291,18 +291,13 @@ def main():
                    if urlsplit(script["attrs"].get("src", "")).netloc == "www.googletagmanager.com"]
         analytics = [script for script in page.scripts
                      if urlsplit(script["attrs"].get("src", "")).path == base + "analytics.js"]
-        audit.equal("analytics_tags", len(loaders), 1, relative, "One Google tag loader per page")
-        audit.equal("analytics_tags", len(analytics), 1, relative, "One local analytics bundle per page")
-        audit.equal("analytics_tags", text.count(measurement_id), 1, relative, "Measurement ID occurs once in HTML")
-        if loaders:
-            attrs = loaders[0]["attrs"]
-            parsed = urlsplit(attrs.get("src", ""))
-            audit.equal("analytics_tags", parsed.path, "/gtag/js", relative, "Expected GA loader endpoint")
-            audit.equal("analytics_tags", parse_qs(parsed.query).get("id"), [measurement_id], relative, "GA measurement ID")
-            audit.check("analytics_tags", "async" in attrs and "data-mina-ga" in attrs, relative,
-                        "GA loader must be async and marked for initialization")
+        audit.equal("analytics_tags", len(loaders), 0, relative, "No Google tag before consent")
+        audit.equal("analytics_tags", len(analytics), 0 if is_404 else 1, relative, "Consent loader only on public routes")
+        audit.equal("analytics_tags", text.count(measurement_id), 0, relative, "No inline measurement ID")
+        audit.equal("analytics_tags", text.count(" data-mina-consent "), 0 if is_404 else 1, relative, "Consent UI only on public routes")
+        audit.check("analytics_tags", not re.search(r"G-S4MXG0VK42|G-PT03XG7KQR|GTM-KVMVTK4K|gtag\s*\(", text), relative, "No legacy tag or inline gtag")
         if analytics:
-            audit.check("analytics_tags", "defer" in analytics[0]["attrs"], relative, "Analytics bundle must defer")
+            audit.check("analytics_tags", "defer" in analytics[0]["attrs"], relative, "Consent bundle must defer")
         json_documents = []
         for script in page.scripts:
             if script["attrs"].get("type") == "application/ld+json":
@@ -467,32 +462,8 @@ def main():
 
     node = shutil.which("node")
     if audit.check("analytics_initialization", bool(node), "node", "Node is available for the isolated GA smoke check"):
-        script = r"""
-const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const source=fs.readFileSync(process.argv[1],'utf8');
-const config=JSON.parse(process.argv[2]), id=config.ga4_measurement_id;
-function run(hostname,disabled=false) {
-  const window={};window['ga-disable-'+id]=disabled;
-  const document={title:'Validation',referrer:'https://example.com/source?private=value#hash',
-    querySelector:q=>q==='script[data-mina-ga]'?{}:q==='link[rel="canonical"]'?{href:config.site_url}:null,
-    addEventListener:()=>{}};
-  const location={hostname,origin:'https://'+hostname,href:config.site_url};
-  const context=vm.createContext({window,document,location,URL});
-  vm.runInContext(source,context);vm.runInContext(source,context);
-  return (window.dataLayer||[]).map(args=>Array.from(args));
-}
-const production=run(new URL(config.site_url).hostname), configs=production.filter(row=>row[0]==='config');
-const views=production.filter(row=>row[0]==='event'&&row[1]==='page_view');
-assert.equal(configs.length,1);assert.equal(views.length,1);
-assert.equal(configs[0][1],id);assert.equal(configs[0][2].send_page_view,false);
-assert.equal(views[0][2].page_location,config.site_url);
-assert.equal(views[0][2].page_referrer,'https://example.com/source');
-assert.equal(run('localhost').length,0);assert.equal(run(new URL(config.site_url).hostname,true).length,0);
-process.stdout.write(JSON.stringify({singlePageViewAfterTwoLoads:true,canonicalLocation:true,
-  referrerQueryRemoved:true,localPreviewSuppressed:true,optOutSuppressed:true}));
-"""
-        result = subprocess.run([node, "-e", script, str(DOCS / "analytics.js"), json.dumps(config)],
-                                text=True, capture_output=True, timeout=20)
+        result = subprocess.run([node, str(ROOT / "scripts/test-tag.cjs")],
+                                text=True, capture_output=True, timeout=30)
         audit.check("analytics_initialization", result.returncode == 0, "docs/analytics.js",
                     "GA initialization, duplicate guard, canonical location and preview/opt-out guards",
                     output=result.stdout.strip(), error=result.stderr.strip())

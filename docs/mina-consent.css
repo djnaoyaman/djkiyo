@@ -1,0 +1,7 @@
+.mina-consent {padding-block:12px 20px;color:inherit;font-size:12px}
+.mina-choice {font:inherit;border:1px solid currentColor;border-radius:3px;padding:7px 9px;min-height:35px;cursor:pointer;background:transparent;color:inherit}
+.mina-choice:disabled{opacity:.5;cursor:default}
+.mina-details:not([hidden]){display:block;max-width:38em;padding:10px;background:var(--paper);color:var(--ink);border:1px solid var(--line);margin-top:6px;line-height:1.6}
+.gallery-mode .mina-consent{position:fixed;z-index:30;right:calc(var(--gallery-edge) + var(--safe-right));top:calc(88px + var(--safe-top));width:auto;max-width:min(330px,calc(100vw - 48px));padding:0;text-align:right;color:#eee;background:#080808e6}
+.gallery-mode .mina-details:not([hidden]){text-align:left}
+@media(max-width:600px){.gallery-mode .mina-consent{top:calc(76px + var(--safe-top));font-size:11px}}

@@ -119,6 +119,13 @@
     if(monthOrder) return direction * monthOrder;
     return aa.length===bb.length ? direction * bb.localeCompare(aa) : bb.length-aa.length;
   };
+  // The original Royalty cassette series numbers establish sequence where dates have different precision.
+  const royaltyVolume = {'freshmode-ed26ab1b':4,'give-me-a-break-7d1ad41b':5,'conception-460af379':8,'inspiration-box-cbff62eb':9};
+  const compareRoyaltyDate = (a,b,direction=1) => {
+    const aa=releaseOrderKey(a),bb=releaseOrderKey(b),av=royaltyVolume[a.id],bv=royaltyVolume[b.id];
+    if(aa&&bb&&aa.slice(0,4)===bb.slice(0,4)&&av&&bv) return direction*(bv-av);
+    return compareReleaseDate(a,b,direction);
+  };
   const DEFAULT_SORT = 'newest';
   const GALLERY = MIXES.filter(m => m.recordType !== 'related').sort(compareReleaseDateNewest);
   function compareReleaseDateNewest(a,b) { return compareReleaseDate(a,b); }
@@ -379,7 +386,7 @@
   function seriesPage(){
     const names=seriesNames;
     const rows=names.map((name,index)=>{
-      const works=MIXES.filter(m=>seriesOf(m).includes(name)).sort(name==='ROYALTY' ? (a,b)=>compareReleaseDate(a,b,-1) : compareReleaseDateNewest);
+      const works=MIXES.filter(m=>seriesOf(m).includes(name)).sort(name==='ROYALTY' ? compareRoyaltyDate : compareReleaseDateNewest);
       const id='series-'+index;
       const jackets=works.map(m=>{
         const title=[m.title,m.subtitle].filter(Boolean).join(' ');
@@ -683,13 +690,13 @@
     const input=document.getElementById('catalog-search');if(!input)return;
     const series=document.getElementById('series-filter'),format=document.getElementById('format-filter'),type=document.getElementById('type-filter'),sort=document.getElementById('sort-filter'),grid=document.getElementById('mix-grid'),qs=new URLSearchParams(location.search);
     let decade=qs.get('decade')||'',view=qs.get('view')==='list'?'list':'grid',page=Math.max(1,Number(qs.get('page'))||1);const pageSize=40;
-    input.value=qs.get('q')||'';series.value=qs.get('series')||'';format.value=qs.get('format')||'';type.value=qs.get('type')||'';sort.value=qs.get('sort')||(series.value==='ROYALTY'?'oldest':DEFAULT_SORT);if(!sort.value)sort.value=DEFAULT_SORT;if(!decades.includes(decade))decade='';
+    input.value=qs.get('q')||'';series.value=qs.get('series')||'';format.value=qs.get('format')||'';type.value=qs.get('type')||'';sort.value=qs.get('sort')||DEFAULT_SORT;if(!sort.value)sort.value=DEFAULT_SORT;if(!decades.includes(decade))decade='';
     const haystacks=new Map(MIXES.map(m=>[m.id,[m.title,m.originalTitle,...(m.aliases||[]),...(m.searchTerms||[]),...(highArtwork(m)?.pairedCovers?[highArtwork(m).primaryLabel,...highArtwork(m).photoViews.map(v=>v.label)]:[]),m.review?.headline,m.subtitle,m.sourceAlbumLabel,m.artist,...seriesOf(m),...(m.formats||[]).map(f=>/cassette|カセット/i.test(f)?'Mix Tape Mixtape Mix Taple ミックステープ カセット':/CD/i.test(f)?'Mix CD MixCD ミックスCD':f),...(m.artistRoster||[]),...m.tracks.map(t=>t.artist+' '+t.title),...(m.recordings||[]).map(r=>r.artist+' '+r.title)].join(' ')]));
     function refresh(reset=false){
       if(reset)page=1;
       let found=MIXES.filter(m=>matches(haystacks.get(m.id),input.value)&&(!series.value||seriesOf(m).includes(series.value))&&(!type.value||m.recordType===type.value)&&(!decade||m.decade===decade)&&(!format.value||(format.value==='unknown'?!m.formats?.length:m.formats.some(f=>f.toLowerCase().includes(format.value.toLowerCase())||(format.value==='Digital'&&f.includes('配信'))||(format.value==='Cassette'&&f.includes('カセット'))))));
-      if(sort.value==='newest')found.sort(compareReleaseDateNewest);
-      if(sort.value==='oldest')found.sort((a,b)=>compareReleaseDate(a,b,-1));
+      if(sort.value==='newest')found.sort(series.value==='ROYALTY'?compareRoyaltyDate:compareReleaseDateNewest);
+      if(sort.value==='oldest')found.sort((a,b)=>series.value==='ROYALTY'?compareRoyaltyDate(a,b,-1):compareReleaseDate(a,b,-1));
       if(sort.value==='title')found.sort((a,b)=>a.title.localeCompare(b.title));
       if(sort.value==='source')found.sort((a,b)=>(a.sourceAlbumOrdinal || 9999)-(b.sourceAlbumOrdinal || 9999));
       const query=normalize(input.value);
@@ -703,7 +710,7 @@
       document.getElementById('result-count').textContent=`${found.length} 件 / 全 ${MIXES.length} 件${found.length?'　·　'+((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,found.length)+' 件を表示':''}${exactTitle&&found.length>1?'（作品名の完全一致を優先）':''}`;
       document.querySelectorAll('[data-decade]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.decade===decade)));
       document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
-      const params=new URLSearchParams();if(input.value)params.set('q',input.value);if(series.value)params.set('series',series.value);if(format.value)params.set('format',format.value);if(type.value)params.set('type',type.value);if(decade)params.set('decade',decade);if(sort.value!==DEFAULT_SORT||series.value==='ROYALTY')params.set('sort',sort.value);if(page>1)params.set('page',page);if(view==='list')params.set('view',view);
+      const params=new URLSearchParams();if(input.value)params.set('q',input.value);if(series.value)params.set('series',series.value);if(format.value)params.set('format',format.value);if(type.value)params.set('type',type.value);if(decade)params.set('decade',decade);if(sort.value!==DEFAULT_SORT)params.set('sort',sort.value);if(page>1)params.set('page',page);if(view==='list')params.set('view',view);
       history.replaceState(null,'',location.pathname+(params.toString()?'?'+params:'')+location.hash);
       pagination(document.getElementById('catalog-pages'),page,totalPages,p=>{page=p;refresh();document.getElementById('result-count').scrollIntoView({block:'start'});});
       const resetButton=document.getElementById('reset-filters');if(resetButton)resetButton.onclick=()=>{input.value='';series.value='';format.value='';type.value='';sort.value=DEFAULT_SORT;decade='';refresh(true);input.focus();};

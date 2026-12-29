@@ -171,4 +171,4 @@
 
 ## 2026-12-30　ROYALTYの分類修正
 - CONCEPTION（2002年、ROYALTY008 / VOLUME 8）を ROYALTY に分類。所蔵者の指摘と、ディスクユニオン渋谷のカセット記録・TICRO MARKETのVOLUME 8・Royal Collectiveの2002年カセット掲載を照合。既存URL・曲目・音楽評・画像と元の所蔵記録は変更しない。
-- ROYALTYは初出年の古い順。シリーズからの絞り込み一覧も同順を初期表示し、利用者が指定した順序は維持する。年内の正確な日付が不明な作品を架空の日付で並べない。ICHIRO TRADEMARK SOUND MIXは所蔵者の指定に従いOTHER MIXESに分類する。
+- ROYALTYは初出年の新しい順（2026年から1997年）。同年の前後関係は確認済みのカセット連番を優先し、Inspiration Box（009）をCONCEPTION（008）より先に表示する。シリーズからの絞り込み一覧も同順を初期表示し、利用者が指定した順序は維持する。日付は架空に補わない。ICHIRO TRADEMARK SOUND MIXは所蔵者の指定に従いOTHER MIXESに分類する。

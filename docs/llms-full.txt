@@ -6191,47 +6191,6 @@ zacroの非売品カセット。表紙の下に小さく「compiled by DJ KIYO�
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/zacro-lounge-sampler-c7449986/#sources)
 
-### [FRESHMODE](https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/)
-
-DJ KIYO ／ 1999.09.18 ／ 形式未確認
-シリーズ　OTHER MIXES
-
-DJ Naoyamanの所蔵リストに残る「FRESHMODE」。1999年の記録として、曲単位のエントリ26件と、全編・面別などの音源ファイル1件を掲載しています。うち1件は曲名の照合が必要です。
-
-ROYALTY004のカセット版の販売資料。2010年の2CD再発とは別。
-
-[音楽評「七時間目が先、六時間目があと」](https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/#review)
-
-収録曲（曲名とアーティストの記録があるもの）
-
-- 2　Common — Car Horn
-- 3　Mark The 45king — Standing Start
-- 4　Cipher Complete — Bring Hiphop Bank / Cipher Complete
-- 5　Jurassic 5 — Improvise
-- 6　The Associates — From The Ground Up
-- 7　Rahsheed & ILL Adviced — 1.9.8.6(Remix)
-- 8　The Roots — Without A Doubt
-- 9　Ozomatli — Super Bowl Sundae(Inst.)
-- 10　Common — Like They Used To Say
-- 11　Black Eyed Peas — Que Dices?
-- 13　Jurassic 5 — Without A Doubt
-- 14　The Roots — It's Comin'
-- 15　KMD — Stop Smokin' That Shit
-- 16　People Under The Stairs — The Next Step2
-- 17　Jurassic 5 — Jayou
-- 18　Ugly Duckling — Now Who's Laughin'
-- 19　Lone Catalysts — Lone Catalysts(Inst.)
-- 20　Jurassic 5 — Unified Rebelution
-- 21　Cut Chemist — The Numbers Song
-- 22　Ugly Duckling — Everybody C'mon
-- 23　IRISCIENCE&BABU — On Deadly Ground
-- 24　Lootpack — The Anthem
-- 25　People Under The Stairs — Secret Reunion Track
-- 26　DJ Bombjack — Lesson 7
-- 27　Jurassic 5 — Lesson 6
-
-[掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/#sources)
-
 ### [LOST & FOUND Vol.1](https://djnaoyaman.github.io/djkiyo/mixes/lost-found-vol-01/)
 
 DJ KIYO ／ 1999.09.11（盤面表記） ／ CD
@@ -6282,6 +6241,47 @@ DJ KIYO ／ 1999年 カセット初出 ／ 2012年 CD-R再発 ／ Cassette・CD-
 - B10　Lord Tariq & Peter Gunz — Keep On
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/#sources)
+
+### [FRESHMODE](https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/)
+
+DJ KIYO ／ 1999年 カセット初出 ／ 2010年 2CD再発 ／ Cassette・2CD
+シリーズ　ROYALTY
+
+DJ Naoyamanの所蔵リストに残る「FRESHMODE」。1999年の記録として、曲単位のエントリ26件と、全編・面別などの音源ファイル1件を掲載しています。うち1件は曲名の照合が必要です。
+
+所蔵者の確認により、1999年にROYALTY004のカセットで初出、2010年にMONEYMAKERの2枚組CDで復刻と整理しました。旧販売資料は1999年9月18日と記載。再発盤の正確な日付・品番と所蔵音源との版の対応は未確認です。
+
+[音楽評「七時間目が先、六時間目があと」](https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/#review)
+
+収録曲（曲名とアーティストの記録があるもの）
+
+- 2　Common — Car Horn
+- 3　Mark The 45king — Standing Start
+- 4　Cipher Complete — Bring Hiphop Bank / Cipher Complete
+- 5　Jurassic 5 — Improvise
+- 6　The Associates — From The Ground Up
+- 7　Rahsheed & ILL Adviced — 1.9.8.6(Remix)
+- 8　The Roots — Without A Doubt
+- 9　Ozomatli — Super Bowl Sundae(Inst.)
+- 10　Common — Like They Used To Say
+- 11　Black Eyed Peas — Que Dices?
+- 13　Jurassic 5 — Without A Doubt
+- 14　The Roots — It's Comin'
+- 15　KMD — Stop Smokin' That Shit
+- 16　People Under The Stairs — The Next Step2
+- 17　Jurassic 5 — Jayou
+- 18　Ugly Duckling — Now Who's Laughin'
+- 19　Lone Catalysts — Lone Catalysts(Inst.)
+- 20　Jurassic 5 — Unified Rebelution
+- 21　Cut Chemist — The Numbers Song
+- 22　Ugly Duckling — Everybody C'mon
+- 23　IRISCIENCE&BABU — On Deadly Ground
+- 24　Lootpack — The Anthem
+- 25　People Under The Stairs — Secret Reunion Track
+- 26　DJ Bombjack — Lesson 7
+- 27　Jurassic 5 — Lesson 6
+
+[掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/#sources)
 
 ### [GIVE ME A BREAK](https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/)
 

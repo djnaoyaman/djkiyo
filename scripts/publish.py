@@ -186,7 +186,7 @@ def work_graph(m,url,desc,page):
     if m.get('reissue'):
         r=m['reissue']
         o['workExample']={'@type':'MusicRelease','name':m['title']+' ('+r['format']+')',
-            'datePublished':str(r['year']),'catalogNumber':r['catalogNumber'],'musicReleaseFormat':'https://schema.org/CDFormat',
+            'datePublished':str(r['year']),**({'catalogNumber':r['catalogNumber']} if r.get('catalogNumber') else {}),'musicReleaseFormat':'https://schema.org/CDFormat',
             'recordLabel':{'@type':'Organization','name':r['label']},'url':r['source']}
     if m.get('review'):
         page['hasPart']={'@type':'Article','@id':url+'#review','url':url+'#review','headline':m['review'],'author':person,'inLanguage':'ja','about':{'@id':o['@id']}}

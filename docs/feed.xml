@@ -1117,12 +1117,6 @@
       <description>zacroの非売品カセット。表紙の下に小さく「compiled by DJ KIYO」。『N°(numero)』の発売告知も印刷されています。</description>
     </item>
     <item>
-      <title>FRESHMODE</title>
-      <link>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</link>
-      <guid>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</guid>
-      <description>DJ Naoyamanの所蔵リストに残る「FRESHMODE」。1999年の記録として、曲単位のエントリ26件と、全編・面別などの音源ファイル1件を掲載しています。うち1件は曲名の照合が必要です。</description>
-    </item>
-    <item>
       <title>LOST &amp; FOUND Vol.1</title>
       <link>https://djnaoyaman.github.io/djkiyo/mixes/lost-found-vol-01/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/lost-found-vol-01/</guid>
@@ -1133,6 +1127,12 @@
       <link>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/</link>
       <guid>https://djnaoyaman.github.io/djkiyo/mixes/end-of-summer-1999-raw-rip-from-original-cassette-tape-ad2278b4/</guid>
       <description>1999年のミックステープを2012年にCD-Rで再発。A面はThe Roots「Mellow My Man」、B面はThe Pharcydeから。オリジナルテープの曲順で両面20曲を掲載しています。</description>
+    </item>
+    <item>
+      <title>FRESHMODE</title>
+      <link>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</link>
+      <guid>https://djnaoyaman.github.io/djkiyo/mixes/freshmode-ed26ab1b/</guid>
+      <description>DJ Naoyamanの所蔵リストに残る「FRESHMODE」。1999年の記録として、曲単位のエントリ26件と、全編・面別などの音源ファイル1件を掲載しています。うち1件は曲名の照合が必要です。</description>
     </item>
     <item>
       <title>GIVE ME A BREAK</title>

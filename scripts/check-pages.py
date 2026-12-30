@@ -26,6 +26,7 @@ class Page(HTMLParser):
         self.head, self.capture = False, None
         self.scripts, self.anchors, self.ids, self.titles = [], [], [], []
         self.pictures, self.picture_links = [], set()
+        self.review_images = []
         self.in_work = True
         self.feed(html)
         self.close()
@@ -36,7 +37,9 @@ class Page(HTMLParser):
             self.in_work = False
         if self.in_work and tag == "img":
             src = a.get("src") or a.get("data-store-photo", "")
-            if "/assets/brand/" not in src and a.get("aria-hidden") != "true":
+            if "data-review-art" in a:
+                self.review_images.append((urljoin(SITE, src), a.get("alt", "")))
+            elif "/assets/brand/" not in src and a.get("aria-hidden") != "true":
                 self.pictures.append((urljoin(SITE, src), a.get("alt", "")))
         if self.in_work and tag == "a" and a.get("href", "").startswith(BASE + "assets/"):
             self.picture_links.add(urljoin(SITE, a["href"]))
@@ -189,6 +192,11 @@ def main():
             pictures = [primary] + [i for i in page.get("image", []) if i.get("contentUrl")] if primary else []
             sources = [i.get("contentUrl", "") for i in pictures]
             actual = {src for src, _ in p.pictures if src.startswith(SITE)} | p.picture_links
+            # A personal illustration lives beside the article, never among release images.
+            for src, alt in p.review_images:
+                check(src.startswith(url) and matches(alt) and "非公式" in alt, "uncredited review illustration")
+                check(src not in sources and src not in m["og:image"], "review illustration used as cover")
+                asset(src)
             check(Counter(sources) == Counter(actual), "published files and structured images differ")
             check(all(matches(alt) for _, alt in p.pictures), "missing image title or credit")
             check(all(matches(i.get("caption", "")) for i in pictures), "image caption lacks title or credit")

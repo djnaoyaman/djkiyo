@@ -172,3 +172,7 @@
 ## 2026-12-30　ROYALTYの分類修正
 - CONCEPTION（2002年、ROYALTY008 / VOLUME 8）を ROYALTY に分類。所蔵者の指摘と、ディスクユニオン渋谷のカセット記録・TICRO MARKETのVOLUME 8・Royal Collectiveの2002年カセット掲載を照合。既存URL・曲目・音楽評・画像と元の所蔵記録は変更しない。
 - ROYALTYは初出年の新しい順（2026年から1997年）。同年の前後関係は確認済みのカセット連番を優先し、Inspiration Box（009）をCONCEPTION（008）より先に表示する。シリーズからの絞り込み一覧も同順を初期表示し、利用者が指定した順序は維持する。日付は架空に補わない。ICHIRO TRADEMARK SOUND MIXは所蔵者の指定に従いOTHER MIXESに分類する。
+
+## 2026-12-31　所蔵音源との照合
+- NEO COMFORT 13.5 の18曲を、配信版の所蔵音源、Royal Collectiveの名義一覧、epmdさんの聴き取り記録と照合。listeningList として索引に追加し、レーベル公式の曲順とは区別する。HONEY RECORDS 10TH ANNIVERSARY MIX は公式35曲の順序と表記を維持。どちらも各曲の開始時刻と長さは掲載しない。
+- 13.5の私家版ジャケットは所蔵者指定の音楽評用挿絵。review.illustration で記事と同じディレクトリの画像を参照する。原盤の表紙、ギャラリー、一覧、共有カード、作品画像の構造化データと画像サイトマップには転用しない。

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-31",
   "works": {
     "random-ep-607707a8": {
       "artist": "KILO a.k.a DJ KIYO",
@@ -2079,7 +2079,7 @@
           "sourceUrl": "https://www.honeyrecords.net/items/71934647"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "review": {
         "headline": "「098」の次も「098」",
         "text": "電話をかけるわけでもないのに、三桁の数字で南の島まで行ける。\n\nYasu-PacinoとRittoの『Soul Searchin’』には、「098 Asiana Rappi」が二度入っている。二曲目にオリジナル。そこから八曲聴いて、最後にようやくIll Sugiのリミックス。ずいぶん待たせます。\n\nHONEY RECORDSの十周年に、このレーベルの音源を預かったKIYOは、待ち時間をゼロにしました。Honey Recordsの公式曲目では、二十七、二十八と立て続け。二人のビートの違いを聴きたい私にはじつにありがたい曲順です。\n\nところで、その二人がいっしょに作るとどうなるか。\n\n十一曲目まで戻ってください。Ill Sugi × Yasu-Pacinoの「luck」。さっきのアルバムで八曲の待ち時間に入っていた「Hau High」まで、このミックスでは五曲目に引っ越している。Rittoを追いかけるなら、まずそこから。二〇一三年の『NIPPON RAW CUISINE』にも「o.m Gazimaru」がある。",
@@ -2105,7 +2105,10 @@
         "CD",
         "配信"
       ],
-      "label": "Honey Records"
+      "label": "Honey Records",
+      "trackBasis": "CD TRACKLIST",
+      "trackNote": "手元の音源でも、全35曲がこの順番で流れることを確認しました。",
+      "recordingChecked": true
     },
     "my-keys-18d8264c": {
       "artist": "DULO a.k.a DJ KIYO",
@@ -16776,191 +16779,8 @@
           "url": "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155"
         }
       ],
-      "trackNote": "配信版RCMD052（2024年・45分）。Royal Collective掲載の18組と各楽曲のクレジットを照合。曲順は「maniax キドアイラク」の聴取記録に基づく参考情報です。",
-      "provisional": [
-        {
-          "number": 1,
-          "artist": "BudaMunk & J.Lamotta",
-          "title": "Carry On",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://qetic.jp/music/budamunk-jlamotta-211108/415948/"
-          ]
-        },
-        {
-          "number": 2,
-          "artist": "JAMESDAVIS",
-          "title": "Something to Talk About",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/album/something-to-talk-about-single/1459186470"
-          ]
-        },
-        {
-          "number": 3,
-          "artist": "Shawnee Dez",
-          "title": "don't 4get",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.amazon.co.jp/artists/B07CLKQH8X/shawnee-dez"
-          ]
-        },
-        {
-          "number": 4,
-          "artist": "Flozigg",
-          "title": "Guarded Woman",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://plygrndmusic.bandcamp.com/track/guarded-woman"
-          ]
-        },
-        {
-          "number": 5,
-          "artist": "Alex Rose",
-          "title": "Nothing Personal",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/album/nothing-personal-single/1697189349"
-          ]
-        },
-        {
-          "number": 6,
-          "artist": "JGrrey",
-          "title": "Ready 2 Die",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/album/ready-2-die-single/1697127352"
-          ]
-        },
-        {
-          "number": 7,
-          "artist": "Dahshanae",
-          "title": "Sunshine Vibes",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/song/1577219090"
-          ]
-        },
-        {
-          "number": 8,
-          "artist": "Kemi Ade",
-          "title": "Trip.",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/song/1621608021"
-          ]
-        },
-        {
-          "number": 9,
-          "artist": "DionRacii",
-          "title": "Party Don't Start",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://song.link/partydontstart"
-          ]
-        },
-        {
-          "number": 10,
-          "artist": "Bailey Wiley",
-          "title": "Dos Fuegos",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/song/1643947012"
-          ]
-        },
-        {
-          "number": 11,
-          "artist": "Cor Blanco",
-          "title": "Makeda",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/song/1604725448"
-          ]
-        },
-        {
-          "number": 12,
-          "artist": "Shafiq Husayn & Anderson .Paak",
-          "title": "Crush You",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/song/1686573097"
-          ]
-        },
-        {
-          "number": 13,
-          "artist": "B. Cool-Aid",
-          "title": "If u can See Me (4U) (feat. Liv.e)",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://topofthents.com/artists/b-cool-aid/"
-          ]
-        },
-        {
-          "number": 14,
-          "artist": "Adia & Brittney Carter",
-          "title": "For Free",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/album/for-free-single/1741714580"
-          ]
-        },
-        {
-          "number": 15,
-          "artist": "O2worldwide",
-          "title": "WHAT'S THE MOVE (feat. Oolox)",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/artist/o2worldwide/1412471036"
-          ]
-        },
-        {
-          "number": 16,
-          "artist": "The Cool Kids & Chuck Inglish",
-          "title": "WORLD ON WHEELS (feat. Devin Morrison, Sham1016, Airplane James & Seafood Sam)",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/song/1632330032"
-          ]
-        },
-        {
-          "number": 17,
-          "artist": "Larry June",
-          "title": "For Tonight (feat. Syd)",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/song/1640183144"
-          ]
-        },
-        {
-          "number": 18,
-          "artist": "Dinner Party",
-          "title": "Sleepless Nights (feat. Phoelix)",
-          "sources": [
-            "https://royalcollective.stores.jp/items/66cacb282ead3716cc245155",
-            "https://ameblo.jp/kmdepmd/entry-12864982970.html",
-            "https://music.apple.com/us/song/1518676063"
-          ]
-        }
-      ],
-      "synopsis": "配信版の作品情報と、聴取記録から拾った18曲の候補を掲載。公式の曲順は未確認です。",
-      "updated": "2026-12-17",
+      "synopsis": "BudaMunk & J.Lamottaの「Carry On」から、Dinner Partyの「Sleepless Nights」まで。配信版の音源をもとに18曲を収録順に掲載しました。",
+      "updated": "2026-12-31",
       "review": {
         "headline": "五曲目のあとで、ひっくり返す",
         "text": "五曲目が終わったら、手の出番だ。盤の縁に指をかける。\n\nBudaMunkとJ.Lamottaの『Searching Skies』。配信で六曲目の「Carry On」を探すと、手前に「Light Overcast」という短い間奏曲が置いてある。\n\nそのまま再生しておけば次が「Carry On」。ところがレコードのほうは、間奏でおしまい。盤をひっくり返して、B面の針を落とす場所に「Carry On」がある。\n\nepmdさんの聴き取りによると、『13.5』はこの曲から始まる。アルバムの真ん中から一曲抜いてきた、と書くよりも、B面をかけ始めた、と書くほうが、私にはずっとしっくりくる。\n\nちなみにA面で一曲選ぶなら、KIYOにはもう前例がある。『DAILY THINGS』の、KhrysisのインストとMusiq Soulchildの間。「Put It Aside」、A面二曲目だ。",
@@ -16985,8 +16805,171 @@
             "url": "https://linkco.re/TPYCP4Q1?lang=en"
           }
         ],
-        "updated": "2026-12-17"
-      }
+        "updated": "2026-12-31",
+        "illustration": {
+          "file": "naoyaman-13-5.jpg",
+          "heading": "窓際の席で",
+          "text": "『11』で窓の外に見えたのは赤く染まった雲海。『12』では月が出て、『13』になると、とうとう地球が見えている。ずいぶん遠くまで来たものだ。\n\nこの三枚を並べていたら、私も一枚、勝手に『13.5』のジャケットを作ってみた。さて、あの「.5」をどうするか。窓の向こうのお月さんに、半分だけ夜更かしをしてもらった。",
+          "alt": "丸窓の向こう、地球の縁に浮かぶ月の顔を半分だけ朝日が照らす、DJ Naoyaman制作の非公式ジャケット",
+          "credit": "非公式ジャケット　制作　MINA a.k.a DJ Naoyaman"
+        }
+      },
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "BudaMunk & J.Lamotta",
+          "title": "Carry On",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://qetic.jp/music/budamunk-jlamotta-211108/415948/"
+        },
+        {
+          "number": 2,
+          "artist": "JAMESDAVIS",
+          "title": "Something to Talk About",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/album/something-to-talk-about-single/1459186470"
+        },
+        {
+          "number": 3,
+          "artist": "Shawnee Dez",
+          "title": "don't 4get",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.amazon.co.jp/artists/B07CLKQH8X/shawnee-dez"
+        },
+        {
+          "number": 4,
+          "artist": "Flozigg",
+          "title": "Guarded Woman",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://plygrndmusic.bandcamp.com/track/guarded-woman"
+        },
+        {
+          "number": 5,
+          "artist": "Alex Rose",
+          "title": "Nothing Personal",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/album/nothing-personal-single/1697189349"
+        },
+        {
+          "number": 6,
+          "artist": "JGRREY",
+          "title": "Ready 2 Die",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/album/ready-2-die-single/1697127352"
+        },
+        {
+          "number": 7,
+          "artist": "Dahshanae",
+          "title": "Sunshine Vibes",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/song/1577219090"
+        },
+        {
+          "number": 8,
+          "artist": "Kemi Ade",
+          "title": "Trip.",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/song/1621608021"
+        },
+        {
+          "number": 9,
+          "artist": "DionRacii",
+          "title": "Party Don't Start",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://song.link/partydontstart"
+        },
+        {
+          "number": 10,
+          "artist": "Bailey Wiley",
+          "title": "Dos Fuegos",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/song/1643947012"
+        },
+        {
+          "number": 11,
+          "artist": "Cor Blanco",
+          "title": "Makeda",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/song/1604725448"
+        },
+        {
+          "number": 12,
+          "artist": "Shafiq Husayn feat. Anderson .Paak",
+          "title": "Crush You",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://shafiqhusayn.bandcamp.com/track/crush-you-feat-anderson-paak"
+        },
+        {
+          "number": 13,
+          "artist": "B. Cool-Aid feat. Liv.e",
+          "title": "If u can See Me (4U)",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://topofthents.com/artists/b-cool-aid/"
+        },
+        {
+          "number": 14,
+          "artist": "Adia & Brittney Carter",
+          "title": "For Free",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/album/for-free-single/1741714580"
+        },
+        {
+          "number": 15,
+          "artist": "O2worldwide feat. Oolox",
+          "title": "WHAT'S THE MOVE",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/artist/o2worldwide/1412471036"
+        },
+        {
+          "number": 16,
+          "artist": "The Cool Kids & Chuck Inglish feat. Devin Morrison, Sham1016, Airplane James & Seafood Sam",
+          "title": "WORLD ON WHEELS",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/song/1632330032"
+        },
+        {
+          "number": 17,
+          "artist": "Larry June feat. Syd",
+          "title": "For Tonight",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://music.apple.com/us/song/1640183144"
+        },
+        {
+          "number": 18,
+          "artist": "Dinner Party feat. Buddy, Reuben Vincent & Phoelix",
+          "title": "Sleepless Nights",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12864982970.html",
+          "creditUrl": "https://www.youtube.com/watch?v=1NivRJIKASE",
+          "entryNote": "ラップの入る箇所を手がかりに、Buddy、Reuben Vincent、Phoelixが参加した『Dinner Party: Dessert』収録版と判断しました。"
+        }
+      ],
+      "catalogNumber": "RCMD052",
+      "listingNote": "手元の配信版と、Royal Collectiveの参加アーティスト一覧、epmdさんの聴き取り記録を照合しました。曲名と曲順は当アーカイブの調べによるものです。",
+      "listingHeading": "配信版の収録順",
+      "trackBasis": "COLLECTION TRACKLIST",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "所蔵リストのアルバム名は「NEO Comfort Vol.13.5」。登録されているのはミックス全編を収めた音源1件です。曲目欄では、この音源を聴き取り記録と照合した18曲を順に掲載しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "最後の「Sleepless Nights」",
+          "text": "『Dinner Party』の「Sleepless Nights」で、客演に名を連ねるのはPhoelixひとり。ところがこのミックスにはラップも入っています。そこで、BuddyとReuben Vincentが加わった『Dinner Party: Dessert』のクレジットを採りました。",
+          "sourceUrl": "https://empire.bandcamp.com/album/dinner-party-dessert"
+        }
+      ],
+      "sources": [
+        {
+          "label": "epmd「maniax キドアイラク」｜ NEO COMFORT 13.5の聴き取り記録",
+          "url": "https://ameblo.jp/kmdepmd/entry-12864982970.html"
+        },
+        {
+          "label": "Sounds of Crenshaw / EMPIRE ｜ Sleepless Nights（客演者の表記）",
+          "url": "https://www.youtube.com/watch?v=1NivRJIKASE"
+        }
+      ],
+      "recordingChecked": true
     },
     "neo-comfort-vol-13-8-1beab182": {
       "official": [

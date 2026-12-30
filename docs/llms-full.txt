@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-17 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,621件、同じ表記をまとめると3,523項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,639件、同じ表記をまとめると3,541項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -828,13 +828,32 @@ Royal Collectiveの通販で『Healing Basics 6』（RYTMC-071）に付いた45�
 DJ KIYO ／ 2024 ／ 配信
 シリーズ　NEO COMFORT
 
-配信版の作品情報と、聴取記録から拾った18曲の候補を掲載。公式の曲順は未確認です。
+BudaMunk & J.Lamottaの「Carry On」から、Dinner Partyの「Sleepless Nights」まで。配信版の音源をもとに18曲を収録順に掲載しました。
 
 Royal Collective掲載のデジタル版。掲載写真の物理版の頒布年月日は未確認。
 
 [音楽評「五曲目のあとで、ひっくり返す」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 1　BudaMunk & J.Lamotta — Carry On
+- 2　JAMESDAVIS — Something to Talk About
+- 3　Shawnee Dez — don't 4get
+- 4　Flozigg — Guarded Woman
+- 5　Alex Rose — Nothing Personal
+- 6　JGRREY — Ready 2 Die
+- 7　Dahshanae — Sunshine Vibes
+- 8　Kemi Ade — Trip.
+- 9　DionRacii — Party Don't Start
+- 10　Bailey Wiley — Dos Fuegos
+- 11　Cor Blanco — Makeda
+- 12　Shafiq Husayn feat. Anderson .Paak — Crush You
+- 13　B. Cool-Aid feat. Liv.e — If u can See Me (4U)
+- 14　Adia & Brittney Carter — For Free
+- 15　O2worldwide feat. Oolox — WHAT'S THE MOVE
+- 16　The Cool Kids & Chuck Inglish feat. Devin Morrison, Sham1016, Airplane James & Seafood Sam — WORLD ON WHEELS
+- 17　Larry June feat. Syd — For Tonight
+- 18　Dinner Party feat. Buddy, Reuben Vincent & Phoelix — Sleepless Nights
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/#sources)
 

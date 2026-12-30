@@ -26,7 +26,8 @@ jobs:
         run: node scripts/test-tag.cjs
       - name: Prepare matching Playwright 1.62.1 on Ubuntu 24.04
         env:
-          IMAGE: mcr.microsoft.com/playwright:v1.62.1-noble
+          # Observed in successful native QA run 52697616376, job 163089086589.
+          IMAGE: mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e
         run: |
           set -euo pipefail
           npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.62.1

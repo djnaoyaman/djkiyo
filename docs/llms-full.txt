@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,709件、同じ表記をまとめると3,611項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,791件、同じ表記をまとめると3,681項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -90,11 +90,11 @@ Royal CollectiveのBandcamp配信日。
 DJ KIYO ／ 2026.10.17 ／ MIX CD
 シリーズ　Neo Comfort
 
-RC & The GritzとThe Alchemist。二組の音をつなぐErykah Baduの声から、初代『Neo Comfort Vol.1』までを辿る。
+終盤でThundercatが紹介する二人の歌い手。その先に、もう一人。Joe Armon-Jonesが最後を飾る第14作。
 
 ROYALTY PRODUCTION MIX CD RYTMC-088（WENODの同版とも一致）
 
-[音楽評「Erykah Baduなら、Rのところも探してください」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/#review)
+[音楽評「次の人のお名前は、私が申し上げます」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -124,7 +124,7 @@ ROYALTY PRODUCTION MIX CD RYTMC-088（WENODの同版とも一致）
 - 24　Tuxedo — Jake's Groove
 - 25　Silas Short — LUSHLAND
 - 26　Thundercat — Show You The Way (feat. Michael McDonald & Kenny Loggins)
-- 27　Thundercat — Show You The Way (feat. Michael McDonald & Kenny Loggins)
+- 27　Joe Armon-Jones — Paladin of Sound & Circumstance
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-14/#sources)
 
@@ -271,33 +271,33 @@ Dulo Beats名義のデジタル版ジャケット
 DJ KIYO ／ 2025.12.07 · CD版 ／ MIX CD
 シリーズ　Neo Comfort
 
-2025年のCD版。TinasheとRobert Glasperがそれぞれ取り上げた「Have Yourself a Merry Little Christmas」を含む、冬の一枚。
+2025年のCD版は全19曲。「The Christmas Song」を録音した三人が並ぶ。さて、この盤で歌うのは誰だろう。
 
 WENOD掲載のMIX CD版ジャケット（RYTMC-082）
 
-[音楽評「クリスマスの大トリを二つ、途中で使っちゃった」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/#review)
+[音楽評「「The Christmas Song」を録音した人が三人並んでいる」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/#review)
 
-収録曲（曲名とアーティストの記録があるもの）
+収録曲（全曲確認済み）
 
 - 1　Kadhja Bonet — Wonderful Christmas Time
 - 2　Devin Morrison — Mc2u
 - 3　Ceraadi — Fa La La
 - 4　Ne-Yo — Christmas Vibez feat.Satori & Dre Island
-- 5　Dylan Sitts — Christmas in My Heart (feat. Loving Caliber & Mia Pfirrman) [Dylan Sitts Remix]
-- 6　Mndsgn — That Time
-- 7　Coco Jones — A Timeless Christmas
-- 8　Rowlene — Ain't Meant For Us (feat. Ricky Tyler)
-- 9　Angelo Arce — The Christmas Song
-- 10　DRAM — Gifts
-- 11　Tinashe — Have Yourself a Merry Little Christmas
-- 12　Chance The Rapper — Who's to Say
-- 13　Ahwlee — Keepit
-- 14　Mike & Keys, Brian Alexander Morgan — All I Want (For Xmas)
-- 15　Robert Glasper — Have Yourself A Merry Little Christmas feat. Doobie Powell
-- 16　Sebastian Mikael — Chimney
-- 17　Kanye West — Christmas In Harlem (feat. CyHi the Prynce & Teyana Taylor)
-- 18　Gareth Donkin — This Winter
-- 19　Love Renaissance (LVRN), Young Rog & DRAM — Feliz Navidad
+- 5　Love Renaissance (LVRN), Young Rog & DRAM — Feliz Navidad
+- 6　James A Norkawich — Christmas In My Heart - Radio Edit
+- 7　Mndsgn — That Time
+- 8　Coco Jones — A Timeless Christmas
+- 9　Rowlene — Ain't Meant For Us (feat. Ricky Tyler)
+- 10　Angelo Arce — The Christmas Song
+- 11　DRAM — Gifts
+- 12　Tinashe — Have Yourself a Merry Little Christmas
+- 13　Chance The Rapper — Who's to Say
+- 14　Ahwlee — Keepit
+- 15　Mike & Keys, Brian Alexander Morgan — All I Want (For Xmas)
+- 16　Robert Glasper — Have Yourself A Merry Little Christmas feat. Doobie Powell
+- 17　Sebastian Mikael — Chimney
+- 18　Kanye West — Christmas In Harlem (feat. CyHi the Prynce & Teyana Taylor)
+- 19　Gareth Donkin — This Winter
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-13-8/#sources)
 
@@ -423,13 +423,31 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2025 ／ MIX CD
 シリーズ　MADNESS
 
-季節の名を冠するSUMMER MADNESSの第6作。Sade、Terrace Martin、Butcher Brownなどを収録アーティストに掲げる2025年のミックス。
+Butcher Brownを二度迎えた夏。3曲目の「Backline」から15曲目の「Dinorah Dinorah」までを追う。
 
 ROYALTY PRODUCTION MIX CD RYTMC-078。取扱店の案内が7月と8月に分かれるため月未採用。
 
 [音楽評「九年前の朝にいた、Butcher Brown」](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/#review)
 
-曲別索引への掲載なし。
+収録曲（全曲確認済み）
+
+- 1　The Jeff Lorber Fusion — Hang Tight
+- 2　Caixa Cubo Trio — Mancini
+- 3　Butcher Brown — Backline
+- 4　Terrace Martin — What You Won't Do For Love
+- 5　Snoop Dogg — Mulholland Drive
+- 6　Ivan Ave — Lover's Arms
+- 7　Manuel Darquart — Just Be Faithful To Me
+- 8　Space Ghost — UFO
+- 9　Minus 8 — White
+- 10　threetwenty — Blessed Like That
+- 11　Brian Simpson — The Last Kiss
+- 12　Sade — Nothing Can Come Between Us
+- 13　The Bahama Soul Club — Ain't Nobody's Biz-Ness If I Do
+- 14　Nicholas Payton — Levin's Lope (Karriem Riggins Remix)
+- 15　Butcher Brown — Dinorah Dinorah
+- 16　Takoda — Always Late
+- 17　Blvck Svm — Bassethound
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/#sources)
 
@@ -545,11 +563,11 @@ WENOD掲載のMIX CDR版ジャケット
 DJ KIYO ／ 2024.12.01 · 配信版 ／ 配信
 シリーズ　Neo Comfort
 
-2024年に配信されたクリスマス編。公式の参加者一覧と、epmdさんの聴き取りによる19曲の候補を掲載。
+2024年配信のクリスマス編。MndsgnとAhwleeのカセットを手がかりに、一本のミックスに仮のA面とB面を作ってみる。
 
 Royal Collectiveの2024年デジタル版。2025年CD版の日付とは区別。
 
-[音楽評「六曲ぶん、そっくり入れ替える」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/#review)
+[音楽評「クリスマスのテープを、どこで裏返すか」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-8-1beab182/#review)
 
 曲別索引への掲載なし。
 
@@ -629,7 +647,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2024.09.27 ／ CD
 シリーズ　OTHER MIXES
 
-DJ Naoyamanの所蔵リストに残る「DAILY THINGS [ jazzy sport x beams t ]」。2022年の記録として、曲単位のエントリ26件を掲載しています。うち5件は曲名の照合が必要です。
+黒いパーカを買うと聴けたミックス。終盤でButcher BrownとAlex Isleyが取り上げたPatrice Rushenの「Remind Me」。
 
 掲載ジャケットのJazzy Sport／ROYALTY PRODUCTION CD版 JSRP-001。初出は2022年2月のBEAMS T購入者限定配信。
 
@@ -640,10 +658,13 @@ DJ Naoyamanの所蔵リストに残る「DAILY THINGS [ jazzy sport x beams t ]�
 - 1　AZ — Never Enough feat.Rick Ross
 - 2　Premo Rice — Sexy Shit,Pt.2 feat.Larry June
 - 3　Cardo — 2 Legit
+- 4　Corde77 — Slow Ride (feat. Curren$y)
 - 5　Jay Worthy X T.F Feat. PRETTYBOY NOFACE — Ballad Of A Dopehead
 - 6　Budgie — Just Chuuch Friends
+- 7　Will Jordan & E. Jones — Good Love
 - 8　Westside Gunn — Free Kutter Feat. Jay Electronica
 - 9　Huey Briss & Nikobeats — A Seafood Joint feat.Seafood Sam
+- 10　el. — PONDER
 - 11　Khrysis — Never Change feat. Nottz [Instrumental]
 - 12　BudaMunk & J.LAMOTTA — Put It Aside
 - 13　Musiq Soulchild — I'm Good
@@ -654,10 +675,11 @@ DJ Naoyamanの所蔵リストに残る「DAILY THINGS [ jazzy sport x beams t ]�
 - 18　Lyric Jones — Cruisin' feat. Little Brother
 - 19　Pink Siifu & Fly Anakin — Open up Shop feat. B. Cool-Aid
 - 20　Navy Blue — Timberwolves
+- 21　Gradis Nice & Fitz Ambro$e — Seven Angles
 - 22　KeiyaA — Way Eye
-- 24　Butcher Brown & Alex Isley — Remind Me
-- 25　Lynda Dawn — Roses feat.XL Middleton
-- 26　Blakk Soul — Free
+- 23　Blakk Soul — Free
+- 25　Butcher Brown & Alex Isley — Remind Me
+- 26　Lynda Dawn — Roses (feat. XL Middleton)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/daily-things-jazzy-sport-x-beams-t-e1f9e1ba/#sources)
 
@@ -666,11 +688,11 @@ DJ Naoyamanの所蔵リストに残る「DAILY THINGS [ jazzy sport x beams t ]�
 DJ KIYO ／ 2024.07.31 ／ CD・配信
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.13」。2024年の記録として、曲単位のエントリ25件を掲載しています。うち1件は曲名の照合が必要です。
+八年前の朝に流れた「Everybody Loves the Sunshine」。今度はNxWorriesの二曲の間で、Swarvyが五分あまりをもらう。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「「Everybody Loves the Sunshine」なら、もう持ってます」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-3ebc66a1/#review)
+[音楽評「八年越しの「Everybody Loves the Sunshine」」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-3ebc66a1/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -828,11 +850,11 @@ Royal Collectiveの通販で『Healing Basics 6』（RYTMC-071）に付いた45�
 DJ KIYO ／ 2024 ／ 配信
 シリーズ　Neo Comfort
 
-BudaMunk & J.Lamottaの「Carry On」から、Dinner Partyの「Sleepless Nights」まで。配信版の音源をもとに18曲を収録順に掲載しました。
+BudaMunkとJ.LamottaのB面から始まる配信版。拍を数えながら、Larry JuneとDinner Partyが並ぶ最後の二曲まで。
 
 Royal Collective掲載のデジタル版。掲載写真の物理版の頒布年月日は未確認。
 
-[音楽評「五曲目のあとで、ひっくり返す」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/#review)
+[音楽評「配信で届いたB面の一曲目」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-13-5-49dce19f/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -945,11 +967,11 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2023.08.28 ／ CD
 シリーズ　Neo Comfort
 
-浮遊感をテーマにしたDJ KIYOのシリーズ第12弾。2023年のMIX CD（RYTMC-062）。所蔵表から24項目の曲名・アーティスト・時間を掲載しています。
+およそ十三分で冒頭は八つ、最後は三つ。OSHUN、Tweet、Lalah Hathawayの三人に、終盤をゆっくり預けた一枚。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「Lalah Hathawayの名前の横に、6分47秒」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-12-866193f5/#review)
+[音楽評「初めの八つと、終わりの三つ」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-12-866193f5/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -958,7 +980,6 @@ WENOD掲載のMIX CD版ジャケット
 - 3　Iman Europe & Kaelin Ellis — And So It's So.
 - 4　The Bleus — Honey
 - 5　Foisey. — She'sreddy.
-- 6　アーティスト未確認 — トラック06（曲名未確認）
 - 7　Santhosh. — what2do.
 - 8　Mndsgn — Browneez
 - 9　Fr1th — The Head Nod (feat. Styles Davis & Justin Wyatt)
@@ -1143,11 +1164,11 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2022.09.30 ／ CD
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.11」。2022年の記録として、曲単位のエントリ20件を掲載しています。うち2件は曲名の照合が必要です。
+一曲目からSnoop Dogg、Busta Rhymes、Anderson .Paakが一緒にやって来る。DOMi & JD BECK「PiLOT」の先へ。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「デビュー盤の十二曲目を、頭に持ってくる」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-11-91f4d013/#review)
+[音楽評「Busta Rhymesと「きらきら星」のあいだ」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-11-91f4d013/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -1341,7 +1362,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2021.08.27 ／ CD
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.10 -Afternoon Ease-」。2021年の記録として、曲単位のエントリ25件を掲載しています。うち2件は曲名の照合が必要です。
+SiRのカヴァーで「Footsteps in the Dark」が流れ出す。あのドラムで思い出す人は誰だろう。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -1418,7 +1439,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2021.06.07 ／ CD
 シリーズ　MELTING BODY MUSIC
 
-『Melting Body Music』の第4作。所蔵表で21番に記された「Stay A While」の名義を、Fred The Godsonのアルバム『Gordo』で確かめました。
+Knxwledgeの冒頭で聴こえるKut Kloseの声。lojiiとSwarvyが並ぶ二曲。スロージャムの続きがラップの棚にあった。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -1426,7 +1447,23 @@ WENOD掲載のMIX CD版ジャケット
 
 収録曲（曲名とアーティストの記録があるもの）
 
+- 1　Knxwledge — dont be afraid
+- 3　Premo Rice feat. Larry June — Malaysia
+- 4　Spodee — All I Know
+- 5　Payroll Giovanni feat. Ashley Rose & Oreo — Hoes Like
+- 6　Stalley feat. Scarface & Joi Tiffany — Swangin’
+- 8　Berner feat. Cozmo — Whatever You Need
+- 9　Dreamville feat. Ari Lennox, Omen, Ty Dolla $ign & Dreezy — Got Me
+- 10　Likybo — Give Me a Chance
+- 15　lojii & Swarvy — kol’ game [blend]
+- 16　lojii & Swarvy — dukkits [blend]
+- 17　Stalley — She Hates the Bass
+- 18　Le$ — Want It All
+- 19　LNDN DRGS feat. Stalley — Let Me Know
+- 20　Dom Kennedy feat. TeeFLii — We Outta Here
 - 21　Fred The Godson feat. Product G&B — Stay A While
+- 24　Audio Push feat. Wale — Anything Goes
+- 25　Kokane feat. WestCoast Stone — Here We Go Again
 - 26　Lil B — Closer to Me Based Freestyle
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/melting-body-music-vol-4-7f6b51d1/#sources)
@@ -1477,7 +1514,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2021.02.10 ／ CD・カセット
 シリーズ　OTHER MIXES
 
-DJ Naoyamanの所蔵リストに残る「J DILLA DEDICATION MIX ʻWEʼRE YANCY CHILDRENʼ (RE-ISSUE)」。2021年の記録として、曲単位のエントリ27件を掲載しています。うち20件は曲名の照合が必要です。
+Pete Rockの『Jay Stay Paid』の終わりから、KIYOの再発盤の始まりへ。並び順に二人の耳が出る。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -1492,6 +1529,23 @@ WENOD掲載のMIX CD版ジャケット
 - 5　J Dilla — Make It Fast [Unadulterated Mix] feat. Diz Gibran
 - 6　J Dilla — The Creep (The O)
 - 7　Yungest — What Are We
+- 9　Q-Tip — Things U Do
+- 10　Slum Village — Get It Together
+- 11　Phife Dawg & Rodney Hampton — Game Day
+- 12　Common — Dooinit
+- 13　Pete Rock — Niggaz Know (feat. J Dilla)
+- 15　Slum Village — Players
+- 16　Illa J — DFTF (feat. Affion Crockett)
+- 17　Slum Village — Fall in Love
+- 18　Phat Kat — Destiny
+- 19　Jaylib — Starz
+- 20　J Dilla — Videogame 1
+- 21　J Dilla — Wild
+- 22　J Dilla — Do It for Dilla Dawg
+- 23　J Dilla — On Stilts
+- 24　J Dilla — Smoke (feat. Blu)
+- 26　J Dilla — Shouts
+- 27　J Dilla — Won't Do
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/j-dilla-dedication-mix-were-yancy-children-re-issue-45393340/#sources)
 
@@ -1723,11 +1777,11 @@ ESOWとDJ KIYOのコラボイヤホン「FG-X1T-Pro」の発売日。特典は�
 DJ KIYO ／ 2020.08.31 ／ CD
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.9 -Red Sunset-」。2020年の記録として、曲単位のエントリ21件を掲載しています。
+Mac Miller「Hand Me Downs」からThundercat「Fair Chance」へ。最後の二曲を聴く前に、もう一度巻き戻しておきたい場所。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「Mac Millerのことを、三曲目から」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-9-a443f2fc/#review)
+[音楽評「Mac Millerの出番まで、十六曲」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-9-a443f2fc/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -1920,6 +1974,7 @@ Crate AlmanacのRoyalty盤CDの年。所蔵記録とも一致。発売月日は�
 - 14　IAMDDB — Urban Jazz
 - 15　Larry June — Mission Bay
 - 16　Maxo Kream — Drizzy Draco
+- 17　Flatbush ZOMBiES — Monica (feat. Tech N9ne)
 - 18　MAEZ301 — Eff U Thought feat. Lex Bratcher
 - 19　Larry June — Oranges On a Jet feat Curren$y
 - 20　Smoke DZA & Curren$y — Boats & Hoes
@@ -1976,11 +2031,11 @@ Royal Collective掲載のCD版 RCMC001。
 DJ KIYO ／ 2019.07.30 ／ CD
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.8 -Shooting Stars-」。2019年の記録として、曲単位のエントリ21件を掲載しています。
+前年の『Sunset Cruise』と今年の『Shooting Stars』。二つの夏を十四曲目から聴き比べる。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「SabaとJamila Woods、一年たったら同じレコードに」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-8-0049b5a6/#review)
+[音楽評「一曲終わっても、誰かひとり残っている」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-8-0049b5a6/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -2170,7 +2225,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2018.07.30 ／ CD・配信
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.7 -Sunset Cruise-」。2018年の記録として、曲単位のエントリ21件を掲載しています。うち3件は曲名の照合が必要です。
+Sabaの『CARE FOR ME』をひろげて、「GREY」の次にかける一曲を選んでみる。夕方のドライブはまだ始まったばかり。
 
 ディスクユニオン掲載のCD版
 
@@ -2204,7 +2259,7 @@ DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.7 -Sunset Cruise-」。
 DJ KIYO ／ 2018.04.30 ／ CD・配信
 シリーズ　TRADEMARKSOUND
 
-DJ Naoyamanの所蔵リストに残る「MADLIB TRADEMARKSOUND SERIES Vol.2」。2018年の記録として、曲単位のエントリ26件を掲載しています。うち20件は曲名の照合が必要です。
+Freddie GibbsとMadlibの二曲で幕を開け、Quasimotoに帰り着く。CHILL SIDE全26曲。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -2214,10 +2269,30 @@ WENOD掲載のMIX CD版ジャケット
 
 - 1　Freddie Gibbs & Madlib — Shame feat.BJ the Chicago Kid
 - 2　Freddie Gibbs & Madlib — Lakers (feat. Ab-Soul & Polyester the Saint)
+- 3　Erykah Badu — Umm Hmm
+- 4　Madlib — Do You Know? (Transition)
+- 5　Freddie Gibbs & Madlib — Knicks
 - 6　J Dilla — Baby feat.Guilty Simpson & Madlib
 - 7　Madlib — Drive In [Instrumental]
+- 8　Strong Arm Steady — Chittlins & Pepsi (feat. Planet Asia)
 - 9　Madlib — Dillalade Ride(Contact High)
 - 10　Erykah Badu — The Healer
+- 11　Madlib — Two For Pay Jay (No Dough, No Show)
+- 12　Madlib — Yo Yo Affair Pt. 1 & 2 (feat. Frezna)
+- 13　Anderson .Paak — The Waters (feat. BJ the Chicago Kid)
+- 14　Madlib — Never Front (Ears Up)
+- 15　Mos Def — Auditorium (feat. Slick Rick)
+- 16　Kanye West — No More Parties in LA (feat. Kendrick Lamar)
+- 17　Madlib — First Class (The Best Catalogue)
+- 18　Madlib — Floating Soul (Peace)
+- 19　Madvillain — Eye (feat. Stacy Epps)
+- 20　Madlib (The Loop Digga) — The Ride (Nightcoastin' Instrumental)
+- 21　Madlib — In Jah Hands (Dilla’s Lament)
+- 22　Georgia Anne Muldrow — Kali Yuga
+- 23　Madlib — Heritage Sip
+- 24　Madlib — Montara
+- 25　MED — Listen 2 This
+- 26　Quasimoto & Madlib — MHB's
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/madlib-trademarksound-series-vol-2-47da718c/#sources)
 
@@ -2424,11 +2499,11 @@ epmdさんが掲載した配信画面のリリース日。記事の投稿日と�
 DJ KIYO ／ 2017.11.28 ／ CD・配信
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.6 -Twilight Moon-」。2017年の記録として、曲単位のエントリ21件を掲載しています。
+Janet Jacksonのアルバムを最後まで聴いた人に、次はどの曲をかけるか。『Control』と『Ctrl』が出会う夕暮れ。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「SZAのアルバムを、11曲目から10曲目へ」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-6-twilight-moon-0e093a12/#review)
+[音楽評「ジャネットの『Control』から、SZAの『Ctrl』へ」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-6-twilight-moon-0e093a12/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -2672,6 +2747,7 @@ DJ Naoyamanの所蔵リストに残る「TONE AND TUNE」。2016年の記録と�
 - 2　Thelonious Martin — Far Away
 - 3　DIBIA$E — put in work[79]
 - 4　Chuuwee & Trizz — Stoned
+- 5　Emune — Da Jungle
 - 7　wowflower — PRt.tWO[mfkaa]
 - 8　Ahwlee — Keepit
 - 9　Ivan Ave — Hello
@@ -2683,6 +2759,7 @@ DJ Naoyamanの所蔵リストに残る「TONE AND TUNE」。2016年の記録と�
 - 17　Like — Anatoly
 - 19　Chuuwee & Trizz — It Ain't Easy
 - 21　General Steele & ES-K — Just Live
+- 22　Mike SB & Golddigga — They Know (feat. BC)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/tone-and-tune-91bd923b/#sources)
 
@@ -2716,17 +2793,17 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2016.07.27 ／ CD・配信
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.5 -Good Morning Sunshine-」。2016年の記録として、曲単位のエントリ21件を掲載しています。うち1件は曲名の照合が必要です。
+Erykah Baduから朝いちばんの「Hello」。The Isley Brothersのどこを聴いていたか、十曲目のThundercatでまた考える。
 
 ディスクユニオン掲載のCD版
 
-[音楽評「朝の一本目はErykah Baduからの電話」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/#review)
+[音楽評「朝いちばんの電話と、十曲目のドラム」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-5-good-morning-sunshine-cdb686ef/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Erykah Badu — Hello Feat. Andre 3000
 - 2　Tyler, The Creator — Find Your Wings
-- 3　Roy Ayers — Evrybody Loves the Sunshine [ 9th Wonder Remix ]
+- 3　Roy Ayers Ubiquity — Everybody Loves the Sunshine (9th Wonder Remix)
 - 4　Butcher Brown — Goin' Home
 - 6　Wildcookie — Serious Drug
 - 7　Anderson .Paak — The Bird
@@ -2752,11 +2829,11 @@ DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.5 -Good Morning Sunshin
 DJ KIYO ／ 2016.06.28 ／ CD
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.4 -Slow Drama-」。2016年の記録として、曲単位のエントリ21件を掲載しています。
+「Drama」で始まり「90’s Love」で終わる一枚。The-Dreamが顔を出すたびに、その隣の曲が気になる。
 
 ディスクユニオン掲載のCD版
 
-[音楽評「三度目のThe-Dreamのあとに」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-4-6deef38e/#review)
+[音楽評「三度目のThe-Dreamのあとに、もう一曲」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-4-6deef38e/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -3314,6 +3391,7 @@ WENOD掲載のMIX CD版ジャケット
 - 22　Ritto — o.m Gazimaru
 - 23　LowPass — Yesterday
 - 24　16FLIP — Riddim com from refugee
+- 28　5lack — -緩-（ゆるむ）
 - 29　EVISBEATS — ゆれる feat. 田我流
 - 30　GAGLE — 聞える (Good to Go)
 - 31　L.U.G(MC,FLAGG/BEAT,MOCHIE) — Woo Chiled
@@ -3345,17 +3423,19 @@ DJ KIYO & DJ KENTA ／ 2013.11.16 ／ CD
 DJ KIYO ／ 2013.11.13 ／ 形式未確認
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.3.5 -Dawn-」。2013年の記録として、曲単位のエントリ28件を掲載しています。うち8件は曲名の照合が必要です。
+夜明けの最後にKanye West「Everything I Am」。あのスクラッチを頼まれたDJ Premierが、電話を受けた時刻。
 
 ROYALTY PRODUCTION限定MIX CD-R。
 
-[音楽評「朝の4時、DJ Premierに電話をする人」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/#review)
+[音楽評「午前四時、DJ Premierに電話をする人」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-5-dawn-4fc5fe44/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Dom Kennedy — A Intermission For Watts
 - 2　Kanye West & Malik Yusef — G.O.O.D. Morning Luv
-- 5　Mndsng. — Look at your face
+- 3　Knxwledge. — littleshrty[intrlde]_
+- 4　Melvy Pockets — Outro
+- 5　Mndsgn. — look at your face
 - 6　Sampha — Without
 - 7　The Weeknd — The Morning
 - 8　Dailon — Vision
@@ -3363,7 +3443,9 @@ ROYALTY PRODUCTION限定MIX CD-R。
 - 10　Spazzkid — 40 Winks
 - 11　Milo — i am am
 - 12　Ab-Soul — Empathy feat. Alori Joh & Ja Vonte'
+- 14　High Class Filth — Afterhours
 - 15　ATU — 'the duo' ft. Sango
+- 18　KING — Hey
 - 19　ManOnWire — For Melanie
 - 20　Tank — Make Me Wanna Sing
 - 21　Action Bronson — Dear Heather feat. Rockie Fresh & Macie Stewart
@@ -3396,28 +3478,28 @@ DJ KIYO ／ 2013.11 ／ 配信
 DJ KIYO ／ 2013.10.03 ／ CD・配信
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.3 -Moon Light-」。2013年の記録として、曲単位のエントリ29件を掲載しています。うち5件は曲名の照合が必要です。
+Nick Wisdomの手で月夜の一曲目になった「1nce Again」。過去二本のミックスにも同じ曲を探しに行く。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「「1nce Again」の次に、今度は誰をかける？」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-moon-light-32491477/#review)
+[音楽評「三本目の「1nce Again」」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-3-moon-light-32491477/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Nick Wisdom — ATQC - 1nce Again Remix
+- 1　Nick Wisdom — ATCQ - 1nce Again Remix
 - 2　Mar — Her Past
 - 4　Kendrick Lamar — Sing About Me, I'm Dying Of Thirst
 - 6　Drake — Crew Love ft. The Weeknd
 - 7　Heavy D — Love in a Bottle
-- 8　Alice Keys — Unthinkable (I'm Ready)
+- 8　Alicia Keys — Un-thinkable (I'm Ready)
 - 10　Daru & Rena — Masterplan pt2 (Dreams Mix)
-- 11　Gabriel Teodros — Chill Sauce
+- 11　Gabriel Teodros — Chili Sauce
 - 12　Nosaj Thing — Light #3
 - 13　Chrome Sparks — Marijuana
 - 14　Ta-Ku — Mahal(feat.Chet Faker)
 - 15　Toro y Moi — Freak Love
 - 17　Potatohead People — Love Hz
-- 18　Slum Village — Closer
+- 18　Slum Village — Closer (feat. Dwele)
 - 19　Dwele — Truth
 - 20　Sade — Love Is Stronger Than Pride
 - 21　Drake — Fireworks feat.Alicia Keys
@@ -3425,7 +3507,7 @@ WENOD掲載のMIX CD版ジャケット
 - 23　Chief Navaho — Kicking Rockers
 - 24　Frank Ocean — Novacane
 - 25　Tall Black Guy — From Home, to Work, and Back...
-- 27　Darryl Reeves — Paradise ( feat.Rasheeda Ali & Carmen Rogers )
+- 27　Darryl Reeves — Paradise (feat. Rasheeda Ali & Carmen Rodgers)
 - 28　The Internet — The Garden
 - 29　Frank Ocean — Thinking About You
 
@@ -3969,11 +4051,11 @@ DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MI
 DJ KIYO ／ 2012.07.30 ／ CD
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.2 -Quiet Night-」。2011年の記録として、曲単位のエントリ26件を掲載しています。
+幕開けのD33Jから「Houstatlantavegas」まで。歌っている人の名前だけでは拾いきれない、静かな夜のDrake。
 
 ROYALTY PRODUCTIONのQUIET NIGHT（オリジナルMIX CD）。所蔵リストの2011年とは区別。
 
-[音楽評「Drakeの名前で探すと一曲見落とします」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-2-quiet-night-8336e4cb/#review)
+[音楽評「Drakeを一曲見落として、一曲よけいに数える」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-2-quiet-night-8336e4cb/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -4496,11 +4578,11 @@ DJ KIYO ／ 2011.03.28 ／ CD
 DJ KIYO ／ 2011 ／ 2CD
 シリーズ　Neo Comfort
 
-DJ Naoyamanの所蔵リストに残る「Neo Comfort Vol.1」。2011年の記録として、曲単位のエントリ42件を掲載しています。
+D’Angeloの「Lady」と「Higher」。『Brown Sugar』で隣り合う二曲が、Neo Comfortの一枚目でどこまで離れるか。
 
 オリジナル2CD RYTMC-018の発売年。掲載ジャケットの2021年再発と区別。
 
-[音楽評「CDを取り替えるあいだのDrake」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-5e58b49e/#review)
+[音楽評「「Lady」の次の曲まで、二十九曲」](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-5e58b49e/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -5178,6 +5260,7 @@ ROYALTY PRODUCTIONの2CD版。
 - 15　Savath & Savalas — Interludio 44
 - 16　Zero 7 — Today
 - 17　Nobody & Mystic Chords Of Memory — Broaden A New Sound
+- 18　Radiohead — High and Dry
 - 19　Via Tania — Drift Away
 - 20　Goapele — Closer
 - 21　Aloe Blacc — Arrive

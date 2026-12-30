@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -22,9 +24,26 @@ jobs:
         run: python3 -B scripts/check-pages.py
       - name: Isolated consent and event checks
         run: node scripts/test-tag.cjs
-      - name: Install browser test dependencies
+      - name: Prepare matching Playwright 1.62.1 on Ubuntu 24.04
+        env:
+          IMAGE: mcr.microsoft.com/playwright:v1.62.1-noble
         run: |
-          npm install --no-save --ignore-scripts playwright@1.62.1
-          npx playwright install --with-deps chromium
+          set -euo pipefail
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.62.1
+          docker pull --platform linux/amd64 "$IMAGE"
+          docker image inspect --format '{{index .RepoDigests 0}}' "$IMAGE"
+          docker run --rm --pull=never --network none --user "$(id -u):$(id -g)" --cap-drop=ALL --security-opt=no-new-privileges \
+            -e HOME=/tmp -v "$(command -v node):/usr/local/bin/node:ro" -v "$GITHUB_WORKSPACE:/work:ro" -w /work "$IMAGE" bash -euc '
+              . /etc/os-release; test "$VERSION_ID" = 24.04
+              node --version
+              test "$(node -p "process.versions.node.split(\".\")[0]")" = 22
+              node -e "const a=require(\"node:assert/strict\"),fs=require(\"node:fs\"),b=require(\"/work/node_modules/playwright-core/browsers.json\").browsers;a.equal(require(\"playwright/package.json\").version,\"1.62.1\");a.equal(require(\"playwright-core/package.json\").version,\"1.62.1\");for(const n of [\"chromium\",\"chromium-headless-shell\",\"ffmpeg\"]){const x=b.find(v=>v.name===n);a.equal(x.revision,n===\"ffmpeg\"?\"1011\":\"1234\");if(n!==\"ffmpeg\")a.equal(x.browserVersion,\"151.0.7922.34\");const p=\"/ms-playwright/\"+n.replaceAll(\"-\",\"_\")+\"-\"+x.revision;a.ok(fs.existsSync(p),p);console.log(p,x.browserVersion||\"\");}"
+            '
+          echo "MINA_NATIVE_IMAGE=$IMAGE" >> "$GITHUB_ENV"
       - name: Isolated mobile browser test
-        run: node scripts/test-mina-browser.cjs
+        run: |
+          set -euo pipefail
+          docker run --rm --pull=never --network none --init --shm-size=1g \
+            --user "$(id -u):$(id -g)" --cap-drop=ALL --security-opt=no-new-privileges -e HOME=/tmp \
+            -v "$(command -v node):/usr/local/bin/node:ro" -v "$GITHUB_WORKSPACE:/work:ro" -w /work \
+            "$MINA_NATIVE_IMAGE" node scripts/test-mina-browser.cjs

@@ -319,3 +319,7 @@
 .box-switch~.jacket-pane .image-credit strong{display:block;color:var(--ink);font-size:14px}
 .box-evidence figure{margin-bottom:20px}
 .box-evidence img:not([hidden]){aspect-ratio:auto;max-height:460px}
+/* Long volume subtitles must be legible on the narrow series shelves. */
+.series-work[href*="/mixes/neo-comfort-"] .series-title{display:block;overflow:visible;text-wrap:balance}
+.series-edition{display:block;margin-top:4px;font-size:12px;line-height:1.4;color:var(--muted)}
+@media(max-width:380px){.gallery-title-link[href*="/mixes/neo-comfort-"]{width:min(59vw,210px)}}

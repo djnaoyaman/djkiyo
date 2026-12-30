@@ -77,7 +77,7 @@ def describe(m):
 landing={
 '':(name+'｜'+editor,f'DJ KIYOのMix Tape（ミックステープ）、Mix CD、配信作品をMINA a.k.a DJ Naoyamanが集めた非公式アーカイブ。全{count}作品のジャケット、曲順、発売時期、名義を調べられます。'),
 'archive':('DJ KIYO 作品一覧｜Mix Tape・Mix CD・配信作品',f'DJ KIYOのミックス{mixes}作品、EPや参加作など{count-mixes}作品を収録。発売年代、シリーズ、カセット、CD、配信の形式から探せます。'),
-'series':('DJ KIYO シリーズ・別名義一覧｜DULO・KILO・The Boot Conductor','NEO COMFORT、HEALING BASICS、SUMMER MADNESSなどのジャケットをシリーズ順に。DULO、KILO、DULO BEATS、The Boot Conductor名義の作品も掲載。'),
+'series':('DJ KIYO シリーズ・別名義一覧｜DULO・KILO・The Boot Conductor','Neo Comfort、HEALING BASICS、SUMMER MADNESSなどのジャケットをシリーズ順に。DULO、KILO、DULO BEATS、The Boot Conductor名義の作品も掲載。'),
 'tracks':('DJ KIYO 収録曲検索｜曲名・アーティスト別トラックリスト',f'どのミックスで、何曲目にかかった曲か。DJ KIYOの作品から曲名とアーティストのある{data["entries"]:,}件を索引化。曲名から収録盤やカセットのA面・B面に直接移動できます。'),
 'about':('MINA a.k.a DJ Naoyamanについて｜DJ KIYO MIXTAPE ARCHIVE','MINA a.k.a DJ Naoyamanが編集するDJ KIYOの非公式アーカイブ。所蔵リストを起点に、カセットの曲順、再発盤、リリース時期をどう確認しているかを紹介します。')}
 short={'':'ホーム','archive':'作品一覧','series':'シリーズ・別名義一覧','tracks':'収録曲索引','about':'このアーカイブについて'}

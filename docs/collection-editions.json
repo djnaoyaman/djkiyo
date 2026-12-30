@@ -579,23 +579,21 @@
   },
   "spring-madness-3-b78efaff": {
     "entryCount": 20,
-    "formatLabel": "Royal CollectiveのMIX CD（RYTMC-061）",
-    "formatSource": "https://royalcollective.stores.jp/items/643d600b864282002ad2077b",
-    "orderBasis": "listed",
-    "source": "DJ Naoyaman提供の所蔵トラック表",
-    "tracklistNote": "記載時間の合計は54:50。取扱店WENODの案内は約60分で、CD版の公式曲順・全曲収録は未確認です。",
+    "formatLabel": "DJ Naoyamanの所蔵リスト",
+    "formatSource": "https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/#sources",
+    "orderBasis": "catalog_cd",
+    "source": "DJ Naoyamanの所蔵リストに基づく曲順です",
+    "tracklistNote": "所蔵リストの20曲を記載順に掲載しました。製品版と同じ曲順かどうかは未確認です。",
     "release": {
-      "synopsis": "春のMADNESSシリーズ第3弾。2023年のRoyalty ProductionのMIX CD。DJ Naoyamanの提供表から20件の曲名、収録アーティスト、所蔵ファイルの時間を掲載しました。",
+      "synopsis": "Maxoの「Free!」と「Both Handed」。春の三作目の十曲目と十一曲目を、アナログ盤のA面に探します。",
       "editorNotes": [
         {
           "title": "所蔵リストに残る記録",
-          "text": "提供された所蔵表の順に20件を掲載。時間は各行の記載を使用し、CD盤面の曲順・トラック番号とは区別しています。",
-          "sourceUrl": null
+          "text": "Domo Genesisに始まり、最後はTyler, The Creator。Royal Collectiveには参加アーティストの一覧があり、ここでは手元の曲順に沿って並べました。"
         },
         {
           "title": "曲目を辿るために",
-          "text": "所蔵表の記載時間は合計54分50秒。取扱店WENODの案内では約60分であることや、収録アーティストの一部が提供表の名義欄にないことから、CDの全曲がそろったとは判定していません。",
-          "sourceUrl": null
+          "text": "最後の二曲を曲名だけで書き出すと、三曲あるように見えます。Choosey & Exileの「No Routine」に続く「SWEET / I THOUGHT YOU WANTED TO DANCE」は、スラッシュの向こうまでがTyler, The Creatorの一曲。次の春に最後の一曲を任されるのは、ここで一つ手前にいたChoosey & Exileです。"
         }
       ],
       "formats": [
@@ -611,32 +609,29 @@
       "yearDisplay": "2023",
       "sources": []
     },
-    "reviewedOn": "2026-12-15",
+    "reviewedOn": "2026-12-31",
     "tracks": [
       {
         "number": 1,
         "artist": "Domo Genesis",
         "title": "The Most Subtle Flex Ever",
-        "duration": "2:22",
         "creditUrl": "https://livemixtapes.com/mixtape/domo-genesis-under-the-influence-2"
       },
       {
         "number": 2,
         "artist": "Togayther",
-        "title": "Moog Menu",
-        "duration": "2:04"
+        "title": "Moog Menu"
       },
       {
         "number": 3,
         "artist": "ieatkittensss",
         "title": "Central Line",
-        "duration": "1:45"
+        "creditUrl": "https://music.apple.com/us/song/1645786130"
       },
       {
         "number": 4,
         "artist": "D'Angelo",
-        "title": "Lady (feat. AZ) [Just Tha Beat Mix]",
-        "duration": "2:16",
+        "title": "Lady (Just Tha Beat Mix) (feat. AZ)",
         "creditUrl": "https://music.apple.com/us/song/1444221424",
         "entryNote": "提供表の「DJ Premier Remix」は、配信の正式表記では「Just Tha Beat Mix」。"
       },
@@ -644,101 +639,97 @@
         "number": 5,
         "artist": "J Dilla",
         "title": "Crushin' (Yeeeeaah!)",
-        "duration": "3:04"
+        "creditUrl": "https://dilla.bandcamp.com/track/crushin-yeeeeaah"
       },
       {
         "number": 6,
         "artist": "JUNIE.",
-        "title": "Burn Baby Burn (feat. Amir Bilal)",
-        "duration": "1:44"
+        "title": "BURN BABY BURN (feat. Amir Bilal)",
+        "creditUrl": "https://music.amazon.com/albums/B0B3GVF42S"
       },
       {
         "number": 7,
         "artist": "Smoke DZA & The Smokers Club",
         "title": "Quarter Million $ Mattress",
-        "duration": "2:39",
         "creditUrl": "https://foundation-media.ffm.to/moneyfordummies"
       },
       {
         "number": 8,
         "artist": "Hit-Boy",
         "title": "Nominated (feat. Dom Kennedy)",
-        "duration": "3:10"
+        "creditUrl": "https://music.apple.com/us/song/1638219375"
       },
       {
         "number": 9,
         "artist": "Joey Bada$$",
         "title": "Snakes (feat. T'nah Apex)",
-        "duration": "3:33"
+        "creditUrl": "https://music.apple.com/us/song/1396291685"
       },
       {
         "number": 10,
         "artist": "Maxo",
         "title": "Free!",
-        "duration": "3:12"
+        "creditUrl": "https://music.apple.com/us/song/1671242196"
       },
       {
         "number": 11,
         "artist": "Maxo",
         "title": "Both Handed (feat. Liv.e)",
-        "duration": "2:34",
         "creditUrl": "https://rrcmusicco.bandcamp.com/album/even-god-has-a-sense-of-humor"
       },
       {
         "number": 12,
         "artist": "NxWorries",
         "title": "Where I Go (feat. H.E.R.)",
-        "duration": "3:21",
         "creditUrl": "https://www.stonesthrow.com/news/nx22/"
       },
       {
         "number": 13,
         "artist": "Lance Skiiiwalker",
         "title": "Friends",
-        "duration": "4:28"
+        "creditUrl": "https://www.youtube.com/watch?v=SEo-fMC0EPI"
       },
       {
         "number": 14,
         "artist": "Symba",
         "title": "Sacrifices (feat. Fridayy)",
-        "duration": "2:30"
+        "creditUrl": "https://www.youtube.com/watch?v=0-BmdOMvW2Y"
       },
       {
         "number": 15,
         "artist": "JAY-Z",
         "title": "Marcy Me",
-        "duration": "2:53"
+        "creditUrl": "https://music.apple.com/us/song/1440935876"
       },
       {
         "number": 16,
         "artist": "Samiyam",
         "title": "you're gonna learn edit",
-        "duration": "0:54",
         "creditUrl": "https://samiyam.bandcamp.com/track/youre-gonna-learn-edit"
       },
       {
         "number": 17,
         "artist": "Sideshow",
         "title": "MR COULDN'T HURT A FLY",
-        "duration": "2:42"
+        "creditUrl": "https://music.apple.com/us/song/1670875139"
       },
       {
         "number": 18,
         "artist": "redveil",
         "title": "Soulfood",
-        "duration": "2:00"
+        "creditUrl": "https://music.apple.com/us/song/1771660161"
       },
       {
         "number": 19,
         "artist": "Choosey & Exile",
         "title": "No Routine",
-        "duration": "2:29"
+        "creditUrl": "https://choosey.bandcamp.com/track/no-routine"
       },
       {
         "number": 20,
         "artist": "Tyler, The Creator",
-        "title": "SWEET / I THOUGHT YOU WANTED TO DANCE",
-        "duration": "5:10"
+        "title": "SWEET / I THOUGHT YOU WANTED TO DANCE (feat. Brent Faiyaz & Fana Hues)",
+        "creditUrl": "https://music.apple.com/us/song/1679454762"
       }
     ]
   },
@@ -1998,94 +1989,111 @@
     "source": "MusicBaseに掲載されたCD版（RYTMC-078）の曲順を、Royal Collectiveの参加アーティスト一覧と照合しました",
     "formatSource": "https://musicbase.net/summer-madness-vol-6-2wtzvd2",
     "formatLabel": "MusicBase",
-    "tracklistNote": "CD版（RYTMC-078）の全17曲をMusicBaseの掲載順で紹介します。2曲目はCaixa Cubo Trio、9曲目はMinus 8です。",
+    "tracklistNote": "CD版（RYTMC-078）の17曲をMusicBaseの掲載順に並べました。「Mancini」の名義は、演奏者自身のアルバム『Modo Avião』に合わせてCaixa Cuboとしています。",
     "reviewedOn": "2026-12-31",
     "entryCount": 17,
     "tracks": [
       {
         "number": 1,
-        "artist": "The Jeff Lorber Fusion",
-        "title": "Hang Tight"
+        "artist": "Jeff Lorber Fusion",
+        "title": "Hang Tight",
+        "creditUrl": "https://music.apple.com/us/song/1707591437"
       },
       {
         "number": 2,
-        "artist": "Caixa Cubo Trio",
-        "title": "Mancini"
+        "artist": "Caixa Cubo",
+        "title": "Mancini",
+        "creditUrl": "https://caixacubo.bandcamp.com/track/mancini"
       },
       {
         "number": 3,
         "artist": "Butcher Brown",
-        "title": "Backline"
+        "title": "Backline",
+        "creditUrl": "https://music.apple.com/us/song/1785729548"
       },
       {
         "number": 4,
         "artist": "Terrace Martin",
-        "title": "What You Won't Do For Love"
+        "title": "What You Won't Do For Love (feat. Don Dolla)",
+        "creditUrl": "https://audiomack.com/terrace-martin/song/what-you-wont-do-for-love"
       },
       {
         "number": 5,
-        "artist": "Snoop Dogg",
-        "title": "Mulholland Drive"
+        "artist": "Snoop Dogg, October London & LaToiya Williams",
+        "title": "Mulholland Drive",
+        "creditUrl": "https://www.youtube.com/watch?v=nXr0JyunpP0"
       },
       {
         "number": 6,
         "artist": "Ivan Ave",
-        "title": "Lover's Arms"
+        "title": "Lover's Arms",
+        "creditUrl": "https://ivanavenue.bandcamp.com/track/lovers-arms"
       },
       {
         "number": 7,
         "artist": "Manuel Darquart",
-        "title": "Just Be Faithful To Me"
+        "title": "Just Be Faithful (To Me)",
+        "creditUrl": "https://www.youtube.com/watch?v=YsDQz8y6skM"
       },
       {
         "number": 8,
         "artist": "Space Ghost",
-        "title": "UFO"
+        "title": "UFO",
+        "creditUrl": "https://space-ghost.bandcamp.com/track/ufo"
       },
       {
         "number": 9,
         "artist": "Minus 8",
-        "title": "White"
+        "title": "White",
+        "creditUrl": "https://compostrecords.bandcamp.com/track/white"
       },
       {
         "number": 10,
         "artist": "threetwenty",
-        "title": "Blessed Like That"
+        "title": "Blessed Like That",
+        "creditUrl": "https://music.apple.com/us/album/blessed-like-that-single/1834056511"
       },
       {
         "number": 11,
         "artist": "Brian Simpson",
-        "title": "The Last Kiss"
+        "title": "The Last Kiss",
+        "creditUrl": "https://music.amazon.co.uk/tracks/B0FYTWB1TN"
       },
       {
         "number": 12,
         "artist": "Sade",
-        "title": "Nothing Can Come Between Us"
+        "title": "Nothing Can Come Between Us",
+        "creditUrl": "https://music.apple.com/us/song/211676546"
       },
       {
         "number": 13,
         "artist": "The Bahama Soul Club",
-        "title": "Ain't Nobody's Biz-Ness If I Do"
+        "title": "Ain't Nobody's Biz-Ness If I Do",
+        "creditUrl": "https://music.apple.com/us/album/aint-nobodys-biz-ness-if-i-do-single/1468877749"
       },
       {
         "number": 14,
         "artist": "Nicholas Payton",
-        "title": "Levin's Lope (Karriem Riggins Remix)"
+        "title": "Levin's Lope (Karriem Riggins Remix)",
+        "creditUrl": "https://smokesessionsrecords.com/shop/albums/smoke-sessions-remixed/"
       },
       {
         "number": 15,
         "artist": "Butcher Brown",
-        "title": "Dinorah Dinorah"
+        "title": "Dinorah Dinorah",
+        "creditUrl": "https://music.apple.com/us/song/1785729554"
       },
       {
         "number": 16,
-        "artist": "Takoda",
-        "title": "Always Late"
+        "artist": "takoda & daniel hayn",
+        "title": "Always Late (feat. Hubie)",
+        "creditUrl": "https://music.apple.com/us/song/1776520449"
       },
       {
         "number": 17,
-        "artist": "Blvck Svm",
-        "title": "Bassethound"
+        "artist": "Blvck Svm & Pilotkid",
+        "title": "bassethound",
+        "creditUrl": "https://www.youtube.com/watch?v=ODrIrgVSCLw"
       }
     ],
     "release": {
@@ -2096,7 +2104,7 @@
       "editorNotes": [
         {
           "title": "16組で17曲",
-          "text": "Royal Collectiveの参加者一覧に並ぶのは16組。3曲目の「Backline」と15曲目の「Dinorah Dinorah」を演奏するのが、どちらもButcher Brownです。"
+          "text": "Royal Collectiveの参加者一覧には16組。3曲目の「Backline」と15曲目の「Dinorah Dinorah」は、どちらもButcher Brownの演奏です。"
         },
         {
           "title": "ジャケットについて",

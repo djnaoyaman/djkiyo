@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,791件、同じ表記をまとめると3,681項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,816件、同じ表記をまとめると3,706項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -314,27 +314,27 @@ WENOD掲載のMIX CD版ジャケット
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 2　Apollo Brown & Crimeapple — Almanacs (Featuring Sonnyjim)
+- 2　Apollo Brown & CRIMEAPPLE — Almanacs (feat. Sonnyjim)
 - 3　Sonnyjim & Graymatter — Solid Gold Bangle
 - 4　Griselda — DR BIRDS
-- 5　Kevin Allen — Radio Raheem (Featuring Ian Kelly)
+- 5　Kevin Allen — Radio Raheem (feat. Ian Kelly)
 - 6　Stimulator Jones — Chill & Sip
 - 7　LE$ — Spy Hunter
-- 8　J. Cole — Snow On Tha Bluff
-- 9　Mac Miller — I Am Who Am (Killin' Time) [Feat. Niki Randa]
+- 8　J. Cole — Snow on tha Bluff
+- 9　Mac Miller — I Am Who Am (Killin' Time) (feat. Niki Randa)
 - 10　J Dilla — Intro (Instrumental)
 - 11　Nikobeats — Hey
 - 12　A Minus & Chanes — Loud Pack
 - 13　Cypress Hill — Open Ya Mind
 - 14　Kntrvrsy — Headaches
-- 15　Jet Life — Nothing Less (Featuring Trademark Da Skydiver & Young Roddy)
+- 15　Jet Life — Nothing Less (feat. Trademark Da Skydiver & Young Roddy)
 - 16　Nikobeats & Noah Rime$ — Going Back Home
 - 17　Ackryte — Breathing Room
 - 18　Westside Gunn — Shootouts In Soho (feat. A$AP Rocky)
-- 19　Nappy Nina & Swarvy — Goodie2shoes (Featuring Kingsley Ibeneche)
+- 19　Nappy Nina & SWARVY — Goodie2Shoes (feat. Kingsley Ibeneche)
 - 20　Smif-N-Wessun — On My Soul (feat. Buckshot & Yountie Strickland)
-- 21　Lila Iké — Fry Plantain (Featuring Joey Bada$$)
-- 22　LeRoyce — Therapy (Featuring Loners Club)
+- 21　Lila Iké — Fry Plantain (feat. Joey Bada$$)
+- 22　LeRoyce — Therapy (feat. Loners Club)
 - 23　Quentin Miller — Gold
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-5-a2484c84/#sources)
@@ -418,7 +418,7 @@ WENOD掲載のMIX CD版ジャケット
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/nottz-trademarksound-series-vol-9-d4da0337/#sources)
 
-### [SUMMER MADNESS Vol.6](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/)
+### [SUMMER MADNESS 6](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/)
 
 DJ KIYO ／ 2025 ／ MIX CD
 シリーズ　MADNESS
@@ -431,13 +431,13 @@ ROYALTY PRODUCTION MIX CD RYTMC-078。取扱店の案内が7月と8月に分か�
 
 収録曲（全曲確認済み）
 
-- 1　The Jeff Lorber Fusion — Hang Tight
-- 2　Caixa Cubo Trio — Mancini
+- 1　Jeff Lorber Fusion — Hang Tight
+- 2　Caixa Cubo — Mancini
 - 3　Butcher Brown — Backline
-- 4　Terrace Martin — What You Won't Do For Love
-- 5　Snoop Dogg — Mulholland Drive
+- 4　Terrace Martin — What You Won't Do For Love (feat. Don Dolla)
+- 5　Snoop Dogg, October London & LaToiya Williams — Mulholland Drive
 - 6　Ivan Ave — Lover's Arms
-- 7　Manuel Darquart — Just Be Faithful To Me
+- 7　Manuel Darquart — Just Be Faithful (To Me)
 - 8　Space Ghost — UFO
 - 9　Minus 8 — White
 - 10　threetwenty — Blessed Like That
@@ -446,8 +446,8 @@ ROYALTY PRODUCTION MIX CD RYTMC-078。取扱店の案内が7月と8月に分か�
 - 13　The Bahama Soul Club — Ain't Nobody's Biz-Ness If I Do
 - 14　Nicholas Payton — Levin's Lope (Karriem Riggins Remix)
 - 15　Butcher Brown — Dinorah Dinorah
-- 16　Takoda — Always Late
-- 17　Blvck Svm — Bassethound
+- 16　takoda & daniel hayn — Always Late (feat. Hubie)
+- 17　Blvck Svm & Pilotkid — bassethound
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-6/#sources)
 
@@ -744,12 +744,12 @@ WENOD掲載のMIX CD版ジャケット
 - 6　Blu & Roy Royal — The Royal
 - 7　Oh No — The Magnificence
 - 8　Peace 586 — My Lady
-- 9　Jay-Z — December 4th
+- 9　JAY-Z — December 4th
 - 10　J Dilla — So Far to Go (feat. Common & D'Angelo)
-- 11　Deal th Villan — Contact
-- 12　Ahwlee — A1 Stillashy[91]
+- 11　Deal The Villain — Contact
+- 12　Ahwlee — A1 stillashy[91]
 - 13　oliver foster — Why
-- 14　Joyce Wrice — On One feat.Freddie Gibbs
+- 14　Joyce Wrice — On One (feat. Freddie Gibbs)
 - 15　Common — Real (feat. Elijah Blake)
 - 16　De La Soul — Dilla Plugged In
 - 17　J Dilla — U-Love
@@ -760,7 +760,7 @@ WENOD掲載のMIX CD版ジャケット
 - 22　Nega Addisu — Ashenda
 - 23　Royce da 5'9" — Overcomer (feat. Westside Gunn)
 - 24　YL — All Good
-- 25　JIMMY — *Uncultured
+- 25　JIMMY — *UNCULTURED
 - 26　Choosey & Exile — Familia (feat. Ishe)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-4-f77c7ca2/#sources)
@@ -892,26 +892,26 @@ WENOD掲載のMIX CD版ジャケット
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　COOL CONNEXION — Monnaie
+- 1　The Alchemist — Monnaie (Instrumental)
 - 2　Dave East — I'll Do Anything (feat. Floyd Miles)
 - 3　Big Ghost Ltd & Conway the Machine — Y.B.C.M. (feat. D-Styles)
 - 4　ELWD — With
-- 5　Psymun — on Deck
+- 5　Psymun — on Deck (feat. Medhane)
 - 6　A Minus — Spaceship
 - 7　Demrick & Rokbottom — One Love
 - 8　Ivan Ave — Toast
 - 9　Hit-Boy — Ice Cold
 - 10　Westside Gunn — Babylon Bis (feat. Stove God Cooks & Keisha Plum)
 - 11　D-Styles, Excess, Mike Boo & Pryvet Peepsho — Citrus Butter
-- 12　Futuristiks: Mike & Keys, BUDDY & Thurz — Entrer Dans Paris (feat. LarrenWong)
+- 12　Futuristiks: Mike & Keys, Buddy & Thurz — Entrer Dans Paris (feat. LarrenWong)
 - 13　Young RJ — Worth It (feat. Dankery Harv)
 - 14　Berner — Zoning (feat. Ryn Nicole)
 - 15　P.U.D.G.E — Qbianos
 - 16　D-Styles & J Scienide — Heart Stepper
-- 17　Damu The Fudgemunk & Roc Marciano — Blizzard (Gusty Winds Graceful Mix)
-- 18　Emancipator — Dusk to Dawn
-- 19　Bardero$ — Other Wise
-- 20　Smoke Dza — Right Now (feat. Steven Young)
+- 17　Damu The Fudgemunk — Blizzard (Gusty Winds Graceful Mix) (feat. Roc Marciano)
+- 18　Hus KingPin — THE MAKING
+- 19　Devin Tracy — Somethin 2 Say
+- 20　Smoke DZA — Right Now (feat. Steven Young)
 - 21　Tri Nohbi — On One
 - 22　WESTSIDE BOOGIE — Violence (feat. Masego)
 - 23　Nicholas Craven — Wolfing Down (feat. Roc Marciano)
@@ -1006,7 +1006,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2023.04.28 ／ CD
 シリーズ　MADNESS
 
-春のMADNESSシリーズ第3弾。2023年のRoyalty ProductionのMIX CD。DJ Naoyamanの提供表から20件の曲名、収録アーティスト、所蔵ファイルの時間を掲載しました。
+Maxoの「Free!」と「Both Handed」。春の三作目の十曲目と十一曲目を、アナログ盤のA面に探します。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -1017,9 +1017,9 @@ WENOD掲載のMIX CD版ジャケット
 - 1　Domo Genesis — The Most Subtle Flex Ever
 - 2　Togayther — Moog Menu
 - 3　ieatkittensss — Central Line
-- 4　D'Angelo — Lady (feat. AZ) [Just Tha Beat Mix]
+- 4　D'Angelo — Lady (Just Tha Beat Mix) (feat. AZ)
 - 5　J Dilla — Crushin' (Yeeeeaah!)
-- 6　JUNIE. — Burn Baby Burn (feat. Amir Bilal)
+- 6　JUNIE. — BURN BABY BURN (feat. Amir Bilal)
 - 7　Smoke DZA & The Smokers Club — Quarter Million $ Mattress
 - 8　Hit-Boy — Nominated (feat. Dom Kennedy)
 - 9　Joey Bada$$ — Snakes (feat. T'nah Apex)
@@ -1033,7 +1033,7 @@ WENOD掲載のMIX CD版ジャケット
 - 17　Sideshow — MR COULDN'T HURT A FLY
 - 18　redveil — Soulfood
 - 19　Choosey & Exile — No Routine
-- 20　Tyler, The Creator — SWEET / I THOUGHT YOU WANTED TO DANCE
+- 20　Tyler, The Creator — SWEET / I THOUGHT YOU WANTED TO DANCE (feat. Brent Faiyaz & Fana Hues)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-3-b78efaff/#sources)
 
@@ -1138,7 +1138,7 @@ WENOD掲載のMIX CD版ジャケット（RYTMC-060）
 DJ KIYO ／ 2022.10.28 ／ CD・配信
 シリーズ　MADNESS
 
-DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS 3」。2022年の記録として、曲単位のエントリ25件を掲載しています。うち15件は曲名の照合が必要です。
+DeclaimeとMadlibの「Enuff」、DJ Premierの「I Don’t Know」。2022年の秋、八曲目と九曲目の新旧をレコードの発売年から辿ります。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -1147,15 +1147,27 @@ WENOD掲載のMIX CD版ジャケット
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Pink Siifu & YUNGMORPHEUS — Bobby Seale
-- 2　mezleaks — Balance
-- 4　アッシャー・ロス & Heather Grey — Tree Hunter
+- 2　Earl Sweatshirt — Balance (feat. Knxwledge)
+- 4　Asher Roth & Heather Grey — Tree Hunter
+- 5　YL & Starker — Wally Tag
 - 6　BudaMunk — Slo Motion Thundr (feat. 16FLIP)
 - 7　Rome Streetz — Sell Itself
 - 8　Declaime & Madlib — Enuff
 - 9　DJ Premier — I Don't Know
+- 10　Ensilence — Ghetto Gorgeous
 - 11　Roc Marciano & The Alchemist — Quantum Leap
 - 13　K. Solar — LMP 2 YYZ (feat. Hugh Augustine)
-- 14　Henny L.O. · Monday Night — I Ain't Dying
+- 14　Monday Night & Henny L.O. — I Ain't Dying
+- 15　Henny L.O. & Sycho Sid — Like Like
+- 16　Raz Fresco & DIBIA$E — SIN (Something Inside Negative)
+- 17　J Dilla — Featuring Phat Kat
+- 18　Planet Asia — Breakin' Shit Down
+- 19　Rapper Big Pooh & Nottz — Fries
+- 20　J Dilla — The Ex (feat. Bilal)
+- 21　Slum Village — Fall In Love
+- 22　Jalal Salaam & Ewonee The Beatnik — Don't Sell Yourself
+- 24　Evidence — Pardon Me
+- 25　Pink Siifu & Fly Anakin — Creme's Interlude (feat. Fousheé)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-3-08a5f84b/#sources)
 
@@ -1198,7 +1210,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2022.08.04 ／ CD・配信
 シリーズ　MADNESS
 
-DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 5」。2022年の記録として、曲単位のエントリ26件を掲載しています。うち1件は曲名の照合が必要です。
+夏のドライヴの最後にArmand HammerとThe Alchemist。Earl Sweatshirtの詞をきっかけに、Little Richardの声が入った話。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -1206,31 +1218,32 @@ WENOD掲載のMIX CD版ジャケット
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Ahwlee — Felt
+- 1　Ahwlee — felt
 - 2　The Cool Kids & Sir Michael Rocks — SCENE
-- 3　Spellspellspell — Onyou
-- 4　Chillaxing Jazz Kollektion — Colors
+- 3　SPELLSPELLSPELL — Onyou
+- 4　MACKJUNT. — Midnight Aviation
 - 5　Premo Rice — Silk Shit
-- 6　Joyce Wrice — All We Have feat. Casey Veggies & Marz Lovejoy
-- 7　Sir Michael Rocks — Summer Song feat.Latif
+- 6　Joyce Wrice — All We Have (feat. Casey Veggies & Marz Lovejoy)
+- 7　Sir Michael Rocks — Summer Song (feat. Latif)
 - 8　Large Amount — Hustle
-- 9　maticulous — Keep 'Em High feat. Rim, Beedie & Justo The MC
-- 10　Dj.Fresh & Kev Choice — Cigars Cognac & Alkaline Water
-- 11　Premo Rice — Baby Momma feat. Southside Gauxst
+- 9　maticulous — Keep 'Em High (feat. Rim, Beedie & Justo The MC)
+- 10　DJ.Fresh & Kev Choice — Cigars Cognac & Alkaline Water
+- 11　Premo Rice — Baby Momma (feat. Southside Gauxst)
 - 12　Teeko — Al Go Rithm
-- 13　MED & Guilty Simpson — Pie
-- 14　Vic Spencer & Sonnyjim — Roc Marci's Weed Stash feat. Juga-Naut
+- 13　MED & Guilty Simpson — Pie (feat. Joyce Wrice)
+- 14　Vic Spencer & Sonnyjim — Roc Marci's Weed Stash (feat. Juga-Naut)
 - 15　Seafood Sam — When Reapers Ride
 - 16　Sly Johnson — Okay (Instrumental)
 - 17　Oliver the 2nd & Cohen Beats — Baseline
-- 18　Kurupt — The Life
-- 19　Raekwon — Bring Dat Doe (feat. P. Wright)
-- 20　R. Kelly — We Ride feat. Cam'ron, Nore, Vegas Boyz & Jay-Z
+- 18　Kurupt — The Life (feat. El-Drex)
+- 19　Raekwon — Bring Dat Doe (feat. P.Wright)
+- 20　R. Kelly — We Ride (feat. Cam'ron, Noreaga, JAY-Z & Vegas Cats)
 - 21　Hus KingPin — Gold
 - 22　Seafood Sam — Good as it Gets
 - 23　Curren$y & The Alchemist — Obsession
-- 24　Westside Gunn & Conway the Machine — Richer Porter
-- 26　Armand Hammer & The Alchemist — Falling out the Sky feat.Earl Sweatshirt
+- 24　Big Ghost Ltd, Conway the Machine & Westside Gunn — Richer Porter
+- 25　Vic Spencer & Sonnyjim — Edible Sundae
+- 26　Armand Hammer & The Alchemist — Falling Out the Sky (feat. Earl Sweatshirt)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-5-7390dac5/#sources)
 
@@ -1247,32 +1260,32 @@ WENOD掲載のMIX CD版ジャケット
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　BJ The Chicago Kid — Playa's Ball feat.Rick Ross
+- 1　BJ the Chicago Kid — Playa's Ball (feat. Rick Ross)
 - 2　The Diplomats — Dipset Anthem
 - 3　Willie The Kid — Going Far (feat. RunInMunn McClain)
-- 4　Common — Imagine feat.PJ
+- 4　Common & PJ — Imagine
 - 5　Illa J — Photosynthesis
 - 6　Calvin Valentine — Hawthorne
 - 7　J Dilla — Stop!
 - 8　Madlib — Dillalade Ride (Contact High)
 - 9　Mike Ransom — Snappin' Iz a Habbit
-- 10　NxWorries (Anderson.Paak & Knxwledge) — Lyk Dis
-- 11　Spellspellspell — Hart Don't
+- 10　NxWorries — Lyk Dis
+- 11　SPELLSPELLSPELL — Hart Don't
 - 12　Snoop Dogg — Sandwich Bag
 - 13　SAULT — Pray Up Stay Up
-- 14　The Alchemist & Budgie — Brother Jedidiah Feat.Action Bronson & Big Body Bes
-- 15　Busta Rhymes — Look Over Your Shoulder feat. Kendrick Lamar
+- 14　The Alchemist & Budgie — Brother Jedidiah (feat. Action Bronson & Big Body Bes)
+- 15　Busta Rhymes — Look Over Your Shoulder (feat. Kendrick Lamar)
 - 16　The Game — Gucci Flip Flops
 - 17　JAY-Z — Legacy
 - 18　Blu & Oh No — Champagne
-- 19　The Underachievers — Land of Lords [Instrumental]
-- 20　The Game — Circles Feat.Q-Tip, Sha Sha & Eric Bellinger
-- 21　Thelonious Martin — The Fire (Reprise) feat. Topaz Jones & D-Dand
-- 22　Nas — Life is Like a Dice Game feat. Cordae & Freddie Gibbs
+- 19　The Underachievers — Land of Lords (Instrumental)
+- 20　The Game — Circles (feat. Q-Tip, Eric Bellinger & Sha Sha)
+- 21　Thelonious Martin — The Fire (Reprise) (feat. Topaz Jones & D-Dand)
+- 22　Nas, Cordae & Freddie Gibbs — Life is Like a Dice Game
 - 23　Common — The People
 - 24　Madvillain — Strange Ways
-- 25　Curren$y — Workers And Bosses
-- 26　Bruno Mars, Anderson .Paak, Silk Sonic — Blast Off
+- 25　Curren$y — Workers and Bosses
+- 26　Silk Sonic, Bruno Mars & Anderson .Paak — Blast Off
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-2-ae6842e8/#sources)
 
@@ -1401,7 +1414,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2021.07.16 ／ CD・配信
 シリーズ　MADNESS
 
-DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 4」。2021年の記録として、曲単位のエントリ25件を掲載しています。うち3件は曲名の照合が必要です。
+Snoop Doggの次にSeafood Sam。この二人が冒頭で顔を合わせる理由を、Samの父親の車の中に探します。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -1409,28 +1422,31 @@ WENOD掲載のMIX CD版ジャケット
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Snoop Dogg — I've Been Looking For You feat.Eric Jaye
-- 2　Seafood Sam — Lil Boy,Old Soul
-- 3　3dm. — Make Her Say feat.Jhetti Rose
+- 1　Snoop Dogg — I've Been Looking For You (feat. Eric Jaye)
+- 2　Seafood Sam — Lil Boy, Old Soul
+- 3　3dm. — Make Her Say (feat. Jhetti Rose)
 - 4　Gronex & Cidtronyck — Tyler
-- 5　J.Stalin & DJ.Fresh — Cannabis Club, Pt.3
-- 6　DJ.Fresh & Curren$y — Funny Money feat.Problem , Chevy Woods & OG MarlynMonROLLUP
-- 7　Tall Black Guy — You Sure Love It feat.Kenny Keys
+- 5　J. Stalin & DJ.Fresh — Cannabis Club, Pt. 3
+- 6　DJ.Fresh & Curren$y — Funny Money (feat. Problem, Chevy Woods & OG MarilynMonRollUp)
+- 7　Tall Black Guy — You Sure Love It (feat. Kenny Keys)
 - 8　The Doppelgangaz — Boston Beard
+- 9　Planet Asia — Fits and Vitz
+- 10　Kuartz — The Day We Faced Kuartz
+- 11　Thelonious Martin — So Special
 - 12　Joey Bada$$ — Shine
 - 13　Cookin Soul — Terriblemix
-- 14　Anthony Danza — World Turns feat.Jon Connor & DeLorean
+- 14　Anthony Danza — World Turns (feat. Jon Connor & DeLorean)
 - 15　Interstate Steve & Jason Haft — Sugar Free
 - 16　Seafood Sam — Cuban Linx
-- 17　OXP & Onra & Pomrad — Game Over feat.K-Reen
-- 18　Swarvy — Do What I Do feat.Versis
-- 19　Chris King — FREE! feat. Aijenaé
+- 17　OXP — Game Over (feat. K-Reen)
+- 18　SWARVY — Do What I Do (feat. Versis)
+- 19　Chris King — FREE! (feat. Aijenaé)
 - 20　Kendrick Lamar — Momma
 - 21　Dom Kennedy — Honey Buns Interlude
-- 22　Pete Rock — Rejoice feat.The Soul Brothers
-- 23　Monroe Flow — Safe Travels Pt.2 feat.Coupe Cujo
-- 24　Patrick Paige II — Good Grace feat.Ohana Bam
-- 25　Dam-Funk — 10 West
+- 22　Pete Rock — Rejoice (feat. The Soul Brothers)
+- 23　Monroe Flow — Safe Travels Pt. 2 (feat. Coupe Cujo)
+- 24　Patrick Paige II — Good Grace (feat. Ohana Bam)
+- 25　DāM-FunK — 10 West
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-4-cc892657/#sources)
 
@@ -1823,25 +1839,26 @@ WENOD掲載のMIX CD版ジャケット
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Big Kahuna OG & Fly Anakin — Tech Grey Sweats
-- 2　$NOT — Pressure
-- 3　Lute — GED(Gettin Every Dolla)
+- 2　$NOT — PRESSURE
+- 3　Lute — GED (Gettin Every Dolla)
 - 4　Larry June — Something Gotta Change
-- 5　Curren$y, Trademark & Young Roddy — Still Coolie in the Cut
+- 5　Curren$y, Trademark Da Skydiver & Young Roddy — Still Coolie in the Cut
 - 6　Michael Christmas — Intercontinental Champion
 - 7　Freddie Gibbs & Madlib — Crime Pays
-- 8　Kendrick Lamar — Poetic Justice feat.Drake
-- 9　Lndn Drgs — Uza Trikk / Power (Interlude) feat. A$AP Yams, G Perico & Earl Swavey
-- 11　Tall Black Guy — Gimme Mini feat.80's Babies
+- 8　SWARVY — poeticjustice
+- 9　LNDN DRGS — Uza Trikk / Power (Interlude) (feat. A$AP Yams, G Perico & Earl Swavey)
+- 10　DJ.Fresh & Curren$y — Pound in the Sky
+- 11　Tall Black Guy — Gimme Mine (feat. 80's Babies)
 - 12　Budgie — The Only Power
-- 13　Young Roddy — Half A Ticket
+- 13　Young Roddy — Half a Ticket
 - 14　Berner & Styles P — Vibes
-- 15　Tall Black Guy — As the Night Moves feat.Devin Morrison
+- 15　Tall Black Guy — As the Night Moves (feat. Devin Morrison)
 - 16　BJ the Chicago Kid — Feel the Vibe (feat. Anderson .Paak)
-- 17　Asher Roth — Spaceship feat.Buddy
+- 17　Asher Roth — Spaceship (feat. Buddy)
 - 18　Demrick — Clouded
-- 19　Problem — Janet Freestyle [ Remix ]
-- 20　Smoke DZA — Fiscal Thoughts feat.Wale & Phil Ade
-- 21　Wiz Khalifa & Curren$y — Revenge And Cake
+- 19　Problem — Janet Freestyle (Remix)
+- 20　Smoke DZA — Fiscal Thoughts (feat. Wale & Phil Adé)
+- 21　Wiz Khalifa & Curren$y — Revenge and Cake
 - 22　Larry June — The Red Carpet (feat. LNDN DRGS)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-3-71fdb29b/#sources)
@@ -2068,38 +2085,39 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2019.05.30 ／ CD・配信
 シリーズ　MADNESS
 
-DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS 2」。2019年の記録として、曲単位のエントリ27件を掲載しています。うち3件は曲名の照合が必要です。
+「Bored」「Uptoyou」と来て、次がLord Finesse。三曲続けてCookin Soulの仕事を追う、二度目の夏。
 
 ディスクユニオン掲載のCD版
 
-[音楽評「六分二十秒のCookin Soul」](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/#review)
+[音楽評「八曲目の、半角スペースひとつ」](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Med — Serious
+- 1　MED — Serious
 - 2　Stekesen — Grove Street 2019
 - 3　Streetiebaby — Laos
-- 4　Illa J — Everytime
-- 5　Dag — Reflected
+- 4　J Dilla — Everytime
+- 5　DaG — Reflected
 - 6　Cookin Soul — Bored
 - 7　Cookin Soul — Uptoyou
-- 8　Cookin Soul — Soulplan
+- 8　Lord Finesse — Soul Plan (Cookin Soul Remix)
 - 9　Young Roddy & Jamaal — Open Shop
 - 10　Ill Conscious — Over the Seas
 - 11　DIBIA$E — One4jax
-- 12　O K H O & Vhsceral — Collier
-- 14　B.Cool-Aid — Background
-- 16　K & Le Maestro — Toro
-- 17　B.Nice — Hey Hey!
+- 12　Vhsceral & o k h o — Collier
+- 13　J Dilla — Yutaka Flip (Cazal Organism Redux)
+- 14　B. Cool-Aid — Background
+- 16　K, Le Maestro — Toro
+- 17　B-Nice — Hey Hey!
 - 19　Big Kahuna OG & Fly Anakin — Mind Games
-- 20　Nikobeats — Here To Tell You
-- 21　Pablo Allah — Waves
-- 22　Riley Writtens — Fit Floo'
+- 20　Nikobeats — Here to Tell You
+- 21　Nahh G — MoMa
+- 22　Riley Writtens — Fif Floo'
 - 23　Black Josh — Paul Scholes
-- 24　Warm Brew — We Can Do It feat.Tunji
-- 25　Teyana Taylor — Gonna Love Me (Remix) ft. Ghostface Killah, Method Man, Raekwon
-- 26　Exile — Love Line feat.Blu
-- 27　DAG — Looking
+- 24　Warm Brew — We Can Do It (feat. Tunji)
+- 25　Teyana Taylor — Gonna Love Me (Remix) (feat. Ghostface Killah, Method Man & Raekwon)
+- 26　Capital STEEZ — Emotionless Thoughts
+- 27　DaG — Looking
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-2-d8f71b57/#sources)
 
@@ -2194,22 +2212,23 @@ WENOD掲載のMIX CD版ジャケット
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Kankick — From Artz Unknown Album Intro
-- 2　Domo Genesis & Alchemist — Me And My B**CH
+- 1　KanKick — Kan Intro
+- 2　Domo Genesis & The Alchemist — Me And My Bitch
 - 3　Creole Plus — Revolt
-- 4　Pharoahe Monch — Haile Selassie Karate feat. Mr. Porter
-- 5　Knxwledge — Mylife
+- 4　Pharoahe Monch — Haile Selassie Karate (feat. Mr. Porter)
+- 5　Pyramid Vritra — Track Three
 - 6　Bishop Nehru — No Idea
-- 8　DJ Cam — Love Junkee [ J Dilla Remix ] feat.Cameo
+- 8　DJ Cam — Love Junkee (J Dilla Remix) (feat. Cameo)
 - 9　Koolade — Dusk Till Dawn
-- 10　Mr.Carmack — Watch Me feat.Adam Vida
+- 10　Mr. Carmack — Watch Me (feat. Adam Vida)
 - 11　Ruckazoid — Obey Da Lawd
-- 13　Flying Lotus — Keep It Moving [ Instrumental ]
+- 13　Flying Lotus — Keep It Moving (Instrumental)
 - 14　De La Soul — O'Shut Up
-- 16　Opio — Glavanometer 1st
+- 15　Ahwlee — Yaw.[late]91
+- 16　Opio — Galvanometer 1st
 - 17　Jeen Bassa — Freak Out
-- 18　Yunis — Stomper [ Dayle Remix ]
-- 19　Cazal Organism — Words/Customer's Always Right feat. Shinehead
+- 18　yunis — Stomper (Dayle Remix)
+- 19　Cazal Organism — Words // Customer's Always Right (feat. Shinehead)
 - 21　Oh No — I Can't Help Myself (feat. Stacy Epps)
 - 22　Madvillain — Accordion
 - 23　J Dilla — KJay And We Out
@@ -2941,7 +2960,7 @@ DJ KIYO ／ 2015.12.25 ／ CD
 DJ KIYO ／ 2015.11.28 ／ CD・配信
 シリーズ　MADNESS
 
-DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS」。2015年の記録として、曲単位のエントリ22件を掲載しています。うち3件は曲名の照合が必要です。
+BluとKnxwledgeの共作から、NasとBig Lのブレンドへ。秋の一作目は四曲目からどうぞ。
 
 ディスクユニオン掲載のCD版
 
@@ -2952,22 +2971,23 @@ DJ Naoyamanの所蔵リストに残る「AUTUMN MADNESS」。2015年の記録と
 - 1　Mack Wilds — Keepin It Real
 - 2　Def Dee — Mimetic Poly-Alloy
 - 3　Hubert Daviz — Getcheese
-- 4　Blu & Knxwledge — Draginbreff [Prod. J.Barnes & G.Boothe]
-- 5　Knxwledge — Tkekareofit
-- 6　The Game — Made In America Feat. Mvrcus Blvck
-- 7　Nas — It Ain't Hard To Tell [ Blend Mix ]
-- 8　Big L — Flamboyant [ Blend Mix ]
+- 4　Blu & Knxwledge — DraginBreff
+- 5　Knxwledge — tkekareofit
+- 6　The Game — Made In America (feat. Mvrcus Blvck)
+- 7　Nas — It Ain't Hard to Tell (Blend Mix)
+- 8　Big L — Flamboyant (Blend Mix)
 - 9　Mathematik — Get Up
-- 10　Jet Life — Life feat.Trademark Da Skydiver & Young Robby
+- 10　Jet Life — Life (feat. Trademark Da Skydiver & Young Roddy)
 - 12　Madvillain — Fire In the Hole
-- 14　Slum Village — Turning Me Of feat.De La Soul
-- 15　Yu — Blind
-- 16　Kankick — Deleting Programs feat.God's Gift
-- 17　Smif-N-Wessun — U Understand Me feat. Starang and Tony Touch
-- 18　Luv NY — Snake Charmer feat. A.G of D.I.T.C., Bamboo Bros
+- 14　Slum Village — Turnin' Me Off (feat. De La Soul)
+- 15　yU — Blind
+- 16　KanKick — Deleting Programs (feat. God's Gift)
+- 17　Smif-N-Wessun — U Understand Me (feat. Starang & Tony Touch)
+- 18　LUV NY — Snake Charmer (feat. A.G. & Bamboo Bros.)
 - 19　Shabaam Sahdeeq — Get It
-- 20　DJ Nu-Mark — When You Sleep feat.Large Professor
-- 22　Soulx — C.i.g.A.r feat.Young BDaReal
+- 20　DJ Nu-Mark — When You Sleep (feat. Large Professor)
+- 21　Shadow The Great — Keep Dreaming
+- 22　Soulx — C.I.G.A.R. (feat. Young BDaReal)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/#sources)
 
@@ -3022,7 +3042,7 @@ DJ Naoyamanの所蔵リストに残る「IMA 17 Latest Hip Hop Mix Mixed by DJ K
 DJ KIYO ／ 2015.09.10 ／ CD・配信
 シリーズ　MADNESS
 
-DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS」。2015年の記録として、曲単位のエントリ25件を掲載しています。うち11件は曲名の照合が必要です。
+Gato Barbieriのサックスで聴く「I Want You」。一枚のレコードを裏返すと、最初の夏の二十一曲目が始まります。
 
 ディスクユニオン掲載のCD版
 
@@ -3030,19 +3050,23 @@ DJ Naoyamanの所蔵リストに残る「SUMMER MADNESS」。2015年の記録と
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 2　Kendrick Lamar — Institutionalized
-- 4　Mr.Dibiase — Brazilian Lady
+- 2　Kendrick Lamar — Institutionalized (feat. Bilal, Anna Wise & Snoop Dogg)
+- 3　MindsOne & Kev Brown — Inauguration
+- 4　DIBIA$E — Brazilian Lady
 - 5　Moka Only — Movin
 - 6　Mr. Brady — Make It
-- 8　illa J — Sounds Like Love feat.Devi Nova
-- 9　MF Doom — Sorcerers
+- 7　Noveliss — Desert Storm Kazekage
+- 8　Illa J — Sounds Like Love (feat. Debi Nova)
+- 9　KMD — Sorcerers
 - 11　Kenn Starr — Product of the Basement (feat. Sean Born)
+- 13　Pro Era — Last Cypher
 - 15　Joey Bada$$ — Righteous Minds
-- 16　J.Rawls — Simple Game Plan
+- 16　Liquid Crystal Project & J. Rawls — Simple Game Plan
 - 17　Guilty Simpson — Presence
 - 18　The Foundation — Getback
-- 19　Wordsworth — Point Blank ( Oddisee Remix )
+- 19　Wordsworth — Point Blank (Oddisee Remix)
 - 21　Gato Barbieri — I Want You
+- 23　Freddie Joachim — Childhood Memories
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-7836a55f/#sources)
 
@@ -3106,7 +3130,7 @@ MONEYMAKER INCの初回MIX CD。2017年の再発とは別。
 DJ KIYO ／ 2015.05.07 ／ CD・配信
 シリーズ　MADNESS
 
-DJ Naoyamanの所蔵リストに残る「SPRING MADNESS」。2015年の記録として、曲単位のエントリ24件を掲載しています。うち3件は曲名の照合が必要です。
+Quelle ChrisとDIBIA$Eの「Quantize」から、BluとKnxwledgeへ。春と秋の二枚をつなぐ、黒い箱に入った三枚のシングル。
 
 ディスクユニオン掲載のCD版
 
@@ -3114,27 +3138,27 @@ DJ Naoyamanの所蔵リストに残る「SPRING MADNESS」。2015年の記録と
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　The Alchemist & Budgie — Thank Jesus
+- 1　The Alchemist — Thank Jesus
 - 2　Curren$y — Long as the Lord Say
 - 4　Ackryte — Ursa Major
-- 5　Yancey Boys — Quicksand ( feat.Common & Dezi Paige )
-- 6　Kashmere Stage Band — Ain’t No Sunshine ( J Rocc Remix )
-- 8　Dibia$E — Recliner
+- 5　Yancey Boys — Quicksand (feat. Common & Dezi Paige)
+- 6　Kashmere Stage Band — Ain't No Sunshine (J.Rocc Remix)
+- 8　DIBIA$E — Recliner
 - 9　BMB aka Spacekid — FabalousBabe
-- 10　Dibia$E — How U Feeling
-- 11　Quelle Chris & Dibia$E — Quantize [ Instrumental ]
+- 10　DIBIA$E — How U Feeling
+- 11　Quelle Chris & DIBIA$E — Quantize (Instrumental)
 - 12　Karriem Riggins — Summer Madness
-- 13　Fashawn — It’s A Good Thing feat. Aloe Blacc & Choosey
-- 14　Blu x Big Twin, killa Kali & Planet Asia — Palisades Prod By The Alchemist
+- 13　Fashawn — It's A Good Thing (feat. Aloe Blacc & Choosey)
+- 14　Blu, Big Twin, Killa Kali & Planet Asia — Palisades
 - 15　Mos Def — Crime & Medicine
 - 16　Raja Black — Peace
 - 18　Madlib — Static Invazion
-- 19　DJ Qbert — Nautilus Pleiadian
-- 20　10 th Letter — Golden Hour (rideout)
+- 19　DJ QBert — Nautilus (Pleiadian)
+- 20　10th Letter — Golden Hour (Ride Out)
 - 21　Clear Soul Forces — Eve
-- 22　Def Dee — Coke Nda Canine Feat. Kenn Star, One Be Lo &Chev
-- 23　Moka Only — Mr. Megahustle ft. Plug 2
-- 24　PRO ERA — Resurrection of Real (Ala Sole, Nyck Caution)
+- 22　Def Dee — Coke Nda Canine (feat. Chev, Kenn Starr & One Be Lo)
+- 23　Moka Only — Mr. Megahustle (feat. Plug 2)
+- 24　A La $ole & Nyck Caution — Resurrection of Real
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/#sources)
 
@@ -3143,7 +3167,7 @@ DJ Naoyamanの所蔵リストに残る「SPRING MADNESS」。2015年の記録と
 DJ KIYO ／ 2015.01.16 ／ CD・配信
 シリーズ　MADNESS
 
-DJ Naoyamanの所蔵リストに残る「WINTER MADNESS」。2015年の記録として、曲単位のエントリ25件を掲載しています。うち4件は曲名の照合が必要です。
+Chester Watsonの『Tin Wooki』と曲番まで重なる二曲。Madlibに始まる冬の一枚を、最後の曲から辿ります。
 
 ディスクユニオン掲載のCD版
 
@@ -3151,25 +3175,26 @@ DJ Naoyamanの所蔵リストに残る「WINTER MADNESS」。2015年の記録と
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Madlib — African Voodoo Queen ( Drama )
+- 1　Madlib — African Voodoo Queen (Drama)
 - 2　Guilty Simpson — The American Dream
-- 3　Jeremiah Jae — Survival feat. Oliver the 2nd
+- 3　Jeremiah Jae — Survival (feat. Oliver the 2nd)
 - 4　Chester Watson — Chinamen (feat. Comme)
-- 6　Danny Brown — Float On feat. Charli XCX
+- 6　Danny Brown — Float On (feat. Charli XCX)
 - 7　Mic Stewart — Third Rock From The Sun
-- 8　Roc Marciano — Snow [Remix] feat. Sean Price
-- 9　Jon Wayne — On
-- 10　Chester Watson — Camels And Cranes
+- 8　Roc Marciano — Snow (Remix) (feat. Sean Price)
+- 9　Jonwayne — On
+- 10　Chester Watson — Camels and Cranes
 - 11　Chester Watson — Dustbowl
-- 12　Zeroh — Dis Joint ( King Ohbliv )
+- 12　Zeroh — Dis Joint (King Ohbliv)
 - 13　Jonwayne — Calling to Me
-- 14　Black Milk,Random Axe — Scum (feat.Random Axe)
+- 14　Black Milk — Scum (feat. Random Axe)
 - 15　Aspect One — Breakneck
-- 16　Jeremiah Jae — Shake Stunt (feat.Oliver the 2nd)
+- 16　Jeremiah Jae — Shake Stunt (feat. Oliver the 2nd)
 - 19　Moka Only — After Eight
-- 20　Madlib — Chopstyle ( Suey Blast )
-- 22　Knxwledge — DevilsPy ( kaleries )
-- 23　Mr.Dibiase — Freefall sp battle 81
+- 20　Madlib — Chopstyle (Suey Blast)
+- 21　Aspect One — Saturday Night Fever
+- 22　Knxwledge — DevilsPy[kaleries]
+- 23　DIBIA$E — Freefall SP Battle 81
 - 24　Madlib — Episode XI
 - 25　Chester Watson — PicBascassquiato
 

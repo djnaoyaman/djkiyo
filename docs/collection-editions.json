@@ -969,9 +969,9 @@
     "formatSource": "https://royalcollective.stores.jp/items/5e8338eb2a9a423f94657924",
     "orderBasis": "label_cd",
     "source": "Royal Collectiveの2CD再発版商品ページ",
-    "tracklistNote": "レーベル掲載分はCD 1が14曲、CD 2が12曲です。取扱店には両ディスク14トラックとの記録もあるため、CD 2の掲載外の区切りは番号を振らず、全曲確認済みとはしません。カセット版の曲順とは区別しています。",
+    "tracklistNote": "Royal Collectiveが掲載したのはCD 1が14曲、CD 2が12曲。MusicBaseの実盤記録ではCD 2も14トラックです。",
     "release": {
-      "synopsis": "DJ KIYO「SUBSTREAM」の2009年2CD再発版。Royal Collectiveの掲載順でCD 1の14曲・CD 2の12曲を収録し、カセット版とは別に記録しています。",
+      "synopsis": "2009年の2CD再発版。レーベル掲載の26曲に、CD 2の曲目表に載っていない2曲を加え、各ディスク14項目で掲載しています。",
       "yearBasis": "verified_release",
       "yearDisplay": "2009",
       "releaseYear": 2009,
@@ -983,9 +983,9 @@
       "releaseNote": "2009年は2CD再発版の年。テープ版の発売年とは区別。",
       "editorNotes": [
         {
-          "title": "2CD版で確認できる26曲",
-          "text": "レーベル掲載分はCD 1が14曲、CD 2が12曲です。取扱店には両ディスク14トラックとの記録もあるため、CD 2の掲載外の区切りは番号を振らず、全曲確認済みとはしません。カセット版の曲順とは区別しています。",
-          "sourceUrl": "https://royalcollective.stores.jp/items/5e8338eb2a9a423f94657924"
+          "title": "12曲のリストと14のトラック",
+          "text": "CD 2で曲目表にないのは、Wayne Liveの後とSlum Villageの後。手元のカセット音源でも同じ場所に2曲あり、カセット版のページでは「＋」で示しました。",
+          "sourceUrl": "https://musicbase.net/substream-16s8pfq"
         }
       ],
       "sources": [
@@ -999,7 +999,7 @@
         }
       ]
     },
-    "reviewedOn": "2026-12-15",
+    "reviewedOn": "2026-12-31",
     "tracks": [
       {
         "number": 1,
@@ -1017,7 +1017,9 @@
         "number": 3,
         "disc": 1,
         "title": "Seven Days",
-        "artist": "Tek 9"
+        "artist": "Tek 9",
+        "entryNote": "原曲にはParissが参加しています。",
+        "creditUrl": "https://tek9.bandcamp.com/album/simply"
       },
       {
         "number": 4,
@@ -1071,7 +1073,9 @@
         "number": 12,
         "disc": 1,
         "title": "Keep It Hot",
-        "artist": "Tek 9"
+        "artist": "Tek 9",
+        "entryNote": "原曲にはWhat? What?が参加しています。",
+        "creditUrl": "https://tek9.bandcamp.com/album/simply"
       },
       {
         "number": 13,
@@ -1154,8 +1158,12 @@
       {
         "number": 26,
         "disc": 2,
-        "title": "Player",
-        "artist": "Slum Village"
+        "title": "Players",
+        "artist": "Slum Village",
+        "entryNote": "レーベルの曲目表は「Player」。Slum Villageの『Fantastic, Vol. 2』では「Players」です。",
+        "creditUrl": "https://music.apple.com/us/song/1159993676",
+        "sourceTitle": "Player",
+        "sourceArtist": "Slum Village"
       }
     ]
   },

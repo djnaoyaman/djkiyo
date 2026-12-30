@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,639件、同じ表記をまとめると3,541項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,656件、同じ表記をまとめると3,558項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4955,7 +4955,7 @@ OCTAVE MIX CD OTCD-2183。
 DJ KIYO ／ 2009 ／ 2CD
 シリーズ　OTHER MIXES
 
-DJ KIYO「SUBSTREAM」の2009年2CD再発版。Royal Collectiveの掲載順でCD 1の14曲・CD 2の12曲を収録し、カセット版とは別に記録しています。
+2009年の2CD再発版。レーベル掲載の26曲に、CD 2の曲目表に載っていない2曲を加え、各ディスク14項目で掲載しています。
 
 ROYALTYの2CD再発版。2000年のカセット版とは別。
 
@@ -4988,7 +4988,8 @@ ROYALTYの2CD再発版。2000年のカセット版とは別。
 - CD 29　DJ Smash — Mad Graffiti
 - CD 210　J-88 — Stupid Lies
 - CD 211　88-Keys — The Scott Steinway Trio (Montreux ’76)
-- CD 212　Slum Village — Player
+- CD 212　Slum Village — Players
+- CD 2＋　Bahamadia — One-4-Teen (Funky for You) (Instrumental)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/substream-8400a912/#sources)
 
@@ -5915,7 +5916,7 @@ DJ KIYO ／ 2003 ／ Cassette
 DJ KIYO ／ 2002.06.01 ／ Cassette
 シリーズ　ROYALTY
 
-DJ Naoyamanの所蔵リストに残る「CONCEPTION」。2002年の記録として、全編・面別などの音源ファイル4件を掲載しています。
+Royalty第8作。B面ではGábor Szabóの「San Franciscan Nights」に、同じギターを使ったPeople Under the Stairsの「San Francisco Knights」が続きます。
 
 ディスクユニオン掲載の日本盤カセット ROYALTY008。Discogs r8636080は2002年のみ。
 
@@ -5928,7 +5929,7 @@ DJ Naoyamanの所蔵リストに残る「CONCEPTION」。2002年の記録とし�
 - A3　Jay Dee — Fxxk the Police (Inst.)
 - A4　The Poets of Rhythm — Fondle Rock
 - A5　Antibalas Afrobeat Orchestra — Battle of the Species
-- A6　Oneness of Juju — African Rhythm
+- A6　Oneness of Juju — African Rhythms
 - A7　Common — Heat
 - A8　Brentford All Stars — Greedy G
 - A9　Hugh Masekela — A Long Ways From Home
@@ -5936,14 +5937,14 @@ DJ Naoyamanの所蔵リストに残る「CONCEPTION」。2002年の記録とし�
 - A11　Conmen — Beat #1
 - A12　P.Way — Takin Over
 - A13　3582 — Yesterday (Fat Jon Remix)
-- A14　Talib Kweli & Hi-Tek — African Dream
+- A14　Reflection Eternal (Talib Kweli & Hi-Tek) — Africa Dream
 - A15　The Funky Lowlives — Latin Nights
 - A16　Femi Kuti — Truth Don Die (Lagos Dub)
 - A17　DJ Spinna — Deep Rooted
 - B1　DJ KIYO — Intro
 - B2　Joe Henderson Quintet — If You’re Not Part of the Solution, You’re Part of the Problem
 - B3　Alice Coltrane — Los Caballos
-- B4　Gabor Szabo — San Franciscan Nights
+- B4　Gábor Szabó & The California Dreamers — San Franciscan Nights
 - B5　People Under the Stairs — San Francisco Knights (Inst.)
 - B6　Jayden Jones — Just Dubbin
 - B7　Dudley Perkins — Flowers (Inst.)
@@ -5966,18 +5967,18 @@ DJ Naoyamanの所蔵リストに残る「CONCEPTION」。2002年の記録とし�
 DJ KIYO ／ 2002 ／ Cassette
 シリーズ　ROYALTY
 
-2002年のRoyalty第9作。カセットのB面で、二曲ずつ組み合わせたブレンドの合間にデフ・テックス「Dancehall」が一曲だけ顔を出します。
+2002年のRoyalty第9作。カセットのB面で、二曲ずつ組み合わせたブレンドの合間にデフ・テックス「Dancehaul」が一曲だけ顔を出します。
 
 ROYALTY009 カセット版。レーベルの作品年は2002年。販売店の掲載日には2003年の記載もある。
 
-[音楽評「「Dancehall」には相棒がいない」](https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/#review)
+[音楽評「「Dancehaul」には相棒がいない」](https://djnaoyaman.github.io/djkiyo/mixes/inspiration-box-cbff62eb/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
 - A1　DJ KIYO — Intro
 - A2　DJ Hype — Point of No Return
-- A3　Mr. Bambu — Am I Your Kneegroe?
-- A4　Mr. Dibbs — Chin Shot
+- A3　Mr. Dibbs — Chin Shot
+- A4　Mr. Bambu — Am I Your Kneegroe?
 - A5　Jeru the Damaja — War
 - A6　Induce — Break
 - A7　Strikkly Vikkly — Isso
@@ -5986,9 +5987,9 @@ ROYALTY009 カセット版。レーベルの作品年は2002年。販売店の�
 - A10　Domu — Gotta Set It
 - A11　KRS-One — Shiva
 - A12　D-Styles — Bonus Beat
-- A13　The Amalgamation of Soundz — 曲名未確認
+- A13　The Amalgamation of Soundz — Sharm
 - A14　Nobody — Afternoon Focus (Instrumental)
-- A15　Ape Break — Uroko’s Revenge
+- A15　Shawn Lee — Urko’s Revenge
 - A16　Nappy G — Break
 - A17　Us — Just an R-8
 - A18　Prefuse 73 feat. Tommy Guerrero — Storm Returns
@@ -5999,15 +6000,15 @@ ROYALTY009 カセット版。レーベルの作品年は2002年。販売店の�
 - B2　Wildchild — Kiana (Instrumental)
 - B3　Ralph Myerz & the Jack Herren Band — Savannah
 - B4　Styles of Beyond — Mr. Brown (Instrumental)
-- B5　アーティスト表記なし — Interlude
-- B6　Prince Paul — Vexual Healing (Vaccilation)
-- B7　T.Raumschmiere with Lifesavas — Monstertruckdriver (Dabrye Remix)
+- B5　DJ KIYO（推定） — Interlude
+- B6　Prince Paul — Vexual Healing (Vacillation)
+- B7　T.Raumschmiere / Lifesavas — Monstertruckdriver (Dabrye Remix) / Selector
 - B8　Baby Blak — No Coast Allstars (Instrumental)
-- B9　Prince Paul / Triple Threat feat. Rob Swift & Roc Raida — Cryme Pays (Instrumental) / The Cipha
+- B9　Prince Paul / Triple Threat feat. Rob Swift & Roc Raida — Crhyme Pays (Instrumental) / Tha Cipha
 - B10　The Deejay Proper / Mad Lion — Lick Back / Shoot to Kill (Instrumental)
-- B11　Def Tex — Dancehall (Instrumental)
+- B11　Def Tex — Dancehaul (Instrumental)
 - B12　Barrington Levy / D-Styles — Under Mi Sensi (Version) / Felonious Funk
-- B13　Walker Man — Listen to the Mama (Instrumental)
+- B13　Walkerman — Listen to Mama (Instrumental)
 - B14　J-Live — Satisfied? (Instrumental)
 - B15　Tied & Tickled Trio — Revolution
 - B16　Nobody — Planets Ain’t Aligned (Z-Trip Remix)
@@ -6077,7 +6078,7 @@ Royalty 007 カセット版
 
 収録曲（全曲確認済み）
 
-- A1　DJ Kiyo — Intro
+- A1　DJ KIYO — Intro
 - A2　The Groove Robbers feat. DJ Shadow — Hardcore (Instrumental) Hip Hop
 - A3　Peanut Butter Wolf — Tales Of Five Cities (Inst.)
 - A4　JSD Band — Cuckoo
@@ -6088,15 +6089,15 @@ Royalty 007 カセット版
 - A9　Kenny "Dope" Gonzalez — Kenny Dope Beats
 - A10　The 45 King — Kingpin
 - A11　Rob Swift — Funky Listening
-- A12　Jurassic 5 — Lausd
+- A12　Jurassic 5 — LAUSD
 - A13　Breakestra — Cramp Your Style
-- A14　Quannum — I Changed My Mind
-- A15　Shirley Bassey — Spinning Wheels (DJ Spinna Mix)
+- A14　Quannum — I Changed My Mind (Change My Style Mix)
+- A15　Shirley Bassey — Spinning Wheel (DJ Spinna Remix)
 - A16　Hot Pot — Devils Dumplings
 - A17　Liquid Liquid — Cavern
 - A18　Major Force — The Re-Return Of The Original Art Form (Cut Chemist Remix)
 - A19　Breakestra — Remember Who You Are
-- B1　DJ Kiyo — Intro
+- B1　DJ KIYO — Intro
 - B2　Freddie Hubbard — Red Clay
 - B3　The Cannonball Adderley Quintet — Hummin' (Large Professor Remix)
 - B4　Common Sense — In My Own World (Check The Method)
@@ -6117,13 +6118,29 @@ Royalty 007 カセット版
 DJ KIYO ／ 2001 ／ Cassette
 シリーズ　OTHER MIXES
 
-『Towa Tei Best』購入者向けの抽選カセット。市販CDでは冒頭を飾る「Happy」が、KIYOの曲順ではQ-Tipのダブと隣り合わせになります。
+『Towa Tei Best』の購入者に抽選で贈られたカセット。CDの冒頭を飾る「Happy」が、KIYOのミックスではダブに続いて登場します。
 
 『テイ・トウワ ベスト』の購入者向け応募特典。2001年10月24日は対象CDの発売日。カセットの発送日は未確認。
 
 [音楽評「「Happy」の前に、ダブのほうを」](https://djnaoyaman.github.io/djkiyo/mixes/towa-tei-megamix-9d621805/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 1　Towa Tei feat. C. Boogie Brown — Corridor
+- 2　Towa Tei — Meditation!
+- 3　Towa Tei feat. Bebel Gilberto — Technova (Lá em Copacabana)
+- 4　Sweet Robots Against the Machine — Lotus Snack and Thinking Machine
+- 5　Sweet Robots Against the Machine — Sweet News
+- 6　Towa Tei — Happy (Q-Tip Remix Dub)
+- 7　Towa Tei feat. Bahamadia, Viv & Bebel Gilberto — Happy
+- 8　Towa Tei feat. Joi Cardwell — Luv Connection
+- 9　Towa Tei feat. Amel Larrieux & Viv — Time After Time
+- 10　Sweet Robots Against the Machine feat. Joi Cardwell & Viv — Forget Me Nots
+- 11　Towa Tei feat. Joanne, Les Nubians, Wizdom Life & Tom Browne — Funkin' for Jamaica
+- 12　Towa Tei feat. Cory Daye — Congratulations!
+- 13　Towa Tei feat. Kylie Minogue & Haruomi Hosono — GBI (German Bold Italic)
+- 14　Towa Tei feat. Ayumi Tanabe & Viv — Angel
+- 15　Towa Tei feat. Ayumi Tanabe & Viv — Butterfly
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/towa-tei-megamix-9d621805/#sources)
 
@@ -6132,16 +6149,17 @@ DJ KIYO ／ 2001 ／ Cassette
 DJ KIYO ／ 2000.10.04 ／ Cassette
 シリーズ　ROYALTY
 
-Royalty 006の「SUBSTREAM」をカセット版として収録。A面13曲、B面12曲を、この版の曲順でたどれます。
+2000年のカセット版。背面の曲目表にあるA面13曲・B面12曲に、所蔵音源で聴けるイントロと曲目表にない2曲を添えました。
 
 ROYALTY006のカセット版。後年の2CDとは別。
 
 [音楽評「88のあとに88、もう一度よく見ると」](https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/#review)
 
-収録曲（全曲確認済み）
+収録曲（曲名とアーティストの記録があるもの）
 
+- A＋　DJ KIYO — Intro
 - A1　Innerzone Orchestra — People Make The World Go Round (Jaydee Remix)
-- A2　Tek 9 — Seven Days
+- A2　Tek 9 feat. Pariss — Seven Days
 - A3　Q-Tip — Higher (Inst)
 - A4　Artifacts — It's Getting Hot (DJ Spinna Remix Inst)
 - A5　AIR — Modulor Mix
@@ -6150,7 +6168,7 @@ ROYALTY006のカセット版。後年の2CDとは別。
 - A8　The Mighty Bop — Vibrations Mystiques
 - A9　The Associates — From The Ground Up (M-Boogie Remix Inst)
 - A10　J-88 — Get It Together (IG Culture Remix)
-- A11　Tek 9 — Keep It Hot
+- A11　Tek 9 feat. What? What? — Keep It Hot
 - A12　Eligh — The Crow
 - A13　Black Eyed Peas — Positivity
 - B1　J-Live — Them That's Not
@@ -6164,7 +6182,8 @@ ROYALTY006のカセット版。後年の2CDとは別。
 - B9　DJ Smash — Mad Graffiti
 - B10　J-88 — Stupid Lies
 - B11　88-Keys — The Scott Steinway Trio (Montreux 76)
-- B12　Slum Village — Player
+- B12　Slum Village — Players
+- B＋　Bahamadia — One-4-Teen (Funky for You) (Instrumental)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/substream-cassette-royalty-006/#sources)
 
@@ -6318,17 +6337,17 @@ Royaltyのカセット第5作。Mix Tape Troopersでは1999年の年末ごろと
 - A1　Jean-Jacques Perrey — E.V.A. (Fatboy Slim Remix)
 - A2　DJ Food — Spiral
 - A3　Runaways — Finders Kreepers
-- A4　Tek 9 — 2001
+- A4　Tek 9 feat. Opio — 2001
 - A5　Deejay Punk-Roc — No Meaning (Instrumental)
 - A6　Fanatik — Hydro (w/ Deejay Punk Roc's Scratch)
 - A7　Wagon Christ — Piano Playa Hata
-- A8　Thomilla — Wenn Der Beat Flippt
+- A8　DJ Thomilla — Wenn der Beat flippt
 - A9　Blackalicious — One Of A Kind
 - A10　Common Ground — Angels Never Fall In Love
 - A11　Josh Virgin — Something Personal
 - A12　Bushy & Professor — Periscope D'Amour
 - A13　Pierre Henry & Michel Colombier — Psyché Rock (Chopped Up by Coldcut’s Computer + Hex)
-- A14　Masters At Work — Just A "Lil" Dope
+- A14　Masters At Work — Justa 'Lil' Dope
 - A15　Kurtis Mantronik — Push Yer Hands Up (DJ Cash Money Scratch Mix)
 - A16　Rare Force — A Quick Flash
 - A17　Purple Penguin — Apollo
@@ -6340,8 +6359,8 @@ Royaltyのカセット第5作。Mix Tape Troopersでは1999年の年末ごろと
 - A23　Propellerheads — A Number Of Microphones
 - A24　Freska Allstars — Get Fresh
 - A25　Bill, Ben & Baggio — Pusherman (Thwomp Remix)
-- A26　Why? — Demitri's Beat
-- A27　A Tribe Called Quest — Live And Direkt / Can I Kick It? (Pimp Juice Beat)
+- A26　Live & Direkt — Why?
+- A27　A Tribe Called Quest — Can I Kick It? (Pimp Juice Beat)
 - B1　Nuyorican Soul — Jazzy Jeff's Theme
 - B2　Clinton — Buttoned Down Disco (The Scratch Perverts Remix)
 - B3　Pepe Deluxé — B-Boy Breakdown
@@ -6351,18 +6370,17 @@ Royaltyのカセット第5作。Mix Tape Troopersでは1999年の年末ごろと
 - B7　DJ Cam — Success (Kenny Dope Remix)
 - B8　DJ Vadim — U.S.S.R. Repertoire (Clatterbox Remix)
 - B9　Dan The Automator, Kool Keith — A Better Tomorrow (Z-Trip Remix)
-- B10　Dan the Automator & Kool Keith — Neva Come Close
+- B10　DJ Revolution — Neva Come Close
 - B11　Chicken Lips — You Need A Medic
 - B12　Videodrone — Face Plant (DJ Spinna Remix)
 - B13　Push Button Objects — Nocturnal Device
 - B14　The Herbaliser — Ka-Boink!!
-- B15　Pepe Deluxé — Woman In Blue (Pressure Drop Remix)
+- B15　Pepe Deluxé — Woman in Blue (Pressure Drop Mix)
 - B16　The Chemical Brothers — Morning Lemon
 - B17　Cut And Paste — Cut And Paste
 - B18　Freestylers — Spaced Invader
 - B19　Deejay Punk-Roc — I Hate Everybody
 - B20　Kojak — You Can't Stop It (DJ Spinna Remix)
-- B21　Paul Hunter — (Outro)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/give-me-a-break-7d1ad41b/#sources)
 

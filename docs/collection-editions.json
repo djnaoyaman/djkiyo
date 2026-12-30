@@ -5,142 +5,119 @@
       {
         "number": 1,
         "title": "Cuffin Season",
-        "artist": "Chris Dave & Daniel Crawford",
-        "duration": "0:22"
+        "artist": "Chris Dave & Daniel Crawford"
       },
       {
         "number": 2,
         "title": "who u think u foolin'",
-        "artist": "threetwenty",
-        "duration": "1:52"
+        "artist": "threetwenty"
       },
       {
         "number": 3,
         "title": "Leave Me Alone (feat. Erykah Badu)",
-        "artist": "RC & The Gritz",
-        "duration": "2:19"
+        "artist": "RC & The Gritz"
       },
       {
         "number": 4,
         "title": "Road Trip",
-        "artist": "Marques Murrey",
-        "duration": "1:47"
+        "artist": "Marques Murrey"
       },
       {
         "number": 5,
         "title": "Barcelona (feat. Al Strong)",
-        "artist": "Elijah Fox",
-        "duration": "2:19"
+        "artist": "Elijah Fox"
       },
       {
         "number": 6,
         "title": "pulasan",
-        "artist": "cosmic collective & JP MUSIC COMPANY",
-        "duration": "1:36"
+        "artist": "cosmic collective & JP MUSIC COMPANY"
       },
       {
         "number": 7,
         "title": "April 3rd",
-        "artist": "CoryaYo",
-        "duration": "1:15"
+        "artist": "CoryaYo"
       },
       {
         "number": 8,
         "title": "Grown Man Hip-Hop",
-        "artist": "Yaahn Hunter Jr.",
-        "duration": "1:25"
+        "artist": "Yaahn Hunter Jr."
       },
       {
         "number": 9,
         "title": "Love (feat. Ume)",
-        "artist": "1Co.INR",
-        "duration": "2:09"
+        "artist": "1Co.INR"
       },
       {
         "number": 10,
         "title": "Tracy Beaker",
-        "artist": "BINA.",
-        "duration": "2:41"
+        "artist": "BINA."
       },
       {
         "number": 11,
         "title": "Helicopter",
-        "artist": "Ruby Francis",
-        "duration": "2:10"
+        "artist": "Ruby Francis"
       },
       {
         "number": 12,
         "title": "Twilight",
-        "artist": "Sio",
-        "duration": "2:01"
+        "artist": "Sio"
       },
       {
         "number": 13,
         "title": "Up",
-        "artist": "Akili Ni Mali",
-        "duration": "2:03"
+        "artist": "Akili Ni Mali"
       },
       {
         "number": 14,
         "title": "such is life",
-        "artist": "threetwenty",
-        "duration": "3:26"
+        "artist": "threetwenty"
       },
       {
         "number": 15,
         "title": "Chill Vibe Session",
-        "artist": "Yaahn Hunter Jr.",
-        "duration": "1:38"
+        "artist": "Yaahn Hunter Jr."
       },
       {
         "number": 16,
         "title": "Eye Witness (feat. Sedona)",
-        "artist": "Wakai",
-        "duration": "2:41"
+        "artist": "Wakai"
       },
       {
         "number": 17,
         "title": "Minerals",
-        "artist": "Jourden",
-        "duration": "1:55"
+        "artist": "Jourden"
       },
       {
         "number": 18,
         "title": "GENA Unspokern",
         "artist": "DJ Kiyo",
-        "duration": "2:51",
         "entryNote": "提供台帳の表記です。外部のCD目録とは名義が異なり、同じ音源と確認できていません。",
         "comparisonUrl": "https://musicbase.net/neo-comfort-vol-14-03b850a"
       },
       {
         "number": 19,
         "title": "Witch Doctor",
-        "artist": "Erykah Badu & The Alchemist",
-        "duration": "1:23"
+        "artist": "Erykah Badu & The Alchemist"
       },
       {
         "number": 20,
         "title": "Memories",
-        "artist": "Singularis",
-        "duration": "2:04"
+        "artist": "Singularis"
       },
       {
         "number": 21,
         "title": "Memmy (Recuerdo) (Mndsgn RMX)",
-        "artist": "MICHI",
-        "duration": "2:40"
+        "artist": "MICHI"
       },
       {
         "number": 22,
         "title": "Ten Cane Row (ft. Jorja Smith)",
-        "artist": "Protoje",
-        "duration": "2:55"
+        "artist": "Protoje"
       },
       {
         "number": 23,
         "title": "Back on 74 (Full Crate Remix)",
         "artist": "Jungle",
-        "duration": "2:19",
         "providedTitle": "Back On 74 (Full Crate Remix)",
         "providedArtist": "JUNGLE",
         "creditUrl": "https://jungle.bandcamp.com/track/back-on-74-full-crate-remix"
@@ -148,20 +125,17 @@
       {
         "number": 24,
         "title": "Jake's Groove",
-        "artist": "Tuxedo",
-        "duration": "1:17"
+        "artist": "Tuxedo"
       },
       {
         "number": 25,
         "title": "LUSHLAND",
-        "artist": "Silas Short",
-        "duration": "2:10"
+        "artist": "Silas Short"
       },
       {
         "number": 26,
         "title": "Show You The Way (feat. Michael McDonald & Kenny Loggins)",
         "artist": "Thundercat",
-        "duration": "3:18",
         "providedTitle": "Show You The Way (feat. Micheal McDonald & Kenny Loggins)",
         "creditUrl": "https://www.youtube.com/watch?v=Z-zdIGxOJ4M"
       },
@@ -169,16 +143,17 @@
         "number": 27,
         "title": "Show You The Way (feat. Michael McDonald & Kenny Loggins)",
         "artist": "Thundercat",
-        "duration": "5:21",
         "providedTitle": "Show You The Way (feat. Micheal McDonald & Kenny Loggins)",
-        "creditUrl": "https://www.youtube.com/watch?v=Z-zdIGxOJ4M",
-        "entryNote": "外部のCD目録では異なる曲が記載されています。ここではDJ Naoyamanのライブラリデータの表記を掲載しています。",
-        "comparisonUrl": "https://musicbase.net/neo-comfort-vol-14-03b850a"
+        "creditUrl": "https://joearmon-jones.bandcamp.com/track/paladin-of-sound-circumstance",
+        "entryNote": "所蔵リストでは26曲目と同じ曲名でした。全27曲の区切りが所蔵盤と一致するMusicBaseの曲目、公式の参加者一覧、Joe Armon-Jones本人の原盤情報を照合して訂正しました。"
       }
     ],
-    "formatSource": "https://royalcollective.stores.jp/items/6ab2339d95d929204f686e54",
-    "reviewedOn": "2026-12-12",
-    "entryCount": 27
+    "formatSource": "https://musicbase.net/neo-comfort-vol-14-03b850a",
+    "reviewedOn": "2026-12-31",
+    "entryCount": 27,
+    "orderBasis": "catalog_cd",
+    "formatLabel": "MusicBase ｜ Neo Comfort Vol.14",
+    "tracklistNote": "所蔵の27曲をMusicBaseのCD曲目とレーベルの参加者一覧に照らし、最終曲の重複を訂正しました。"
   },
   "clutter-pack-vol-2-26-summer-edition": {
     "source": "DJ Naoyaman提供の所蔵トラック表",
@@ -771,9 +746,9 @@
     "entryCount": 24,
     "formatLabel": "Royal CollectiveのMIX CD（RYTMC-062）",
     "formatSource": "https://royalcollective.stores.jp/items/64e04db420d299002da62a2a",
-    "orderBasis": "listed",
+    "orderBasis": "catalog_cd",
     "source": "DJ Naoyaman提供の所蔵トラック表",
-    "tracklistNote": "1・2番は提供表どおり同名の別枠（2:25／1:43）。6番（1:09）は曲名・アーティスト未確認です。盤の全曲・曲順は照合できていません。",
+    "tracklistNote": "所蔵の曲順を掲載。1・2曲目は同じ曲名で区切られています。6曲目は曲名と名義が未確認です。",
     "release": {
       "synopsis": "浮遊感をテーマにしたDJ KIYOのシリーズ第12弾。2023年のMIX CD（RYTMC-062）。所蔵表から24項目の曲名・アーティスト・時間を掲載しています。",
       "editorNotes": [
@@ -806,13 +781,12 @@
         }
       ]
     },
-    "reviewedOn": "2026-12-15",
+    "reviewedOn": "2026-12-31",
     "tracks": [
       {
         "number": 1,
         "title": "Do Yourself a Favor",
         "artist": "keiyaA",
-        "duration": "2:25",
         "creditUrl": "https://keiyaa.bandcamp.com/album/forever-ya-girl-3",
         "entryNote": "提供表では同名の連続した2項目。音源上の区切りや別テイクかどうかは未確認です。"
       },
@@ -820,146 +794,124 @@
         "number": 2,
         "title": "Do Yourself a Favor",
         "artist": "keiyaA",
-        "duration": "1:43",
         "creditUrl": "https://keiyaa.bandcamp.com/album/forever-ya-girl-3",
         "entryNote": "提供表では同名の連続した2項目。音源上の区切りや別テイクかどうかは未確認です。"
       },
       {
         "number": 3,
         "title": "And So It's So.",
-        "artist": "Iman Europe & Kaelin Ellis",
-        "duration": "1:56"
+        "artist": "Iman Europe & Kaelin Ellis"
       },
       {
         "number": 4,
         "title": "Honey",
-        "artist": "The Bleus",
-        "duration": "2:20"
+        "artist": "The Bleus"
       },
       {
         "number": 5,
         "title": "She'sreddy.",
-        "artist": "Foisey.",
-        "duration": "1:09"
+        "artist": "Foisey."
       },
       {
         "number": 6,
         "title": "トラック06（曲名未確認）",
         "artist": "アーティスト未確認",
-        "duration": "1:09",
-        "entryNote": "提供表でも曲名とアーティスト名は未確認。記載時間は1:09です。"
+        "entryNote": "所蔵表でも曲名と名義が未確認です。",
+        "searchEligible": false
       },
       {
         "number": 7,
         "title": "what2do.",
-        "artist": "Santhosh.",
-        "duration": "1:08"
+        "artist": "Santhosh."
       },
       {
         "number": 8,
         "title": "Browneez",
-        "artist": "Mndsgn",
-        "duration": "1:49"
+        "artist": "Mndsgn"
       },
       {
         "number": 9,
         "title": "The Head Nod (feat. Styles Davis & Justin Wyatt)",
-        "artist": "Fr1th",
-        "duration": "3:14"
+        "artist": "Fr1th"
       },
       {
         "number": 10,
         "title": "Ya Energy",
-        "artist": "Maxine Scott & Alf.E",
-        "duration": "2:05"
+        "artist": "Maxine Scott & Alf.E"
       },
       {
         "number": 11,
         "title": "3AM",
-        "artist": "Swarvy & Pink Siifu",
-        "duration": "2:10"
+        "artist": "Swarvy & Pink Siifu"
       },
       {
         "number": 12,
         "title": "Kawai Voyage",
-        "artist": "DJ Harrison",
-        "duration": "2:48"
+        "artist": "DJ Harrison"
       },
       {
         "number": 13,
         "title": "Flowers Before the Grave",
-        "artist": "Huey Briss & Nikobeats",
-        "duration": "2:33"
+        "artist": "Huey Briss & Nikobeats"
       },
       {
         "number": 14,
         "title": "Foxtail Linx (feat. A. Lynn)",
         "artist": "Seafood Sam",
-        "duration": "3:17",
         "creditUrl": "https://seafood4sam.bandcamp.com/track/foxtail-linx-ft-a-lynn"
       },
       {
         "number": 15,
         "title": "Highway 41",
-        "artist": "Kiefer",
-        "duration": "3:40"
+        "artist": "Kiefer"
       },
       {
         "number": 16,
         "title": "PENNYWISE",
-        "artist": "KOTA the Friend",
-        "duration": "1:39"
+        "artist": "KOTA the Friend"
       },
       {
         "number": 17,
         "title": "Thinkin Bout You (KAYTRANADA Remix feat. Talib Kweli)",
         "artist": "Robert Glasper Experiment",
-        "duration": "2:14",
         "creditUrl": "https://www.universal-music.co.jp/robert-glasper/news/2018-04-13-news/"
       },
       {
         "number": 18,
         "title": "Bad Company",
-        "artist": "Yazmin Lacey",
-        "duration": "3:29"
+        "artist": "Yazmin Lacey"
       },
       {
         "number": 19,
         "title": "3AM Traffic (feat. Keyon Harrold)",
-        "artist": "Terrace Martin",
-        "duration": "2:48"
+        "artist": "Terrace Martin"
       },
       {
         "number": 20,
         "title": "Careless (Tiny Room Sessions)",
-        "artist": "Greg Spero",
-        "duration": "1:38"
+        "artist": "Greg Spero"
       },
       {
         "number": 21,
         "title": "No Wrong, No Right (Remix feat. Robert Glasper & James Fauntleroy)",
         "artist": "Terrace Martin",
-        "duration": "5:19",
         "entryNote": "Remixは提供表の表記です。このミックスに使われた版は未確認です。",
         "creditUrl": "https://vimeo.com/71378607"
       },
       {
         "number": 22,
         "title": "Everything",
-        "artist": "OSHUN",
-        "duration": "2:40"
+        "artist": "OSHUN"
       },
       {
         "number": 23,
         "title": "Addicted",
-        "artist": "Tweet",
-        "duration": "3:33"
+        "artist": "Tweet"
       },
       {
         "number": 24,
         "title": "On Your Own",
-        "artist": "Lalah Hathaway",
-        "duration": "6:47"
+        "artist": "Lalah Hathaway"
       }
     ]
   },
@@ -1874,6 +1826,287 @@
         {
           "label": "Honey Records ｜ 10周年記念ミックス 配信版の全35曲",
           "url": "https://www.honeyrecords.net/items/71936629"
+        }
+      ]
+    }
+  },
+  "neo-comfort-13-8": {
+    "orderBasis": "catalog_cd",
+    "source": "MusicBaseに掲載されたCD版（RYTMC-082）の曲順を、Royal Collectiveの参加アーティスト一覧と照合しました",
+    "formatSource": "https://musicbase.net/neo-comfort-13-8-christmas-edition-3yzkpcd",
+    "formatLabel": "MusicBase",
+    "tracklistNote": "2025年のCD版（RYTMC-082）全19曲。MusicBaseの曲順に沿って、5曲目に「Feliz Navidad」、6曲目にJames A Norkawichの「Christmas In My Heart」を掲載しています。",
+    "reviewedOn": "2026-12-31",
+    "entryCount": 19,
+    "tracks": [
+      {
+        "number": 1,
+        "artist": "Kadhja Bonet",
+        "title": "Wonderful Christmas Time",
+        "sourceArtist": "Kadhja Bonet",
+        "sourceTitle": "Wonderful Christmas Time'",
+        "creditSources": [
+          "https://music.apple.com/us/song/1651874636"
+        ]
+      },
+      {
+        "number": 2,
+        "artist": "Devin Morrison",
+        "title": "Mc2u"
+      },
+      {
+        "number": 3,
+        "artist": "Ceraadi",
+        "title": "Fa La La"
+      },
+      {
+        "number": 4,
+        "artist": "Ne-Yo",
+        "title": "Christmas Vibez feat.Satori & Dre Island"
+      },
+      {
+        "number": 5,
+        "artist": "Love Renaissance (LVRN), Young Rog & DRAM",
+        "title": "Feliz Navidad",
+        "entryNote": "手元の曲別ファイルで曲番がないのはこの曲だけ。ほかの18曲で空いていた5番に、CDの曲目資料では「Feliz Navidad」が入ります。"
+      },
+      {
+        "number": 6,
+        "artist": "James A Norkawich",
+        "title": "Christmas In My Heart - Radio Edit",
+        "entryNote": "手元の曲別ファイルではDylan Sitts名義の同名曲です。CD版にはMusicBaseの表記を採用しました。Royal Collectiveの参加者一覧にもJames A Norkawichの名前があります。"
+      },
+      {
+        "number": 7,
+        "artist": "Mndsgn",
+        "title": "That Time"
+      },
+      {
+        "number": 8,
+        "artist": "Coco Jones",
+        "title": "A Timeless Christmas",
+        "sourceArtist": "Courtney \"Coco\" Jones",
+        "sourceTitle": "A Timeless Christmas",
+        "creditSources": [
+          "https://music.apple.com/us/song/1715925929"
+        ]
+      },
+      {
+        "number": 9,
+        "artist": "Rowlene",
+        "title": "Ain't Meant For Us (feat. Ricky Tyler)"
+      },
+      {
+        "number": 10,
+        "artist": "Angelo Arce",
+        "title": "The Christmas Song",
+        "sourceArtist": "Angelo Ace",
+        "sourceTitle": "The Christmas Song",
+        "creditSources": [
+          "https://music.apple.com/us/artist/angelo-arce/1421575835"
+        ]
+      },
+      {
+        "number": 11,
+        "artist": "DRAM",
+        "title": "Gifts"
+      },
+      {
+        "number": 12,
+        "artist": "Tinashe",
+        "title": "Have Yourself a Merry Little Christmas"
+      },
+      {
+        "number": 13,
+        "artist": "Chance The Rapper",
+        "title": "Who's to Say"
+      },
+      {
+        "number": 14,
+        "artist": "Ahwlee",
+        "title": "Keepit",
+        "sourceArtist": "アーティスト未確認",
+        "sourceTitle": "Keepit",
+        "creditSources": [
+          "https://www.manhattanrecords.jp/A%2BRAP%2BVACATION%2BX-MAS%2BWITH/product/0/2000001113523/?cat=001&swrd="
+        ],
+        "entryNote": "所蔵記録の曲名と、公式の参加者一覧、原曲のクレジットが一致。"
+      },
+      {
+        "number": 15,
+        "artist": "Mike & Keys, Brian Alexander Morgan",
+        "title": "All I Want (For Xmas)"
+      },
+      {
+        "number": 16,
+        "artist": "Robert Glasper",
+        "title": "Have Yourself A Merry Little Christmas feat. Doobie Powell"
+      },
+      {
+        "number": 17,
+        "artist": "Sebastian Mikael",
+        "title": "Chimney",
+        "sourceArtist": "アーティスト未確認",
+        "sourceTitle": "Chimney",
+        "creditSources": [
+          "https://www.youtube.com/watch?v=vfQtXXds3tk"
+        ],
+        "entryNote": "所蔵記録の曲名と、公式の参加者一覧、原曲のクレジットが一致。"
+      },
+      {
+        "number": 18,
+        "artist": "Kanye West",
+        "title": "Christmas In Harlem (feat. CyHi the Prynce & Teyana Taylor)",
+        "sourceArtist": "Kanye West",
+        "sourceTitle": "Christmas In Harlem ft. CyHi The Prynce, Teyana Taylor (Legendado)",
+        "creditSources": [
+          "https://music.apple.com/us/song/1445024271"
+        ]
+      },
+      {
+        "number": 19,
+        "artist": "Gareth Donkin",
+        "title": "This Winter"
+      }
+    ],
+    "release": {
+      "catalogNumber": "RYTMC-082",
+      "tracklistComplete": true,
+      "tracklistStatus": "CD版の全19曲を掲載",
+      "trackCount": 19,
+      "editorNotes": [
+        {
+          "title": "冬の一枚、二つの版",
+          "text": "ここで紹介するのは2025年12月に発売された紙ジャケット仕様の限定盤CDです。前年の配信版は別の記事にまとめました。"
+        },
+        {
+          "title": "5曲目と6曲目",
+          "text": "手元の曲別ファイルで曲番の空いた5曲目と、名義が異なる6曲目は、それぞれの曲名を開くと照合内容を確認できます。CDと配信で使われた音源が同じかどうかは未確認です。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MusicBase ｜ RYTMC-082 全19曲の曲順",
+          "url": "https://musicbase.net/neo-comfort-13-8-christmas-edition-3yzkpcd"
+        }
+      ],
+      "releaseNote": "2025年12月発売の紙ジャケット仕様の限定盤CD。2024年の配信版は別記事に掲載。"
+    }
+  },
+  "summer-madness-6": {
+    "orderBasis": "catalog_cd",
+    "source": "MusicBaseに掲載されたCD版（RYTMC-078）の曲順を、Royal Collectiveの参加アーティスト一覧と照合しました",
+    "formatSource": "https://musicbase.net/summer-madness-vol-6-2wtzvd2",
+    "formatLabel": "MusicBase",
+    "tracklistNote": "CD版（RYTMC-078）の全17曲をMusicBaseの掲載順で紹介します。2曲目はCaixa Cubo Trio、9曲目はMinus 8です。",
+    "reviewedOn": "2026-12-31",
+    "entryCount": 17,
+    "tracks": [
+      {
+        "number": 1,
+        "artist": "The Jeff Lorber Fusion",
+        "title": "Hang Tight"
+      },
+      {
+        "number": 2,
+        "artist": "Caixa Cubo Trio",
+        "title": "Mancini"
+      },
+      {
+        "number": 3,
+        "artist": "Butcher Brown",
+        "title": "Backline"
+      },
+      {
+        "number": 4,
+        "artist": "Terrace Martin",
+        "title": "What You Won't Do For Love"
+      },
+      {
+        "number": 5,
+        "artist": "Snoop Dogg",
+        "title": "Mulholland Drive"
+      },
+      {
+        "number": 6,
+        "artist": "Ivan Ave",
+        "title": "Lover's Arms"
+      },
+      {
+        "number": 7,
+        "artist": "Manuel Darquart",
+        "title": "Just Be Faithful To Me"
+      },
+      {
+        "number": 8,
+        "artist": "Space Ghost",
+        "title": "UFO"
+      },
+      {
+        "number": 9,
+        "artist": "Minus 8",
+        "title": "White"
+      },
+      {
+        "number": 10,
+        "artist": "threetwenty",
+        "title": "Blessed Like That"
+      },
+      {
+        "number": 11,
+        "artist": "Brian Simpson",
+        "title": "The Last Kiss"
+      },
+      {
+        "number": 12,
+        "artist": "Sade",
+        "title": "Nothing Can Come Between Us"
+      },
+      {
+        "number": 13,
+        "artist": "The Bahama Soul Club",
+        "title": "Ain't Nobody's Biz-Ness If I Do"
+      },
+      {
+        "number": 14,
+        "artist": "Nicholas Payton",
+        "title": "Levin's Lope (Karriem Riggins Remix)"
+      },
+      {
+        "number": 15,
+        "artist": "Butcher Brown",
+        "title": "Dinorah Dinorah"
+      },
+      {
+        "number": 16,
+        "artist": "Takoda",
+        "title": "Always Late"
+      },
+      {
+        "number": 17,
+        "artist": "Blvck Svm",
+        "title": "Bassethound"
+      }
+    ],
+    "release": {
+      "catalogNumber": "RYTMC-078",
+      "tracklistComplete": true,
+      "tracklistStatus": "CD版の全17曲を掲載",
+      "trackCount": 17,
+      "editorNotes": [
+        {
+          "title": "16組で17曲",
+          "text": "Royal Collectiveの参加者一覧に並ぶのは16組。3曲目の「Backline」と15曲目の「Dinorah Dinorah」を演奏するのが、どちらもButcher Brownです。"
+        },
+        {
+          "title": "ジャケットについて",
+          "text": "CD版の品番はRYTMC-078。アートワークはLOOSE QP（ROOTLESS）が手がけています。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MusicBase ｜ RYTMC-078 全17曲の曲順",
+          "url": "https://musicbase.net/summer-madness-vol-6-2wtzvd2"
         }
       ]
     }

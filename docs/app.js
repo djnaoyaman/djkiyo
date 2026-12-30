@@ -64,6 +64,10 @@
           identification:'曲名・名義を資料と照合。', searchEligible:Boolean(name && artist && artist!=='アーティスト未確認' && !/^トラック\d+$/.test(name)),
           titleStatus:'source_catalog_title',artistStatus:'checked'};
       });
+    // A sequence identified on the collection recording is separate from label credits.
+    if (patch.listeningList?.length && patch.listeningList.every((t,i)=>t.number===i+1 && t.artist && t.title)) {
+      tracks=patch.listeningList.map(t=>({...t,identification:'所蔵音源と聴き取り記録を照合した曲名・名義です。'}));
+    }
     // Album credits need not match the original collection's track artists.
     if(patch.trackCredit) tracks=tracks.map(t=>({...t,artist:patch.trackCredit,
       sourceArtist:t.sourceArtist||t.artist,sourceTitle:t.sourceTitle||t.title,
@@ -89,6 +93,7 @@
       subtitle:patch.subtitle||m.subtitle,
       editorialKind:patch.editorialKind||m.editorialKind,artist:patch.artist||m.artist,label:patch.label||m.label,catalogNumber:patch.catalogNumber||m.catalogNumber,
       listenLog:patch.listenLog,sourceMemo:patch.sourceMemo,sideSplit:splitOK?split:null,
+      recordingChecked:patch.recordingChecked,trackBasis:patch.trackBasis||m.trackBasis,listingHeading:patch.listingHeading||m.listingHeading,
       listingNote:patch.listingNote,decade:patch.decade||m.decade,publishedDuration:patch.publishedDuration||m.publishedDuration,
       printedMinutes:patch.printedMinutes,printedList,trackComparison:patch.trackComparison,aliases:patch.aliases,searchTerms:patch.searchTerms,
       sourceCollectionTracks:printedList?m.tracks:m.sourceCollectionTracks,
@@ -653,6 +658,16 @@
     if(!m.provisional?.length)return '';
     return `<details class="provisional"><summary>聴取記録から辿る ${m.provisional.length}曲の候補</summary><p>${e(m.trackNote)} 公式の曲目とは分け、楽曲検索の対象から外しています。</p><ol>${m.provisional.map(t=>`<li>${e(t.artist)} — ${e(t.title)}　${external(t.sources.at(-1),'資料 ↗','text-link')}</li>`).join('')}</ol>${external(m.provisional[0].sources[1],'曲順を参照した聴取記録 ↗','text-link')}</details>`;
   }
+  function reviewIllustration(m) {
+    const art=m.review?.illustration;
+    if(!art || !/^[a-z0-9-]+\.jpg$/.test(art.file))return '';
+    return `<aside class="review-art" id="private-jacket" aria-labelledby="jacket-heading" data-nosnippet>
+      <h3 id="jacket-heading">${e(art.heading)}</h3>
+      ${art.text.split(/\n\s*\n/).map(p=>`<p class="review-text">${e(p)}</p>`).join('')}
+      <figure><img data-review-art src="${e(mixUrl(m)+art.file)}" width="1254" height="1254" alt="${e(imageSubject(m)+'　'+art.alt)}" loading="lazy" decoding="async">
+        <figcaption>${e(art.credit)}</figcaption></figure>
+    </aside>`;
+  }
   function listeningNote(m){
     const n=m.review;
     if(!n)return '';
@@ -661,9 +676,10 @@
       ${n.text.split(/\n\s*\n/).map(p=>`<p class="review-text">${e(p)}</p>`).join('')}
       <p class="section-description">文　MINA a.k.a DJ Naoyaman</p>
       <details class="review-evidence"><summary>曲目から読む音楽評　資料と出典</summary>
-        <p>この原稿を書くにあたって音源は直接試聴していません。手がかりにしたのは曲順と下記の資料です。ほかの方が耳で確かめた箇所には、本文にその出どころを記しました。</p>
+        <p>${m.recordingChecked?'この音楽評は曲順と下記の資料をもとに執筆しました。曲目欄はその後、手元の音源と照合して更新しています。':'この原稿を書くにあたって音源は直接試聴していません。手がかりにしたのは曲順と下記の資料です。ほかの方が耳で確かめた箇所には、本文にその出どころを記しました。'}</p>
         <ul>${n.sources.map(s=>`<li>${external(s.url,e(s.label),'review-reference')}</li>`).join('')}</ul>
       </details>
+      ${reviewIllustration(m)}
       <div class="listen-next"><h3>聴き比べる</h3>${others.map(x=>`<a href="${mixUrl(x)}${x.review?'#review':''}"><span>${e(x.title)}${x.subtitle?' · '+e(x.subtitle):''}</span> ↗</a>`).join('')}</div>
     </section>`;
   }

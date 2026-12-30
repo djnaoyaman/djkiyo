@@ -3718,7 +3718,21 @@
         ],
         "updated": "2026-12-17"
       },
-      "updated": "2026-12-17"
+      "updated": "2026-12-31",
+      "recordingChecked": true,
+      "trackBasis": "CASSETTE TRACKLIST",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「BLEND SOURCE」。全編・面別などの音源ファイル6件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "B面にある五つのブレンド",
+          "text": "所蔵音源とRoyal Collectiveの配信版を照合しました。A面・B面ともに10曲。B面の1、2、4、6、10曲目がKIYOのオリジナルブレンドです。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/617254dca92a782446b2b6a6"
+        }
+      ]
     },
     "higher-level-vol-1-4c1fc873": {
       "official": [
@@ -4729,7 +4743,47 @@
         ]
       },
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/69d60215af5e9154158a.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-16"
+      "updated": "2026-12-31",
+      "trackNote": "数字はレーベルの掲載番号です。CD 2にある曲目表外の2曲は「＋」で示しました。末尾のBahamadiaは実盤の登録情報に基づく推定です。",
+      "trackBasis": "CD TRACKLIST",
+      "recordingExtras": [
+        {
+          "side": "CD 2",
+          "number": "unlisted",
+          "after": 21,
+          "artist": "Unknown",
+          "title": "曲名未確認",
+          "searchEligible": false,
+          "entryNote": "Wayne LiveとAttica Bluesの間にある1曲。名義と曲名は未確認です。",
+          "sourceUrl": "https://musicbase.net/substream-16s8pfq",
+          "creditSources": [],
+          "identification": "レーベルの曲目表にない1曲です。"
+        },
+        {
+          "side": "CD 2",
+          "number": "outro",
+          "after": 26,
+          "artist": "Bahamadia",
+          "title": "One-4-Teen (Funky for You) (Instrumental)",
+          "entryNote": "MusicBaseの実盤記録に基づく推定です。",
+          "sourceUrl": "https://musicbase.net/substream-16s8pfq",
+          "creditSources": [
+            "https://www.vinylexchange.co.uk/products/bahamadia-bb-queen"
+          ],
+          "identification": "レーベルの曲目表にない1曲です。",
+          "titleEstimated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Apple Music ｜ Slum Village「Players」",
+          "url": "https://music.apple.com/us/song/1159993676"
+        },
+        {
+          "label": "Vinyl Exchange ｜ Bahamadia『BB Queen』のインスト盤",
+          "url": "https://www.vinylexchange.co.uk/products/bahamadia-bb-queen"
+        }
+      ]
     },
     "primitivism-81a059dd": {
       "official": [
@@ -4774,14 +4828,93 @@
         "updated": "2026-12-17"
       },
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/06a9512c5be29d0e588f.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "series": "ROYALTY",
       "catalogNumber": "ROYALTY007",
       "label": "Royalty",
       "synopsis": "2001年のRoyalty第7作。A面に三度登場するブレイクストラ。最初の一曲「The Live Mix Pt. 2」は、ギャング・スターとカリズマ＆ピーナッツ・バター・ウルフの間です。",
       "searchTerms": [
         "ブレイクストラ"
-      ]
+      ],
+      "recordingChecked": true,
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「Primitivism」。全編・面別などの音源ファイル8件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "A面のリミックス表記",
+          "text": "14曲目はRoyal Collectiveが記した「Change My Style Mix」。続くShirley Basseyの曲は、Parlophoneの表記に合わせて単数形の「Spinning Wheel」としました。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/6172557a1bfe196290f7c520"
+        }
+      ],
+      "corrections": [
+        {
+          "number": 1,
+          "side": "A",
+          "before": [
+            "DJ Kiyo",
+            "Intro"
+          ],
+          "artist": "DJ KIYO",
+          "sources": [
+            "https://royalcollective.stores.jp/items/6172557a1bfe196290f7c520"
+          ]
+        },
+        {
+          "number": 1,
+          "side": "B",
+          "before": [
+            "DJ Kiyo",
+            "Intro"
+          ],
+          "artist": "DJ KIYO",
+          "sources": [
+            "https://royalcollective.stores.jp/items/6172557a1bfe196290f7c520"
+          ]
+        },
+        {
+          "number": 12,
+          "side": "A",
+          "before": [
+            "Jurassic 5",
+            "Lausd"
+          ],
+          "title": "LAUSD",
+          "sources": [
+            "https://royalcollective.stores.jp/items/6172557a1bfe196290f7c520"
+          ]
+        },
+        {
+          "number": 14,
+          "side": "A",
+          "before": [
+            "Quannum",
+            "I Changed My Mind"
+          ],
+          "title": "I Changed My Mind (Change My Style Mix)",
+          "sources": [
+            "https://royalcollective.stores.jp/items/6172557a1bfe196290f7c520"
+          ],
+          "note": "Royal Collectiveの配信版に記載されたミックス名を補いました。"
+        },
+        {
+          "number": 15,
+          "side": "A",
+          "before": [
+            "Shirley Bassey",
+            "Spinning Wheels (DJ Spinna Mix)"
+          ],
+          "title": "Spinning Wheel (DJ Spinna Remix)",
+          "sources": [
+            "https://www.youtube.com/watch?v=2F0_oeHZrEA",
+            "https://royalcollective.stores.jp/items/6172557a1bfe196290f7c520"
+          ],
+          "note": "ミックスの曲目表では「Spinning Wheels (DJ Spinna Mix)」。ここではParlophoneの配信表記に合わせています。"
+        }
+      ],
+      "trackBasis": "CASSETTE TRACKLIST"
     },
     "conception-460af379": {
       "official": [
@@ -4818,11 +4951,49 @@
             "https://royalcollective.stores.jp/items/5e43f96094cf7b0acc88c406"
           ],
           "artist": "DJ KIYO"
+        },
+        {
+          "number": 6,
+          "side": "A",
+          "before": [
+            "Oneness of Juju",
+            "African Rhythm"
+          ],
+          "title": "African Rhythms",
+          "sources": [
+            "https://onenessofjuju.bandcamp.com/track/african-rhythms"
+          ]
+        },
+        {
+          "number": 14,
+          "side": "A",
+          "before": [
+            "Talib Kweli & Hi-Tek",
+            "African Dream"
+          ],
+          "artist": "Reflection Eternal (Talib Kweli & Hi-Tek)",
+          "title": "Africa Dream",
+          "sources": [
+            "https://www.youtube.com/watch?v=Lcw2r_LKMuI"
+          ],
+          "note": "Talib KweliとHi-Tekのユニット、Reflection Eternalの『Train of Thought』収録曲です。"
+        },
+        {
+          "number": 4,
+          "side": "B",
+          "before": [
+            "Gabor Szabo",
+            "San Franciscan Nights"
+          ],
+          "artist": "Gábor Szabó & The California Dreamers",
+          "sources": [
+            "https://music.apple.com/us/song/1443812634"
+          ]
         }
       ],
       "review": {
         "headline": "Nightsの頭に、発音しないKがつく",
-        "text": "耳で聞けば同じ夜でも、レコードを探すとなると、黙っているKがものをいう。\n\nギタリストのGabor Szaboが「San Franciscan Nights」。次のPeople Under the Stairsは「San Francisco Knights」。サンフランシスコの夜が、サンフランシスコの騎士たちに化ける。\n\nB面の4曲目と5曲目だ。題名で選んでもこの順になりますが、二人がサンプリングしたのが、まさにそのSzaboの演奏。しかもKIYOが後ろに置いたのはインストだ。ラップの入る場所を空けたぶん、さっきの演奏のどこを切り出したか、そっちに耳が向きそうだ。\n\nSzaboの『Wind, Sky & Diamonds』を手に入れたら、もう一か所、The Beatlesのカヴァー「A Day in the Life」にも印を。こちらを使ったJigmastasの「Dead Man’s Walk」は、KIYOの『THE BASIS』の9曲目にある。一枚のLPで、テープとCDにひとつずつ、答え合わせができる。",
+        "text": "耳で聞けば同じ夜でも、レコードを探すとなると、黙っているKがものをいう。\n\nギタリストのGábor Szabóが「San Franciscan Nights」。次のPeople Under the Stairsは「San Francisco Knights」。サンフランシスコの夜が、サンフランシスコの騎士たちに化ける。\n\nB面の4曲目と5曲目だ。題名で選んでもこの順になりますが、二人がサンプリングしたのが、まさにそのSzabóの演奏。しかもKIYOが後ろに置いたのはインストだ。ラップの入る場所を空けたぶん、さっきの演奏のどこを切り出したか、そっちに耳が向きそうだ。\n\nSzabóの『Wind, Sky & Diamonds』を手に入れたら、もう一か所、The Beatlesのカヴァー「A Day in the Life」にも印を。こちらを使ったJigmastasの「Dead Man’s Walk」は、KIYOの『THE BASIS』の9曲目にある。一枚のLPで、テープとCDにひとつずつ、答え合わせができる。",
         "related": [
           "the-basis-fe04a32f",
           "healing-basics-2-fbcbbf85"
@@ -4845,9 +5016,9 @@
             "url": "https://hiptankrecords.com/?pid=191203099"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31"
       },
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "series": "ROYALTY",
       "catalogNumber": "ROYALTY008 / VOLUME 8",
       "label": "Royalty",
@@ -4860,7 +5031,23 @@
           "label": "TICRO MARKET — カセット VOLUME 8",
           "url": "https://ticro.com/products/d00007625"
         }
-      ]
+      ],
+      "recordingChecked": true,
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「CONCEPTION」。全編・面別などの音源ファイル4件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "「African」と「Africa」",
+          "text": "A面の6曲目はOneness of Jujuの「African Rhythms」。14曲目はReflection Eternalの「Africa Dream」。それぞれの原盤の曲名に合わせました。",
+          "sourceUrl": "https://onenessofjuju.bandcamp.com/track/african-rhythms"
+        }
+      ],
+      "trackNote": "所蔵音源のB面11〜13曲目は、音の切り替わりとDiscogsの掲載順を手がかりにした推定です。",
+      "synopsis": "Royalty第8作。B面ではGábor Szabóの「San Franciscan Nights」に、同じギターを使ったPeople Under the Stairsの「San Francisco Knights」が続きます。",
+      "trackBasis": "CASSETTE TRACKLIST"
     },
     "inspiration-box-cbff62eb": {
       "official": [
@@ -4881,11 +5068,153 @@
             "https://www.freedomrecord.net/?pid=6116707"
           ],
           "artist": "Richy Pitch feat. J-Live"
+        },
+        {
+          "number": 3,
+          "side": "A",
+          "before": [
+            "Mr. Bambu",
+            "Am I Your Kneegroe?"
+          ],
+          "artist": "Mr. Dibbs",
+          "title": "Chin Shot",
+          "sources": [
+            "https://musicbase.net/inspiration-box",
+            "https://royalcollective.stores.jp/items/5e43f931cf327f50dbb8ff30"
+          ],
+          "note": "3〜4曲目の並びは推定です。Royal Collectiveの掲載順はこの2曲が逆です。"
+        },
+        {
+          "number": 4,
+          "side": "A",
+          "before": [
+            "Mr. Dibbs",
+            "Chin Shot"
+          ],
+          "artist": "Mr. Bambu",
+          "title": "Am I Your Kneegroe?",
+          "sources": [
+            "https://musicbase.net/inspiration-box",
+            "https://ticro.com/products/m00004216"
+          ],
+          "note": "ギターのアルペジオを手がかりに、MusicBaseと同じくこちらを4曲目と推定しました。"
+        },
+        {
+          "number": 13,
+          "side": "A",
+          "before": [
+            "The Amalgamation of Soundz",
+            "曲名未確認"
+          ],
+          "title": "Sharm",
+          "sources": [
+            "https://musicbase.net/inspiration-box",
+            "https://ticro.com/products/a00001757"
+          ],
+          "note": "Royal Collectiveでは名義のみ。曲名はカセットの登録情報と12インチ盤で確認しました。"
+        },
+        {
+          "number": 15,
+          "side": "A",
+          "before": [
+            "Ape Break",
+            "Uroko’s Revenge"
+          ],
+          "artist": "Shawn Lee",
+          "title": "Urko’s Revenge",
+          "sources": [
+            "https://musicbase.net/inspiration-box",
+            "https://producerscorner.bandcamp.com/album/ape-breaks-1"
+          ],
+          "note": "「Ape Break」は収録盤『Ape Breaks 1』を指すとみられます。"
+        },
+        {
+          "number": 5,
+          "side": "B",
+          "before": [
+            "アーティスト表記なし",
+            "Interlude"
+          ],
+          "artist": "DJ KIYO",
+          "sources": [
+            "https://musicbase.net/inspiration-box",
+            "https://royalcollective.stores.jp/items/5e43f931cf327f50dbb8ff30"
+          ],
+          "note": "Royal Collectiveは「Interlude」とのみ記載。名義はMusicBaseの登録に基づく推定です。",
+          "estimated": true
+        },
+        {
+          "number": 6,
+          "side": "B",
+          "before": [
+            "Prince Paul",
+            "Vexual Healing (Vaccilation)"
+          ],
+          "title": "Vexual Healing (Vacillation)",
+          "sources": [
+            "https://tommyboy-records.com/products/292184-psychoanalysis-what-is-it"
+          ]
+        },
+        {
+          "number": 7,
+          "side": "B",
+          "before": [
+            "T.Raumschmiere with Lifesavas",
+            "Monstertruckdriver (Dabrye Remix)"
+          ],
+          "artist": "T.Raumschmiere / Lifesavas",
+          "title": "Monstertruckdriver (Dabrye Remix) / Selector",
+          "sources": [
+            "https://musicbase.net/inspiration-box",
+            "https://www.thegiantpeach.com/products/lifesavas-fever-b-w-selector-12-vinyl"
+          ],
+          "note": "重なっている2曲のうち、Lifesavasの曲は「Selector」です。"
+        },
+        {
+          "number": 9,
+          "side": "B",
+          "before": [
+            "Prince Paul / Triple Threat feat. Rob Swift & Roc Raida",
+            "Cryme Pays (Instrumental) / The Cipha"
+          ],
+          "title": "Crhyme Pays (Instrumental) / Tha Cipha",
+          "sources": [
+            "https://musicbase.net/inspiration-box",
+            "https://www.cribrecords.jp/product/6024"
+          ]
+        },
+        {
+          "number": 11,
+          "side": "B",
+          "before": [
+            "Def Tex",
+            "Dancehall (Instrumental)"
+          ],
+          "title": "Dancehaul (Instrumental)",
+          "sources": [
+            "https://deftex.bandcamp.com/album/dancehaul-ep",
+            "https://musicbase.net/inspiration-box"
+          ],
+          "note": "Def Texの12インチにあるインストの表記を採りました。"
+        },
+        {
+          "number": 13,
+          "side": "B",
+          "before": [
+            "Walker Man",
+            "Listen to the Mama (Instrumental)"
+          ],
+          "artist": "Walkerman",
+          "title": "Listen to Mama (Instrumental)",
+          "sources": [
+            "https://musicbase.net/inspiration-box",
+            "https://glocalrecords.com/index.php/?label=REMA+RECORDS"
+          ]
         }
       ],
       "review": {
-        "headline": "「Dancehall」には相棒がいない",
-        "text": "二人連れが続くと、ひとりで来た人がやけに目に入る。\n\nB面の9番から12番まで、四つの番号に曲が七つ。Royal Collectiveのリストで、二曲を結ぶ小さな「With」を追ってみる。\n\nPrince Paulの「Cryme Pays」はインストで、相手はRob SwiftとRoc Raidaが参加したTriple Threatの「The Cipha」。次の「Lick Back」とMad Lionの「Shoot to Kill」では、インストの表記が後ろに移る。ひとつ飛んで12番、Barrington Levyの「Under Mi Sensi」のヴァージョンにD-Styles。\n\n飛ばした11番もじつはインストだ。Def Texの「Dancehall」。Mad LionとBarrington Levyのちょうど間で、曲名が「Dancehall」というのも気が利いている。前の組の音がまだ残るのか、早々と次の組が入ってくるのか。ブレンド好きの耳がいちばん忙しくなりそうなのが、相手の名前がないこの一行です。",
+        "headline": "「Dancehaul」には相棒がいない",
+        "text": "二人連れが続くと、ひとりで来た人がやけに目に入る。\n\nB面の9番から12番まで、四つの番号に曲が七つ。Royal Collectiveのリストで、二曲を結ぶ小さな「With」を追ってみる。\n\nPrince Paulの「Crhyme Pays」はインストで、相手はRob SwiftとRoc Raidaが参加したTriple Threatの「Tha Cipha」。次の「Lick Back」とMad Lionの「Shoot to Kill」では、インストの表記が後ろに移る。ひとつ飛んで12番、Barrington Levyの「Under Mi Sensi」のヴァージョンにD-Styles。\n\n飛ばした11番もじつはインストだ。Royal Collectiveの曲目表には「Dancehall」。Mad LionとBarrington Levyの間に、ずいぶん気の利いた題を挟んだものだと感心した。ところがDef Texの12インチを見たら、「l」がひとつ少ない。かわりに「u」が入っている。「Dancehaul」。\n\n前の組の音がまだ残るのか、早々と次の組が入ってくるのか。ブレンド好きの耳がいちばん忙しくなりそうなのが、相手の名前がないこの一行です。",
         "related": [
           "the-boot-conductor-blend-exclusive-1994-2004-0fe1f157",
           "blend-source-cb5a9802"
@@ -4894,15 +5223,55 @@
           {
             "label": "Royal Collective ｜ B面の組み合わせとインスト表記",
             "url": "https://royalcollective.stores.jp/items/5e43f931cf327f50dbb8ff30"
+          },
+          {
+            "label": "Def Tex ｜ 「Dancehaul」のインストを収めた12インチ",
+            "url": "https://deftex.bandcamp.com/album/dancehaul-ep"
+          },
+          {
+            "label": "CRIB RECORDS ｜ Triple Threat「Tha Cipha」",
+            "url": "https://www.cribrecords.jp/product/6024"
+          },
+          {
+            "label": "MusicBase ｜ カセット版の曲目とブレンドの組み合わせ",
+            "url": "https://musicbase.net/inspiration-box"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31"
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "series": "ROYALTY",
       "catalogNumber": "VOLUME 9 / ROYALTY009",
       "label": "Royalty",
-      "synopsis": "2002年のRoyalty第9作。カセットのB面で、二曲ずつ組み合わせたブレンドの合間にデフ・テックス「Dancehall」が一曲だけ顔を出します。"
+      "synopsis": "2002年のRoyalty第9作。カセットのB面で、二曲ずつ組み合わせたブレンドの合間にデフ・テックス「Dancehaul」が一曲だけ顔を出します。",
+      "recordingChecked": true,
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「Inspiration Box」。全編・面別などの音源ファイル2件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "名義だけ残っていた二か所",
+          "text": "A面13番のThe Amalgamation of Soundzは「Sharm」。B面7番でT.Raumschmiereに重なるLifesavasは「Selector」。どちらもカセットの登録情報と原盤の曲目を照合しました。",
+          "sourceUrl": "https://musicbase.net/inspiration-box"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MusicBase ｜ 収録順とブレンドの内訳",
+          "url": "https://musicbase.net/inspiration-box"
+        },
+        {
+          "label": "TICRO MARKET ｜ The Amalgamation of Soundz「Sharm」",
+          "url": "https://ticro.com/products/a00001757"
+        },
+        {
+          "label": "Ubiquity ｜ Shawn Lee『Ape Breaks 1』",
+          "url": "https://producerscorner.bandcamp.com/album/ape-breaks-1"
+        }
+      ],
+      "trackBasis": "CASSETTE TRACKLIST"
     },
     "deep-rooted-4ef9d6c8": {
       "corrections": [
@@ -19759,6 +20128,18 @@
         {
           "label": "cratealmanac.com ｜ 版・時期の照合",
           "url": "https://cratealmanac.com/artists/dj-kiyo/"
+        },
+        {
+          "label": "MIXTAPE・MIXCD紹介ブログ ｜ A面終盤の曲順",
+          "url": "https://mixtapejp.seesaa.net/article/60656153.html"
+        },
+        {
+          "label": "TICRO MARKET ｜ Live & Direkt「Why?」",
+          "url": "https://ticro.com/en/products/v00001514"
+        },
+        {
+          "label": "CRIB RECORDS ｜ DJ Revolution「Neva Come Close」",
+          "url": "https://www.cribrecords.jp/product/4828"
         }
       ],
       "formats": [
@@ -19787,10 +20168,135 @@
           }
         ]
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "series": "ROYALTY",
       "catalogNumber": "VOLUME FIVE",
-      "label": "Royalty"
+      "label": "Royalty",
+      "recordingChecked": true,
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「GIVE ME A BREAK」。全編・面別などの音源ファイル2件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "「Why?」は曲名",
+          "text": "「Live & Direkt」と「Why?」。コンピレーションのD面を見ると、前者がアーティスト、後者が曲名です。次の「Can I Kick It?」と合わせて、疑問符がふたつ続きます。",
+          "sourceUrl": "https://ticro.com/en/products/v00001514"
+        }
+      ],
+      "corrections": [
+        {
+          "number": 4,
+          "side": "A",
+          "before": [
+            "Tek 9",
+            "2001"
+          ],
+          "artist": "Tek 9 feat. Opio",
+          "sources": [
+            "https://tek9.bandcamp.com/album/simply"
+          ]
+        },
+        {
+          "number": 8,
+          "side": "A",
+          "before": [
+            "Thomilla",
+            "Wenn Der Beat Flippt"
+          ],
+          "artist": "DJ Thomilla",
+          "title": "Wenn der Beat flippt",
+          "sources": [
+            "https://www.cocobeat-records.com/products/detail/59569",
+            "https://mixtapejp.seesaa.net/article/60656153.html"
+          ]
+        },
+        {
+          "number": 14,
+          "side": "A",
+          "before": [
+            "Masters At Work",
+            "Just A \"Lil\" Dope"
+          ],
+          "title": "Justa 'Lil' Dope",
+          "sources": [
+            "https://www.traxsource.com/track/136901/justa-lil-dope",
+            "https://www.youtube.com/watch?v=z1FGcseAGzo"
+          ]
+        },
+        {
+          "number": 26,
+          "side": "A",
+          "before": [
+            "Why?",
+            "Demitri's Beat"
+          ],
+          "artist": "Live & Direkt",
+          "title": "Why?",
+          "sources": [
+            "https://ticro.com/en/products/v00001514",
+            "https://mixtapejp.seesaa.net/article/60656153.html"
+          ],
+          "note": "A面終盤の2曲は、所蔵音源と別の曲目表を照合しました。「Demitri’s Beat」の位置は未確認です。"
+        },
+        {
+          "number": 27,
+          "side": "A",
+          "before": [
+            "A Tribe Called Quest",
+            "Live And Direkt / Can I Kick It? (Pimp Juice Beat)"
+          ],
+          "title": "Can I Kick It? (Pimp Juice Beat)",
+          "sources": [
+            "https://mixtapejp.seesaa.net/article/60656153.html",
+            "https://ticro.com/en/products/v00001514"
+          ],
+          "note": "Live & Direktはひとつ前の「Why?」のアーティスト名です。"
+        },
+        {
+          "number": 10,
+          "side": "B",
+          "before": [
+            "Dan the Automator & Kool Keith",
+            "Neva Come Close"
+          ],
+          "artist": "DJ Revolution",
+          "sources": [
+            "https://www.cribrecords.jp/product/4828",
+            "https://ticro.com/zh-hans/products/d00002314"
+          ]
+        },
+        {
+          "number": 15,
+          "side": "B",
+          "before": [
+            "Pepe Deluxé",
+            "Woman In Blue (Pressure Drop Remix)"
+          ],
+          "title": "Woman in Blue (Pressure Drop Mix)",
+          "sources": [
+            "https://pepedeluxe.bandcamp.com/album/woman-in-blue-ep"
+          ]
+        },
+        {
+          "number": 21,
+          "side": "B",
+          "before": [
+            "Paul Hunter",
+            "(Outro)"
+          ],
+          "title": "Outro",
+          "sources": [
+            "https://mixtapejp.seesaa.net/article/60656153.html",
+            "https://www.discogs.com/release/25539493"
+          ],
+          "note": "「Outro」はテープの終わりを示す表記です。原曲名は未確認です。",
+          "searchEligible": false
+        }
+      ],
+      "trackNote": "A面の終わりは「Pusherman」「Why?」「Can I Kick It?」の順で掲載しました。「Demitri’s Beat」がどの部分を指すかは未確認です。",
+      "trackBasis": "CASSETTE TRACKLIST"
     },
     "good-vibes-only-b93684f6": {
       "sources": [
@@ -20850,12 +21356,20 @@
         {
           "label": "epmd「maniax キドアイラク」｜ Towa Tei MEGAMIX / DJ KIYO",
           "url": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "label": "『Future Listening!』の歌唱クレジット",
+          "url": "https://megamix.ocnk.net/product/4189"
+        },
+        {
+          "label": "Warner Music Japan ｜ Happy のシングル収録版",
+          "url": "https://wmg.jp/towatei/discography/2053"
         }
       ],
       "formats": [
         "Cassette"
       ],
-      "synopsis": "『Towa Tei Best』購入者向けの抽選カセット。市販CDでは冒頭を飾る「Happy」が、KIYOの曲順ではQ-Tipのダブと隣り合わせになります。",
+      "synopsis": "『Towa Tei Best』の購入者に抽選で贈られたカセット。CDの冒頭を飾る「Happy」が、KIYOのミックスではダブに続いて登場します。",
       "review": {
         "headline": "「Happy」の前に、ダブのほうを",
         "text": "「Happy」はもう少しあと。先にダブのほうに寄っていこう。\n\n『Towa Tei Best』のCDを持っている方、最初の三曲をちょっと見てください。「Happy」「Technova」「Butterfly」。このうち、KIYOのテープでいちばん早く登場するのは「Technova」だそうだ。\n\n2001年のベスト盤を買って、応募して、当たると届いたのがこの『MEGAMIX』。DJ Naoyamanの入手記には応募はがきの話があり、maniax キドアイラクにはワーナーミュージック・ジャパンの当選通知と、HMVの印が入ったカセットの写真まで残っている。\n\nその記事の曲表だと、三曲目の「Technova」から、Sweet Robots Against the Machine名義の曲が二つ。ようやく「Happy」が来たと思うと、こちらはQ-Tip Remix Dubで、次がもう一度「Happy」だ。\n\nこの二つは続けて聴いてみたい。ダブをあとに回したら、歌を知った上で何が抜けたかを追うことになるでしょう。順序を逆にすると、どこで歌が出てくるんだろう、と待つ楽しみがある。CDの頭で「Happy」を覚えた人には、その待ち時間までおまけについてくるわけです。\n\nそうそう、CDの三曲目だった「Butterfly」は、テープではいちばん最後です。",
@@ -20878,89 +21392,127 @@
           }
         ]
       },
-      "updated": "2026-12-16",
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Towa Tei MEGAMIX / DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12790064135.html",
-        "note": "ブログで紹介された15項目。CDのトラック分割は未確認です。",
-        "rows": [
-          {
-            "number": 1,
-            "title": "Corridor",
-            "artist": "TOWA TEI & C.Boogie Brown"
-          },
-          {
-            "number": 2,
-            "title": "Meditation!",
-            "artist": "TOWA TEI"
-          },
-          {
-            "number": 3,
-            "title": "Technova (La em Copacabana)",
-            "artist": "TOWA TEI"
-          },
-          {
-            "number": 4,
-            "title": "Lotus Snack and Thinking Machine",
-            "artist": "SWEET ROBOTS AGAINST THE MACHINE"
-          },
-          {
-            "number": 5,
-            "title": "Sweet News",
-            "artist": "SWEET ROBOTS AGAINST THE MACHINE"
-          },
-          {
-            "number": 6,
-            "title": "Happy (Q-Tip Remix Dub)",
-            "artist": "TOWA TEI"
-          },
-          {
-            "number": 7,
-            "title": "Happy",
-            "artist": "TOWA TEI & Bahamadia, Viv, Bebel Gilberto"
-          },
-          {
-            "number": 8,
-            "title": "Luv Connection",
-            "artist": "TOWA TEI"
-          },
-          {
-            "number": 9,
-            "title": "TIME AFTER TIME",
-            "artist": "TOWA TEI & Amel Larrieux, Viv"
-          },
-          {
-            "number": 10,
-            "title": "Forget Me Nots",
-            "artist": "SWEET ROBOTS AGAINST THE MACHINE (with Joi Cardwell & Viv)"
-          },
-          {
-            "number": 11,
-            "title": "FUNKIN' FOR JAMAICA",
-            "artist": "TOWA TEI & Joanne, Les Nubians, Wizdom Life,Tom Browne"
-          },
-          {
-            "number": 12,
-            "title": "Congratulations!",
-            "artist": "TOWA TEI & Cory Daye"
-          },
-          {
-            "number": 13,
-            "title": "GBI (German Bold Italic)",
-            "artist": "TOWA TEI & Kylie Minogue 細野 晴臣"
-          },
-          {
-            "number": 14,
-            "title": "Angel",
-            "artist": "TOWA TEI & Ayumi Tanabe, Viv"
-          },
-          {
-            "number": 15,
-            "title": "Butterfly",
-            "artist": "TOWA TEI & Ayumi Tanabe, Viv"
-          }
-        ]
-      }
+      "updated": "2026-12-31",
+      "recordingChecked": true,
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「Towa Tei Megamix」。全編・面別などの音源ファイル2件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "テープの「Happy」は二つ",
+          "text": "6曲目はダブ、7曲目はBahamadia、Viv、Bebel Gilbertoが参加した「Happy」。ワーナーのシングルにも「Q-Tip Remix Dub」の名があります。",
+          "sourceUrl": "https://wmg.jp/towatei/discography/2053"
+        },
+        {
+          "title": "この記録の位置づけ",
+          "text": "原本アーティスト欄はDJ KIYO x Towa Tei。表記をそのまま保持。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "title": "Corridor",
+          "artist": "Towa Tei feat. C. Boogie Brown",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 2,
+          "title": "Meditation!",
+          "artist": "Towa Tei",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 3,
+          "title": "Technova (Lá em Copacabana)",
+          "artist": "Towa Tei feat. Bebel Gilberto",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html",
+          "creditUrl": "https://megamix.ocnk.net/product/4189",
+          "entryNote": "ヴォーカルはBebel Gilberto。歌唱者は『Future Listening!』のクレジットをもとに補いました。"
+        },
+        {
+          "number": 4,
+          "title": "Lotus Snack and Thinking Machine",
+          "artist": "Sweet Robots Against the Machine",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 5,
+          "title": "Sweet News",
+          "artist": "Sweet Robots Against the Machine",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 6,
+          "title": "Happy (Q-Tip Remix Dub)",
+          "artist": "Towa Tei",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html",
+          "creditUrl": "https://wmg.jp/towatei/discography/2053",
+          "entryNote": "版名は推定です。Q-Tipによるダブがワーナーのシングルに収録されています。"
+        },
+        {
+          "number": 7,
+          "title": "Happy",
+          "artist": "Towa Tei feat. Bahamadia, Viv & Bebel Gilberto",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 8,
+          "title": "Luv Connection",
+          "artist": "Towa Tei feat. Joi Cardwell",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html",
+          "creditUrl": "https://megamix.ocnk.net/product/4189",
+          "entryNote": "ヴォーカルはJoi Cardwell。歌唱者は『Future Listening!』のクレジットをもとに補いました。"
+        },
+        {
+          "number": 9,
+          "title": "Time After Time",
+          "artist": "Towa Tei feat. Amel Larrieux & Viv",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 10,
+          "title": "Forget Me Nots",
+          "artist": "Sweet Robots Against the Machine feat. Joi Cardwell & Viv",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 11,
+          "title": "Funkin' for Jamaica",
+          "artist": "Towa Tei feat. Joanne, Les Nubians, Wizdom Life & Tom Browne",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 12,
+          "title": "Congratulations!",
+          "artist": "Towa Tei feat. Cory Daye",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 13,
+          "title": "GBI (German Bold Italic)",
+          "artist": "Towa Tei feat. Kylie Minogue & Haruomi Hosono",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html",
+          "entryNote": "Haruomi Hosonoは細野晴臣。"
+        },
+        {
+          "number": 14,
+          "title": "Angel",
+          "artist": "Towa Tei feat. Ayumi Tanabe & Viv",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        },
+        {
+          "number": 15,
+          "title": "Butterfly",
+          "artist": "Towa Tei feat. Ayumi Tanabe & Viv",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12790064135.html"
+        }
+      ],
+      "trackBasis": "COLLECTION TRACKLIST",
+      "listingHeading": "カセットの収録順",
+      "listingNote": "所蔵テープの音源とepmdさんの聴き取り記録を照合した15曲です。4〜7曲目は音が重なり、6曲目のリミックス名は推定です。"
     },
     "zacro-lounge-sampler-c7449986": {
       "formats": [
@@ -21404,7 +21956,7 @@
     "substream-cassette-royalty-006": {
       "review": {
         "headline": "88のあとに88、もう一度よく見ると",
-        "text": "八が四つも並んでいる。数字に気を取られて、両端の人の顔を見落とすところだった。\n\nJ-88の「Stupid Lies」から、88-Keysの「The Scott Steinway Trio」へ。数字でしりとりしたところで、最後にSlum Villageの「Player」。おっと、J-88はSlum Villageの別名だった。カセットのB面、ラスト三曲。88-Keysはきれいに両側を囲まれている。\n\nところでこのテープ、A面でも10曲目にJ-88がいるのだ。「Get It Together」のIG Cultureのリミックス。二枚組の『Best Kept Secret』で探すと、C面の最後にIGのミックスがある。ひっくり返すと、また「Get It Together」。今度はMadlibが手を入れた方。\n\nさて、裏をかける口実もある。『30 MINUTES OF SLUM VILLAGE』の4曲目。こちらでMadlib版を選んだのも、やっぱりKIYOです。",
+        "text": "八が四つも並んでいる。数字に気を取られて、両端の人の顔を見落とすところだった。\n\nJ-88の「Stupid Lies」から、88-Keysの「The Scott Steinway Trio」へ。数字でしりとりしたところで、曲目表の最後にSlum Villageの「Player」。おっと、J-88はSlum Villageの別名だった。カセットの背面に並ぶ、B面の最後の三行。88-Keysはきれいに両側を囲まれている。\n\nところでこのテープ、A面でも10曲目にJ-88がいるのだ。「Get It Together」のIG Cultureのリミックス。二枚組の『Best Kept Secret』で探すと、C面の最後にIGのミックスがある。ひっくり返すと、また「Get It Together」。今度はMadlibが手を入れた方。\n\nさて、裏をかける口実もある。『30 MINUTES OF SLUM VILLAGE』の4曲目。こちらでMadlib版を選んだのも、やっぱりKIYOです。",
         "related": [
           "30-minutes-of-slum-village-b47f6c4e"
         ],
@@ -21422,9 +21974,125 @@
             "url": "https://royalcollective.stores.jp/items/67a8b1a6b4982d6d31392f2d"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31"
       },
-      "updated": "2026-12-17"
+      "updated": "2026-12-31",
+      "recordingChecked": true,
+      "synopsis": "2000年のカセット版。背面の曲目表にあるA面13曲・B面12曲に、所蔵音源で聴けるイントロと曲目表にない2曲を添えました。",
+      "trackNote": "数字はカセット背面の曲番です。印刷されていない3か所は「＋」で示しました。最後のBahamadiaは所蔵音源と再発盤の資料からの推定です。",
+      "recordingExtras": [
+        {
+          "side": "A",
+          "number": "intro",
+          "after": 0,
+          "artist": "DJ KIYO",
+          "title": "Intro",
+          "entryNote": "A面1曲目より前の導入部。再発2CD版の曲目表ではCD 1の冒頭に掲載されています。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/5e8338eb2a9a423f94657924",
+          "identification": "所蔵音源でA面の最初に流れるイントロです。"
+        },
+        {
+          "side": "B",
+          "number": "unlisted",
+          "after": 7,
+          "artist": "Unknown",
+          "title": "曲名未確認",
+          "searchEligible": false,
+          "entryNote": "Wayne LiveとAttica Bluesの間。ピアノの黒鍵36、白鍵52についての語りは、Rahsaan Roland Kirk「Blacknuss」の一節と一致します。バックの曲は未特定です。",
+          "sourceUrl": "https://musicbase.net/substream-16s8pfq",
+          "creditSources": [
+            "https://www.luiza-prado.com/blacknuss",
+            "https://www.youtube.com/watch?v=MmCNq88OImA"
+          ],
+          "identification": "曲目表に記載のない音源です。"
+        },
+        {
+          "side": "B",
+          "number": "outro",
+          "after": 12,
+          "artist": "Bahamadia",
+          "title": "One-4-Teen (Funky for You) (Instrumental)",
+          "entryNote": "Slum Villageの後、サイレンに続いてループが立ち上がります。",
+          "sourceUrl": "https://musicbase.net/substream-16s8pfq",
+          "creditSources": [
+            "https://www.vinylexchange.co.uk/products/bahamadia-bb-queen"
+          ],
+          "identification": "所蔵音源と2CD版の記録からの推定です。",
+          "titleEstimated": true
+        }
+      ],
+      "editorNotes": [
+        {
+          "title": "カセットの曲目表と所蔵音源",
+          "text": "背面にはA面13曲、B面12曲。所蔵音源には冒頭のイントロ、B面のWayne LiveとAttica Bluesの間の1曲、Slum Villageの後のもう1曲があり、合わせて28区間です。"
+        },
+        {
+          "title": "「Player」と「Players」",
+          "text": "曲目表に印刷された題は「Player」。原曲を『Fantastic, Vol. 2』で探すときは、末尾にsを足した「Players」で見つかります。",
+          "sourceUrl": "https://music.apple.com/us/song/1159993676"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MusicBase ｜ 2CD版に記録された曲目表外の2曲",
+          "url": "https://musicbase.net/substream-16s8pfq"
+        },
+        {
+          "label": "Apple Music ｜ Slum Village「Players」",
+          "url": "https://music.apple.com/us/song/1159993676"
+        },
+        {
+          "label": "Vinyl Exchange ｜ Bahamadia『BB Queen』のインスト盤",
+          "url": "https://www.vinylexchange.co.uk/products/bahamadia-bb-queen"
+        },
+        {
+          "label": "Luiza Prado & Obaro Ejimiwe ｜ 「Blacknuss」の語り",
+          "url": "https://www.luiza-prado.com/blacknuss"
+        }
+      ],
+      "trackBasis": "CASSETTE TRACKLIST",
+      "corrections": [
+        {
+          "number": 12,
+          "side": "B",
+          "before": [
+            "Slum Village",
+            "Player"
+          ],
+          "title": "Players",
+          "sources": [
+            "https://music.apple.com/us/song/1159993676",
+            "https://ticro.com/products/s00010120"
+          ],
+          "note": "カセットの曲目表には「Player」と印刷されています。"
+        },
+        {
+          "number": 2,
+          "side": "A",
+          "before": [
+            "Tek 9",
+            "Seven Days"
+          ],
+          "artist": "Tek 9 feat. Pariss",
+          "sources": [
+            "https://tek9.bandcamp.com/album/simply"
+          ],
+          "note": "原盤『Simply』の客演表記を補いました。"
+        },
+        {
+          "number": 11,
+          "side": "A",
+          "before": [
+            "Tek 9",
+            "Keep It Hot"
+          ],
+          "artist": "Tek 9 feat. What? What?",
+          "sources": [
+            "https://tek9.bandcamp.com/album/simply"
+          ],
+          "note": "原盤『Simply』の客演表記を補いました。"
+        }
+      ]
     }
   }
 }

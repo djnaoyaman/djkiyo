@@ -386,7 +386,7 @@
       "decade": "2000s",
       "releaseYear": 2000,
       "releaseDate": null,
-      "releaseNote": "Royalty 006のカセット版。2CD版とは面の構成が異なり、2CD版冒頭の「Intro」はこのカセット版の曲目にはありません。",
+      "releaseNote": "Royalty 006のカセット版。A面冒頭の「Intro」は、カセットの背面に独立した曲名として印刷されていません。",
       "synopsis": "Royalty 006の「SUBSTREAM」をカセット版として収録。A面13曲、B面12曲を、この版の曲順でたどれます。",
       "cover": "/assets/artwork-hires/substream-cassette-royalty-006.webp",
       "imageAlt": "SUBSTREAM テープ版のジャケット参考画像",
@@ -444,12 +444,14 @@
       "width": 599,
       "height": 421,
       "alt": "SUBSTREAM Royalty 006 カセット背面。青地にA面・B面の曲目表と白いRoyaltyロゴ。",
-      "caption": "カセット背面の拡大図。曲名は掲載中のA面13曲・B面12曲に照らし合わせています。",
+      "caption": "カセット背面の拡大図。印刷された番号はA面13曲、B面12曲です。",
       "largeSrc": "/assets/artwork-hires/substream-royalty-006-back-readable.svg",
       "largeWidth": 1497,
       "largeHeight": 1051
     },
-    "creditCrossCheck": "https://ninjatune.net/release/the-herbaliser/the-missing-suitcase"
+    "creditCrossCheck": "https://ninjatune.net/release/the-herbaliser/the-missing-suitcase",
+    "verificationStatus": "source-disagreement",
+    "reviewedOn": "2026-12-31"
   },
   "conception-460af379": {
     "source": "https://www.discogs.com/release/8636080-DJ-Kiyo-Conception",
@@ -821,10 +823,10 @@
       "A": 21,
       "B": 19
     },
-    "reviewedOn": "2026-12-15",
+    "reviewedOn": "2026-12-31",
     "verificationStatus": "source-disagreement",
     "comparisonSource": "https://royalcollective.stores.jp/items/5e43f931cf327f50dbb8ff30",
-    "comparisonNote": "曲順はRoyal Collectiveのカセット版に掲載された40項目（A面21／B面19）。A13はアーティスト名のみで曲名は未確認。B面の複数曲を併記した項目は分割していません。Discogsの個別版へのリンクを添えていますが、曲目本文の照合は未完のため★は付けていません。B12の後半はD-Styles本人の曲名表記「Felonious Funk」に合わせています。",
+    "comparisonNote": "A面3〜4曲目はギターの音とMusicBaseの記録をもとに推定した順です。Royal Collectiveではこの2曲が逆です。B面の7・9・10・12番は、重なる2曲をひとつの番号に併記しました。",
     "tracks": [
       {
         "side": "A",
@@ -1083,7 +1085,7 @@
     "sourceCheck": {
       "mirror": "https://disco.dog/release/25539493-give-me-a-break-vol-5-live-at-la-marchal",
       "comparison": "https://mixtapejp.seesaa.net/article/60656153.html",
-      "note": "A25–27の区切り方に転記差があるためDiscogsの掲載順・項目を維持し、★は付けない。",
+      "note": "版別の転記はそのまま保存。A面終盤の曲名と名義は所蔵音源・別の曲目表・収録盤を突き合わせ、記事で訂正。",
       "titleAuthority": "https://catalogue.bnf.fr/ark:/12148/cb383644249"
     },
     "sideCounts": {
@@ -1091,7 +1093,7 @@
       "B": 21
     },
     "format": "Cassette",
-    "reviewedOn": "2026-12-15",
+    "reviewedOn": "2026-12-31",
     "tracks": [
       {
         "side": "A",

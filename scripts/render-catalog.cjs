@@ -30,7 +30,7 @@ async function render(route){
     timeInfo:t.releaseDateNotes[m.id]?.text,complete:!!t.completeTracklistLabel(m),
     art:art||{cover:m.cover,width:m.imageWidth,height:m.imageHeight,alt:m.imageAlt,sourceName:m.imageSourceName},
     artworkReferenceOnly:m.artworkReferenceOnly,review:m.review?.headline,official:m.official||[],catalogNumber:m.catalogNumber,
-    tracks:m.tracks.map((a,i)=>({artist:a.artist,title:a.title,no:a.displayNumber||a.number,n:i+1,side:a.side,
+    tracks:m.tracks.map((a,i)=>({artist:a.artist,title:a.title,no:a.unlisted?'＋':a.displayNumber||a.number,n:i+1,side:a.side,
       anchor:t.trackId(a),eligible:!!t.eligibleTrack(a),estimated:a.artistStatus==='estimated'})),
     body:t.header()+t.mixPage(m)+t.footer()};
  });

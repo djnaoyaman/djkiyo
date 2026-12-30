@@ -100,7 +100,7 @@
       editorialKind:patch.editorialKind||m.editorialKind,artist:patch.artist||m.artist,label:patch.label||m.label,catalogNumber:patch.catalogNumber||m.catalogNumber,
       listenLog:patch.listenLog,sourceMemo:patch.sourceMemo,sideSplit:splitOK?split:null,
       recordingChecked:patch.recordingChecked,trackBasis:patch.trackBasis||m.trackBasis,listingHeading:patch.listingHeading||m.listingHeading,
-      listingNote:patch.listingNote,decade:patch.decade||m.decade,publishedDuration:patch.publishedDuration||m.publishedDuration,
+      tracklistEditionNote:patch.tracklistEditionNote??m.tracklistEditionNote,listingNote:patch.listingNote,decade:patch.decade||m.decade,publishedDuration:patch.publishedDuration||m.publishedDuration,
       printedMinutes:patch.printedMinutes,printedList,trackComparison:patch.trackComparison,aliases:patch.aliases,searchTerms:patch.searchTerms,
       sourceCollectionTracks:printedList?m.tracks:m.sourceCollectionTracks,
       sourceScopeNote:patch.sourceScopeNote||m.sourceScopeNote,recordings,collectionNotes:patch.collectionNotes,photoView:patch.photoView,official,officialPhoto:patch.officialPhoto,officialList,review,provisional,trackNote,tracks,title:renamed,formats,editorNotes,
@@ -177,7 +177,8 @@
   const PATH = localPath.replace(/\/index\.html$/, '/').replace(/\/+$/, '') || '/';
   const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const normalize = s => String(s || '').normalize('NFKC').toLowerCase().replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  const matches = (haystack, query) => { const h=normalize(haystack), q=normalize(query), compact=h.replace(/ /g,''); return !q || q.split(' ').every(word=>h.includes(word)||compact.includes(word)); };
+  const searchKey = s => normalize(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC');
+  const matches = (haystack, query) => { const h=searchKey(haystack), q=searchKey(query), compact=h.replace(/ /g,''); return !q || q.split(' ').every(word=>h.includes(word)||compact.includes(word)); };
   const num = n => Number(n || 0).toLocaleString('ja-JP');
   const mixUrl = m => appUrl(`/mixes/${encodeURIComponent(m.id)}/`);
   const trackNumber = t => t.unlisted?'＋':String(t.displayNumber ?? t.number).padStart(2,'0');

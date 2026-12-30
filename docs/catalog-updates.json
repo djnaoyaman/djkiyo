@@ -3556,7 +3556,6 @@
         ],
         "updated": "2026-12-17"
       },
-      "trackNote": "21曲目は外部のCD記録でStyles Davis名義。所蔵記録のEmrvldとの関係は未確認です。",
       "corrections": [
         {
           "number": 1,
@@ -3564,11 +3563,13 @@
             "Dj Kiyo",
             "Intro"
           ],
+          "artist": "DJ KIYO",
+          "title": "Intro",
           "sources": [
             "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173",
             "https://musicbase.net/steps-03"
           ],
-          "artist": "DJ KIYO"
+          "searchEligible": true
         },
         {
           "number": 11,
@@ -3576,12 +3577,13 @@
             "Brand New Heavies",
             "Sometimes (Ummah Remix) Featuring Q-Tip"
           ],
+          "artist": "The Brand New Heavies",
+          "title": "Sometimes (Ummah Remix) (feat. Q-Tip)",
           "sources": [
             "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173",
             "https://musicbase.net/steps-03"
           ],
-          "artist": "The Brand New Heavies",
-          "title": "Sometimes (Ummah Remix) (feat. Q-Tip)"
+          "searchEligible": true
         },
         {
           "number": 12,
@@ -3589,11 +3591,27 @@
             "Dj Kiyo",
             "Skit"
           ],
+          "artist": "DJ KIYO",
+          "title": "Skit",
           "sources": [
             "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173",
             "https://musicbase.net/steps-03"
           ],
-          "artist": "DJ KIYO"
+          "searchEligible": true
+        },
+        {
+          "number": 19,
+          "before": [
+            "Jim Sharp",
+            "Breakin' My Heart"
+          ],
+          "artist": "Jim Sharp",
+          "title": "Breakin' My Heart (Jim Sharp Edit)",
+          "sources": [
+            "https://musicbase.net/steps-03",
+            "https://www.phonicarecords.com/product/jim-sharp-dusty-donuts-8-breakin-my-heart-check-dusty-donuts/152141"
+          ],
+          "searchEligible": true
         },
         {
           "number": 20,
@@ -3601,15 +3619,46 @@
             "D'Angelo",
             "Brown Suger Remix"
           ],
+          "artist": "D'Angelo",
+          "title": "Brown Sugar Remix",
           "sources": [
             "https://musicbase.net/steps-03",
             "https://music.apple.com/us/song/1444221407"
           ],
-          "title": "Brown Sugar Remix",
-          "note": "リミックスの種類は未確認。"
+          "note": "CD曲目の表記に合わせました。リミキサー名と使用した版は未確認です。",
+          "searchEligible": true
+        },
+        {
+          "number": 21,
+          "before": [
+            "Emrvld",
+            "All You Need Featuring Odim Lu - Emrvld"
+          ],
+          "artist": "Styles Davis feat. Odim Lu",
+          "title": "All You Need",
+          "sources": [
+            "https://musicbase.net/steps-03",
+            "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173"
+          ],
+          "note": "Royal Collectiveの参加者一覧とCDの曲目に従いました。元の登録名Emrvldとの関係は未確認です。",
+          "searchEligible": true
+        },
+        {
+          "number": 23,
+          "before": [
+            "Likeminds, Lyma & Rebiere",
+            "Bounce Back"
+          ],
+          "artist": "Likeminds, LYMA & Rebiere",
+          "title": "Bounce Back",
+          "sources": [
+            "https://musicbase.net/steps-03",
+            "https://music.apple.com/us/album/bounce-back-single/1748158491"
+          ],
+          "searchEligible": true
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "sourceMemo": {
         "text": "epmdさんも「Brown Sugar」のリミックスかブレンドかは未確定としています。",
         "source": "https://ameblo.jp/kmdepmd/entry-12902118464.html",
@@ -3619,11 +3668,33 @@
         {
           "label": "epmd「maniax キドアイラク」｜ Steps 3 / DJ KIYO",
           "url": "https://ameblo.jp/kmdepmd/entry-12902118464.html"
+        },
+        {
+          "label": "MusicBase ｜ Steps 03（CD収録順）",
+          "url": "https://musicbase.net/steps-03"
         }
       ],
       "searchTerms": [
         "ディラ",
         "キャット・スティーヴンス"
+      ],
+      "recordingChecked": true,
+      "trackBasis": "COLLECTION TRACKLIST",
+      "listingHeading": "所蔵CDの曲順",
+      "listingNote": "手元の25曲をMusicBaseのCD曲目と照合しました。イントロとスキットを含む曲順です。",
+      "synopsis": "Cat StevensからJ Dillaへ。2025年の『STEPS』第3作は、DJ KIYOのイントロとスキットを含む全25曲。",
+      "tracklistEditionNote": "",
+      "editorNotes": [
+        {
+          "title": "20曲目の「Brown Sugar」",
+          "text": "CDの曲目には「Brown Sugar Remix」。リミキサーやブレンドの詳細は判明していません。",
+          "sourceUrl": "https://musicbase.net/steps-03"
+        },
+        {
+          "title": "「All You Need」の名義",
+          "text": "Royal Collectiveの参加者一覧にStyles Davis、CDの21曲目にはStyles Davis feat. Odim Lu。元の所蔵リストにあったEmrvldとの関係は未確認です。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/67f88fcfa3297dc3a91ba173"
+        }
       ]
     },
     "r-b-flava-mix-95-bonus-mix-bcaf53c8": {
@@ -14647,145 +14718,8 @@
           }
         ]
       },
-      "synopsis": "2020年の『STEPS』。Royal Collectiveの参加者一覧と、T3からPotatohead Peopleまで26項目を挙げたepmdさんの曲目記録を照合しました。",
-      "updated": "2026-12-16",
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Steps / DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
-        "note": "公式商品ページの参加者名と聴き比べるための26項目です。",
-        "rows": [
-          {
-            "number": 1,
-            "title": "Back",
-            "artist": "T3"
-          },
-          {
-            "number": 2,
-            "title": "Back In The Days",
-            "artist": "La Fine Equipe & Mattic"
-          },
-          {
-            "number": 3,
-            "title": "June 2nd",
-            "artist": "Great Dane feat. King Henry"
-          },
-          {
-            "number": 4,
-            "title": "West Coast Errol Flynnin'",
-            "artist": "14KT"
-          },
-          {
-            "number": 5,
-            "title": "No Hook",
-            "artist": "Doughboy feat. Trizz, Bale & TF"
-          },
-          {
-            "number": 6,
-            "title": "2x2",
-            "artist": "Beam"
-          },
-          {
-            "number": 7,
-            "title": "About Skillz",
-            "artist": "Tableek feat. BlackNerd"
-          },
-          {
-            "number": 8,
-            "title": "Count Back",
-            "artist": "Young RJ feat. Dwele"
-          },
-          {
-            "number": 9,
-            "title": "Just Caynt Stop",
-            "artist": "Teeko"
-          },
-          {
-            "number": 10,
-            "title": "Young Funklords",
-            "artist": "Teeko, Dibiase, & Devonwho"
-          },
-          {
-            "number": 11,
-            "title": "Chip$",
-            "artist": "Clear Soul Forces"
-          },
-          {
-            "number": 12,
-            "title": "Primetime",
-            "artist": "Teeko"
-          },
-          {
-            "number": 13,
-            "title": "They Don't Know (Instrumental)",
-            "artist": "Thelonious Martin feat. Saga"
-          },
-          {
-            "number": 14,
-            "title": "Ny To La",
-            "artist": "The Musalini feat. Plinio1786"
-          },
-          {
-            "number": 15,
-            "title": "Hit",
-            "artist": "Def Dee feat. Keith Murray & Bruce Leroy"
-          },
-          {
-            "number": 16,
-            "title": "Like",
-            "artist": "KanKick"
-          },
-          {
-            "number": 17,
-            "title": "Real Thang (Rashad \"Ringo\" Smith Tumbling Dice Remix)",
-            "artist": "Erykah Badu"
-          },
-          {
-            "number": 18,
-            "title": "Keep On",
-            "artist": "Mr. Brady"
-          },
-          {
-            "number": 19,
-            "title": "It'z Your World",
-            "artist": "Slum Village"
-          },
-          {
-            "number": 20,
-            "title": "Cannonball",
-            "artist": "Illa J"
-          },
-          {
-            "number": 21,
-            "title": "Plastics(#284)",
-            "artist": "1Co.INR"
-          },
-          {
-            "number": 22,
-            "title": "Scnd",
-            "artist": "FKD"
-          },
-          {
-            "number": 23,
-            "title": "My World",
-            "artist": "Suff Daddy feat. JuJu Rogers"
-          },
-          {
-            "number": 24,
-            "title": "Hollyhood",
-            "artist": "Buddy feat. Kent Jamz"
-          },
-          {
-            "number": 25,
-            "title": "The Party Song (Do My Dance)",
-            "artist": "Patrick Paige II feat. ForteBowie"
-          },
-          {
-            "number": 26,
-            "title": "All Alone",
-            "artist": "Potatohead People feat. Illa J & Moka Only"
-          }
-        ]
-      },
+      "synopsis": "T3の「Back」に続いて「Back in the Days」。Slum Village、Illa J、Potatohead Peopleをたどる、2020年のシリーズ第1作。全26曲。",
+      "updated": "2026-12-31",
       "sources": [
         {
           "label": "epmd「maniax キドアイラク」｜ Steps / DJ KIYO",
@@ -14794,10 +14728,210 @@
       ],
       "editorNotes": [
         {
-          "title": "曲目の読み方",
-          "text": "公式ストアには参加者名が並んでいます。曲順を追うときは、epmdさんの記録とあわせてご覧ください。",
-          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html"
+          "title": "14KTの二つの曲名",
+          "text": "「West Coast Errol Flynnin’」の頭文字を拾うと「W.C.E.F.」。同じビートにMEDとKoKaneの声が加わるところまで、4曲目にまとめました。",
+          "sourceUrl": "https://14kt.bandcamp.com/track/w-c-e-f-feat-med-kokane"
+        },
+        {
+          "title": "終盤にもう一度、Potatohead People",
+          "text": "20曲目の「Cannonball」ではIlla Jの客演欄にPotatohead People。最後の「All Alone」では名前の並びが逆になります。",
+          "sourceUrl": "https://potatoheadpeople.bandcamp.com/track/all-alone-feat-illa-j-moka-only-2"
         }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "COLLECTION TRACKLIST",
+      "listingHeading": "所蔵音源の収録順",
+      "listingNote": "手元の全編音源を聴き、Royal Collectiveの参加者一覧とepmdさんの聴き取り記録に照らして26曲を収録順に並べました。曲番は当アーカイブで付けています。",
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "T3",
+          "title": "Back",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://store.deliciousvinyl.com/products/t3-mr-fantastic-ep-limited-edition-cassette"
+        },
+        {
+          "number": 2,
+          "artist": "La Fine Équipe & Mattic feat. Astrid Engberg",
+          "title": "Back in the Days",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://www.beatport.com/track/back-in-the-days/6936796"
+        },
+        {
+          "number": 3,
+          "artist": "Great Dane feat. King Henry",
+          "title": "June 2nd",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://greatdanemusic.bandcamp.com/album/great-dane"
+        },
+        {
+          "number": 4,
+          "artist": "14KT feat. MED & KoKane",
+          "title": "West Coast Errol Flynnin' / W.C.E.F.",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://14kt.bandcamp.com/track/w-c-e-f-feat-med-kokane",
+          "entryNote": "同じビートで始まるインストと、MEDとKoKaneが加わる「W.C.E.F.」。後半にラップが入るため、一つの曲番に二つの題を併記しました。"
+        },
+        {
+          "number": 5,
+          "artist": "Doughboy feat. Trizz, Bale & T.F",
+          "title": "No Hook",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://www.qobuz.com/au-en/album/broken-cuffz-vol-2-dough-networkz/z9qzgq6p398ra",
+          "entryNote": "Royal Collectiveの一覧に合わせてDoughboyと表記。配信アルバム『Broken Cuffz, Vol. 2』ではDough Networkz名義です。"
+        },
+        {
+          "number": 6,
+          "artist": "BEAM",
+          "title": "2X2",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://www.youtube.com/watch?v=4yRmTYRSPV0"
+        },
+        {
+          "number": 7,
+          "artist": "Tableek feat. BlakNerd",
+          "title": "About Skillz",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://proceed-sendai.shop-pro.jp/?pid=175531696"
+        },
+        {
+          "number": 8,
+          "artist": "Young RJ feat. Dwele",
+          "title": "Count Back",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://audiomack.com/youngrj313/album/dirty-district-vol-3"
+        },
+        {
+          "number": 9,
+          "artist": "Teeko",
+          "title": "Just Caynt Stop",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://teekomusic.bandcamp.com/album/second-move-the-bishop"
+        },
+        {
+          "number": 10,
+          "artist": "Teeko, Dibiase & Devonwho",
+          "title": "Young Funklords",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html"
+        },
+        {
+          "number": 11,
+          "artist": "Clear Soul Forces",
+          "title": "Chip$",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://clearsoulforces.bandcamp.com/track/chip"
+        },
+        {
+          "number": 12,
+          "artist": "Teeko",
+          "title": "Primetime",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://teekomusic.bandcamp.com/album/first-move-the-knight"
+        },
+        {
+          "number": 13,
+          "artist": "Thelonious Martin feat. Saga",
+          "title": "They Don't Know (Instrumental)",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://coalminerecords.bandcamp.com/album/beats-mines-and-life-an-instrumental-journey"
+        },
+        {
+          "number": 14,
+          "artist": "The Musalini feat. Plinio1786",
+          "title": "NY to LA",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://koramusic.app/release/the-musalini/musalini-season"
+        },
+        {
+          "number": 15,
+          "artist": "Def Dee feat. Bruce Leroy & Keith Murray",
+          "title": "Hit",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://music.amazon.com/tracks/B07LFP2HJ7"
+        },
+        {
+          "number": 16,
+          "artist": "KanKick",
+          "title": "Like",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://officialkankick.bandcamp.com/album/quaker-state-vol-1"
+        },
+        {
+          "number": 17,
+          "artist": "Erykah Badu",
+          "title": "Real Thang (Rashad \"Ringo\" Smith Tumbling Dice Remix)",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://music.apple.com/us/song/1440794572"
+        },
+        {
+          "number": 18,
+          "artist": "Mr. Brady",
+          "title": "Keep On",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://open.spotify.com/album/6HUbQj7oy8PZiiizC1nPaM"
+        },
+        {
+          "number": 19,
+          "artist": "Slum Village feat. J. Isaac & Kurupt",
+          "title": "It'z Your World",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://www.tagtuner.com/music/albums/Slum-Village/Prequel-to-a-Classic/album-v2a596f",
+          "entryNote": "客演者は『Prequel to a Classic』のCD曲目に合わせました。"
+        },
+        {
+          "number": 20,
+          "artist": "Illa J feat. Potatohead People",
+          "title": "Cannonball",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://illa-j.bandcamp.com/track/cannonball-ft-potatohead-people"
+        },
+        {
+          "number": 21,
+          "artist": "1Co.INR",
+          "title": "Plastics",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://linkco.re/RMDZRGHn?lang=ja",
+          "entryNote": "聴き取り記録には「Plastics(#284)」。ここでは配信版の曲名表記に合わせました。"
+        },
+        {
+          "number": 22,
+          "artist": "FKD",
+          "title": "SCND",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://oilworks-store.com/products/fkd-ego-trip-cd"
+        },
+        {
+          "number": 23,
+          "artist": "Suff Daddy feat. JuJu Rogers",
+          "title": "My World",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://suffdaddy.bandcamp.com/album/pompette"
+        },
+        {
+          "number": 24,
+          "artist": "Buddy feat. Kent Jamz",
+          "title": "Hollyhood",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://www.youtube.com/watch?v=CBXgEiKUuhA"
+        },
+        {
+          "number": 25,
+          "artist": "Patrick Paige II feat. ForteBowie",
+          "title": "The Party Song (Do My Dance)",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://audiomack.com/patrickpaigeii/song/the-party-song-do-my-dance"
+        },
+        {
+          "number": 26,
+          "artist": "Potatohead People feat. Illa J & Moka Only",
+          "title": "All Alone",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12587169733.html",
+          "creditUrl": "https://potatoheadpeople.bandcamp.com/track/all-alone-feat-illa-j-moka-only-2"
+        }
+      ],
+      "searchTerms": [
+        "STEPS 1",
+        "ステップス1"
       ]
     },
     "summer-madness-3-71fdb29b": {
@@ -15714,10 +15848,10 @@
         "Swank & King Draft",
         "Vritra"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "sources": [
         {
-          "label": "ameblo.jp ｜ 版・時期の照合",
+          "label": "epmd「maniax キドアイラク」｜ Steps 2 / DJ KIYO",
           "url": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
         }
       ],
@@ -15725,154 +15859,17 @@
         "CD"
       ],
       "label": "Royalty",
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Steps 2 / DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
-        "note": "3番については筆者自身もJ. Robbの音源を見つけられず、暫定と断っています。",
-        "rows": [
-          {
-            "number": 1,
-            "title": "Already Dope",
-            "artist": "Swank & King Draft feat. Reuben Vincent"
-          },
-          {
-            "number": 2,
-            "title": "When The Moving Stops",
-            "artist": "Planet Giza"
-          },
-          {
-            "number": 3,
-            "title": "# Carry Out",
-            "artist": "J. Robb"
-          },
-          {
-            "number": 4,
-            "title": "Let Me Learn",
-            "artist": "Linden Jay & Jonah Christian"
-          },
-          {
-            "number": 5,
-            "title": "Bass Master (Interlude)",
-            "artist": "Elujay & J. Robb"
-          },
-          {
-            "number": 6,
-            "title": "Jello Bounce",
-            "artist": "Monkey Rascal"
-          },
-          {
-            "number": 7,
-            "title": "Coco Mango",
-            "artist": "MF Doom & Damu The Fudgemunk"
-          },
-          {
-            "number": 8,
-            "title": "Been A Min",
-            "artist": "Ras G"
-          },
-          {
-            "number": 9,
-            "title": "Nutshell Pt. 2",
-            "artist": "Phife Dawg feat. Busta Rhymes & Redman"
-          },
-          {
-            "number": 10,
-            "title": "Gangsta Boogie",
-            "artist": "J Dilla feat. Snoop Dogg & Kokane"
-          },
-          {
-            "number": 11,
-            "title": "You Can't Hold The Torch",
-            "artist": "Busta Rhymes feat. Q-Tip"
-          },
-          {
-            "number": 12,
-            "title": "Product Of My Enviroment",
-            "artist": "Nyck Caution feat. Erick The Architect & Kota The Friend"
-          },
-          {
-            "number": 13,
-            "title": "The Mac",
-            "artist": "Oliver The 2nd & Cohen Beats"
-          },
-          {
-            "number": 14,
-            "title": "Born To Do Whateva",
-            "artist": "Amin Payne feat. Tentendo"
-          },
-          {
-            "number": 15,
-            "title": "The Struggle Iz Real",
-            "artist": "Devin Morrison"
-          },
-          {
-            "number": 16,
-            "title": "Do You",
-            "artist": "Slum Village feaat. MC Breed"
-          },
-          {
-            "number": 17,
-            "title": "Therapy",
-            "artist": "Black Josh & Metrodome"
-          },
-          {
-            "number": 18,
-            "title": "THC",
-            "artist": "Green Assassin Dollar"
-          },
-          {
-            "number": 19,
-            "title": "Cloud",
-            "artist": "Seba Kaapstad"
-          },
-          {
-            "number": 20,
-            "title": "Simpson",
-            "artist": "Chanes feat. Guilty Simpson"
-          },
-          {
-            "number": 21,
-            "title": "YF2",
-            "artist": "Marco Polo"
-          },
-          {
-            "number": 22,
-            "title": "Fretless",
-            "artist": "Vritra"
-          },
-          {
-            "number": 23,
-            "title": "King's Blvd 2",
-            "artist": "Nana"
-          },
-          {
-            "number": 24,
-            "title": "Shimmy",
-            "artist": "Amine"
-          },
-          {
-            "number": 25,
-            "title": "Hopprock",
-            "artist": "Madlib"
-          },
-          {
-            "number": 26,
-            "title": "Year One",
-            "artist": "Elaquent"
-          },
-          {
-            "number": 27,
-            "title": "Faded In The Moment",
-            "artist": "Domo Genesis feat. Cam O' bi"
-          }
-        ]
-      },
-      "synopsis": "『STEPS』第2作。公式発表の参加者名と、epmdさんが聴き取った27項目を別々に掲載しています。",
+      "synopsis": "Phife Dawg、J Dilla、Busta Rhymesと続く『STEPS』の第2作。Swank & King DraftからDomo Genesisまで、全27曲を収録順に掲載。",
       "editorNotes": [
         {
-          "title": "曲目の読み方",
-          "text": "3番の「Carry Out」は、記事の筆者も特定に至っていないと書き添えています。",
-          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+          "title": "3曲目の「Carry Out」",
+          "text": "歌っているのはTimbalandとJustin Timberlake。曲目には原曲の名義を採りました。J. Robbの名は5曲目、Elujayとの「Bass Master (Interlude)」にもあります。",
+          "sourceUrl": "https://music.apple.com/us/song/1443162415"
+        },
+        {
+          "title": "「The Struggle Iz Real」の客演",
+          "text": "15曲目は、冒頭で名前を呼ばれたDaz Dillingerが後半でマイクを握るバージョンです。",
+          "sourceUrl": "https://music.apple.com/us/song/1741620184"
         }
       ],
       "review": {
@@ -15906,7 +15903,188 @@
         "updated": "2026-12-17"
       },
       "searchTerms": [
-        "ディラ"
+        "ディラ",
+        "STEPS2",
+        "ステップス2"
+      ],
+      "recordingChecked": true,
+      "trackBasis": "COLLECTION TRACKLIST",
+      "listingHeading": "所蔵音源の収録順",
+      "listingNote": "手元の全編音源を聴き、Royal Collectiveの参加者一覧とepmdさんの聴き取り記録に照らして27曲を収録順に並べました。曲番は当アーカイブで付けています。",
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Swank & King Draft feat. Reuben Vincent",
+          "title": "Already Dope",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 2,
+          "artist": "Planet Giza",
+          "title": "When The Moving Stops",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 3,
+          "artist": "Timbaland feat. Justin Timberlake",
+          "title": "Carry Out",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://music.apple.com/us/song/1443162415",
+          "entryNote": "歌声と歌詞から原曲を確認し、原曲の名義を記載しました。聴き取り記録で候補に挙がったJ. Robbのリミックスかどうかは未確認です。"
+        },
+        {
+          "number": 4,
+          "artist": "Linden Jay & Jonah Christian",
+          "title": "Let Me Learn",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 5,
+          "artist": "Elujay & J. Robb",
+          "title": "Bass Master (Interlude)",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 6,
+          "artist": "Monkey Rascal",
+          "title": "Jello Bounce",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://www.youtube.com/watch?v=3LQujQ6td8g"
+        },
+        {
+          "number": 7,
+          "artist": "MF DOOM",
+          "title": "Coco Mango (Damu the Fudgemunk Remix)",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://damuthefudgemunk.bandcamp.com/album/union-remix-instrumentals",
+          "entryNote": "Damu the Fudgemunkのリミックスには複数の版があります。収録版の細かな違いは確認中です。"
+        },
+        {
+          "number": 8,
+          "artist": "Ras G & The Afrikan Space Program",
+          "title": "Been a Min",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://rasgtheafrikanspaceprogram.bandcamp.com/track/been-a-min"
+        },
+        {
+          "number": 9,
+          "artist": "Phife Dawg feat. Busta Rhymes & Redman",
+          "title": "Nutshell Pt. 2",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 10,
+          "artist": "J Dilla feat. Snoop Dogg & Kokane",
+          "title": "Gangsta Boogie",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 11,
+          "artist": "Busta Rhymes feat. Q-Tip & Chauncey Black",
+          "title": "You Can't Hold the Torch",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://www.youtube.com/watch?v=y00WvMnMHtw"
+        },
+        {
+          "number": 12,
+          "artist": "Nyck Caution feat. Kota the Friend & Erick the Architect",
+          "title": "Product of My Environment",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://www.youtube.com/watch?v=mpeQBVKYeqI"
+        },
+        {
+          "number": 13,
+          "artist": "Oliver The 2nd & Cohen Beats",
+          "title": "The Mac",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 14,
+          "artist": "Amin Payne feat. Tentendo",
+          "title": "Born To Do Whateva",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 15,
+          "artist": "Devin Morrison feat. Daz Dillinger",
+          "title": "The Struggle Iz Real",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://music.apple.com/us/song/1741620184"
+        },
+        {
+          "number": 16,
+          "artist": "Slum Village feat. MC Breed",
+          "title": "Do You",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 17,
+          "artist": "Black Josh & Metrodome",
+          "title": "Therapy",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 18,
+          "artist": "Green Assassin Dollar",
+          "title": "THC",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 19,
+          "artist": "Seba Kaapstad",
+          "title": "Cloud",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://www.mellomusicgroup.com/pages/seba-kaapstad-konke"
+        },
+        {
+          "number": 20,
+          "artist": "Chanes feat. Guilty Simpson",
+          "title": "Simpson",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 21,
+          "artist": "Marco Polo",
+          "title": "YF2",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 22,
+          "artist": "Vritra",
+          "title": "Fretless",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 23,
+          "artist": "Nana",
+          "title": "King's Blvd 2",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 24,
+          "artist": "Aminé",
+          "title": "Shimmy",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 25,
+          "artist": "Madlib",
+          "title": "Hopprock",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 26,
+          "artist": "Elaquent",
+          "title": "Year One",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html"
+        },
+        {
+          "number": 27,
+          "artist": "Domo Genesis feat. Cam O'bi",
+          "title": "Faded in the Moment",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12666591296.html",
+          "creditUrl": "https://www.youtube.com/watch?v=Ckz89r2WV_U"
+        }
       ]
     },
     "summer-madness-4-cc892657": {

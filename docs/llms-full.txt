@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,656件、同じ表記をまとめると3,558項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,709件、同じ表記をまとめると3,611項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -344,7 +344,7 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2025.05.16 ／ MIX CD
 シリーズ　STEPS
 
-STEPSの第3作。J Dilla、Madlib、D’Angelo、Commonなどの名前が公表されている、2025年のミックスCD。
+Cat StevensからJ Dillaへ。2025年の『STEPS』第3作は、DJ KIYOのイントロとスキットを含む全25曲。
 
 WENOD掲載のMIX CD版ジャケット（RYTMC-076）
 
@@ -370,11 +370,11 @@ WENOD掲載のMIX CD版ジャケット（RYTMC-076）
 - 16　Erick Sermon — Chillin' (Featuring Talib Kweli & Whip Montez)
 - 17　De La Soul — Thru Ya City (Featuring D.V. Alias Khrist)
 - 18　Potatohead People — El Himno De La Barbería
-- 19　Jim Sharp — Breakin' My Heart
+- 19　Jim Sharp — Breakin' My Heart (Jim Sharp Edit)
 - 20　D'Angelo — Brown Sugar Remix
-- 21　Emrvld — All You Need Featuring Odim Lu - Emrvld
+- 21　Styles Davis feat. Odim Lu — All You Need
 - 22　Benji. & Spillage Village — Gimme
-- 23　Likeminds, Lyma & Rebiere — Bounce Back
+- 23　Likeminds, LYMA & Rebiere — Bounce Back
 - 24　Sebastian Mikael & Rapsody — Bymyside
 - 25　Blu & Exile — Suga & Buttaz (Featuring Rae Khalil & Ahmad Anwar)
 
@@ -1593,13 +1593,41 @@ THE BOOT CONDUCTOR名義のMIX CD RCMC005。
 DJ KIYO ／ 2021 ／ CD
 シリーズ　STEPS
 
-『STEPS』第2作。公式発表の参加者名と、epmdさんが聴き取った27項目を別々に掲載しています。
+Phife Dawg、J Dilla、Busta Rhymesと続く『STEPS』の第2作。Swank & King DraftからDomo Genesisまで、全27曲を収録順に掲載。
 
 Crate Almanacでは「Steps 02」として掲載のRoyalty盤CDの年。2021年に実物の紹介記録もある。
 
 [音楽評「J Dillaがビートを作らない、真ん中の一曲」](https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 1　Swank & King Draft feat. Reuben Vincent — Already Dope
+- 2　Planet Giza — When The Moving Stops
+- 3　Timbaland feat. Justin Timberlake — Carry Out
+- 4　Linden Jay & Jonah Christian — Let Me Learn
+- 5　Elujay & J. Robb — Bass Master (Interlude)
+- 6　Monkey Rascal — Jello Bounce
+- 7　MF DOOM — Coco Mango (Damu the Fudgemunk Remix)
+- 8　Ras G & The Afrikan Space Program — Been a Min
+- 9　Phife Dawg feat. Busta Rhymes & Redman — Nutshell Pt. 2
+- 10　J Dilla feat. Snoop Dogg & Kokane — Gangsta Boogie
+- 11　Busta Rhymes feat. Q-Tip & Chauncey Black — You Can't Hold the Torch
+- 12　Nyck Caution feat. Kota the Friend & Erick the Architect — Product of My Environment
+- 13　Oliver The 2nd & Cohen Beats — The Mac
+- 14　Amin Payne feat. Tentendo — Born To Do Whateva
+- 15　Devin Morrison feat. Daz Dillinger — The Struggle Iz Real
+- 16　Slum Village feat. MC Breed — Do You
+- 17　Black Josh & Metrodome — Therapy
+- 18　Green Assassin Dollar — THC
+- 19　Seba Kaapstad — Cloud
+- 20　Chanes feat. Guilty Simpson — Simpson
+- 21　Marco Polo — YF2
+- 22　Vritra — Fretless
+- 23　Nana — King's Blvd 2
+- 24　Aminé — Shimmy
+- 25　Madlib — Hopprock
+- 26　Elaquent — Year One
+- 27　Domo Genesis feat. Cam O'bi — Faded in the Moment
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/steps2-f33812a1/#sources)
 
@@ -1906,13 +1934,40 @@ Crate AlmanacのRoyalty盤CDの年。所蔵記録とも一致。発売月日は�
 DJ KIYO ／ 2020 ／ CD・配信
 シリーズ　STEPS
 
-2020年の『STEPS』。Royal Collectiveの参加者一覧と、T3からPotatohead Peopleまで26項目を挙げたepmdさんの曲目記録を照合しました。
+T3の「Back」に続いて「Back in the Days」。Slum Village、Illa J、Potatohead Peopleをたどる、2020年のシリーズ第1作。全26曲。
 
 Royal Collective掲載のCD版 RCMC001。
 
 [音楽評「一曲目のT3を、二十曲目で振り返る」](https://djnaoyaman.github.io/djkiyo/mixes/steps-979cfabc/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 1　T3 — Back
+- 2　La Fine Équipe & Mattic feat. Astrid Engberg — Back in the Days
+- 3　Great Dane feat. King Henry — June 2nd
+- 4　14KT feat. MED & KoKane — West Coast Errol Flynnin' / W.C.E.F.
+- 5　Doughboy feat. Trizz, Bale & T.F — No Hook
+- 6　BEAM — 2X2
+- 7　Tableek feat. BlakNerd — About Skillz
+- 8　Young RJ feat. Dwele — Count Back
+- 9　Teeko — Just Caynt Stop
+- 10　Teeko, Dibiase & Devonwho — Young Funklords
+- 11　Clear Soul Forces — Chip$
+- 12　Teeko — Primetime
+- 13　Thelonious Martin feat. Saga — They Don't Know (Instrumental)
+- 14　The Musalini feat. Plinio1786 — NY to LA
+- 15　Def Dee feat. Bruce Leroy & Keith Murray — Hit
+- 16　KanKick — Like
+- 17　Erykah Badu — Real Thang (Rashad "Ringo" Smith Tumbling Dice Remix)
+- 18　Mr. Brady — Keep On
+- 19　Slum Village feat. J. Isaac & Kurupt — It'z Your World
+- 20　Illa J feat. Potatohead People — Cannonball
+- 21　1Co.INR — Plastics
+- 22　FKD — SCND
+- 23　Suff Daddy feat. JuJu Rogers — My World
+- 24　Buddy feat. Kent Jamz — Hollyhood
+- 25　Patrick Paige II feat. ForteBowie — The Party Song (Do My Dance)
+- 26　Potatohead People feat. Illa J & Moka Only — All Alone
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/steps-979cfabc/#sources)
 

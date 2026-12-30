@@ -180,3 +180,8 @@
 ## 2026-12-31　分割済み7作品と曲目を照合
 - Towa Tei Megamix は15曲を listeningList に収録。Inspiration Box のA面3〜4曲目は所蔵音源からの推定順。B面のブレンドは2曲を1枠のまま併記。Give Me A Break、Primitivism、Conception は旧資料の表記を残し、各原盤と照合して corrections で補正。Blend Source は両面の20曲と5つのブレンドを確認。
 - SUBSTREAM はカセット背面の25項目と再発2CDのレーベル掲載26項目を別々に維持。recordingExtras に所蔵録音または実盤資料の補足を置く。after は同じ面の元データの通し番号で、0 は先頭。後続の曲番・アンカーを動かさず「＋」を表示する。各版で末尾のBahamadiaは推定、Wayne Live直後の未確認曲は検索と構造化データに含めない。全作品とも曲ごとの時刻・長さや音源は追加しない。
+
+## 2026-12-31　STEPS 全3作
+
+- STEPS と STEPS 2 は全編音源と既存の聴き取り記録を突き合わせ、26曲と27曲を listeningList に掲載。版を特定しきれない場合は entryNote に記載。
+- STEPS 3 は既存の25枠と曲番を維持。CDの曲目と公式の名義を参照して corrections で補正。3作とも曲ごとの時刻・長さは非掲載。収録曲索引では全78枠から各曲へ移動できることを確認する。

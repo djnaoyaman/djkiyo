@@ -11548,7 +11548,7 @@
       "listenLog": {
         "label": "epmd「maniax キドアイラク」｜ TSUC (2020), TSUC x Loose Qp (2012) / DJ KIYO",
         "source": "https://ameblo.jp/kmdepmd/entry-12593525081.html",
-        "note": "",
+        "note": "下のトラックリストは、当アーカイブで別途、所蔵音源や原盤と照合した結果です。両方に載っている曲もあります。",
         "rows": [
           {
             "number": 4,
@@ -11583,35 +11583,303 @@
           "url": "https://ameblo.jp/kmdepmd/entry-12593525081.html"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "review": {
-        "headline": "Planet Asiaにもう一度会うには",
-        "text": "一度目は曲名を頼りに、二度目は名前の載り方を頼りに。\n\nPlanet Asia目当てで聴くと、所蔵リストの六番に「Doin’ What We Do」。十六番でMadlibと「Masonic Vocals」。その先に、もう一枚レコードを買いたくなる仕掛けがあった。\n\n十七番のMED「Classic」に客演しているのはTalib Kweliです。で、MEDのアルバム『Classic』を曲順通りに聴くと、表題曲から三曲先の「Roll Out」で、Kuruptと一緒にPlanet Asiaがまた出てくる。\n\nミックスのほうで「Classic」の次に抜擢されたのは、Madlibの「Episode VIII」。十六番の二人が、片方はアルバムの中に、片方はKIYOの次の一曲に分かれて行く。こうなるとシングル一枚で済ますのが惜しいです。",
+        "headline": "二曲目の点呼",
+        "text": "いま誰の声だったっけ、と盤をひっくり返してみても、こういうときにかぎって曲目が書いてない。ところが、この一枚にはたいへん親切な人がいる。\n\n二曲目、Strong Arm Steadyの「All the Brothers」。出だしで、Talib Kweli、Planet Asia、KRS-One、Chace Infiniteと、ちゃんと名前を読み上げてくれる。ここで全員を覚える必要はありません。Planet Asiaだけ、ちょっと耳に留めておいてください。\n\n六曲目の「Doin’ What We Do」で、もうその人が出てくる。今度はひとり。十六曲目、Madlibのビートに乗った「Masonic Vocals」で三度目のお目見え。そこで、ああ、そういえばもうひとりいたなと思い出す頃、次のMED「Classic」にTalib Kweliがいる。\n\nこのあとが好きだ。さっきまで随分な人数がいたのに、Madlibの「Episode VIII」で、ぷつんと人の気配が薄くなる。短い管の音が何度か跳ねて、すぐBluがぼそぼそと「Amnesia」を始める。声の小さい人の話を聞くとき、こっちから少し身を乗り出すでしょう。あの具合で、いつのまにか音量をひと目盛り上げている。",
         "related": [
           "true-school-underground-contemporary-mix-vol-2-609ebdac",
           "madlib-trademarksound-series-vol-1-2fa83e59"
         ],
         "sources": [
           {
-            "label": "Stones Throw ｜ MED『Classic』の曲順と「Roll Out」の客演",
-            "url": "https://www.stonesthrow.com/store/classic/"
+            "url": "https://mothermoonmusic.com/?pid=150181225",
+            "label": "マザー・ムーン・ミュージック ｜ 再発盤の参加名義とジャケット"
           },
           {
-            "label": "epmd「maniax キドアイラク」｜ 『TSUC』2012年盤と再発盤の記録",
-            "url": "https://ameblo.jp/kmdepmd/entry-12593525081.html"
+            "url": "https://refinedhype.com/hyped/entry/strong-arm-steady-arms-hammers",
+            "label": "Strong Arm Steady ｜ 『Arms & Hammers』の客演"
           },
           {
-            "label": "Royal Collective ｜ 『TRUE SCHOOL UNDERGROUND CONTEMPORARY』再発CD",
-            "url": "https://royalcollective.stores.jp/items/5ea6c2b7cee9ea19d6140163"
+            "url": "https://www.stonesthrow.com/news/med-classic-talib-kweli-official-video/",
+            "label": "Stones Throw ｜ MED「Classic」"
+          },
+          {
+            "url": "https://blu-lp.bandcamp.com/track/amnesia",
+            "label": "Blu ｜ 「Amnesia」"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
       },
       "searchTerms": [
         "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1",
         "プラネット・エイジア"
       ],
-      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.1"
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.1",
+      "artistRoster": [
+        "Twit One",
+        "Strong Arm Steady",
+        "Apollo Brown & Hassaan Mackey",
+        "Co$$",
+        "Fresh Daily",
+        "Planet Asia",
+        "Sir Michael Rocks",
+        "Illa J",
+        "Pac Div",
+        "Busta Rhymes",
+        "Copywrite",
+        "Kool Keith",
+        "Consequence",
+        "Slum Village",
+        "Planet Asia & Madlib",
+        "MED",
+        "Madlib",
+        "Blu",
+        "Von Pea",
+        "Mos Def",
+        "Tabi Bonney"
+      ],
+      "synopsis": "Twit Oneから始まる全22曲。Strong Arm Steadyの曲で紹介された面々が、ずいぶんあとになって、ひとりずつマイクの前に戻ってくる。ジャケットはLOOSE QP。",
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵音源の曲順です。未特定の曲は名義を「Unknown Artist or Original Edit」とし、曲名には「Unknown」に続けて2桁の曲番を付けています。",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.1」。曲単位のエントリ22件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "曲目の見方",
+          "text": "曲名とアーティストは、所蔵音源を原盤や曲目資料と照らし合わせて確認しました。各曲の詳細から、照合に使った資料を開けます。未特定の曲に付けた仮の名義は、DJ KIYOによるエディットと断定するものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Twit One",
+          "title": "Creature From Another Time",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.hhv.de/records/artikel/twit-one-steppingstones-1222222"
+          ],
+          "entryNote": "『Steppingstones』B4。原盤には Original Mix の表記なし。"
+        },
+        {
+          "number": 2,
+          "artist": "Strong Arm Steady",
+          "title": "All the Brothers (feat. Chace Infinite, Talib Kweli, KRS-One & Planet Asia)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://refinedhype.com/hyped/entry/strong-arm-steady-arms-hammers"
+          ],
+          "entryNote": "『Arms & Hammers』6曲目。the の脱字を修正し、客演4名を補った。"
+        },
+        {
+          "number": 3,
+          "artist": "Apollo Brown & Hassaan Mackey",
+          "title": "Something",
+          "searchEligible": true,
+          "creditSources": [
+            "https://apollobrown360.bandcamp.com/track/something"
+          ],
+          "entryNote": "『Daily Bread』の公式配信に合わせて名義順を修正。"
+        },
+        {
+          "number": 4,
+          "artist": "Co$$",
+          "title": "Dooo (feat. Sene, Boog Brown, Blame One & Fonz-E Mak)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/tracks/B0BRVXJM7R"
+          ],
+          "entryNote": "当時の名義はCo$$。客演名は再配信時の『Instrument of Emotion』を参照。曲順の聴き取り資料と所蔵音源による同定。"
+        },
+        {
+          "number": 5,
+          "artist": "Fresh Daily",
+          "title": "Fresh is G O N E",
+          "searchEligible": true,
+          "creditSources": [
+            "https://freshdaily.bandcamp.com/track/fresh-is-g-o-n-e",
+            "https://mothermoonmusic.com/?pid=150181225"
+          ],
+          "entryNote": "『The Quiet Life』収録。本人配信の最初のヴァースと照合。"
+        },
+        {
+          "number": 6,
+          "artist": "Planet Asia",
+          "title": "Doin' What We Do",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/333795016"
+          ],
+          "entryNote": "2002年の『Still In Training』収録。"
+        },
+        {
+          "number": 7,
+          "artist": "Sir Michael Rocks",
+          "title": "I See",
+          "searchEligible": true,
+          "creditSources": [
+            "https://mixtapemonkey.com/271/sir-michael-rocks-the-rocks-report",
+            "https://mothermoonmusic.com/?pid=150181225"
+          ],
+          "entryNote": "2011年の『The Rocks Report』21曲目。再発盤の作品紹介にもSir Michael Rocksの名がある。"
+        },
+        {
+          "number": 8,
+          "artist": "Illa J",
+          "title": "R U Listenin'? (feat. Guilty Simpson)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://store.deliciousvinyl.com/products/illa-j-yancey-boys-lp-produced-by-j-dilla"
+          ],
+          "entryNote": "『Yancey Boys』3曲目。Delicious Vinylの表記に合わせた。"
+        },
+        {
+          "number": 9,
+          "artist": "Pac Div",
+          "title": "High Five",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/1614546407"
+          ],
+          "entryNote": "『The Div』収録。声と音源認識の結果も一致。"
+        },
+        {
+          "number": 10,
+          "artist": "Busta Rhymes",
+          "title": "Show Me What You Got",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/357780252"
+          ],
+          "entryNote": "2000年の『Anarchy』収録。"
+        },
+        {
+          "number": 11,
+          "artist": "Copywrite",
+          "title": "That's a Wrap (feat. King.Dom)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://audiomack.com/tastemakerzmusick/album/cruise-control-mixtape-v1"
+          ],
+          "entryNote": "『Cruise Control Mixtape』でKing.Domの客演を確認。"
+        },
+        {
+          "number": 12,
+          "artist": "Kool Keith",
+          "title": "Supa Supreme (Marley Marl Remix)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/albums/B004Q8HMSK"
+          ],
+          "entryNote": "『The Legend of Tashan Dorrsett』3曲目。リミックスはMarley Marl。"
+        },
+        {
+          "number": 13,
+          "artist": "Consequence",
+          "title": "Man Purses",
+          "searchEligible": true,
+          "creditSources": [
+            "https://hypebeast.com/2010/10/consequence-man-purses-produced-by-j-dilla",
+            "https://mothermoonmusic.com/?pid=150181225"
+          ],
+          "entryNote": "J Dilla制作。ラップの歌詞を確認し、ビート名からConsequenceの楽曲名に修正。"
+        },
+        {
+          "number": 14,
+          "artist": "Slum Village",
+          "title": "Keep It On (This Beat)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://soundsoftheuniverse.com/sjr/product/slum-village-fan-tas-tic-volume-1-2xlp-bonus-unreleased-7"
+          ],
+          "entryNote": "『Fan-Tas-Tic Vol. 1』2曲目。同盤に別のリミックスもある。"
+        },
+        {
+          "number": 15,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown15",
+          "searchEligible": false
+        },
+        {
+          "number": 16,
+          "artist": "Planet Asia & Madlib",
+          "title": "Masonic Vocals",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.hhv-mag.com/news/planet-asia-madlib-stones-throw-verschenkt-kostenlose-ep/",
+            "https://planetasiamedallions.bandcamp.com/album/cracks-in-the-vinyl"
+          ],
+          "entryNote": "『Cracks in the Vinyl』3曲目。当時の共同名義を採用。Madlibが全曲を制作。"
+        },
+        {
+          "number": 17,
+          "artist": "MED",
+          "title": "Classic (feat. Talib Kweli)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.stonesthrow.com/news/med-classic-talib-kweli-official-video/"
+          ],
+          "entryNote": "Stones Throwの公式映像でTalib Kweliの客演を確認。"
+        },
+        {
+          "number": 18,
+          "artist": "Madlib",
+          "title": "Episode VIII",
+          "searchEligible": true,
+          "creditSources": [
+            "https://madlib.bandcamp.com/album/madlib-medicine-show-5-the-history-of-the-loop-digga-1990-2000"
+          ],
+          "entryNote": "『Madlib Medicine Show #5』8曲目。ここでは短い間奏として登場。"
+        },
+        {
+          "number": 19,
+          "artist": "Blu",
+          "title": "Amnesia",
+          "searchEligible": true,
+          "creditSources": [
+            "https://blu-lp.bandcamp.com/track/amnesia"
+          ],
+          "entryNote": "『Her Favorite Colo(u)r』2曲目。シングルには複数の版がある。"
+        },
+        {
+          "number": 20,
+          "artist": "Von Pea",
+          "title": "Somethin To Do",
+          "searchEligible": true,
+          "creditSources": [
+            "https://vonpea.bandcamp.com/album/so-motivational-the-most-skullduggery-of-mixtapes",
+            "https://hiphopwired.com/45094/von-pea-of-tanya-morgan-somethin-2-do/"
+          ],
+          "entryNote": "『So Motivational』6曲目。本人の表記ではSomethinの末尾に記号なし。"
+        },
+        {
+          "number": 21,
+          "artist": "Mos Def",
+          "title": "Pretty Dancer",
+          "searchEligible": true,
+          "creditSources": [
+            "https://rhymesayers.com/products/yasiin-bey-the-ecstatic-cd"
+          ],
+          "entryNote": "『The Ecstatic』11曲目。発表時のMos Def名義を採用。"
+        },
+        {
+          "number": 22,
+          "artist": "Tabi Bonney",
+          "title": "On Jupiter (feat. Itadi Bonney)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/tracks/B00LBUWZQ0"
+          ],
+          "entryNote": "『The Summer Years』1曲目。Itadi Bonneyの客演を確認。"
+        }
+      ]
     },
     "true-school-underground-contemporary-mix-vol-2-609ebdac": {
       "corrections": [
@@ -11630,7 +11898,7 @@
       "listenLog": {
         "label": "epmd「maniax キドアイラク」｜ TSUC Mix 2 DJ KIYO X MODAN",
         "source": "https://ameblo.jp/kmdepmd/entry-12672352474.html",
-        "note": "",
+        "note": "下のトラックリストは、当アーカイブで別途、所蔵音源や原盤と照合した結果です。両方に載っている曲もあります。",
         "rows": [
           {
             "number": 4,
@@ -11685,33 +11953,283 @@
           "url": "https://ameblo.jp/kmdepmd/entry-12672352474.html"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "review": {
-        "headline": "十九番と、空欄の二十番",
-        "text": "空欄がひとつあると、埋まっている十九番のことまで気になってくる。\n\n十九番のMED「Push」のあとに、鉛筆で小さく「Can’t Hold On」と書いておきたい。『TRUE SCHOOL』の第二集を聴いたepmdさんが、二十番に挙げている曲です。\n\nこの二曲、MEDのデビュー盤『Push Comes to Shove』で隣同士なのだ。四曲目が「Can’t Hold On」、五曲目がJ Dillaを迎えた「Push」。仮にメモの通りだとすると、アルバムで隣り合った二曲をわざわざ逆からかけたことになる。\n\nしかも、このミックスのイントロが済んで真っ先に出てくるのもMED。そっちはGuilty Simpsonと組んだ「Ain’t Bragging」。二人がかりで始まったところへ、ずいぶん経ってからJ Dillaを連れて戻ってくる。さて、もう一曲分、MEDに出番はあるか。",
+        "headline": "五曲目、四曲目の順でお願いします",
+        "text": "レコードを一枚買ったら、隣り合った二曲がどっちもよかった。これはもう大変うれしい。困るのは、二曲とも次のミックスに入れたくなった場合である。\n\n十九曲目の「Push」と二十曲目の「Can’t Hold On」。どちらもMED。『Push Comes to Shove』を棚から出すと、こっちは四曲目が「Can’t Hold On」で、五曲目が「Push」。KIYOは律儀に二曲ともかけたうえで、順番をひっくり返している。\n\nちょっと戻して「Push」のおしまいを聴いてみる。何を訊かれても、返事はやたら威勢のいいひと言。そこへ「True School」と声がかかって、今度は高いピアノが、カン、カン、と同じところを叩きだす。さっきまで人間が返事をしていたところを、ピアノが引き受けたように聞こえる。\n\nそういえば、五曲目の「Classic」で声を刻んでいたCirca 94 Beatsも、十曲目の「Check the Uhh」でまた、しつこいくらいに声を刻んでいる。二度目はずいぶん可笑しい。先にこっちが、次のひと言を言いたくなるからだ。",
         "related": [
           "true-school-underground-contemporary-mix-vol-1-18491b4c"
         ],
         "sources": [
           {
-            "label": "Stones Throw ｜ MED『Push Comes to Shove』原盤の4、5曲目と客演",
-            "url": "https://www.stonesthrow.com/store/push-comes-to-shove/"
+            "url": "https://www.wenod.com/?pid=41214629",
+            "label": "WENOD ｜ 沖縄のBELYNIと第2作の発売時資料"
           },
           {
-            "label": "epmd「maniax キドアイラク」｜ 第二集の20番を含む聴き取りメモ",
-            "url": "https://ameblo.jp/kmdepmd/entry-12672352474.html"
+            "url": "https://www.stonesthrow.com/store/push-comes-to-shove/",
+            "label": "Stones Throw ｜ MED『Push Comes to Shove』の曲順"
           },
           {
-            "label": "ディスクユニオン ｜ 第二集の作品情報",
-            "url": "https://diskunion.net/detail/1001751723"
+            "url": "https://circa94beats.bandcamp.com/track/classic",
+            "label": "Circa 94 Beats ｜ 「Classic」"
+          },
+          {
+            "url": "https://circa94beats.bandcamp.com/track/check-the-uhh",
+            "label": "Circa 94 Beats ｜ 「Check the Uhh」"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
       },
       "searchTerms": [
         "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.2"
       ],
-      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.2"
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.2",
+      "artistRoster": [
+        "MED",
+        "Theory Hazit",
+        "YC The Cynic",
+        "Circa 94 Beats",
+        "Nametag",
+        "The Cool Kids",
+        "Smoke DZA",
+        "J Dilla",
+        "Slum Village",
+        "Ras G & The Alkebulan Space Program",
+        "Wildchild",
+        "A.G.",
+        "@Peace",
+        "Naledge",
+        "Kali Wild",
+        "Ta'Raach"
+      ],
+      "synopsis": "DJ KIYOとMODANの第2作。Circa 94 Beatsが二度、MEDはイントロ明けと終盤に登場する。沖縄のBELYNIが支えたシリーズの全21トラック。",
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵音源の曲順です。未特定の曲は名義を「Unknown Artist or Original Edit」とし、曲名には「Unknown」に続けて2桁の曲番を付けています。1曲目の「Intro」は収録曲索引に含めていません。",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.2」。曲単位のエントリ21件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "曲目の見方",
+          "text": "曲名とアーティストは、所蔵音源を原盤や曲目資料と照らし合わせて確認しました。各曲の詳細から、照合に使った資料を開けます。未特定の曲に付けた仮の名義は、DJ KIYOによるエディットと断定するものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "DJ KIYO",
+          "title": "Intro",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.wenod.com/?pid=41214629"
+          ],
+          "entryNote": "「True School」と呼びかける声をつないだイントロ。所蔵盤の曲名を採用。"
+        },
+        {
+          "number": 2,
+          "artist": "MED",
+          "title": "Ain't Bragging (feat. Guilty Simpson)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/albums/B01LQCQ446"
+          ],
+          "entryNote": "『Bang Ya Head 3』収録。Guilty Simpsonが客演。"
+        },
+        {
+          "number": 3,
+          "artist": "Theory Hazit",
+          "title": "Ol Derty Hazit (Thr3e) (feat. DJ Flip Flop)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/1436525425"
+          ],
+          "entryNote": "『Thr3e』の配信表記は Ol。DJ Flip Flopの客演を確認。"
+        },
+        {
+          "number": 4,
+          "artist": "YC The Cynic",
+          "title": "More and More (feat. Soul Khan, Von Pea & Sene)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://hiphopdependency.com/2011/10/17/yc-the-cynic-more-and-more-ft-soul-khan-von-pea-and-sene-video/"
+          ],
+          "entryNote": "2011年の『Fall FWD』収録。映像紹介で客演3名を確認。"
+        },
+        {
+          "number": 5,
+          "artist": "Circa 94 Beats",
+          "title": "Classic",
+          "searchEligible": true,
+          "creditSources": [
+            "https://circa94beats.bandcamp.com/track/classic"
+          ],
+          "entryNote": "『An Ode to A Tribe Called Quest』8曲目。声のサンプルとベースが本人配信の音源と一致。"
+        },
+        {
+          "number": 6,
+          "artist": "Nametag",
+          "title": "The Product",
+          "searchEligible": true,
+          "creditSources": [
+            "https://nametag.bandcamp.com/track/the-product"
+          ],
+          "entryNote": "『The Soul System EP』4曲目。当時の名義はNametag。現在の配信名義はNametag Alexander。"
+        },
+        {
+          "number": 7,
+          "artist": "The Cool Kids",
+          "title": "Delivery Man",
+          "searchEligible": true,
+          "creditSources": [
+            "https://radiomilwaukee.wordpress.com/2008/09/16/video-the-cool-kids-delivery-man/"
+          ],
+          "entryNote": "2008年のGreen Label Sound配信シングル。"
+        },
+        {
+          "number": 8,
+          "artist": "Smoke DZA",
+          "title": "Marley's Garden",
+          "searchEligible": true,
+          "creditSources": [
+            "https://allhiphop.com/music/smoke-dza-bga-marleys-garden/"
+          ],
+          "entryNote": "2012年2月の公開記事では所有格の記号あり。MeLo-Xが制作。"
+        },
+        {
+          "number": 9,
+          "artist": "J Dilla",
+          "title": "Make 'Em NV",
+          "searchEligible": true,
+          "creditSources": [
+            "https://dilla.bandcamp.com/track/makeem-nv",
+            "https://music.apple.com/us/song/1373941415"
+          ],
+          "entryNote": "『Ruff Draft』収録。J Dillaの名義を原盤に合わせた。"
+        },
+        {
+          "number": 10,
+          "artist": "Circa 94 Beats",
+          "title": "Check the Uhh",
+          "searchEligible": true,
+          "creditSources": [
+            "https://circa94beats.bandcamp.com/track/check-the-uhh"
+          ],
+          "entryNote": "『An Ode to A Tribe Called Quest』15曲目。反復する声と終盤のCirca 94の音声で確認。"
+        },
+        {
+          "number": 11,
+          "artist": "Slum Village",
+          "title": "Hold Tight (Remix) (feat. Q-Tip)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://mothermoonmusic.com/?pid=22314572"
+          ],
+          "entryNote": "2010年の『Fantastic Volume 2.10 EP』A3。Q-Tipの客演を確認。"
+        },
+        {
+          "number": 12,
+          "artist": "Ras G & The Alkebulan Space Program",
+          "title": "Stick Em Up",
+          "searchEligible": true,
+          "creditSources": [
+            "https://musicbrainz.org/release/b8355eaa-031d-4cc2-ba0f-cab1baad8057"
+          ],
+          "entryNote": "『Space Base Is the Place』2曲目。ビートに差し込まれる短い声にも曲名が聞こえる。"
+        },
+        {
+          "number": 13,
+          "artist": "Wildchild",
+          "title": "Feel It (feat. MED)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.stonesthrow.com/store/secondary-protocol/"
+          ],
+          "entryNote": "『Secondary Protocol』のボーナス曲。Stones Throwは客演をMEDと表記。"
+        },
+        {
+          "number": 14,
+          "artist": "A.G.",
+          "title": "Who Dat?",
+          "searchEligible": true,
+          "creditSources": [
+            "https://lookrecords.bandcamp.com/album/get-dirty-radio"
+          ],
+          "entryNote": "Look Records『Get Dirty Radio』16曲目。DJ Designが制作。"
+        },
+        {
+          "number": 15,
+          "artist": "@Peace",
+          "title": "Nobody (feat. Lucky Lance)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.in/tracks/B0DKBS5DZQ"
+          ],
+          "entryNote": "2011年の『@Peace』収録。客演名義はLucky Lance。"
+        },
+        {
+          "number": 16,
+          "artist": "Naledge",
+          "title": "Cool Relax (feat. Jay Electronica)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/album/cool-relax-featuring-jay-electronica/317405967?i=317406016"
+          ],
+          "entryNote": "『Chicago Picasso』収録。掛け合いと、Naledge、Jay Electronicaの両方のヴァースから確認。"
+        },
+        {
+          "number": 17,
+          "artist": "Kali Wild",
+          "title": "Kali Wow",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.hhv.de/records/artikel/v-a-superrappin-2-9936"
+          ],
+          "entryNote": "『Superrappin 2』収録。ミックスで聴けるのはラップの入ったほう。"
+        },
+        {
+          "number": 18,
+          "artist": "Ta'Raach",
+          "title": "Super Chocolate",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.qobuz.com/us-en/album/shaman-work-presents-the-family-files-vol-2-various-artists/yrhxhubfwhpuc",
+            "https://www.wook.pt/en/musica/shaman-work-presents-the-family-files-vol-2-cd-various/31263949"
+          ],
+          "entryNote": "『Shaman Work Presents: The Family Files Vol. 2』収録。曲順の聴き取り資料と配信クレジットを参照。"
+        },
+        {
+          "number": 19,
+          "artist": "MED",
+          "title": "Push (feat. J Dilla)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.stonesthrow.com/store/push-comes-to-shove/"
+          ],
+          "entryNote": "『Push Comes to Shove』のStones Throw公式曲目にJ Dillaの客演表記あり。"
+        },
+        {
+          "number": 20,
+          "artist": "MED",
+          "title": "Can't Hold On",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.stonesthrow.com/store/push-comes-to-shove/"
+          ],
+          "entryNote": "『Push Comes to Shove』で「Push」の直前に収録。"
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false
+        }
+      ]
     },
     "year-of-the-dragon-1fb9efe0": {
       "official": [
@@ -27424,7 +27942,7 @@
       ]
     },
     "true-school-underground-contemporary-mix-vol-3-87a28efc": {
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "corrections": [
         {
           "number": 4,
@@ -27443,7 +27961,7 @@
       "listenLog": {
         "label": "epmd「maniax キドアイラク」｜ TSUC Mix 3 DJ KIYO X DAM",
         "source": "https://ameblo.jp/kmdepmd/entry-12672353025.html",
-        "note": "",
+        "note": "下のトラックリストは、当アーカイブで別途、所蔵音源や原盤と照合した結果です。両方に載っている曲もあります。21曲目は当アーカイブで声と歌詞を照合し、上記の記事とは異なるWillie the Kidの名義を採りました。",
         "rows": [
           {
             "number": 2,
@@ -27479,31 +27997,286 @@
         }
       ],
       "review": {
-        "headline": "おしまいの一曲で、B面が始まる",
-        "text": "こちらはもう帰り支度をしているのに、向こうではちょうどB面が始まる。\n\nラストまで来て針を上げたくない人に、いい続きがある。\n\n所蔵リストの22曲目は、The Wooden Glassの「In The Rain」。The Dramaticsの歌を取り上げたBilly Wootenのバンドは四人。ヴィブラフォン、オルガン、ギター、ドラム。あのコーラスを覚えている人なら、どの楽器に誰の声を割り振るか、ちょっと考えてみてほしい。\n\n彼らがインディアナポリスの小さなクラブで録音したライヴ盤を裏返すと、B面の頭がこの曲だ。針を置いてそのままにしておけば「Day Dreaming」、そして「Love Is Here」まで行ける。\n\nApollo Brownで始まり、Joey Bada$$の「Waves」も入った2012年の『CONTEMPORARY』。その最後の一曲から、ちょうど四十年前のクラブへ。まだレコードの片面まるごと、これからです。ミックスの続きを自分でかけるなら、こういう夜がいい。",
+        "headline": "三曲目の次を聴くのに、三枚かかった",
+        "text": "三曲目のスネアが、やけにいい音で鳴る。パシッ、と乾いた音のあとに、紙を一枚破いたような音がくっついている。\n\nそのうち、うしろで揺れていたギターがすっかり引っ込んで、鍵盤がぽつぽつ鳴り始める。もう四曲目、Jet Lifeの「Paper Habits」だ。さっきのスネアだけが、顔色ひとつ変えずにまだそこにいる。こういうところは、頭出しが便利になったぶん、かえって聴きそこねる。\n\n十曲目、MF DOOMの「Camphor」はギターがひと回りするたび、ちょっとつまずく。十三曲目のSuhovは、つんのめるドラムの上を、笛のような高い音がすいすい渡っていく。十五曲目のJansport Jでは、女声の「ああ」というところだけで、ずいぶん長く引っ張られる。ラップがお休みになるたび、聴くほうはなかなか忙しい。\n\nさて、最後に出てくるPlanet Asiaの「Street Clothes」。Madlibのビートにこの声、どこかで会った。『Cracks in the Vinyl』の曲目を見て笑ってしまった。三曲目が「Masonic Vocals」、四曲目が「Street Clothes」。その三曲目をKIYOがかけたのは、第一集の十六番だった。\n\nずいぶん遠くまで来たつもりで、針はひとつ隣の溝に降りた。",
         "related": [
-          "healing-basics-4-5-9bb00519"
+          "true-school-underground-contemporary-mix-vol-1-18491b4c",
+          "true-school-underground-contemporary-mix-vol-2-609ebdac"
         ],
         "sources": [
           {
-            "label": "P-VINE ｜ Billy Wootenのライヴ録音と四人の編成",
-            "url": "https://p-vine.jp/music/plp-7157"
+            "url": "https://mfdoom.bandcamp.com/track/camphor-2",
+            "label": "MF DOOM ｜ 「Camphor」"
           },
           {
-            "label": "マンハッタンレコード ｜ 『LIVE』のA面とB面の曲順",
-            "url": "https://manhattanrecords.jp/LIVE/product/0/2000001183847/?cat=&swrd="
+            "url": "https://suhov.bandcamp.com/track/do2-ami-ami-az-suhov-instrumental",
+            "label": "Suhov ｜ 『Instrumentals vol.01』"
           },
           {
-            "label": "Turntable Lab ｜ The Dramaticsのカヴァーを収めた七インチ",
-            "url": "https://www.turntablelab.com/products/the-wooden-glass-featuring-billly-wooten-in-the-rain-day-dreaming-vinyl-7"
+            "url": "https://potholesmusic.bandcamp.com/track/love-be-loved",
+            "label": "Potholes Music ｜ Jansport J「Love & Be Loved」"
+          },
+          {
+            "url": "https://planetasiamedallions.bandcamp.com/album/cracks-in-the-vinyl",
+            "label": "Planet Asia ｜ 『Cracks in the Vinyl』の曲順と制作"
+          },
+          {
+            "url": "https://ambrosiaforheads.com/2012/04/planet-asia-street-clothes-video/",
+            "label": "Ambrosia For Heads ｜ 2012年の「Street Clothes」"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
       },
       "searchTerms": [
         "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.3"
       ],
-      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.3"
+      "title": "TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.3",
+      "artistRoster": [
+        "Apollo Brown & O.C.",
+        "Varsity Squad, Beedie & Jon Quest",
+        "Jet Life",
+        "The Doppelgangaz",
+        "Common",
+        "Strong Arm Steady & Statik Selektah",
+        "MF DOOM",
+        "Big Remo",
+        "Suhov",
+        "Mello Music Group",
+        "Jansport J",
+        "Joey Bada$$",
+        "Oddisee",
+        "Q-Tip",
+        "Fashawn",
+        "Willie the Kid",
+        "Planet Asia & Madlib"
+      ],
+      "synopsis": "DJ KIYOとDAMの第3作。MF DOOM「Camphor」、Suhov、Jansport Jと、ラップの合間に置かれたインストを辿る。最後はPlanet AsiaとMadlibの「Street Clothes」。全22曲。",
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵音源の曲順です。未特定の曲は名義を「Unknown Artist or Original Edit」とし、曲名には「Unknown」に続けて2桁の曲番を付けています。",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX VOL.3」。曲単位のエントリ22件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "曲目の見方",
+          "text": "曲名とアーティストは、所蔵音源を原盤や曲目資料と照らし合わせて確認しました。各曲の詳細から、照合に使った資料を開けます。未特定の曲に付けた仮の名義は、DJ KIYOによるエディットと断定するものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Apollo Brown & O.C.",
+          "title": "Anotha One",
+          "searchEligible": true,
+          "creditSources": [
+            "https://apollobrown360.bandcamp.com/track/anotha-one"
+          ],
+          "entryNote": "『Trophies』の連名に合わせてO.C.を補記。ラップとサビの歌詞が一致。"
+        },
+        {
+          "number": 2,
+          "artist": "Varsity Squad, Beedie & Jon Quest",
+          "title": "Balance (Bonus Track)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/albums/B07NS6W126"
+          ],
+          "entryNote": "『New School Boom Bap』のボーナス曲。ラップでグループ名、サビで曲名を確認。"
+        },
+        {
+          "number": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false,
+          "creditSources": [
+            "https://music.apple.com/us/song/if-theres-a-will-theres-a-way/1100393161",
+            "https://soul-sides.com/2007/10/pete-rock-vs-kanye-west-who-flipped-it-better.html"
+          ],
+          "entryNote": "旧記録のDon Covay「If There’s a Will There’s a Way」はサンプルの候補。ギターのループには4曲目の冒頭と同じドラムが重なる。使用曲は未特定。"
+        },
+        {
+          "number": 4,
+          "artist": "Jet Life",
+          "title": "Paper Habits (feat. Trademark Da Skydiver & Young Roddy)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.youtube.com/watch?v=zJci0KO1Jbo",
+            "https://books.rakuten.co.jp/rb/12031641/"
+          ],
+          "entryNote": "『Jet World Order』の公式音源でYoung Roddyの綴りを確認。"
+        },
+        {
+          "number": 5,
+          "artist": "The Doppelgangaz",
+          "title": "Dumpster Diving",
+          "searchEligible": true,
+          "creditSources": [
+            "https://thedoppelgangaz.bandcamp.com/track/dumpster-diving"
+          ],
+          "entryNote": "2011年の『Lone Sharks』収録曲。実音の中盤と歌詞が一致。"
+        },
+        {
+          "number": 6,
+          "artist": "Common",
+          "title": "Follow Me",
+          "searchEligible": true,
+          "creditSources": [
+            "https://hypebeast.com/2011/4/common-follow-me-produced-by-kanye-west"
+          ],
+          "entryNote": "2011年公開の楽曲。サビとCommonの詩「A Letter to the Law」に重なる節を実音で確認。"
+        },
+        {
+          "number": 7,
+          "artist": "Strong Arm Steady & Statik Selektah",
+          "title": "Forever (feat. Chace Infinite)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.stonesthrow.com/news/strong-arm-steady-statik-selektah-stereotype/"
+          ],
+          "entryNote": "『Stereotype』3曲目。客演の綴りはChace Infinite。"
+        },
+        {
+          "number": 8,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown08",
+          "searchEligible": false
+        },
+        {
+          "number": 9,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown09",
+          "searchEligible": false
+        },
+        {
+          "number": 10,
+          "artist": "MF DOOM",
+          "title": "Camphor",
+          "searchEligible": true,
+          "creditSources": [
+            "https://mfdoom.bandcamp.com/track/camphor-2"
+          ],
+          "entryNote": "『Special Herbs Vol. 7 & 8』収録。別曲「Vervain」と聴き比べ、ギターとドラムのループが一致するこちらを採用。"
+        },
+        {
+          "number": 11,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown11",
+          "searchEligible": false
+        },
+        {
+          "number": 12,
+          "artist": "Big Remo",
+          "title": "Ain't Nuthin' (feat. GQ)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://rapstation.com/news/big-remo-album-review"
+          ],
+          "entryNote": "『Sleepwalkers』発売当時のレビューで曲名と客演を確認。"
+        },
+        {
+          "number": 13,
+          "artist": "Suhov",
+          "title": "Do2 - Ami ami az (Suhov Instrumental)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://suhov.bandcamp.com/track/do2-ami-ami-az-suhov-instrumental"
+          ],
+          "entryNote": "『Instrumentals vol.01』2曲目。本人配信の音源で鍵盤と管のフレーズを照合。"
+        },
+        {
+          "number": 14,
+          "artist": "Mello Music Group",
+          "title": "Raw (Oddisee Remix) (feat. Toine, Godly MC & Kev Brown)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://mellomusicgroup360.bandcamp.com/track/raw-feat-toine-godly-mc-kev-brown-oddisee-remix"
+          ],
+          "entryNote": "『Self Sacrifice』のリミックス版。客演順を原盤に合わせた。"
+        },
+        {
+          "number": 15,
+          "artist": "Jansport J",
+          "title": "Love & Be Loved",
+          "searchEligible": true,
+          "creditSources": [
+            "https://potholesmusic.bandcamp.com/track/love-be-loved"
+          ],
+          "entryNote": "『Space Toast』収録。歌声からビートへ移る部分をレーベル配信の音源で確認。"
+        },
+        {
+          "number": 16,
+          "artist": "Joey Bada$$",
+          "title": "Waves",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/waves/1396291667"
+          ],
+          "entryNote": "2012年6月発表の『1999』に収録。"
+        },
+        {
+          "number": 17,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown17",
+          "searchEligible": false
+        },
+        {
+          "number": 18,
+          "artist": "Oddisee",
+          "title": "All Because She's Gone (Instrumental)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://oddisee.bandcamp.com/track/all-because-shes-gone-instrumental"
+          ],
+          "entryNote": "『Odd Winter』のインスト版とギター、ドラムが一致。どの再録盤を使用したかは未確認。"
+        },
+        {
+          "number": 19,
+          "artist": "Q-Tip",
+          "title": "Do It, See It, Be It",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/do-it-see-it-be-it/303198428"
+          ],
+          "entryNote": "『Amplified』の曲名に合わせて空白を修正。"
+        },
+        {
+          "number": 20,
+          "artist": "Fashawn",
+          "title": "Closer (Remix)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.ca/tracks/B007O4UV3Q"
+          ],
+          "entryNote": "『Higher Learning 2 (Deluxe Edition)』収録のリミックス版。"
+        },
+        {
+          "number": 21,
+          "artist": "Willie the Kid",
+          "title": "Salma Hayek Flow",
+          "searchEligible": true,
+          "creditSources": [
+            "https://hiphopwired.com/140371/willie-the-kid-dilla-forever-mixtape-download/"
+          ],
+          "entryNote": "『Dilla Forever』6曲目。冒頭の女優の名前と、ラップの中の「Will」「The Fly」から確認。"
+        },
+        {
+          "number": 22,
+          "artist": "Planet Asia & Madlib",
+          "title": "Street Clothes",
+          "searchEligible": true,
+          "creditSources": [
+            "https://planetasiamedallions.bandcamp.com/album/cracks-in-the-vinyl",
+            "https://ambrosiaforheads.com/2012/04/planet-asia-street-clothes-video/"
+          ],
+          "entryNote": "『Cracks in the Vinyl』4曲目。ラップとフックを照合。ビートを手がけたMadlibと連名で掲載。"
+        }
+      ]
     },
     "underground-railroad-4-east-coastin-0e7de963": {
       "updated": "2026-12-17",

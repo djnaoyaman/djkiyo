@@ -91,7 +91,7 @@
         "number": 18,
         "title": "GENA Unspokern",
         "artist": "DJ Kiyo",
-        "entryNote": "提供台帳の表記です。外部のCD目録とは名義が異なり、同じ音源と確認できていません。",
+        "entryNote": "所蔵音源を照合し、Liv.eとKarriem Rigginsのユニット、GENAの「Unspokern」と確認しました。",
         "comparisonUrl": "https://musicbase.net/neo-comfort-vol-14-03b850a"
       },
       {
@@ -779,14 +779,14 @@
         "title": "Do Yourself a Favor",
         "artist": "keiyaA",
         "creditUrl": "https://keiyaa.bandcamp.com/album/forever-ya-girl-3",
-        "entryNote": "提供表では同名の連続した2項目。音源上の区切りや別テイクかどうかは未確認です。"
+        "entryNote": "冒頭の2曲は、どちらもkeiyaA「Do Yourself a Favor」。同じ歌に2曲目では別のドラムが重なります。所蔵盤どおり二つに分けました。"
       },
       {
         "number": 2,
         "title": "Do Yourself a Favor",
         "artist": "keiyaA",
         "creditUrl": "https://keiyaa.bandcamp.com/album/forever-ya-girl-3",
-        "entryNote": "提供表では同名の連続した2項目。音源上の区切りや別テイクかどうかは未確認です。"
+        "entryNote": "冒頭の2曲は、どちらもkeiyaA「Do Yourself a Favor」。同じ歌に2曲目では別のドラムが重なります。所蔵盤どおり二つに分けました。"
       },
       {
         "number": 3,
@@ -886,7 +886,7 @@
         "number": 21,
         "title": "No Wrong, No Right (Remix feat. Robert Glasper & James Fauntleroy)",
         "artist": "Terrace Martin",
-        "entryNote": "Remixは提供表の表記です。このミックスに使われた版は未確認です。",
+        "entryNote": "所蔵音源を照合し、『3ChordFold - Remixed』収録のリミックスと確認しました。",
         "creditUrl": "https://vimeo.com/71378607"
       },
       {
@@ -1826,7 +1826,7 @@
     "source": "MusicBaseに掲載されたCD版（RYTMC-082）の曲順を、Royal Collectiveの参加アーティスト一覧と照合しました",
     "formatSource": "https://musicbase.net/neo-comfort-13-8-christmas-edition-3yzkpcd",
     "formatLabel": "MusicBase",
-    "tracklistNote": "2025年のCD版（RYTMC-082）全19曲。MusicBaseの曲順に沿って、5曲目に「Feliz Navidad」、6曲目にJames A Norkawichの「Christmas In My Heart」を掲載しています。",
+    "tracklistNote": "2025年のCD版（RYTMC-082）全19曲。6曲目はCD目録と手元の音源で名義が異なるため、曲の詳細に両方を記しました。",
     "reviewedOn": "2026-12-31",
     "entryCount": 19,
     "tracks": [
@@ -1859,13 +1859,14 @@
         "number": 5,
         "artist": "Love Renaissance (LVRN), Young Rog & DRAM",
         "title": "Feliz Navidad",
-        "entryNote": "手元の曲別ファイルで曲番がないのはこの曲だけ。ほかの18曲で空いていた5番に、CDの曲目資料では「Feliz Navidad」が入ります。"
+        "entryNote": "所蔵盤とCDの曲目資料の両方で、5曲目は「Feliz Navidad」です。"
       },
       {
         "number": 6,
         "artist": "James A Norkawich",
         "title": "Christmas In My Heart - Radio Edit",
-        "entryNote": "手元の曲別ファイルではDylan Sitts名義の同名曲です。CD版にはMusicBaseの表記を採用しました。Royal Collectiveの参加者一覧にもJames A Norkawichの名前があります。"
+        "entryNote": "CD目録とレーベルの収録者一覧にはJames A Norkawich。手元の音源で聴こえるのはLoving CaliberとMia Pfirrmanの歌で、ファイルの表記はDylan Sitts Remixです。ここではCDの記録を残しています。",
+        "creditUrl": "https://music.apple.com/us/song/1485381746"
       },
       {
         "number": 7,

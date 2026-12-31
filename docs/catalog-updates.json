@@ -3674,10 +3674,10 @@
         {
           "number": 8,
           "displayNumber": 8,
-          "artist": "アーティスト未確認",
-          "title": "Free",
-          "searchEligible": false,
-          "entryNote": "22:05 頃から。歌唱者と使用盤を調査中です。"
+          "artist": "Shatasha",
+          "title": "Free (R&B Version)",
+          "searchEligible": true,
+          "entryNote": "22:05 頃から。"
         },
         {
           "number": 9,
@@ -3708,6 +3708,7 @@
         "Miss Jones",
         "Trellini",
         "Brownstone",
+        "Shatasha",
         "Roger",
         "DeBarge"
       ]

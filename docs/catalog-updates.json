@@ -6192,6 +6192,34 @@
             "https://music.apple.com/us/song/1444686207"
           ],
           "title": "Back On The Block [Instrumental]"
+        },
+        {
+          "number": 2,
+          "before": [
+            "アーティスト未確認",
+            "トラック 02"
+          ],
+          "artist": "Waajeed & The Bling 47 Group",
+          "title": "Clap It Up!",
+          "sources": [
+            "https://www.compactdisco.asia/items/10347137"
+          ],
+          "note": "所蔵音源の音響照合と収録資料による。",
+          "searchEligible": true
+        },
+        {
+          "number": 13,
+          "before": [
+            "アーティスト未確認",
+            "トラック 13"
+          ],
+          "artist": "Waajeed & The Bling 47 Group",
+          "title": "Elzhi",
+          "sources": [
+            "https://www.compactdisco.asia/items/10347137"
+          ],
+          "note": "所蔵音源の音響照合と収録資料による。",
+          "searchEligible": true
         }
       ],
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/5494735e0dc1075e8863.jpg/fit=cover,w=920,h=920",
@@ -6226,15 +6254,6 @@
       ],
       "trackNote": "maniax キドアイラクの曲表とRoyal Collectiveの名義順一覧で共通する候補に限定。2004年録音との整合を確認できない第三者記載は保留。2023年版とCD-R版の曲順の一致は未確認です。",
       "provisional": [
-        {
-          "number": 2,
-          "artist": "Waajeed",
-          "title": "Clap It Up!",
-          "sources": [
-            "https://royalcollective.stores.jp/items/63e5c3fe93f6192d45b67d5b",
-            "https://ameblo.jp/kmdepmd/entry-12672126761.html"
-          ]
-        },
         {
           "number": 4,
           "artist": "Grand Agent feat. Pete Rock",
@@ -11350,6 +11369,20 @@
             "https://music.apple.com/us/song/1654809063"
           ],
           "artist": "MF DOOM"
+        },
+        {
+          "number": 14,
+          "before": [
+            "アーティスト未確認",
+            "トラック 14"
+          ],
+          "artist": "The Cool Kids",
+          "title": "Good Afternoon",
+          "sources": [
+            "https://pitchfork.com/news/38983-the-cool-kids-release-new-mixtape/"
+          ],
+          "note": "所蔵音源の音響照合と収録資料による。",
+          "searchEligible": true
         }
       ],
       "sources": [
@@ -32028,7 +32061,7 @@
       "synopsis": "DJ Naoyamanの聴き取りに残る「Freedom Dub」と「Undying Dub」。ワッキーズのLPを調べると、その間に入るクライヴ・フィールド・マーシャルにも同じレーベルの印がありました。",
       "review": {
         "headline": "Wackiesの「Freedom Dub」、どっちだろう",
-        "text": "「Freedom Dub」をお願いします。そう頼めば一枚出てくるものだと思っていた。\n\n「Freedom Dub」なら『Part Time Rockers』にも入ってますよ。そう言いかけて、名義を見直しました。あちらの29曲目はThe Upsetters。『Creation Rockers』のほうは、Wackiesと書いてある。\n\nさしあたって、WackiesのLPを二枚。\n\nDJ Naoyamanがこの会場限定盤から聴き取れた曲を順に挙げたところでは、「Freedom Dub」、Clive Field Marshallの「Ting-A-Ling A-Ling」、「Undying Dub」。全部の曲が判明しているわけではないので、途中にまだ何かあるかもしれない。\n\nこの両端の二曲、Wackies盤の『African Roots Act 1』に揃っているのだ。LPだと「Undying Dub」が3曲目で「Freedom Dub」が4曲目。4曲目から3曲目へ戻る途中で、Cliveの『Poor House Rockers』のA面最後に針を落とせば、三曲ともWackiesのレコードでかけられる。私はこの並べ方、ちょっと試してみたい。\n\nところが、同じシリーズの『African Roots Act 3』の8曲目にも「Freedom Dub」。\n\nそんなことを考えながら一時間ばかり聴いたところで、急に拍手と口笛が聞こえてきた。Morgan Heritageの「Reggae Bring Back Love」から「Don’t Haffi Dread」へ。ダブで、声が引っ込んだあとの音を追いかけていた耳が、ここへ来て、歌っている人の向こうにいるお客の声まで拾い始める。会場限定のCDを家で聴いていて、よその会場の客に交じってしまった。",
+        "text": "「Freedom Dub」をお願いします。そう頼めば一枚出てくるものだと思っていた。\n\n「Freedom Dub」なら『Part Time Rockers』にも入ってますよ。そう言いかけて、名義を見直しました。あちらの29曲目はThe Upsetters。『Creation Rockers』のほうは、Wackiesと書いてある。\n\nさしあたって、WackiesのLPを二枚。\n\nDJ Naoyamanがこの会場限定盤から聴き取れた曲を順に挙げたところでは、「Freedom Dub」、Clive Field Marshallの「Ting-A-Ling A-Ling」、「Undying Dub」。全部の曲が判明しているわけではないので、途中にまだ何かあるかもしれない。\n\nこの両端の二曲、Wackies盤の『African Roots Act 1』に揃っているのだ。LPだと「Undying Dub」が3曲目で「Freedom Dub」が4曲目。4曲目から3曲目へ戻る途中で、Cliveの『Poor House Rockers』のA面最後に針を落とせば、三曲ともWackiesのレコードでかけられる。私はこの並べ方、ちょっと試してみたい。\n\nところが、同じシリーズの『African Roots Act 3』の8曲目にも「Freedom Dub」。\n\nその「Undying Dub」が二十三分四十秒あたり。そこからずいぶん遠くまで来て、一時間になる少し前、ボブ・マーリーの「Time Will Tell」で声がぐっと近づく。やがて、拍手と口笛。Morgan Heritageの「Reggae Bring Back Love」から「Don’t Haffi Dread」へ。ダブで、声が引っ込んだあとの音を追いかけていた耳が、ここへ来て、歌っている人の向こうにいるお客の声まで拾い始める。会場限定のCDを家で聴いていて、よその会場の客に交じってしまった。",
         "related": [
           "part-time-rockers-9b25991f"
         ],
@@ -32061,25 +32094,25 @@
         {
           "number": 1,
           "displayNumber": 1,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 01",
-          "searchEligible": false,
+          "artist": "Keith Hudson",
+          "title": "Trust and Believe",
+          "searchEligible": true,
           "entryNote": "00:00 頃から。"
         },
         {
           "number": 2,
           "displayNumber": 2,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 02",
-          "searchEligible": false,
+          "artist": "Nora Dean",
+          "title": "Barbwire",
+          "searchEligible": true,
           "entryNote": "01:40 頃から。"
         },
         {
           "number": 3,
           "displayNumber": 3,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 03",
-          "searchEligible": false,
+          "artist": "Scotty",
+          "title": "Sesame Street",
+          "searchEligible": true,
           "entryNote": "04:53 頃から。"
         },
         {
@@ -32093,17 +32126,17 @@
         {
           "number": 5,
           "displayNumber": 5,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 05",
-          "searchEligible": false,
+          "artist": "The Techniques",
+          "title": "Man of My Word",
+          "searchEligible": true,
           "entryNote": "10:26 頃から。"
         },
         {
           "number": 6,
           "displayNumber": 6,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 06",
-          "searchEligible": false,
+          "artist": "The Silvertones",
+          "title": "Financial Crisis",
+          "searchEligible": true,
           "entryNote": "12:13 頃から。"
         },
         {
@@ -32133,9 +32166,9 @@
         {
           "number": 10,
           "displayNumber": 10,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 10",
-          "searchEligible": false,
+          "artist": "The Wackies Rhythm Force",
+          "title": "Undying Dub",
+          "searchEligible": true,
           "entryNote": "23:40 頃から。"
         },
         {
@@ -32157,9 +32190,9 @@
         {
           "number": 13,
           "displayNumber": 13,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 13",
-          "searchEligible": false,
+          "artist": "Augustus Pablo",
+          "title": "Unfinished Melody",
+          "searchEligible": true,
           "entryNote": "34:07 頃から。"
         },
         {
@@ -32205,9 +32238,9 @@
         {
           "number": 19,
           "displayNumber": 19,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 19",
-          "searchEligible": false,
+          "artist": "Joe Gibbs & The Professionals",
+          "title": "Financial Business",
+          "searchEligible": true,
           "entryNote": "47:08 頃から。"
         },
         {
@@ -32237,9 +32270,9 @@
         {
           "number": 23,
           "displayNumber": 23,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 23",
-          "searchEligible": false,
+          "artist": "Bob Marley & The Wailers",
+          "title": "Time Will Tell",
+          "searchEligible": true,
           "entryNote": "59:04 頃から。"
         },
         {
@@ -32264,6 +32297,15 @@
       "listingHeading": "所蔵音源の再生位置と曲目",
       "listingNote": "各録音の頭からの目安です。未特定区間には複数の曲が含まれる場合があります。",
       "artistRoster": [
+        "Keith Hudson",
+        "Nora Dean",
+        "Scotty",
+        "The Techniques",
+        "The Silvertones",
+        "The Wackies Rhythm Force",
+        "Augustus Pablo",
+        "Joe Gibbs & The Professionals",
+        "Bob Marley & The Wailers",
         "Morgan Heritage"
       ]
     },
@@ -32524,9 +32566,9 @@
         {
           "number": 18,
           "displayNumber": 9,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 09",
-          "searchEligible": false,
+          "artist": "Blue Mitchell",
+          "title": "Melody to Thelma",
+          "searchEligible": true,
           "entryNote": "20:41 頃から。",
           "side": "DJ MITSU THE BEATS"
         },
@@ -32587,9 +32629,9 @@
         {
           "number": 25,
           "displayNumber": 16,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 16",
-          "searchEligible": false,
+          "artist": "Yukihiro Fukutomi",
+          "title": "Is It … feat. Lori Fine (breakthrough Remix)",
+          "searchEligible": true,
           "entryNote": "36:48 頃から。",
           "side": "DJ MITSU THE BEATS"
         },
@@ -32626,6 +32668,8 @@
         "Pac Div",
         "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
         "Eumir Deodato",
+        "Blue Mitchell",
+        "Yukihiro Fukutomi",
         "Up Hygh"
       ]
     },
@@ -34832,7 +34876,7 @@
       "updated": "2027-01-01",
       "review": {
         "headline": "テープをひっくり返す前に",
-        "text": "「Fly Like an Eagle」で、時計がどうしたこうしたと歌っていたスティーヴ・ミラーがいなくなって、ギル・スコット・ヘロンが家に帰りたくないと歌いだす。そろそろテープをひっくり返そうとしていた手を引っ込めた。\n\n中野の「Return Of The Fat」。KIYOのテープを買ったつもりでいるから、A面のDJ ACKKYにはずいぶん失礼な聴き方をしている。ところがこの「Home Is Where the Hatred Is」が長い。三十分を少し回ったところでかかって、四十分を過ぎてもまだやっている。あのベースが戻ってくるたびに、もうひと回り付き合うことになる。\n\n裏返す。こちらの三十分過ぎには、さっきのように歌を頼りに帰れるところがない。三十六分を過ぎたあたりで、Boards of Canadaの「Alpha and Omega」。同じところを何度も回っているうちに、どこが一拍目だったか怪しくなってくる。\n\n二人の出番をカセットの表裏に分けてくれたおかげで、同じくらいテープを巻き取ったところで何がかかっているか、聴き比べて遊べる。こうなると、どっちを先に聴くかが、ちょっとした問題である。",
+        "text": "「Fly Like an Eagle」で、時計がどうしたこうしたと歌っていたスティーヴ・ミラーがいなくなって、ギル・スコット・ヘロンが家に帰りたくないと歌いだす。そろそろテープをひっくり返そうとしていた手を引っ込めた。\n\n中野の「Return Of The Fat」。KIYOのテープを買ったつもりでいるから、A面のDJ ACKKYにはずいぶん失礼な聴き方をしている。ところがこの「Home Is Where the Hatred Is」が長い。三十分を少し回ったところでかかって、四十分を過ぎてもまだやっている。あのベースが戻ってくるたびに、もうひと回り付き合うことになる。\n\n裏返す。こちらの三十分過ぎには、さっきのように歌を頼りに帰れるところがない。三十六分を過ぎたあたりで、Boards of Canadaの「Alpha and Omega」。同じところを何度も回っているうちに、どこが一拍目だったか怪しくなってくる。そこへ四十二分過ぎ、Hrvatskiの「Epoxy」。古いメモに並んでいた二曲が、ようやくB面の端っこでつながった。\n\n二人の出番をカセットの表裏に分けてくれたおかげで、同じくらいテープを巻き取ったところで何がかかっているか、聴き比べて遊べる。こうなると、どっちを先に聴くかが、ちょっとした問題である。",
         "related": [
           "primitivism-81a059dd",
           "heavysick-zero-10th-anniversary-live-mix-4b4ff86d"
@@ -35029,9 +35073,9 @@
         {
           "number": 20,
           "displayNumber": 12,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 12",
-          "searchEligible": false,
+          "artist": "Hrvatski",
+          "title": "Epoxy",
+          "searchEligible": true,
           "entryNote": "42:38 頃から。",
           "side": "B"
         },
@@ -35058,6 +35102,7 @@
         "Machinedrum",
         "Mr. Oizo",
         "Boards of Canada",
+        "Hrvatski",
         "Manitoba"
       ]
     },
@@ -35095,7 +35140,23 @@
           }
         ],
         "updated": "2026-12-17"
-      }
+      },
+      "corrections": [
+        {
+          "number": 7,
+          "before": [
+            "アーティスト未確認",
+            "トラック 07"
+          ],
+          "artist": "Phil Ranelin",
+          "title": "Vibes from the Tribe (Micha Acher Remix)",
+          "sources": [
+            "https://musicbrainz.org/artist/bca4138d-502a-4573-a61a-c64499564354/recordings?page=2"
+          ],
+          "note": "所蔵音源の音響照合と収録資料による。",
+          "searchEligible": true
+        }
+      ]
     },
     "slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267": {
       "sources": [

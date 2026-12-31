@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,046件、同じ表記をまとめると3,900項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,062件、同じ表記をまとめると3,915項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4241,6 +4241,7 @@ DJ KIYO ／ 2012.07.27 ／ CD
 - 10　The Kid Daytona — Done Done It
 - 12　Nas — Rewind
 - 13　MF Doom — Licorice
+- 14　The Cool Kids — Good Afternoon
 - 16　The Kid Daytona — Fly Lullaby
 - 17　Mac Miller — Cold feat. Curren$y
 - 20　Children of the Night — Woman
@@ -4804,6 +4805,8 @@ DJ KIYO & DJ MITSU THE BEATS ／ 2010.12.11 ／ CD
 - DJ KIYO8　Pac Div — Overcome
 - DJ KIYO9　Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def — Just Begun
 - DJ MITSU THE BEATS7　Eumir Deodato — Speak Low
+- DJ MITSU THE BEATS9　Blue Mitchell — Melody to Thelma
+- DJ MITSU THE BEATS16　Yukihiro Fukutomi — Is It … feat. Lori Fine (breakthrough Remix)
 - DJ MITSU THE BEATS17　Up Hygh — Keep On feat. Phonte & Rapper Big Pooh
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/#sources)
@@ -5020,11 +5023,13 @@ DJ KIYO ／ 2010.08.19 ／ CD-R・配信（リマスター）
 
 収録曲（曲名とアーティストの記録があるもの）
 
+- 2　Waajeed & The Bling 47 Group — Clap It Up!
 - 3　Slum Village — Get Dis Money [ Instrumental ]
 - 6　DJ Jazzy Jeff — Worldwide [ Instrumental ]
 - 7　Pete Rock — Back On The Block [Instrumental]
 - 10　Kev Brown — Allwayz[Remix]
 - 11　Mood — Secrets of the Sand Remix [ Instrumental ]
+- 13　Waajeed & The Bling 47 Group — Elzhi
 - 14　DJ Jazzy Jeff — My Peoples
 - 15　Bahamadia — Philadelphia
 - 16　Common — A Film Called (Pimp)
@@ -6097,6 +6102,7 @@ DJ KIYO ／ 2004 ／ 形式未確認
 - 4　Clifford Gilberto Rhythm Combination — B-Low
 - 5　Innerzone Orchestra — Monsters
 - 6　Mice Parade — Into the Freedom World
+- 7　Phil Ranelin — Vibes from the Tribe (Micha Acher Remix)
 - 8　Tied + Trickled Trio — 3-4-E
 - 9　HiM — Slow Slow Slow
 - 10　4hero — Conceptions
@@ -6275,6 +6281,7 @@ DJ KIYO ／ 2003 ／ Cassette
 - B4　Machinedrum — Thanks Very Much (All Bitches & Wheels Proemix)
 - B6　Mr. Oizo — Bad Start
 - B11　Boards of Canada — Alpha and Omega
+- B12　Hrvatski — Epoxy
 - B13　Manitoba — Tits and Ass: The Great Canadian Weekend
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/#sources)
@@ -7295,6 +7302,15 @@ DJ Naoyamanの聴き取りに残る「Freedom Dub」と「Undying Dub」。ワ�
 
 収録曲（曲名とアーティストの記録があるもの）
 
+- 1　Keith Hudson — Trust and Believe
+- 2　Nora Dean — Barbwire
+- 3　Scotty — Sesame Street
+- 5　The Techniques — Man of My Word
+- 6　The Silvertones — Financial Crisis
+- 10　The Wackies Rhythm Force — Undying Dub
+- 13　Augustus Pablo — Unfinished Melody
+- 19　Joe Gibbs & The Professionals — Financial Business
+- 23　Bob Marley & The Wailers — Time Will Tell
 - 24　Morgan Heritage — Reggae Bring Back Love
 - 25　Morgan Heritage — Don’t Haffi Dread
 

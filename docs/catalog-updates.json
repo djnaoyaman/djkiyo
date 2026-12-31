@@ -2660,6 +2660,39 @@
       "synopsis": "終盤でThundercatが紹介する二人の歌い手。その先に、もう一人。Joe Armon-Jonesが最後を飾る第14作。",
       "corrections": [
         {
+          "number": 12,
+          "before": [
+            "Sio",
+            "Twilight"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1730129338"
+          ],
+          "artist": "Sio & Daev Martian"
+        },
+        {
+          "number": 15,
+          "before": [
+            "Yaahn Hunter Jr.",
+            "Chill Vibe Session"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1810582527"
+          ],
+          "artist": "Yaahn Hunter Jr. & Marques Murrey"
+        },
+        {
+          "number": 16,
+          "before": [
+            "Wakai",
+            "Eye Witness (feat. Sedona)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1747954925"
+          ],
+          "title": "EYE WITNESS (feat. Sedona)"
+        },
+        {
           "number": 18,
           "before": [
             "DJ Kiyo",
@@ -2672,6 +2705,28 @@
           "artist": "GENA",
           "title": "Unspokern",
           "note": "DJ Naoyamanのライブラリデータの曲名欄から名義を分離。製品版との音源の同一性は未確認。"
+        },
+        {
+          "number": 22,
+          "before": [
+            "Protoje",
+            "Ten Cane Row (ft. Jorja Smith)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1642976571"
+          ],
+          "title": "Ten Cane Row (feat. Jorja Smith)"
+        },
+        {
+          "number": 26,
+          "before": [
+            "Thundercat",
+            "Show You The Way (feat. Michael McDonald & Kenny Loggins)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1197789382"
+          ],
+          "title": "Show You the Way (feat. Michael McDonald & Kenny Loggins)"
         },
         {
           "number": 27,
@@ -3025,7 +3080,30 @@
       ],
       "editionLabel": "2025年 CD版",
       "synopsis": "2025年のCD版は全19曲。「The Christmas Song」を録音した三人が並ぶ。さて、この盤で歌うのは誰だろう。",
-      "trackBasis": "CD TRACKLIST"
+      "trackBasis": "CD TRACKLIST",
+      "corrections": [
+        {
+          "number": 4,
+          "before": [
+            "Ne-Yo",
+            "Christmas Vibez feat.Satori & Dre Island"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1651959461"
+          ],
+          "title": "Christmas Vibez (feat. Satori Ki & Dre Island)"
+        },
+        {
+          "number": 16,
+          "before": [
+            "Robert Glasper",
+            "Have Yourself A Merry Little Christmas feat. Doobie Powell"
+          ],
+          "sources": [],
+          "title": "Have Yourself A Merry Little Christmas (feat. Doobie Powell)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        }
+      ]
     },
     "summer-madness-6": {
       "official": [
@@ -9377,6 +9455,17 @@
           "title": "If Lovin' U"
         },
         {
+          "number": 5,
+          "before": [
+            "Toro Y Moi",
+            "You Hid"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1509106841"
+          ],
+          "artist": "Toro y Moi"
+        },
+        {
           "number": 8,
           "before": [
             "Jhene Aiko",
@@ -9394,9 +9483,10 @@
             "By Your Side"
           ],
           "sources": [
-            "https://royalcollective.stores.jp/items/5e43f3f4cf327f50dbb8fde9"
+            "https://royalcollective.stores.jp/items/5e43f3f4cf327f50dbb8fde9",
+            "https://music.apple.com/us/song/300222263"
           ],
-          "title": "By Your Side (Neptunes Remix)"
+          "title": "By Your Side (The Neptunes Remix)"
         },
         {
           "number": 15,
@@ -9471,9 +9561,11 @@
             "Ain't Nobody Like You"
           ],
           "sources": [
-            "https://royalcollective.stores.jp/items/5e43f3f4cf327f50dbb8fde9"
+            "https://royalcollective.stores.jp/items/5e43f3f4cf327f50dbb8fde9",
+            "https://rbma.bandcamp.com/album/various-assets-not-for-sale-red-bull-music-academy-london-2010"
           ],
-          "artist": "Hudson Mohawke, Robin Hannibal & Manzilla (Marquis) Queen"
+          "artist": "Hudson Mohawke, Robin Hannibal & Myele Manzanza",
+          "note": "Royal Collectiveの曲目にはManzilla (Marquis) Queenとあります。ここでは2010年のRed Bull Music Academyの原盤に記載された3人を採りました。"
         },
         {
           "number": 33,
@@ -9485,6 +9577,29 @@
             "https://royalcollective.stores.jp/items/5e43f3f4cf327f50dbb8fde9"
           ],
           "artist": "Monokle"
+        },
+        {
+          "number": 34,
+          "before": [
+            "ASAP Rocky",
+            "Purple Swag (Jim-E Stack Bootleg)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/purple-swag-single/486789909",
+            "https://www.thefader.com/2011/09/26/asap-rocky-purple-swag-jim-e-stack-bootleg-mp3"
+          ],
+          "artist": "A$AP Rocky"
+        },
+        {
+          "number": 39,
+          "before": [
+            "Musiq Soulchild",
+            "So Beautiful"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=yWnWVgipXKY"
+          ],
+          "title": "sobeautiful"
         }
       ],
       "updated": "2026-12-31",
@@ -9557,6 +9672,17 @@
             "https://royalcollective.stores.jp/items/5e43f42ac78a536473ed9c20"
           ],
           "title": "Over My Dead Body (D33J Drowned Remix)"
+        },
+        {
+          "number": 6,
+          "before": [
+            "Frank Ocean",
+            "White (Gentrification Mix)"
+          ],
+          "sources": [
+            "https://hypebeast.com/2012/3/frank-ocean-featuring-melo-x-white-melo-x-gentrification-mix"
+          ],
+          "title": "White (MeLo-X Gentrification Mix)"
         },
         {
           "number": 7,
@@ -11596,7 +11722,7 @@
           },
           {
             "number": 16,
-            "title": "Another brazilian beat",
+            "title": "Another Brazilian Beat",
             "artist": "Chief"
           },
           {
@@ -11636,6 +11762,43 @@
           ]
         },
         {
+          "number": 3,
+          "before": [
+            "アーティスト未確認",
+            "トラック 03"
+          ],
+          "sources": [
+            "https://royalcollective.stores.jp/items/5e43f45a94cf7b259c88c531",
+            "https://ameblo.jp/kmdepmd/entry-12844189122.html"
+          ],
+          "note": "候補はEra Hardaway「The Trill Is Back」。レーベルの収録者一覧にはEra Hardawayの名があります。曲名は聴取記録のみに基づき、同名の原盤は未確認です。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
+          "number": 5,
+          "before": [
+            "アーティスト未確認",
+            "トラック 05"
+          ],
+          "sources": [
+            "https://soleglowcollective.bandcamp.com/album/stories-ep",
+            "https://ameblo.jp/kmdepmd/entry-12844189122.html"
+          ],
+          "note": "候補はAnemonen「Dash」。Kendrick LamarとDrakeの間。Sole Glow Collectiveの『Stories EP』4曲目に同じ曲があります。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
+          "number": 6,
+          "before": [
+            "Drake",
+            "Crew Love ft. The Weeknd"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1440746111"
+          ],
+          "title": "Crew Love (feat. The Weeknd)"
+        },
+        {
           "number": 8,
           "artist": "Alicia Keys",
           "title": "Un-thinkable (I'm Ready)",
@@ -11648,6 +11811,18 @@
             "Alice Keys",
             "Unthinkable (I'm Ready)"
           ]
+        },
+        {
+          "number": 9,
+          "before": [
+            "アーティスト未確認",
+            "トラック 09"
+          ],
+          "sources": [
+            "https://ameblo.jp/kmdepmd/entry-12844189122.html"
+          ],
+          "note": "候補はWasaaga（名義のみ）。Alicia KeysとDaru & Renaの間。聴取記録には名義だけが残っています。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
         },
         {
           "number": 11,
@@ -11664,6 +11839,31 @@
           ]
         },
         {
+          "number": 14,
+          "before": [
+            "Ta-Ku",
+            "Mahal(feat.Chet Faker)"
+          ],
+          "sources": [
+            "https://huhwhatwhere.bandcamp.com/album/latenyc"
+          ],
+          "artist": "Ta-ku",
+          "title": "Mahal (feat. Chet Faker)"
+        },
+        {
+          "number": 16,
+          "before": [
+            "アーティスト未確認",
+            "トラック 16"
+          ],
+          "sources": [
+            "https://swissvibes.bandcamp.com/track/another-brazilian-beat",
+            "https://ameblo.jp/kmdepmd/entry-12844189122.html"
+          ],
+          "note": "候補はChief「Another Brazilian Beat」。Toro y MoiとPotatohead Peopleの間。Swiss Vibesで公表された曲と名義、曲名が一致します。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
           "number": 18,
           "artist": "Slum Village",
           "title": "Closer (feat. Dwele)",
@@ -11677,6 +11877,53 @@
             "Slum Village",
             "Closer"
           ]
+        },
+        {
+          "number": 21,
+          "before": [
+            "Drake",
+            "Fireworks feat.Alicia Keys"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1440762504"
+          ],
+          "title": "Fireworks (feat. Alicia Keys)"
+        },
+        {
+          "number": 22,
+          "before": [
+            "Rhye",
+            "Open ( Bondax Remix )"
+          ],
+          "sources": [],
+          "title": "Open (Bondax Remix)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 23,
+          "before": [
+            "Chief Navaho",
+            "Kicking Rockers"
+          ],
+          "sources": [
+            "https://ameblo.jp/kmdepmd/entry-12844189122.html",
+            "https://royalcollective.stores.jp/items/5e43f45a94cf7b259c88c531"
+          ],
+          "title": "Kicking Rocks",
+          "note": "名義はレーベルの収録者一覧、曲名は聴取記録の表記を採りました。"
+        },
+        {
+          "number": 26,
+          "before": [
+            "アーティスト未確認",
+            "トラック 26"
+          ],
+          "sources": [
+            "https://royalcollective.stores.jp/items/5e43f45a94cf7b259c88c531",
+            "https://ameblo.jp/kmdepmd/entry-12844189122.html"
+          ],
+          "note": "候補はThe Roots（名義のみ）。Tall Black GuyとDarryl Reevesの間。収録者一覧にもThe Rootsの名がありますが、曲名は不明です。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
         },
         {
           "number": 27,
@@ -11765,6 +12012,18 @@
       "synopsis": "夜明けの最後にKanye West「Everything I Am」。あのスクラッチを頼まれたDJ Premierが、電話を受けた時刻。",
       "corrections": [
         {
+          "number": 2,
+          "before": [
+            "Kanye West & Malik Yusef",
+            "G.O.O.D. Morning Luv"
+          ],
+          "sources": [
+            "https://www.testspiel.de/albumstream-kanye-west-malik-yusef-good-morning-good-night-dawn/8724/",
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa"
+          ],
+          "title": "G.O.O.D. Morning Luv (feat. Opal Staples & Amanda Porshe)"
+        },
+        {
           "number": 3,
           "artist": "Knxwledge.",
           "title": "littleshrty[intrlde]_",
@@ -11808,6 +12067,43 @@
           ]
         },
         {
+          "number": 9,
+          "before": [
+            "ATU",
+            "Close"
+          ],
+          "sources": [
+            "https://soulection.bandcamp.com/album/pictures-on-silence",
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa"
+          ],
+          "artist": "Atu"
+        },
+        {
+          "number": 12,
+          "before": [
+            "Ab-Soul",
+            "Empathy feat. Alori Joh & Ja Vonte'"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/525933491",
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa"
+          ],
+          "title": "Empathy (feat. Alori Joh & Ja Vonte')"
+        },
+        {
+          "number": 13,
+          "before": [
+            "アーティスト未確認",
+            "トラック 13"
+          ],
+          "sources": [
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa",
+            "https://ameblo.jp/kmdepmd/entry-12672074830.html"
+          ],
+          "note": "Ab-Soul「Empathy」とHigh Class Filth「Afterhours」の間。別の聴取記録もこの位置は空欄です。",
+          "searchEligible": false
+        },
+        {
           "number": 14,
           "artist": "High Class Filth",
           "title": "Afterhours",
@@ -11820,6 +12116,45 @@
             "アーティスト未確認",
             "トラック 14"
           ]
+        },
+        {
+          "number": 15,
+          "before": [
+            "ATU",
+            "'the duo' ft. Sango"
+          ],
+          "sources": [
+            "https://soulection.bandcamp.com/album/pictures-on-silence",
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa"
+          ],
+          "artist": "Atu",
+          "title": "The Duo (feat. Sango)"
+        },
+        {
+          "number": 16,
+          "before": [
+            "アーティスト未確認",
+            "トラック 16"
+          ],
+          "sources": [
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa",
+            "https://ameblo.jp/kmdepmd/entry-12672074830.html"
+          ],
+          "note": "Atu「The Duo」とKING「Hey」の間で、曲名が分からない2曲のうちの1曲目。",
+          "searchEligible": false
+        },
+        {
+          "number": 17,
+          "before": [
+            "アーティスト未確認",
+            "トラック 17"
+          ],
+          "sources": [
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa",
+            "https://ameblo.jp/kmdepmd/entry-12672074830.html"
+          ],
+          "note": "KING「Hey」直前の短い区間。独立した楽曲かどうかも未確認です。",
+          "searchEligible": false
         },
         {
           "number": 18,
@@ -11835,6 +12170,78 @@
             "アーティスト未確認",
             "トラック 18"
           ]
+        },
+        {
+          "number": 20,
+          "before": [
+            "Tank",
+            "Make Me Wanna Sing"
+          ],
+          "sources": [
+            "https://music.amazon.com/tracks/B0F9NVTL3T",
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa"
+          ],
+          "title": "Make Me Wanna Sing (feat. Sparkle)"
+        },
+        {
+          "number": 21,
+          "before": [
+            "Action Bronson",
+            "Dear Heather feat. Rockie Fresh & Macie Stewart"
+          ],
+          "sources": [
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa"
+          ],
+          "title": "Dear Heather (feat. Rockie Fresh & Macie Stewart)"
+        },
+        {
+          "number": 22,
+          "before": [
+            "アーティスト未確認",
+            "トラック 22"
+          ],
+          "sources": [
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa",
+            "https://ameblo.jp/kmdepmd/entry-12672074830.html"
+          ],
+          "note": "Action BronsonとTOKiMONSTAの間。別の聴取記録でもこの部分は曲名不詳です。",
+          "searchEligible": false
+        },
+        {
+          "number": 26,
+          "before": [
+            "DJ Cam",
+            "Uncomfortable feat. Chris James"
+          ],
+          "sources": [
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa",
+            "https://ameblo.jp/kmdepmd/entry-12672074830.html"
+          ],
+          "title": "Uncomfortable (feat. Chris James)",
+          "note": "2つの聴取記録はいずれもSecond Date Remix。所蔵音源での版の確認を待ち、ここでは曲名と客演だけを記しました。"
+        },
+        {
+          "number": 27,
+          "before": [
+            "Big Sean",
+            "I'm Gonna Be feat. Jhene Aiko"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1644916877"
+          ],
+          "title": "I'm Gonna Be (feat. Jhené Aiko)"
+        },
+        {
+          "number": 28,
+          "before": [
+            "Kanye West",
+            "Everything I Am"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1451903932",
+            "https://musicbase.net/neo-comfort-vol-3-5-dawn-2nbrfqa"
+          ],
+          "title": "Everything I Am (feat. DJ Premier)"
         }
       ],
       "trackBasis": "TRACKLIST",
@@ -14739,7 +15146,7 @@
       ],
       "review": {
         "headline": "三度目のThe-Dreamのあとに、もう一曲",
-        "text": "同じ名前を三度見かけると、四度目はこっちから探してしまう。困るのは、三度目がいちばん最後の曲だったときだ。\n\n『Slow Drama』は、いきなり「Drama」で始まる。Roy Wood$のところにDrakeが来ている。『Neo Comfort Vol.3 -Moon Light-』ではSadeの次にAlicia Keysを連れて出てきた人が、今日はRoyに呼ばれている。\n\nで、私が三度も気になった人は、三曲目のThe-Dreamである。「Prime」の次に、Jagged Edgeを迎えたTy Dolla $ignの「Straight Up」。\n\n九曲目が二度目のThe-Dream。「Outkast」。念のため。歌っているのがThe-Dreamで、曲名が「Outkast」です。次はCurren$yの「Superstar」。あれ、こっちにもTy Dolla $ignがいる。今度は人のレコードに呼ばれるほうで。\n\n四曲目と十曲目を入れ替えてみたらどうだろう。二度ともThe-DreamのあとにTyの声が来ることには変わりがない。けれど、コーラスグループと歌った人が、今度はラッパーの相手をする、その順序までひっくり返ってしまう。\n\n発売案内にはBPMで六十台から七十台の歌ものが中心とある。私などは、これだけゆっくりしたレコードが続くと、そろそろ一枚、速いのを、と考え始める。ここで気になっているのは、Tyの相手が次は誰になるかだ。\n\n「Prime」から「Outkast」までが六曲分。そこから三度目まではきっちり倍の十二曲分もある。Mac MillerとLittle Dragonの「The Festival」を過ぎ、しまいにはLNDN DRGSの「Time Flies」と「In the Rain」が二曲続く。もうすっかり西海岸の気分になった二十一曲目に、やっとThe-Dreamの「90’s Love」が来た。\n\n次、もう一遍Ty Dolla $ignでしょ。\n\n……と、ここでCDがおしまい。二か月連続発売の第二弾『Neo Comfort Vol.5 -Good Morning Sunshine-』を出してきた。頭はErykah Baduの「Hello」。お相手はAndré 3000。\n\nさっき曲名のほうにいたOutKastの片割れが、やっと電話に出てくれた。",
+        "text": "同じ名前を三度見かけると、四度目はこっちから探してしまう。困るのは、三度目がいちばん最後の曲だったときだ。\n\n『Slow Drama』は、いきなり「Drama」で始まる。Roy WoodsのところにDrakeが来ている。『Neo Comfort Vol.3 -Moon Light-』ではSadeの次にAlicia Keysを連れて出てきた人が、今日はRoyに呼ばれている。\n\nで、私が三度も気になった人は、三曲目のThe-Dreamである。「Prime」の次に、Jagged Edgeを迎えたTy Dolla $ignの「Straight Up」。\n\n九曲目が二度目のThe-Dream。「Outkast」。念のため。歌っているのがThe-Dreamで、曲名が「Outkast」です。次はCurren$yの「Superstar」。あれ、こっちにもTy Dolla $ignがいる。今度は人のレコードに呼ばれるほうで。\n\n四曲目と十曲目を入れ替えてみたらどうだろう。二度ともThe-DreamのあとにTyの声が来ることには変わりがない。けれど、コーラスグループと歌った人が、今度はラッパーの相手をする、その順序までひっくり返ってしまう。\n\n発売案内にはBPMで六十台から七十台の歌ものが中心とある。私などは、これだけゆっくりしたレコードが続くと、そろそろ一枚、速いのを、と考え始める。ここで気になっているのは、Tyの相手が次は誰になるかだ。\n\n「Prime」から「Outkast」までが六曲分。そこから三度目まではきっちり倍の十二曲分もある。Mac MillerとLittle Dragonの「The Festival」を過ぎ、しまいにはLNDN DRGSの「Time Flies」と「In the Rain」が二曲続く。もうすっかり西海岸の気分になった二十一曲目に、やっとThe-Dreamの「90’s Love」が来た。\n\n次、もう一遍Ty Dolla $ignでしょ。\n\n……と、ここでCDがおしまい。二か月連続発売の第二弾『Neo Comfort Vol.5 -Good Morning Sunshine-』を出してきた。頭はErykah Baduの「Hello」。お相手はAndré 3000。\n\nさっき曲名のほうにいたOutKastの片割れが、やっと電話に出てくれた。",
         "sources": [
           {
             "url": "https://royalcollective.stores.jp/items/5e3eacb494cf7b1d2074fb20",
@@ -14798,7 +15205,117 @@
           "label": "ディスクユニオン ｜ 発売時の作品表記"
         }
       ],
-      "synopsis": "「Drama」で始まり「90’s Love」で終わる一枚。The-Dreamが顔を出すたびに、その隣の曲が気になる。"
+      "synopsis": "「Drama」で始まり「90’s Love」で終わる一枚。The-Dreamが顔を出すたびに、その隣の曲が気になる。",
+      "corrections": [
+        {
+          "number": 1,
+          "before": [
+            "Roy Wood$ feat. Drake",
+            "Drama"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1826929047"
+          ],
+          "artist": "Roy Woods",
+          "title": "Drama (feat. Drake)"
+        },
+        {
+          "number": 4,
+          "before": [
+            "Ty Dollar $ign feat. Jagged Edge",
+            "Straight Up"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1590020903"
+          ],
+          "artist": "Ty Dolla $ign",
+          "title": "Straight Up (feat. Jagged Edge)"
+        },
+        {
+          "number": 10,
+          "before": [
+            "Curren$y feat. Ty Dolla $ign",
+            "Superstar"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1052394605"
+          ],
+          "artist": "Curren$y",
+          "title": "Superstar (feat. Ty Dolla $ign)"
+        },
+        {
+          "number": 13,
+          "before": [
+            "Mac Miller feat. Little Dragon",
+            "The Festival"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1025255461"
+          ],
+          "artist": "Mac Miller",
+          "title": "The Festival (feat. Little Dragon)"
+        },
+        {
+          "number": 15,
+          "before": [
+            "Teebs feat. Sofie Fatoubetchi",
+            "Grxxxvs"
+          ],
+          "sources": [
+            "https://highfidelityla.com/release/9071643/teebs-av-est-outtakesremixes"
+          ],
+          "artist": "Teebs",
+          "title": "Grxxxvs (feat. Sofie Fatoubetchi)"
+        },
+        {
+          "number": 16,
+          "before": [
+            "Milo feat. Open Mike Eagle",
+            "1 of Mine"
+          ],
+          "sources": [],
+          "artist": "Milo",
+          "title": "1 of Mine (feat. Open Mike Eagle)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 18,
+          "before": [
+            "Sir",
+            "Crashing Down"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1018395921"
+          ],
+          "artist": "SiR"
+        },
+        {
+          "number": 19,
+          "before": [
+            "Lndn Drgs feat. K Dee & Big Why",
+            "Time Flies"
+          ],
+          "sources": [
+            "https://s.awa.fm/track/b5da9716a67ac3171e70",
+            "https://music.apple.com/us/album/1416323440"
+          ],
+          "artist": "LNDN DRGS",
+          "title": "Time Flies (feat. K-Dee & Big Wy)",
+          "note": "2015年版の名義に合わせました。再発盤ではBig Wyの名前が曲名に続きます。"
+        },
+        {
+          "number": 20,
+          "before": [
+            "Lndn Drgs feat. Dubb",
+            "In The Rain"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/in-the-rain-feat-dubb/1416323440?i=1416324117"
+          ],
+          "artist": "LNDN DRGS",
+          "title": "In the Rain (feat. Dubb)"
+        }
+      ]
     },
     "neo-comfort-vol-5-good-morning-sunshine-cdb686ef": {
       "official": [
@@ -14891,6 +15408,27 @@
       "synopsis": "Erykah Baduから朝いちばんの「Hello」。The Isley Brothersのどこを聴いていたか、十曲目のThundercatでまた考える。",
       "corrections": [
         {
+          "number": 1,
+          "before": [
+            "Erykah Badu",
+            "Hello Feat. Andre 3000"
+          ],
+          "sources": [],
+          "title": "Hello (feat. André 3000)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 2,
+          "before": [
+            "Tyler, The Creator",
+            "Find Your Wings"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1438243826"
+          ],
+          "title": "FIND YOUR WINGS (feat. Roy Ayers, Sydney Bennett & Kali Uchis)"
+        },
+        {
           "number": 3,
           "artist": "Roy Ayers Ubiquity",
           "title": "Everybody Loves the Sunshine (9th Wonder Remix)",
@@ -14902,6 +15440,103 @@
             "Roy Ayers",
             "Evrybody Loves the Sunshine [ 9th Wonder Remix ]"
           ]
+        },
+        {
+          "number": 5,
+          "before": [
+            "アーティスト未確認",
+            "トラック 05"
+          ],
+          "sources": [
+            "https://ropeadopeselect.bandcamp.com/album/all-purpose-music",
+            "https://royalcollective.stores.jp/items/667bf4ae1d175c042dee6acf",
+            "https://ameblo.jp/kmdepmd/entry-12185740578.html"
+          ],
+          "note": "候補はButcher Brown「Highway One」。直前の「Goin’ Home」と同じアルバム『All Purpose Music』の収録曲。次はWildcookie「Serious Drug」です。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
+          "number": 8,
+          "before": [
+            "Taylor McFerrin",
+            "Already There feat.Robert Glasper & Thundercat"
+          ],
+          "sources": [],
+          "title": "Already There (feat. Robert Glasper & Thundercat)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 11,
+          "before": [
+            "Snoop Dogg",
+            "California Roll feat. Stevie Wonder, Pharrell Williams"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/bush/961256177"
+          ],
+          "title": "California Roll (feat. Stevie Wonder)",
+          "note": "Pharrell Williamsも歌と制作で参加。曲名の客演表記は『BUSH』に合わせました。"
+        },
+        {
+          "number": 12,
+          "before": [
+            "Erykah Badu",
+            "Mr.Telephone Man"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1442980121"
+          ],
+          "title": "Mr. Telephone Man"
+        },
+        {
+          "number": 13,
+          "before": [
+            "D'Angelo",
+            "The Root [ Knxwledge Remix ]"
+          ],
+          "sources": [],
+          "title": "The Root (Knxwledge Remix)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 18,
+          "before": [
+            "Yesterday's New Quintet",
+            "One For The Monca Lingas Band"
+          ],
+          "sources": [
+            "https://www.stonesthrow.com/store/yesterdays-universe-prepare-for-a-new-yesterday-volume-one-04-one-for-the-monica-lingas-band/",
+            "https://music.amazon.com/tracks/B0964GXXPB",
+            "https://royalcollective.stores.jp/items/667bf4ae1d175c042dee6acf"
+          ],
+          "artist": "The Last Electro-Acoustic Space Jazz & Percussion Ensemble",
+          "title": "One For The Monica Lingas Band",
+          "note": "『Yesterdays Universe』の4曲目。コンピレーションの名義と、この曲を演奏したグループの名義を区別しました。"
+        },
+        {
+          "number": 19,
+          "before": [
+            "Cozy 3",
+            "Sound Of Music"
+          ],
+          "sources": [
+            "https://ameblo.jp/kmdepmd/entry-12185740578.html",
+            "https://royalcollective.stores.jp/items/667bf4ae1d175c042dee6acf",
+            "https://www.cocobeat-records.com/products/detail/127240"
+          ],
+          "note": "所蔵リストと聴取記録に相違があります。聴取記録ではThe Roots「Oh! O!」。『Dilla Joints』B面5曲目。レーベルの収録者一覧にもこの名義があります。音源で確認できるまで所蔵リストの表記を残しています。"
+        },
+        {
+          "number": 21,
+          "before": [
+            "Mick Jenkins",
+            "Comfotable feat.NoName Gypsy"
+          ],
+          "sources": [
+            "https://themickjenkins.bandcamp.com/track/comfortable-featuring-noname",
+            "https://music.apple.com/us/song/1503803636"
+          ],
+          "title": "Comfortable (feat. Noname)"
         }
       ],
       "trackBasis": "TRACKLIST",
@@ -15666,10 +16301,11 @@
           ],
           "sources": [
             "https://www.youtube.com/watch?v=Vl3PDaZJZDA",
-            "https://royalcollective.stores.jp/items/5e3eac5acf327f4b4dda9d4e"
+            "https://royalcollective.stores.jp/items/5e3eac5acf327f4b4dda9d4e",
+            "https://music.apple.com/us/song/1719749220"
           ],
-          "artist": "Taylor Bennett",
-          "title": "Favorite Colors (feat. KYLE & Luke Tennyson)"
+          "artist": "Taylor Bennett & Luke Tennyson",
+          "title": "Favorite Colors (feat. KYLE)"
         },
         {
           "number": 3,
@@ -15694,6 +16330,18 @@
           "title": "With You (feat. PARTYNEXTDOOR)"
         },
         {
+          "number": 7,
+          "before": [
+            "Bone Thugs",
+            "Waves"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1239565640",
+            "https://www.youtube.com/watch?v=cUGXFyevoLo"
+          ],
+          "title": "Waves (feat. Layzie Bone, Wish Bone & Flesh-n-Bone)"
+        },
+        {
           "number": 8,
           "before": [
             "Wiz Kalifa",
@@ -15703,6 +16351,40 @@
             "https://www.youtube.com/watch?v=20xl6WqXmZU"
           ],
           "artist": "Wiz Khalifa"
+        },
+        {
+          "number": 9,
+          "before": [
+            "S.Fidelity",
+            "Never feat.Juju Rogers"
+          ],
+          "sources": [],
+          "title": "Never (feat. Juju Rogers)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 11,
+          "before": [
+            "Cool Uncle (Bobby Caldwell & Jack Splash)",
+            "Game Over ft. Mayer Hawthorne"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1049141863"
+          ],
+          "title": "Game Over (feat. Mayer Hawthorne)"
+        },
+        {
+          "number": 12,
+          "before": [
+            "Terrace Martin Presents The Pollyseeds",
+            "Funny How Time Flies"
+          ],
+          "sources": [
+            "https://ropeadopeselect.bandcamp.com/album/sounds-of-crenshaw-vol-1",
+            "https://musicbrainz.org/release/62f1f7a6-af01-4f6a-8e5c-47a672404c7c"
+          ],
+          "artist": "The Pollyseeds",
+          "title": "Funny How Time Flies (feat. Robert Glasper & Terrace Martin)"
         },
         {
           "number": 13,
@@ -16659,6 +17341,18 @@
       },
       "corrections": [
         {
+          "number": 2,
+          "before": [
+            "Dam-Funk",
+            "Scatin ( Toward the Light )"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/invite-the-light/986623530"
+          ],
+          "artist": "DāM FunK",
+          "title": "Scatin' (Toward the Light)"
+        },
+        {
           "number": 4,
           "before": [
             "Saba",
@@ -16692,6 +17386,70 @@
           "title": "northern organix"
         },
         {
+          "number": 9,
+          "before": [
+            "アーティスト未確認",
+            "トラック09"
+          ],
+          "sources": [
+            "https://brotherahki.bandcamp.com/track/baia",
+            "https://brotherahki.wordpress.com/about/",
+            "https://www.betweenmusicstore.jp/product/1012",
+            "https://ameblo.jp/kmdepmd/entry-12394478736.html"
+          ],
+          "note": "候補はMcCallaman「BAIA」。Erykah Badu「Window Seat」の次。現在の名義はAhki。本人のプロフィールで旧名義を、Bandcampで同名曲を確認できます。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
+          "number": 10,
+          "before": [
+            "アーティスト未確認",
+            "トラック10"
+          ],
+          "sources": [
+            "https://audiomack.com/phoelix/album/tempo",
+            "https://www.betweenmusicstore.jp/product/1012",
+            "https://ameblo.jp/kmdepmd/entry-12394478736.html"
+          ],
+          "note": "候補はPhoelix「Settle Down (feat. Dax)」。Arin Ray「Old School」の直前。Phoelixの『Tempo』3曲目と曲名、客演が一致します。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
+          "number": 13,
+          "before": [
+            "SiR",
+            "In The Sky feat. Fat Ron"
+          ],
+          "sources": [
+            "https://www.qobuz.com/ie-en/album/seven-sundays-sir/z7my3n4kajara"
+          ],
+          "title": "In the Sky (feat. Fat Ron)"
+        },
+        {
+          "number": 14,
+          "before": [
+            "Jamila Woods",
+            "Lonely feat.Lorine Chia"
+          ],
+          "sources": [
+            "https://jamilawoodsmusic.bandcamp.com/track/lonely-feat-lorine-chia"
+          ],
+          "title": "Lonely (feat. Lorine Chia)"
+        },
+        {
+          "number": 16,
+          "before": [
+            "アーティスト未確認",
+            "トラック16"
+          ],
+          "sources": [
+            "https://www.betweenmusicstore.jp/product/1012",
+            "https://ameblo.jp/kmdepmd/entry-12394478736.html"
+          ],
+          "note": "候補はB-Nice（名義のみ）。Frank OceanとAnderson .Paakの間。発売時の収録者一覧にもこの名義が載っています。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
           "number": 18,
           "before": [
             "Kali Uchis",
@@ -16701,13 +17459,35 @@
             "https://music.apple.com/us/album/after-the-storm-feat-tyler-the-creator-bootsy/1444322705"
           ],
           "title": "After the Storm (feat. Tyler, The Creator & Bootsy Collins)"
+        },
+        {
+          "number": 19,
+          "before": [
+            "Patrick Paige II",
+            "On My Mind / Charge It to the Game feat. Syd & Kari Faux"
+          ],
+          "sources": [],
+          "title": "On My Mind / Charge It to the Game (feat. Syd & Kari Faux)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 21,
+          "before": [
+            "Chris Dave And The Drumhedz",
+            "Spread Her Wings"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1440881399"
+          ],
+          "artist": "Chris Dave and the Drumhedz",
+          "title": "Spread Her Wings (feat. Bilal & Tweet)"
         }
       ],
       "updated": "2026-12-31",
       "listenLog": {
         "label": "epmd「maniax キドアイラク」｜ Neo Comfort 7 -Sunset Cruise- / DJ KIYO",
         "source": "https://ameblo.jp/kmdepmd/entry-12394478736.html",
-        "note": "",
+        "note": "16曲目のB-Niceは名義のみ。発売時の収録者一覧にも名前があります。",
         "rows": [
           {
             "number": 9,
@@ -16718,6 +17498,11 @@
             "number": 10,
             "title": "Settle Down",
             "artist": "Phoelix feat. Dax"
+          },
+          {
+            "number": 16,
+            "title": "",
+            "artist": "B-Nice"
           }
         ]
       },
@@ -16850,6 +17635,50 @@
       },
       "corrections": [
         {
+          "number": 1,
+          "before": [
+            "Mndsgn & Rejoicer",
+            "Purple T Shirts"
+          ],
+          "sources": [
+            "https://rejoicer.bandcamp.com/track/purple-t-shirts-feat-mndsgn"
+          ],
+          "artist": "Rejoicer",
+          "title": "Purple T Shirts (feat. Mndsgn)",
+          "note": "『Energy Dreams』に収録されたRejoicerの曲。Mndsgnは客演です。"
+        },
+        {
+          "number": 4,
+          "before": [
+            "Patrick Paige II",
+            "Heart and Soul [ Interlude ]"
+          ],
+          "sources": [],
+          "title": "Heart and Soul (Interlude)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 5,
+          "before": [
+            "Richard Spaven",
+            "Show Me What You Got feat. Jordan Rakei"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1439581047"
+          ],
+          "title": "Show Me What You Got (feat. Jordan Rakei)"
+        },
+        {
+          "number": 8,
+          "before": [
+            "The Lasso",
+            "Koolaide [ Instrumental ]"
+          ],
+          "sources": [],
+          "title": "Koolaide (Instrumental)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
           "number": 10,
           "before": [
             "the Colours.",
@@ -16893,6 +17722,59 @@
             "https://music.apple.com/us/song/1760368181"
           ],
           "title": "Colbert (feat. Joseph Chilliams, Saba & Frsh Waters)"
+        },
+        {
+          "number": 15,
+          "before": [
+            "Devin Tracy",
+            "Lovinuu [ 92 Colby Remix ] feat.J.Robb"
+          ],
+          "sources": [],
+          "title": "Lovinuu (92 Colby Remix) (feat. J.Robb)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 16,
+          "before": [
+            "Colby",
+            "Vibe feat.Nic Earley & Walter Beasley"
+          ],
+          "sources": [],
+          "title": "Vibe (feat. Nic Earley & Walter Beasley)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 18,
+          "before": [
+            "Joyce Wrice",
+            "Rocket Science feat.Kay Franklin"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1175084949"
+          ],
+          "artist": "Joyce Wrice & Kay Franklin",
+          "title": "Rocket Science"
+        },
+        {
+          "number": 19,
+          "before": [
+            "ROMderful",
+            "Let's Get High feat.KayFaraway"
+          ],
+          "sources": [],
+          "title": "Let's Get High (feat. KayFaraway)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 20,
+          "before": [
+            "Post Malone",
+            "Psycho feat.Ty Dolla $ign"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1373517312"
+          ],
+          "title": "Psycho (feat. Ty Dolla $ign)"
         },
         {
           "number": 21,
@@ -18049,6 +18931,30 @@
           "artist": "Jhené Aiko"
         },
         {
+          "number": 8,
+          "before": [
+            "Wiz Khalifa",
+            "What You Deserve feat.Young Deji"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1460407713"
+          ],
+          "title": "What You Deserve (feat. Young Deji)"
+        },
+        {
+          "number": 10,
+          "before": [
+            "Terrace Martin, Robert Glasper, 9th Wonder, Kamasi Washington",
+            "Sleepless Nights feat. Phoelix"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1518676063"
+          ],
+          "artist": "Dinner Party, Terrace Martin, Robert Glasper, 9th Wonder & Kamasi Washington",
+          "title": "Sleepless Nights (feat. Phoelix)",
+          "note": "こちらはPhoelixを迎えた『Dinner Party』収録曲。Vol.13.5の最後に登場する、BuddyとReuben Vincentも加わった版と区別しています。"
+        },
+        {
           "number": 12,
           "before": [
             "Skip Marley",
@@ -18081,6 +18987,40 @@
           ],
           "artist": "Jhené Aiko",
           "title": "B.S. (feat. H.E.R.)"
+        },
+        {
+          "number": 15,
+          "before": [
+            "Rexx Life Raj",
+            "2free"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=8xr-RWubzIc"
+          ],
+          "title": "2Free"
+        },
+        {
+          "number": 19,
+          "before": [
+            "Dreamville",
+            "Sacrifices feat.EARTHGANG, J. Cole, Smino & Saba"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1471461840"
+          ],
+          "artist": "Dreamville, EARTHGANG & J. Cole",
+          "title": "Sacrifices (feat. Smino & Saba)"
+        },
+        {
+          "number": 21,
+          "before": [
+            "Thundercat",
+            "Fair Chance feat. Ty Dolla $ign & Lil B"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1494467139"
+          ],
+          "title": "Fair Chance (feat. Ty Dolla $ign & Lil B)"
         }
       ],
       "updated": "2026-12-31",
@@ -20001,6 +20941,20 @@
       },
       "corrections": [
         {
+          "number": 1,
+          "before": [
+            "アーティスト未確認",
+            "トラック01"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/ipanema-angelica/1501404363?i=1501404457",
+            "https://www.betweenmusicstore.jp/product/2135",
+            "https://ameblo.jp/kmdepmd/entry-12695926907.html"
+          ],
+          "note": "候補はBudgie「Ipanema Angelica」。Sebastian Mikael「Rain」の前。発売時の収録者一覧にBudgieの名があり、同名の原盤も確認できます。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
           "number": 2,
           "before": [
             "Sebastian Mikael",
@@ -20010,6 +20964,17 @@
             "https://music.apple.com/us/song/1458395790"
           ],
           "title": "Rain (feat. $ean Wire)"
+        },
+        {
+          "number": 3,
+          "before": [
+            "Emawk",
+            "MIND"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1563513069"
+          ],
+          "artist": "emawk"
         },
         {
           "number": 5,
@@ -20023,6 +20988,28 @@
           "title": "ARE YOU WITH THAT?"
         },
         {
+          "number": 7,
+          "before": [
+            "DUCKWRTH",
+            "Make U Go"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1570312196"
+          ],
+          "title": "make u go"
+        },
+        {
+          "number": 11,
+          "before": [
+            "Free Nationals",
+            "Beauty & Essex feat. Daniel Caesar & Unknown Mortal Orchestra"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1438170180"
+          ],
+          "title": "Beauty & Essex (feat. Daniel Caesar & Unknown Mortal Orchestra)"
+        },
+        {
           "number": 16,
           "before": [
             "Kaeling Ellis",
@@ -20033,6 +21020,18 @@
           ],
           "artist": "Kaelin Ellis",
           "title": "Swim"
+        },
+        {
+          "number": 17,
+          "before": [
+            "Foolie $URFIN & Jus Lovehall",
+            "Tropics feat. Master Soul Boy"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1482184045"
+          ],
+          "artist": "Foolie $urfin & Jus Lovehall",
+          "title": "Tropics (feat. Master Soul Boy)"
         },
         {
           "number": 19,
@@ -20066,6 +21065,31 @@
             "https://music.apple.com/us/song/1476571652"
           ],
           "title": "Come Thru (feat. 9th Wonder)"
+        },
+        {
+          "number": 22,
+          "before": [
+            "SiR",
+            "Footsteps in the Dark Pts. 1 & 2"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1713957815"
+          ],
+          "title": "Footsteps in the Dark, Pts. 1 & 2"
+        },
+        {
+          "number": 25,
+          "before": [
+            "アーティスト未確認",
+            "トラック25"
+          ],
+          "sources": [
+            "https://knxwledge.bandcamp.com/album/hx-14",
+            "https://www.betweenmusicstore.jp/product/2135",
+            "https://ameblo.jp/kmdepmd/entry-12695926907.html"
+          ],
+          "note": "候補はKnxwledge.「whippdkream」。Kiefer「Superhero」に続く最後の曲。本人の『HX.14』2曲目に同じ綴りの曲があります。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
         }
       ],
       "updated": "2026-12-31",
@@ -21337,6 +22361,109 @@
       },
       "corrections": [
         {
+          "number": 1,
+          "before": [
+            "DOMi & JD BECK, Snoop Dogg, Busta Rhymes, Anderson .Paak",
+            "PiLOT"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1707039908"
+          ],
+          "artist": "DOMi & JD BECK, Anderson .Paak, Busta Rhymes & Snoop Dogg"
+        },
+        {
+          "number": 4,
+          "before": [
+            "Saba",
+            "a Simpler Time feat.Mereba"
+          ],
+          "sources": [],
+          "title": "a Simpler Time (feat. Mereba)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 7,
+          "before": [
+            "Isaiah Rashad",
+            "Claymore feat.Smino"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1577188644"
+          ],
+          "title": "Claymore (feat. Smino)"
+        },
+        {
+          "number": 8,
+          "before": [
+            "Kendrick Lamar",
+            "Purple Hearts feat. Summer Walker & Ghostface Killah"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1626196237"
+          ],
+          "artist": "Kendrick Lamar, Summer Walker & Ghostface Killah",
+          "title": "Purple Hearts"
+        },
+        {
+          "number": 9,
+          "before": [
+            "Alicia Keys",
+            "LALA (Unlocked)"
+          ],
+          "sources": [
+            "https://open.spotify.com/embed/track/58ZPswvAZ5hscCmbYJvNpW"
+          ],
+          "title": "LALA (Unlocked) (feat. Swae Lee)"
+        },
+        {
+          "number": 10,
+          "before": [
+            "アーティスト未確認",
+            "トラック10"
+          ],
+          "sources": [
+            "https://iamnobodi.bandcamp.com/album/footprints",
+            "https://royalcollective.stores.jp/items/6336eebfc808a4299283b52d",
+            "https://ameblo.jp/kmdepmd/entry-12768233288.html"
+          ],
+          "note": "候補はIAMNOBODI「Moment For Music」。Alicia KeysとDUCKWRTHの間。『Footprints』5曲目と曲名が一致し、レーベルの収録者一覧にも名前があります。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
+          "number": 11,
+          "before": [
+            "DUCKWRTH",
+            "Super Bounce feat. EARTHGANG"
+          ],
+          "sources": [],
+          "title": "Super Bounce (feat. EARTHGANG)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 14,
+          "before": [
+            "Reuben James",
+            "My Line feat. Col3trane, Jay Prince, Vula & Soweto Kinch"
+          ],
+          "sources": [],
+          "title": "My Line (feat. Col3trane, Jay Prince, Vula & Soweto Kinch)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 16,
+          "before": [
+            "アーティスト未確認",
+            "トラック16"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=cB5XLPYl4xg",
+            "https://royalcollective.stores.jp/items/6336eebfc808a4299283b52d",
+            "https://ameblo.jp/kmdepmd/entry-12768233288.html"
+          ],
+          "note": "候補はArin Ray「Fuck Y'all (feat. SiR)」。Kaelin EllisとStimulator Jonesの間。原盤の客演はSiR。レーベルの収録者一覧にもArin Rayの名があります。 所蔵音源との一致は未確認です。",
+          "searchEligible": false
+        },
+        {
           "number": 18,
           "before": [
             "OXP & Onra & Pomrad",
@@ -21349,15 +22476,15 @@
           "title": "California (feat. Domino)"
         },
         {
-          "number": 9,
+          "number": 19,
           "before": [
-            "Alicia Keys",
-            "LALA (Unlocked)"
+            "Boney James",
+            "Coastin’ feat. Lalah Hathaway"
           ],
           "sources": [
-            "https://open.spotify.com/embed/track/58ZPswvAZ5hscCmbYJvNpW"
+            "https://music.apple.com/us/song/1702487433"
           ],
-          "title": "LALA (Unlocked) (feat. Swae Lee)"
+          "title": "Coastin’ (feat. Lalah Hathaway)"
         },
         {
           "number": 20,
@@ -22674,7 +23801,53 @@
           "label": "WENOD ｜ 発売時の作品表記"
         }
       ],
-      "synopsis": "およそ十三分で冒頭は八つ、最後は三つ。OSHUN、Tweet、Lalah Hathawayの三人に、終盤をゆっくり預けた一枚。"
+      "synopsis": "およそ十三分で冒頭は八つ、最後は三つ。OSHUN、Tweet、Lalah Hathawayの三人に、終盤をゆっくり預けた一枚。",
+      "corrections": [
+        {
+          "number": 6,
+          "before": [
+            "アーティスト未確認",
+            "トラック06（曲名未確認）"
+          ],
+          "sources": [
+            "https://royalcollective.stores.jp/items/64e04db420d299002da62a2a",
+            "https://ameblo.jp/kmdepmd/entry-12818872664.html"
+          ],
+          "note": "Foisey.とSanthosh.の間。レーベルの収録者一覧にある名義はすべてほかの曲にも登場するため、この曲の名義は絞り込めません。",
+          "searchEligible": false
+        },
+        {
+          "number": 17,
+          "before": [
+            "Robert Glasper Experiment",
+            "Thinkin Bout You (KAYTRANADA Remix feat. Talib Kweli)"
+          ],
+          "sources": [],
+          "title": "Thinkin Bout You (KAYTRANADA Remix) (feat. Talib Kweli)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 20,
+          "before": [
+            "Greg Spero",
+            "Careless (Tiny Room Sessions)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/careless-tiny-room-sessions-single/1649985731"
+          ],
+          "artist": "Greg Spero, Ronald Bruner, Jr. & MonoNeon"
+        },
+        {
+          "number": 21,
+          "before": [
+            "Terrace Martin",
+            "No Wrong, No Right (Remix feat. Robert Glasper & James Fauntleroy)"
+          ],
+          "sources": [],
+          "title": "No Wrong, No Right (Remix) (feat. Robert Glasper & James Fauntleroy)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        }
+      ]
     },
     "spring-madness-3-b78efaff": {
       "official": [
@@ -23319,7 +24492,150 @@
           "label": "WENOD ｜ 発売時の作品表記"
         }
       ],
-      "synopsis": "八年前の朝に流れた「Everybody Loves the Sunshine」。今度はNxWorriesの二曲の間で、Swarvyが五分あまりをもらう。"
+      "synopsis": "八年前の朝に流れた「Everybody Loves the Sunshine」。今度はNxWorriesの二曲の間で、Swarvyが五分あまりをもらう。",
+      "corrections": [
+        {
+          "number": 1,
+          "before": [
+            "Dee Tree",
+            "Don't Play [ Harry Wolfman Remix ]"
+          ],
+          "sources": [],
+          "title": "Don't Play (Harry Wolfman Remix)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 2,
+          "before": [
+            "アーティスト未確認",
+            "トラック02"
+          ],
+          "sources": [
+            "https://royalcollective.stores.jp/items/668fec64a7510908df7ec617",
+            "https://ameblo.jp/kmdepmd/entry-12861999377.html"
+          ],
+          "note": "Dee Tree「Don’t Play」のリミックスに続く曲。別の聴取記録でも曲名は空欄です。収録者一覧には客演も含まれます。",
+          "searchEligible": false
+        },
+        {
+          "number": 3,
+          "before": [
+            "Reading Rainbow",
+            "Reading Rainbow Theme Song"
+          ],
+          "sources": [
+            "https://recordbreakin.bandcamp.com/track/twiceashigh-2",
+            "https://royalcollective.stores.jp/items/668fec64a7510908df7ec617",
+            "https://ameblo.jp/kmdepmd/entry-12861999377.html"
+          ],
+          "note": "所蔵リストと聴取記録に相違があります。聴取記録ではSir Froderick「Twiceashigh」。冒頭で聴こえる「Reading Rainbow」の歌との関係も確認が必要です。レーベルの収録者一覧にもこの名義があります。音源で確認できるまで所蔵リストの表記を残しています。"
+        },
+        {
+          "number": 8,
+          "before": [
+            "Tufu",
+            "Merve"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/i-hate-u/1728319305?i=1728319707",
+            "https://royalcollective.stores.jp/items/668fec64a7510908df7ec617",
+            "https://ameblo.jp/kmdepmd/entry-12861999377.html"
+          ],
+          "note": "所蔵リストと聴取記録に相違があります。聴取記録ではTerrace Martin「I Hate U」。レーベルの収録者一覧にもこの名義があります。音源で確認できるまで所蔵リストの表記を残しています。"
+        },
+        {
+          "number": 9,
+          "before": [
+            "The Cool Kids",
+            "THE LIGHTS (feat. Arin Ray)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1615147066"
+          ],
+          "artist": "The Cool Kids & Chuck Inglish"
+        },
+        {
+          "number": 11,
+          "before": [
+            "R.Smoove",
+            "New Jersey Drive"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/theres-no-more-soul-feat-diggs-duke/643070928?i=643071151",
+            "https://royalcollective.stores.jp/items/668fec64a7510908df7ec617",
+            "https://ameblo.jp/kmdepmd/entry-12861999377.html"
+          ],
+          "note": "所蔵リストと聴取記録に相違があります。聴取記録ではTall Black Guy「There's No More Soul (feat. Diggs Duke)」。レーベルの収録者一覧にもこの名義があります。音源で確認できるまで所蔵リストの表記を残しています。"
+        },
+        {
+          "number": 13,
+          "before": [
+            "Mick Jenkins, Bluestaeb & Aréna",
+            "MOVIN'"
+          ],
+          "sources": [
+            "https://bluestaeb.bandcamp.com/track/movin-feat-mick-jenkins-ar-na"
+          ],
+          "artist": "Bluestaeb",
+          "title": "MOVIN' (feat. Mick Jenkins & Aréna)"
+        },
+        {
+          "number": 14,
+          "before": [
+            "Joey Bada$$",
+            "Passports & Suitcases [ feat. KayCyy ]"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/passports-suitcases-feat-kaycyy-single/1725551501"
+          ],
+          "title": "Passports & Suitcases (feat. KayCyy)"
+        },
+        {
+          "number": 16,
+          "before": [
+            "SWARVY",
+            "Everybody Loves the Sunshine feat. Versis & Melanie Charles"
+          ],
+          "sources": [],
+          "artist": "Swarvy",
+          "title": "Everybody Loves the Sunshine (feat. Versis & Melanie Charles)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        },
+        {
+          "number": 23,
+          "before": [
+            "DIRTY$UGARCAN",
+            "Singboutmeh"
+          ],
+          "sources": [
+            "https://knxwledge.bandcamp.com/track/singabtme",
+            "https://royalcollective.stores.jp/items/668fec64a7510908df7ec617",
+            "https://ameblo.jp/kmdepmd/entry-12861999377.html"
+          ],
+          "note": "所蔵リストと聴取記録に相違があります。聴取記録ではKnxwledge.「singabtme.」。レーベルの収録者一覧にもこの名義があります。音源で確認できるまで所蔵リストの表記を残しています。"
+        },
+        {
+          "number": 24,
+          "before": [
+            "NxWorries",
+            "OutTheWay [ feat. Rae Khalil ]"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1739843141"
+          ],
+          "title": "OutTheWay (feat. Rae Khalil)"
+        },
+        {
+          "number": 25,
+          "before": [
+            "1Yohan",
+            "Pavement Freestyle [ Instrumental ]"
+          ],
+          "sources": [],
+          "title": "Pavement Freestyle (Instrumental)",
+          "note": "所蔵リストの客演・版表記を整理しました。"
+        }
+      ]
     },
     "neo-comfort-vol-13-5-49dce19f": {
       "official": [
@@ -23436,14 +24752,14 @@
         },
         {
           "number": 12,
-          "artist": "Shafiq Husayn feat. Anderson .Paak",
-          "title": "Crush You",
+          "artist": "Shafiq Husayn",
+          "title": "Crush You (feat. Anderson .Paak)",
           "creditUrl": "https://shafiqhusayn.bandcamp.com/track/crush-you-feat-anderson-paak"
         },
         {
           "number": 13,
-          "artist": "B. Cool-Aid feat. Liv.e",
-          "title": "If u can See Me (4U)",
+          "artist": "B. Cool-Aid",
+          "title": "If u can See Me (4U) (feat. Liv.e)",
           "creditUrl": "https://topofthents.com/artists/b-cool-aid/"
         },
         {
@@ -23454,26 +24770,26 @@
         },
         {
           "number": 15,
-          "artist": "O2worldwide feat. Oolox",
-          "title": "WHAT'S THE MOVE",
+          "artist": "O2worldwide",
+          "title": "WHAT'S THE MOVE (feat. Oolox)",
           "creditUrl": "https://music.apple.com/us/artist/o2worldwide/1412471036"
         },
         {
           "number": 16,
-          "artist": "The Cool Kids & Chuck Inglish feat. Devin Morrison, Sham1016, Airplane James & Seafood Sam",
-          "title": "WORLD ON WHEELS",
+          "artist": "The Cool Kids & Chuck Inglish",
+          "title": "WORLD ON WHEELS (feat. Devin Morrison, Sham1016, Airplane James & Seafood Sam)",
           "creditUrl": "https://music.apple.com/us/song/1632330032"
         },
         {
           "number": 17,
-          "artist": "Larry June feat. Syd",
-          "title": "For Tonight",
+          "artist": "Larry June",
+          "title": "For Tonight (feat. Syd)",
           "creditUrl": "https://music.apple.com/us/song/1640183144"
         },
         {
           "number": 18,
-          "artist": "Dinner Party feat. Buddy, Reuben Vincent & Phoelix",
-          "title": "Sleepless Nights",
+          "artist": "Dinner Party",
+          "title": "Sleepless Nights (feat. Buddy, Reuben Vincent & Phoelix)",
           "creditUrl": "https://www.youtube.com/watch?v=1NivRJIKASE",
           "entryNote": "ラップの入る箇所を手がかりに、Buddy、Reuben Vincent、Phoelixが参加した『Dinner Party: Dessert』収録版と判断しました。"
         }

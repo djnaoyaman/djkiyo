@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,885件、同じ表記をまとめると3,769項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,899件、同じ表記をまとめると3,783項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -2803,22 +2803,36 @@ DJ Naoyamanの所蔵リストに残る「TONE AND TUNE」。2016年の記録と�
 DJ KIYO ／ 2016.11.29 ／ CD
 シリーズ　OTHER MIXES
 
-黒い紙スリーヴに金の「HEADGEAR」。2016年11月29日発売のミックスCDです。J Dilla「Dillatronic 02」の前後を、所蔵表と「maniax キドアイラク」の曲目からたどります。
+黒い紙スリーヴに金の「HEADGEAR」。一分九秒の曲が倍に伸び、眠れない男の三時間が一分余りで過ぎていく。J Dillaの次の一曲を探していたら、なぜか十二曲目に戻ってきた。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「J Dillaの次に誰をかける？」](https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/#review)
+[音楽評「手短に、と二度言う男」](https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 3　Dyme-A-Duzin — Baggin A Bestfriend
-- 5　Afta-1 — Candy Box (Interlude)
+- 2　brandUn DeShay — a goldUn Prayer///a goldUn Morning (金朝。)
+- 3　Dyme-A-Duzin — Baggin A Best Friend
+- 4　GrandeMarshall — Terre's Theme
+- 5　SKY — Perfect Thought
 - 6　Isaiah Rashad — Webbie Flow (U Like)
+- 9　Dutchmassive — The Love
+- 10　Azizi Gibson — Phc La La
+- 11　Danny Watts — Messenger
+- 12　Airøspace — Insomnia [paige the fader]
 - 14　GrandeMarshall — Never Change
-- 15　Ferow Picasso — August 12th in Manhattan 1988
-- 16　Afta-1 — The Facts
+- 15　DJ RELLYRELL — August 12th In Manhattan 1988
+- 16　AFTA-1 — Flyerthanshe
+- 17　Capital STEEZ — 47 Elements
+- 19　Kirk Knight — 3030
 - 20　J Dilla — Dillatronic 02
-- 23　Busta Rhymes — Enjoy Da Ride ( Instrumental )
+- 21　Fly Anakin — Dreamcast (feat. Koncept Jack$on)
+- 23　DJ Stresh — Enjoy Da Ride (Ruff Drafted)
+- 24　Akili — Rap vs. Hip Hop
+- 25　Knxwledge — bownus.rownmywai[WTT]176.sewhood_[FU]
+- 26　Isaiah Rashad — Bday (feat. Deacon Blues & Kari Faux)
+- 27　Max Wonders — Fantasy (feat. Marco McKinnis)
+- 28　Lucki Eck$ — Stevie Wonder (feat. Chance the Rapper)
 - 30　Like — Leanin'
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/headgear-b72e4a57/#sources)

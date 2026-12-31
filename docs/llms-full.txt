@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,899件、同じ表記をまとめると3,783項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,911件、同じ表記をまとめると3,794項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -2567,29 +2567,35 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2017.09.30 ／ CD
 シリーズ　OTHER MIXES
 
-DJ Naoyamanの所蔵リストに残る「DUSK TILL DAWN」。2017年の記録として、曲単位のエントリ23件を掲載しています。うち8件は曲名の照合が必要です。
+Company Flowの次にJunior M.A.F.I.A.。レコード袋の中身まで考えたところで、二曲ともマイクを握っている人が違うことに気がついた。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「Company Flowの次にThe Notorious B.I.G.を呼ぶ」](https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/#review)
+[音楽評「二曲続けて、半分ずつ正解」](https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Willie Evans Jr. — Gamma Whip
-- 2　MEDHANE — T.W.I.M.C
-- 3　MythSyzer — Make Make
+- 2　Medslaus — T.W.I.M.C.
+- 3　Myth Syzer & Perrion — Penguins
 - 4　Blue November — City Slicker
-- 5　Talib Kweli · 9th Wonder · Rapsody · Problem · Bad Lucc — Don't Be Afraid (feat. Rapsody, Problem & Bad Lucc)
-- 6　Tash · Phil The Agony · Big Boi · Dre — Smokefest 1999
-- 7　O.C. — Evaridae
-- 8　Mr.Brady — Evening
-- 9　Waldo - '97 Ford Expedition ft. Joose The Conqueror — '97 Ford Expedition feat. Joose The Conqueror
-- 10　Maxime Dangles — Ventricule
-- 11　J Swizz — Hey Beautiful
-- 13　Company Flow — 8 Steps To Prefection
-- 14　Junior M.A.F.I.A — Player's Anthem
-- 15　Figub Brazlevic — Moonlight District
+- 5　Talib Kweli & 9th Wonder — Don't Be Afraid (feat. Rapsody, Problem & Bad Lucc)
+- 6　Tash — Smokefest 1999 (feat. B-Real, OutKast & Phil the Agony)
+- 7　O.C. — Evaridae (feat. Pharoahe Monch)
+- 8　Mr. Brady — Evening
+- 9　Waldo — '97 Ford Expedition (feat. Joose the Conqueror)
+- 11　SMC (Shae Money & Chuuwee) — Lots of Stuff
+- 13　Company Flow — 8 Steps to Perfection feat. World's Fair
+- 14　Junior M.A.F.I.A. — Player's Anthem feat. Curren$y
+- 15　Figub Brazlevič — Moonlight District
 - 16　L.A.Z — Celestial Vibes
+- 17　Dizzy Wright — The Intermission (feat. Euroz, Demrick & Reezy)
+- 18　AKTHESAVIOR — Inner Peace
+- 19　Dizzy Wright — Make Moves Wit Me (feat. Demrick)
+- 20　Count Bass D — Too Much Pressure (feat. Snoop Dogg)
+- 21　Berner & Styles P — Know the Half (feat. Dyce Payne)
+- 22　El-Shareef & Derelle Rideout — Uniform Souls
+- 23　Wiz Khalifa & Curren$y — For Her (Cookin' Soul Jetmix)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/dusk-till-dawn-8d0f3fe6/#sources)
 
@@ -3432,39 +3438,42 @@ ROYALTY PRODUCTIONのRYTFP016。年のみ確認。
 DJ KIYO ／ 2013.12.30 ／ CD・配信
 シリーズ　OTHER MIXES
 
-DJ Naoyamanの所蔵リストに残る「NIPPON RAW CUISINE」。2013年の記録として、曲単位のエントリ40件を掲載しています。うち16件は曲名の照合が必要です。
+年末に選んだ一曲目は、年明けに出た5lackとOlive Oilの「愛しの福岡」。二人がそれぞれ誰と組んで帰ってくるか、四十曲の名義を追ってみた。
 
 WENOD掲載のMIX CD版ジャケット
 
-[音楽評「12月30日の一曲目は、1月23日のレコード」](https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/#review)
+[音楽評「一月のレコードを、十二月の一曲目に」](https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　5lack x Olive Oil — 愛しの福岡
-- 2　Count Bass D — Jussa Player
+- 1　5lack × Olive Oil — 愛しの福岡
+- 2　Count Bass D — Jussa Playa
 - 3　JUNONKOALA — Flow life
 - 6　MACKA-CHIN — 宇宙ミネラル
-- 8　DJ Oldfashion feat あるま — Exodus
+- 8　DJ OLDFASHION — Exodus (feat. あるま)
 - 9　Sick Team — Smoke Town Cruise
 - 10　FULLMEMBER — Exhausto
 - 12　HiNaLow — akachago (feat. RITTO & CHEEBA)
-- 14　B.I.G. JOE — ｱﾝｻｰはいつも
-- 15　B.I.G. JOE — ｱﾝｻｰはいつも
-- 17　DJ Juco — The Haze Feat. Fullmember&raythought
-- 18　DJ PERRO — Uranus+(改)
-- 20　Living Dead — Weekend Soldier-Part1-
-- 22　Ritto — o.m Gazimaru
+- 14　B.I.G. JOE — アンサーはいつも
+- 15　B.I.G. JOE — アンサーはいつも
+- 17　DJ JUCO — The Haze (feat. FULLMEMBER & raythought)
+- 18　DJ PERRO — Uranus + (改)
+- 20　LIVING DEAD — Weekend Soldier -Part1-
+- 22　RITTO — o.m Gazimaru
 - 23　LowPass — Yesterday
-- 24　16FLIP — Riddim com from refugee
+- 24　16FLIP — Riddim come from refugee
+- 25　仙人掌 — Watch Your Step
 - 28　5lack — -緩-（ゆるむ）
-- 29　EVISBEATS — ゆれる feat. 田我流
+- 29　EVISBEATS — ゆれる (feat. 田我流)
 - 30　GAGLE — 聞える (Good to Go)
-- 31　L.U.G(MC,FLAGG/BEAT,MOCHIE) — Woo Chiled
-- 32　Microphone Pager — 東京地下道
-- 36　KGE the shadowmen & HIMUKI — PARTY & BULLSHIT feat.BULDAWGS(JBM,B.D.&MIKRIS)
-- 37　Milt Buckner — The Beast
-- 38　Majestic Two — Daybreak feat.Aruma
-- 40　Olive Oil — Love My Life feat SNEEEZE,TAKE-T
+- 31　L.U.G — Woo Child
+- 32　MURO — 東京地下道 (feat. RINO & GAMA)
+- 33　Bugseed — blotting map remix
+- 35　KGE the Shadowmen & HIMUKI — PARTY & BULLSHIT (feat. BULDAWGS)
+- 36　KGE the Shadowmen & HIMUKI — PARTY & BULLSHIT (feat. BULDAWGS)
+- 38　Majestic Two — Daybreak (feat. Aruma)
+- 39　FREEZ — MICROPHONE 1
+- 40　Olive Oil — LOVE MY LIFE (feat. SNEEEZE & TAKE-T)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/nippon-raw-cuisine-7b76ae93/#sources)
 
@@ -3690,10 +3699,10 @@ ROYALTY PRODUCTION RYTFP010、MIX CD-R。所蔵リストの2014年とは区別�
 
 ### [JIPANG BEATS](https://djnaoyaman.github.io/djkiyo/mixes/jipang-beats-28a42637/)
 
-DJ KIYO ／ 2013.04.05 ／ 形式未確認
+DJ KIYO ／ 2013.04.05 ／ CD
 シリーズ　OTHER MIXES
 
-DJ Naoyamanの所蔵リストに残る「JIPANG BEATS」。2013年の記録として、曲単位のエントリ50件を掲載しています。うち44件は曲名の照合が必要です。
+日本各地の35組を集めたBLACK SMOKERの一枚。DJ Mitsu the BeatsからEVISBEATSへと渡る春の二曲。その続きを、年の暮れの別のミックスで見つけた。
 
 WENOD掲載のMIX CD版ジャケット
 
@@ -3702,9 +3711,8 @@ WENOD掲載のMIX CD版ジャケット
 収録曲（曲名とアーティストの記録があるもの）
 
 - 2　BudaMunk — Waterfall Meditation
-- 3　Mista Majestic — Make Something
-- 8　BUN/Fumitake Tamura — Leo De Virgo
-- 35　Mono Monkey — Clap!!
+- 8　Fumitake Tamura — Leo de virgo
+- 35　MONO x MONKEY — Clap!!
 - 36　DJ Mitsu the Beats — A Little Piano
 - 37　EVISBEATS — 祈り
 
@@ -3997,11 +4005,11 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2012.12.10 ／ CD
 シリーズ　OTHER MIXES
 
-西麻布elevenでのOILWORKS 10周年イベント。300枚限定の前売券に付いたDJ KIYOのミックスが、翌年にはCD単体で店頭に並びます。
+西麻布elevenの前売券に付いてきたOILWORKSの10周年ミックス。所蔵リストに一曲だけ残った名前を頼りに、別のレーベルの九曲入りに辿り着いた。
 
 2012年12月10日、ミックスCD付きの前売券が300枚限定で発売されました。西麻布elevenでの公演は12月29日。WENODが掲載したCD単体版は2013年です。
 
-[音楽評「一曲わかると、別のレーベルに着いた」](https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/#review)
+[音楽評「前売券で、もう一軒」](https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -4985,11 +4993,11 @@ DJ KIYO ／ 2010.08.19 ／ CD-R・配信（リマスター）
 DJ KIYO ／ 2010.08.19 ／ CD-R
 シリーズ　STUDIO MIXES
 
-2009年9月の日付を持つスタジオ録音。所有者の記録で関係が示されたOILWORKS版と、未確認の31項目を区別して追います。
+所蔵盤に残ったのは31個の番号と、題名の末尾にある8桁の数字。もう一枚のCDの発売資料を開くと、いちばん下に同じスタジオの名前があった。
 
 ディスクユニオン掲載CD-R版の発売日。作品名の日付は2009年9月11日。初回頒布日は未確認。
 
-[音楽評「スタジオの録音がOILWORKSの一枚になるまで」](https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/#review)
+[音楽評「曲名を探して、スタジオに戻る」](https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/#review)
 
 曲別索引への掲載なし。
 
@@ -5930,13 +5938,18 @@ DJ KIYO ／ 2005.07.21 ／ 2CD
 DJ KIYO ／ 2005.01.15 ／ CD-R
 シリーズ　OTHER MIXES
 
-ディスクユニオン柏店で販売された35枚の『RECD』。盤面にある「Blend Exclusive」の文字を頼りに、声と伴奏を別々に追いかけます。
+ディスクユニオン柏店で35枚だけ売られたという『RECD』。紙ジャケと盤面の題名が違う。曲を調べ始めると、一曲ごとにもう一枚、別のレコードが要る。
 
 ディスクユニオンの商品欄に「１／１５限定ＣＤ」とあり、日付は2005年1月15日。インストアライブで販売した35枚限定のCD-Rです。所蔵リストの2004年は登録年として残しています。
 
 [音楽評「柏で売った〈未発表版〉」](https://djnaoyaman.github.io/djkiyo/mixes/recd-8dc8e91f/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 5　Koolade — Follow feat. Slum Village
+- 11　Peanut Butter Wolf — Rock Unorthodox feat. The High & Mighty, Mos Def & Mad Skillz
+- 12　Kankick — Pensive feat. Inspectah Deck
+- 15　Group Home — Up Against tha Wall feat. O.C.
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/recd-8dc8e91f/#sources)
 

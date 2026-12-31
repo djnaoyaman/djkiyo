@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,865件、同じ表記をまとめると3,751項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,885件、同じ表記をまとめると3,769項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4096,26 +4096,31 @@ Equalibrumの短いインタールードを6曲目に。26番からは、一曲�
 DJ KIYO ／ 2012.10 ／ 形式未確認
 シリーズ　TRUE SCHOOL UNDERGROUND
 
-DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.3」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち10件は曲名の照合が必要です。
+DJ KIYOとDAMの第3作。MF DOOM「Camphor」、Suhov、Jansport Jと、ラップの合間に置かれたインストを辿る。最後はPlanet AsiaとMadlibの「Street Clothes」。全22曲。
 
 ディスクユニオン掲載CD版の発売月。掲載日付は10月1日。日単位は他資料との照合待ち。
 
-[音楽評「おしまいの一曲で、B面が始まる」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/#review)
+[音楽評「三曲目の次を聴くのに、三枚かかった」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Apollo Brown — Anotha One
-- 3　Don Covay — If There's a Will There's a Way
+- 1　Apollo Brown & O.C. — Anotha One
+- 2　Varsity Squad, Beedie & Jon Quest — Balance (Bonus Track)
 - 4　Jet Life — Paper Habits (feat. Trademark Da Skydiver & Young Roddy)
 - 5　The Doppelgangaz — Dumpster Diving
-- 7　Strong Arm Steady And Statik Selektah Feat.Chance Infinite — Forever
-- 10　MF Doom — Vervain
-- 14　Mello Music Group Feat.Godly MC,Toine,Kev Brown — Raw ( Oddisee Remix )
+- 6　Common — Follow Me
+- 7　Strong Arm Steady & Statik Selektah — Forever (feat. Chace Infinite)
+- 10　MF DOOM — Camphor
+- 12　Big Remo — Ain't Nuthin' (feat. GQ)
+- 13　Suhov — Do2 - Ami ami az (Suhov Instrumental)
+- 14　Mello Music Group — Raw (Oddisee Remix) (feat. Toine, Godly MC & Kev Brown)
+- 15　Jansport J — Love & Be Loved
 - 16　Joey Bada$$ — Waves
-- 18　Oddisee — All Because Shes Gone (Instrumental)
-- 19　Q-Tip — Do It,See It,Be It
-- 20　Fashawn — Closer ( Remix )
-- 22　The Wooden Glass / Billy Wooten — In The Rain
+- 18　Oddisee — All Because She's Gone (Instrumental)
+- 19　Q-Tip — Do It, See It, Be It
+- 20　Fashawn — Closer (Remix)
+- 21　Willie the Kid — Salma Hayek Flow
+- 22　Planet Asia & Madlib — Street Clothes
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-3-87a28efc/#sources)
 
@@ -4287,30 +4292,35 @@ DVDの先行発売特典として紹介されたライブミックスCD-R。2012
 DJ KIYO ／ 2012 ／ 再発CD・再発配信
 シリーズ　TRUE SCHOOL UNDERGROUND
 
-DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.1」。2012年の記録として、曲単位のエントリ22件を掲載しています。うち6件は曲名の照合が必要です。
+Twit Oneから始まる全22曲。Strong Arm Steadyの曲で紹介された面々が、ずいぶんあとになって、ひとりずつマイクの前に戻ってくる。ジャケットはLOOSE QP。
 
 ROYALTY PRODUCTION MIX CD-R。
 
-[音楽評「Planet Asiaにもう一度会うには」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/#review)
+[音楽評「二曲目の点呼」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Twit One — Creature From Another Time (Original Mix)
-- 2　Strong Arm Steady — All th Brothers
-- 3　Hassaan Mackey & Apollo Brown — Something
+- 1　Twit One — Creature From Another Time
+- 2　Strong Arm Steady — All the Brothers (feat. Chace Infinite, Talib Kweli, KRS-One & Planet Asia)
+- 3　Apollo Brown & Hassaan Mackey — Something
+- 4　Co$$ — Dooo (feat. Sene, Boog Brown, Blame One & Fonz-E Mak)
+- 5　Fresh Daily — Fresh is G O N E
 - 6　Planet Asia — Doin' What We Do
-- 8　Illa J — R U Listenin'
+- 7　Sir Michael Rocks — I See
+- 8　Illa J — R U Listenin'? (feat. Guilty Simpson)
+- 9　Pac Div — High Five
 - 10　Busta Rhymes — Show Me What You Got
-- 11　Copywrite — That's a Wrap
-- 12　Kool Keith — Supa Supreme / Marley Marl
-- 13　J Dilla — In the Streets
+- 11　Copywrite — That's a Wrap (feat. King.Dom)
+- 12　Kool Keith — Supa Supreme (Marley Marl Remix)
+- 13　Consequence — Man Purses
 - 14　Slum Village — Keep It On (This Beat)
 - 16　Planet Asia & Madlib — Masonic Vocals
-- 17　MED — Classic (feat.Talib Kweli)
+- 17　MED — Classic (feat. Talib Kweli)
 - 18　Madlib — Episode VIII
 - 19　Blu — Amnesia
+- 20　Von Pea — Somethin To Do
 - 21　Mos Def — Pretty Dancer
-- 22　Tabi Bonney — On Jupiter
+- 22　Tabi Bonney — On Jupiter (feat. Itadi Bonney)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-1-18491b4c/#sources)
 
@@ -4319,23 +4329,33 @@ ROYALTY PRODUCTION MIX CD-R。
 DJ KIYO ／ 2012 ／ 形式未確認
 シリーズ　TRUE SCHOOL UNDERGROUND
 
-DJ Naoyamanの所蔵リストに残る「TRUE SCHOOL UNDERGROUND CONTEMPORARY MIX Vol.2」。2012年の記録として、曲単位のエントリ21件を掲載しています。うち11件は曲名の照合が必要です。
+DJ KIYOとMODANの第2作。Circa 94 Beatsが二度、MEDはイントロ明けと終盤に登場する。沖縄のBELYNIが支えたシリーズの全21トラック。
 
 ROYALTY PRODUCTION MIX CD-R。
 
-[音楽評「十九番と、空欄の二十番」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/#review)
+[音楽評「五曲目、四曲目の順でお願いします」](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 2　MED — Ain't Bragging(feat. Guilty Simpson)
-- 3　Theory Hazit — Old Derty Hazit
+- 2　MED — Ain't Bragging (feat. Guilty Simpson)
+- 3　Theory Hazit — Ol Derty Hazit (Thr3e) (feat. DJ Flip Flop)
+- 4　YC The Cynic — More and More (feat. Soul Khan, Von Pea & Sene)
+- 5　Circa 94 Beats — Classic
 - 6　Nametag — The Product
 - 7　The Cool Kids — Delivery Man
+- 8　Smoke DZA — Marley's Garden
 - 9　J Dilla — Make 'Em NV
-- 11　Slum Village — Hold Tight [Remix]
-- 13　Wildchild & Medaphor — Feel It
-- 16　Floyd the Locsmif — One for the Fam
-- 19　MED — Push
+- 10　Circa 94 Beats — Check the Uhh
+- 11　Slum Village — Hold Tight (Remix) (feat. Q-Tip)
+- 12　Ras G & The Alkebulan Space Program — Stick Em Up
+- 13　Wildchild — Feel It (feat. MED)
+- 14　A.G. — Who Dat?
+- 15　@Peace — Nobody (feat. Lucky Lance)
+- 16　Naledge — Cool Relax (feat. Jay Electronica)
+- 17　Kali Wild — Kali Wow
+- 18　Ta'Raach — Super Chocolate
+- 19　MED — Push (feat. J Dilla)
+- 20　MED — Can't Hold On
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/true-school-underground-contemporary-mix-vol-2-609ebdac/#sources)
 

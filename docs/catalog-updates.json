@@ -11682,12 +11682,16 @@
         }
       ],
       "review": {
-        "headline": "7、8曲目に用のある方、4曲目からどうぞ",
-        "text": "七曲目まで早送りする指を、四曲目でいったん離してみてほしい。\n\nNasの「It Ain't Hard to Tell」とBig Lの「Flamboyant」が続いて、どちらにも〈Blend Mix〉とある。ラップの出だしを思い浮かべると、頼みもしないのに元のトラックまで一緒についてくるような2曲です。そこを何に差し替えるのか。これは真っ先に聴きたくなる。\n\nでも、頭出しをするなら少し戻って、4曲目のBluとKnxwledge「DraginBreff」からをお薦めします。\n\n2年前の『IMA 7』ではBluの「Keep Pushinn」のあとがKnxwledgeの「asafethr」。一人一曲ずつだったのが、今度は二人一緒に出てきて、次の「tkekareofit」にKnxwledgeだけが残ります。Bluのラップを目当てに4曲目を選んだ人も、5曲目では耳がビートのほうに向くでしょう。\n\nそこでThe Gameを一曲挟んで、例のNasです。『BLEND SOURCE』の頃からのお楽しみが、2015年の秋のビートをあれこれ物色してる途中で、しかも2曲続けて出てくるんだから嬉しい。",
+        "headline": "四曲目と五曲目の、欄外にいる人",
+        "text": "七曲目まで早送りする指を、四曲目でいったん離してみてほしい。\n\nNasの「It Ain't Hard to Tell」とBig Lの「Flamboyant」が続いて、どちらにも〈Blend Mix〉とある。ラップの出だしを思い浮かべると、頼みもしないのに元のトラックまで一緒についてくるような二曲です。そこを何に差し替えるのか。これは真っ先に聴きたくなる。\n\nで、なぜ四曲目か。\n\nJonwayneの「I'm a Poor Man (But Rich in the Mind)」。括弧の中まで律儀に書き写して、次がHodgy Beatsの「To/Day/Morrow」。スラッシュを二本入れて、おっと、客演のBishop Nehruも書いとかなくちゃ。\n\nこれだけ書いて、肝心な人の名前がどこにもない。\n\n四曲目も五曲目も、ビートを作ったのはKnxwledgeです。曲名の脇に小さく、二行にまたがるように、鉛筆で括弧をつけたくなる。\n\nそこでThe Gameを一曲挟んで、例のNasです。『BLEND SOURCE』の頃からのお楽しみが、二〇一五年の秋のビートをあれこれ物色してる途中で、しかも二曲続けて出てくるんだから嬉しい。",
         "sources": [
           {
-            "url": "https://classicdrugreferences.bandcamp.com/album/classic-drug-references-vol-1",
-            "label": "Sweeney Kovar ｜ BluとKnxの収録盤と曲目"
+            "label": "EARMILK ｜ Jonwayne『This Is False』",
+            "url": "https://earmilk.com/2012/03/26/jonwayne-this-is-false-mixtape__trashed/"
+          },
+          {
+            "label": "DJBooth ｜ Hodgy BeatsとBishop Nehru、制作はKnxwledge",
+            "url": "https://djbooth.net/songs/09195-hodgy-beats-to-day-morrow-bishop-nehru/"
           },
           {
             "url": "https://mothermoonmusic.com/?pid=96282717",
@@ -11706,38 +11710,23 @@
         "updated": "2026-12-31"
       },
       "updated": "2026-12-31",
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Autumn Madness / DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12672122809.html",
-        "note": "",
-        "rows": [
-          {
-            "number": 13,
-            "title": "French",
-            "artist": "Erick Arc Elliott"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "label": "epmd「maniax キドアイラク」｜ Autumn Madness / DJ KIYO",
-          "url": "https://ameblo.jp/kmdepmd/entry-12672122809.html"
-        }
-      ],
+      "sources": [],
       "title": "AUTUMN MADNESS",
-      "synopsis": "BluとKnxwledgeの共作から、NasとBig Lのブレンドへ。秋の一作目は四曲目からどうぞ。",
+      "synopsis": "JonwayneからHodgy Beatsへ、二曲続けてKnxwledgeのビート。NasとBig Lのブレンドを聴く前に、ちょっと寄り道を。",
       "artistRoster": [
         "Mack Wilds",
         "Def Dee",
         "Hubert Daviz",
-        "Blu & Knxwledge",
-        "Knxwledge",
+        "Jonwayne",
+        "Hodgy Beats",
         "The Game",
         "Nas",
         "Big L",
         "Mathematik",
         "Jet Life",
+        "Ethel Cee",
         "Madvillain",
+        "Erick Arc Elliott",
         "Slum Village",
         "yU",
         "KanKick",
@@ -11750,7 +11739,7 @@
       ],
       "trackBasis": "TRACKLIST FROM THE COLLECTION",
       "listingHeading": "所蔵リストの記載順",
-      "listingNote": "所蔵リストの曲順で掲載しています。客演は原曲のクレジットに基づきます。",
+      "listingNote": "所蔵の音源を聴き直し、曲順は手元のリストに合わせました。客演は原曲のクレジットに基づきます。",
       "corrections": [
         {
           "number": 1,
@@ -11789,9 +11778,11 @@
             "Draginbreff [Prod. J.Barnes & G.Boothe]"
           ],
           "sources": [
-            "https://songdata.io/track/0HHok6Hb7XDilwjqX5fg1C/DraginBreff-by-Blu-Knxwledge"
+            "https://earmilk.com/2012/03/26/jonwayne-this-is-false-mixtape__trashed/"
           ],
-          "title": "DraginBreff"
+          "artist": "Jonwayne",
+          "title": "I'm a Poor Man (But Rich in the Mind)",
+          "note": "ラップを照合。Knxwledgeはビートを手がけています。"
         },
         {
           "number": 5,
@@ -11800,9 +11791,11 @@
             "Tkekareofit"
           ],
           "sources": [
-            "https://knxwledge.bandcamp.com/track/tkekareofit"
+            "https://djbooth.net/songs/09195-hodgy-beats-to-day-morrow-bishop-nehru/"
           ],
-          "title": "tkekareofit"
+          "artist": "Hodgy Beats",
+          "title": "To/Day/Morrow (feat. Bishop Nehru)",
+          "note": "ラップと客演を照合。プロデュースはKnxwledge。"
         },
         {
           "number": 6,
@@ -11859,6 +11852,19 @@
           "title": "Life (feat. Trademark Da Skydiver & Young Roddy)"
         },
         {
+          "number": 11,
+          "before": [
+            "アーティスト未確認",
+            "トラック 11"
+          ],
+          "sources": [
+            "https://ethelcee.bandcamp.com/track/the-talk"
+          ],
+          "artist": "Ethel Cee",
+          "title": "The Talk",
+          "note": "本人の名乗りとフックを確認。"
+        },
+        {
           "number": 12,
           "before": [
             "Madvillain",
@@ -11867,6 +11873,19 @@
           "sources": [
             "https://music.apple.com/us/album/madvillainy/887699504"
           ]
+        },
+        {
+          "number": 13,
+          "before": [
+            "アーティスト未確認",
+            "トラック 13"
+          ],
+          "sources": [
+            "https://soundcloud.com/erickarchitect/erick-arc-elliott-french"
+          ],
+          "artist": "Erick Arc Elliott",
+          "title": "French",
+          "note": "本人の公開音源と口笛、ビート、ラップが一致。"
         },
         {
           "number": 14,
@@ -11973,7 +11992,7 @@
       "editorNotes": [
         {
           "title": "所蔵リストに残る記録",
-          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった11、13曲目は、曲番を残しました。"
+          "text": "掲載順は所蔵リストに従っています。全22曲の曲名と名義を掲載しました。"
         },
         {
           "title": "曲目を辿るために",
@@ -12073,9 +12092,13 @@
         }
       ],
       "review": {
-        "headline": "春の3枚目、秋の1枚目",
-        "text": "春に三番目だったものが、秋には真っ先に出てくる。季節の変わり目は面白い。\n\n7インチの3枚組に白黒の冊子まで付いて、特製の黒い箱に入っている。『Classic Drug References Vol. 1』。こういうのがもし、バラで1枚だけ中古盤の箱に入っていたら、皆さん、買います？\n\n3枚目でしたら、B面はQuelle ChrisとDIBIA$Eの「Quantize」。『SPRING MADNESS』の11曲目にインストで入っている曲です。8曲目の「Recliner」、1曲おいて「How U Feeling」、そこから「Quantize」と、4曲のうち3曲がDIBIA$E絡み。冬の巻では終盤、KnxwledgeとMadlibのあいだにいた人だ。\n\nこの先が好きな並びで、ドラマーのKarriem Rigginsが「Summer Madness」。もう夏かい。次はFashawnにAloe BlaccとChooseyまで加わる「It's A Good Thing」。ビートを追いかけてきたところで、今度は一曲で3人分の声が楽しめます。\n\nそうそう、あの黒い箱、1枚目のB面にはBluとKnxwledgeの「DraginBreff」も入っている。こちらは秋の巻の4曲目。やっぱり箱で探すか。",
+        "headline": "春は十一曲でおしまいか",
+        "text": "十二曲目でもう「Summer Madness」。春、短いなあ。\n\n二十四曲入りの『SPRING MADNESS』。ちょうど折り返すところで夏になっちゃうのだ。そこまでの春を、少し巻き戻してみます。\n\n7インチの3枚組に白黒の冊子まで付いて、特製の黒い箱に入っている。『Classic Drug References Vol. 1』。こういうのがもし、バラで1枚だけ中古盤の箱に入っていたら、皆さん、買います？\n\n3枚目でしたら、B面はQuelle ChrisとDIBIA$Eの「Quantize」。『SPRING MADNESS』の11曲目にインストで入っている曲です。8曲目の「Recliner」、1曲おいて「How U Feeling」、そこから「Quantize」と、4曲のうち3曲がDIBIA$E絡み。冬の巻では終盤、KnxwledgeとMadlibのあいだにいた人だ。\n\nこの先が好きな並びで、ドラマーのKarriem Rigginsが「Summer Madness」。次はFashawnにAloe BlaccとChooseyまで加わる「It's A Good Thing」。ビートを追いかけてきたところで、今度は一曲で3人分の声が楽しめます。\n\nところで、十七曲目。あの「Big Mouth」の掛け声を頼りにDe La Soulの曲を探していたら、二〇一一年の秋に「Mr. Big Mouth」をちょっとだけ聴かせてくれた記事が出てきた。\n\n夏を通り越して、もう秋かい。",
         "sources": [
+          {
+            "label": "Hypebeast ｜ 2011年に公開されたDe La Soul「Mr. Big Mouth」の一節",
+            "url": "https://hypebeast.com/2011/11/de-la-soul-mr-big-mouth-snippet"
+          },
           {
             "url": "https://classicdrugreferences.bandcamp.com/album/classic-drug-references-vol-1",
             "label": "Sweeney Kovar ｜ ７インチ３枚組の各面の曲目"
@@ -12104,26 +12127,9 @@
         "updated": "2026-12-31"
       },
       "updated": "2026-12-31",
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Spring Madness /DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12672121955.html",
-        "note": "",
-        "rows": [
-          {
-            "number": 17,
-            "title": "Mr Big Mouf Pt Ⅱ",
-            "artist": "Khrysis feat. De La Soul"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "label": "epmd「maniax キドアイラク」｜ Spring Madness /DJ KIYO",
-          "url": "https://ameblo.jp/kmdepmd/entry-12672121955.html"
-        }
-      ],
+      "sources": [],
       "title": "SPRING MADNESS",
-      "synopsis": "Quelle ChrisとDIBIA$Eの「Quantize」から、BluとKnxwledgeへ。春と秋の二枚をつなぐ、黒い箱に入った三枚のシングル。",
+      "synopsis": "DIBIA$Eを追いかけていたら、十二曲目で早くも「Summer Madness」。春の十七曲目には、De La Soulの「Mr. Big Mouth」が待っています。",
       "artistRoster": [
         "The Alchemist",
         "Curren$y",
@@ -12138,6 +12144,7 @@
         "Blu, Big Twin, Killa Kali & Planet Asia",
         "Mos Def",
         "Raja Black",
+        "De La Soul",
         "Madlib",
         "DJ QBert",
         "10th Letter",
@@ -12148,7 +12155,7 @@
       ],
       "trackBasis": "TRACKLIST FROM THE COLLECTION",
       "listingHeading": "所蔵リストの記載順",
-      "listingNote": "所蔵リストの曲順で掲載しています。客演は原曲のクレジットに基づきます。",
+      "listingNote": "所蔵の音源を聴き直し、曲順は手元のリストに合わせました。客演は原曲のクレジットに基づきます。",
       "corrections": [
         {
           "number": 1,
@@ -12301,6 +12308,19 @@
           ]
         },
         {
+          "number": 17,
+          "before": [
+            "アーティスト未確認",
+            "トラック 17"
+          ],
+          "sources": [
+            "https://hypebeast.com/2011/11/de-la-soul-mr-big-mouth-snippet"
+          ],
+          "artist": "De La Soul",
+          "title": "Mr. Big Mouth",
+          "note": "フックと2011年の発表時の曲名を照合。"
+        },
+        {
           "number": 18,
           "before": [
             "Madlib",
@@ -12382,7 +12402,7 @@
       "editorNotes": [
         {
           "title": "所蔵リストに残る記録",
-          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった3、7、17曲目は、曲番を残しました。"
+          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった3、7曲目は、曲番を残しました。"
         },
         {
           "title": "曲目を辿るために",
@@ -12433,37 +12453,18 @@
         "updated": "2026-12-17"
       },
       "updated": "2026-12-31",
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Summer Madness / DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12672122399.html",
-        "note": "",
-        "rows": [
-          {
-            "number": 10,
-            "title": "All Good",
-            "artist": "Choosey"
-          },
-          {
-            "number": 12,
-            "title": "Last Real Nigga Alive",
-            "artist": "Cookin Soul"
-          },
-          {
-            "number": 14,
-            "title": "Hemano",
-            "artist": "Nick Wiz"
-          },
-          {
-            "number": 20,
-            "title": "Chaser",
-            "artist": "Yasiin Bey & Electric Wire Hustle"
-          }
-        ]
-      },
       "sources": [
         {
-          "label": "epmd「maniax キドアイラク」｜ Summer Madness / DJ KIYO",
-          "url": "https://ameblo.jp/kmdepmd/entry-12672122399.html"
+          "label": "Cookin Soul ｜ Alive (Instrumental)",
+          "url": "https://cookinsoul.bandcamp.com/track/alive-instrumental"
+        },
+        {
+          "label": "Okayplayer ｜ Yasiin BeyとElectric Wire Hustle",
+          "url": "https://www.okayplayer.com/yasiin-bey-transforms-electric-wire-hustles-chaser-into-mounds-of-musical-marigolds/430149"
+        },
+        {
+          "label": "Stones Throw ｜ MEDとTalib Kweli",
+          "url": "https://www.stonesthrow.com/news/med-classic-talib-kweli-official-video/"
         }
       ],
       "title": "SUMMER MADNESS",
@@ -12477,20 +12478,25 @@
         "Mr. Brady",
         "Noveliss",
         "Illa J",
-        "KMD",
+        "Choosey",
         "Kenn Starr",
+        "Cookin Soul",
         "Pro Era",
+        "Nick Wiz",
         "Joey Bada$$",
         "Liquid Crystal Project & J. Rawls",
         "Guilty Simpson",
         "The Foundation",
         "Wordsworth",
+        "Yasiin Bey",
         "Gato Barbieri",
-        "Freddie Joachim"
+        "Freddie Joachim",
+        "Kev Brown",
+        "The Nonce"
       ],
       "trackBasis": "TRACKLIST FROM THE COLLECTION",
       "listingHeading": "所蔵リストの記載順",
-      "listingNote": "所蔵リストの曲順で掲載しています。客演は原曲のクレジットに基づきます。",
+      "listingNote": "所蔵の音源を聴き直し、曲順は手元のリストに合わせました。客演は原曲のクレジットに基づきます。",
       "corrections": [
         {
           "number": 2,
@@ -12577,10 +12583,25 @@
             "Sorcerers"
           ],
           "sources": [
-            "https://musicbrainz.org/release/fee4a8bc-ef22-43b5-b7c6-ab50bf6ab894"
+            "https://mfdoom.bandcamp.com/track/licorice-2"
           ],
-          "artist": "KMD",
-          "note": "『Unexpected Guests』の曲目と『The Family Files』の配信クレジットに従い、KMD名義で掲載しています。"
+          "artist": "アーティスト未確認",
+          "searchEligible": false,
+          "title": "トラック 09",
+          "note": "旧表記は「Sorcerers」。伴奏はMF DOOMの「Licorice」と一致しますが、KMDの「Sorcerers」とはラップが異なります。歌い手と曲名は未確認です。"
+        },
+        {
+          "number": 10,
+          "before": [
+            "アーティスト未確認",
+            "トラック 10"
+          ],
+          "sources": [
+            "https://insteadyrotation.com/2014/11/27/october-2014s-best-listens/comment-page-1/"
+          ],
+          "artist": "Choosey",
+          "title": "All Good",
+          "note": "フックと『Left Field』の曲目を照合。"
         },
         {
           "number": 11,
@@ -12593,6 +12614,19 @@
           ]
         },
         {
+          "number": 12,
+          "before": [
+            "アーティスト未確認",
+            "トラック 12"
+          ],
+          "sources": [
+            "https://cookinsoul.bandcamp.com/track/alive-instrumental"
+          ],
+          "artist": "Cookin Soul",
+          "title": "Alive (Instrumental)",
+          "note": "本人の公開したインスト版と照合。"
+        },
+        {
           "number": 13,
           "before": [
             "アーティスト未確認",
@@ -12603,6 +12637,19 @@
           ],
           "artist": "Pro Era",
           "title": "Last Cypher"
+        },
+        {
+          "number": 14,
+          "before": [
+            "アーティスト未確認",
+            "トラック 14"
+          ],
+          "sources": [
+            "https://www.hhv.de/en-US/records/item/nick-wiz-cellar-instrumentals-661021"
+          ],
+          "artist": "Nick Wiz",
+          "title": "Hermano",
+          "note": "『Cellar Instrumentals』のC4の試聴と照合。"
         },
         {
           "number": 15,
@@ -12657,6 +12704,19 @@
           "title": "Point Blank (Oddisee Remix)"
         },
         {
+          "number": 20,
+          "before": [
+            "アーティスト未確認",
+            "トラック 20"
+          ],
+          "sources": [
+            "https://www.okayplayer.com/yasiin-bey-transforms-electric-wire-hustles-chaser-into-mounds-of-musical-marigolds/430149"
+          ],
+          "artist": "Yasiin Bey",
+          "title": "Marigolds (feat. Electric Wire Hustle)",
+          "note": "Electric Wire Hustleの「Chaser」にYasiin Beyが声を重ねた版。"
+        },
+        {
           "number": 21,
           "before": [
             "Gato Barbieri",
@@ -12665,6 +12725,19 @@
           "sources": [
             "https://music.apple.com/us/song/1444046173"
           ]
+        },
+        {
+          "number": 22,
+          "before": [
+            "アーティスト未確認",
+            "トラック 22"
+          ],
+          "sources": [
+            "https://www.stonesthrow.com/news/med-classic-talib-kweli-official-video/"
+          ],
+          "artist": "MED",
+          "title": "Classic (feat. Talib Kweli)",
+          "note": "ラップとフックをレーベルの曲目と照合。"
         },
         {
           "number": 23,
@@ -12677,12 +12750,38 @@
           ],
           "artist": "Freddie Joachim",
           "title": "Childhood Memories"
+        },
+        {
+          "number": 24,
+          "before": [
+            "アーティスト未確認",
+            "トラック 24"
+          ],
+          "sources": [
+            "https://www.hhv.de/records/artikel/kev-brown-random-joints-deluxe-edition-268935"
+          ],
+          "artist": "Kev Brown",
+          "title": "Ron Burgundy Music (Instrumental)",
+          "note": "『Random Joints』デラックス盤の付属7インチ、B面の最後の曲。原盤の試聴で確認しました。"
+        },
+        {
+          "number": 25,
+          "before": [
+            "アーティスト未確認",
+            "トラック 25"
+          ],
+          "sources": [
+            "https://www.soulclaprecord.com/products/detail/66989"
+          ],
+          "artist": "The Nonce",
+          "title": "The Greatest MC's (Instrumental)",
+          "note": "12インチのB面2曲目。『The Sight of Things』再発盤のインスト版と照合しました。"
         }
       ],
       "editorNotes": [
         {
           "title": "所蔵リストに残る記録",
-          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった10、12、14、20、22、24、25曲目は、曲番を残しました。"
+          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった9曲目は、曲番を残しました。 9曲目の伴奏はMF DOOMの「Licorice」。ギターとピアノのフレーズが重なるところで、聴き覚えのあるビートが顔を出します。ラップの名義は引き続き確認中です。"
         },
         {
           "title": "曲目を辿るために",
@@ -14456,10 +14555,12 @@
             "アーティスト未確認",
             "トラック07"
           ],
-          "sources": [],
-          "title": "トラック 07",
-          "searchEligible": false,
-          "note": "名義と曲名は未確認です。"
+          "sources": [
+            "https://lexrecords.com/pages/releases/doom-gazzillion-ear-ep"
+          ],
+          "artist": "MF DOOM",
+          "title": "Gazzillion Ear",
+          "note": "ラップから原曲を特定。使用されたバージョンは未確認。"
         },
         {
           "number": 8,
@@ -14510,10 +14611,12 @@
             "アーティスト未確認",
             "トラック12"
           ],
-          "sources": [],
-          "title": "トラック 12",
-          "searchEligible": false,
-          "note": "名義と曲名は未確認です。"
+          "sources": [
+            "https://tallblackguy.bandcamp.com/track/oh-no-feat-dee-jackson-yahman"
+          ],
+          "artist": "Tall Black Guy",
+          "title": "Oh No (feat. Dee Jackson & YahMan)",
+          "note": "冒頭のベルとラップを本人の公開音源と照合。"
         },
         {
           "number": 13,
@@ -14696,10 +14799,12 @@
         "Pharoahe Monch",
         "Pyramid Vritra",
         "Bishop Nehru",
+        "MF DOOM",
         "DJ Cam",
         "Koolade",
         "Mr. Carmack",
         "Ruckazoid",
+        "Tall Black Guy",
         "Flying Lotus",
         "De La Soul",
         "Ahwlee",
@@ -14716,11 +14821,11 @@
       ],
       "trackBasis": "TRACKLIST FROM THE COLLECTION",
       "listingHeading": "所蔵リストの記載順",
-      "listingNote": "所蔵リストの順に並べ、MusicBaseのCD曲目と照らし合わせました。客演は原曲のクレジットに基づきます。",
+      "listingNote": "所蔵リストの順に並べ、MusicBaseのCD曲目と照らし合わせました。客演は原曲のクレジットに基づきます。 7曲目のラップはMF DOOMの「Gazzillion Ear」。どのバージョンが使われたかは未確認です。",
       "editorNotes": [
         {
           "title": "所蔵リストに残る記録",
-          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった7、12、20曲目は、曲番を残しました。"
+          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった20曲目は、曲番を残しました。 7曲目のラップはMF DOOMの「Gazzillion Ear」。どのバージョンが使われたかは未確認です。"
         },
         {
           "title": "曲目を辿るために",
@@ -15715,10 +15820,12 @@
             "アーティスト未確認",
             "トラック18"
           ],
-          "sources": [],
-          "title": "トラック 18",
-          "searchEligible": false,
-          "note": "名義と曲名は未確認です。"
+          "sources": [
+            "https://music.apple.com/us/song/1161504024"
+          ],
+          "artist": "Bruno Mars",
+          "title": "24K Magic (Remix)",
+          "note": "歌と原曲を照合。リミキサーは未確認。"
         },
         {
           "number": 19,
@@ -15893,6 +16000,7 @@
         "B. Cool-Aid",
         "K, Le Maestro",
         "B-Nice",
+        "Bruno Mars",
         "Big Kahuna OG & Fly Anakin",
         "Nikobeats",
         "Nahh G",
@@ -15904,11 +16012,11 @@
       ],
       "trackBasis": "TRACKLIST FROM THE COLLECTION",
       "listingHeading": "所蔵リストの記載順",
-      "listingNote": "所蔵リストの順に並べ、MusicBaseのCD曲目と照らし合わせました。客演は原曲のクレジットに基づきます。",
+      "listingNote": "所蔵リストの順に並べ、MusicBaseのCD曲目と照らし合わせました。客演は原曲のクレジットに基づきます。 18曲目はBruno Mars「24K Magic」のリミックスです。リミキサーは未確認です。",
       "editorNotes": [
         {
           "title": "所蔵リストに残る記録",
-          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった15、18曲目は、曲番を残しました。"
+          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった15曲目は、曲番を残しました。 18曲目はBruno Mars「24K Magic」のリミックスです。リミキサーは未確認です。"
         },
         {
           "title": "曲目を辿るために",
@@ -19188,10 +19296,12 @@
             "アーティスト未確認",
             "トラック12"
           ],
-          "sources": [],
-          "title": "トラック 12",
-          "searchEligible": false,
-          "note": "名義と曲名は未確認です。"
+          "sources": [
+            "https://music.apple.com/us/song/fuzzydapanda/1588549644"
+          ],
+          "artist": "Spellspellspell",
+          "title": "Fuzzydapanda",
+          "note": "『Roll Call』の試聴音源と鍵盤、ベース、ドラムのパターンが一致。"
         },
         {
           "number": 13,
@@ -19358,11 +19468,6 @@
             "artist": "Trizz"
           },
           {
-            "number": 12,
-            "title": "Fuzzydapanda",
-            "artist": "SPELLSPELLSPELL"
-          },
-          {
             "number": 23,
             "title": "Desire",
             "artist": "Flying Lotus"
@@ -19426,6 +19531,7 @@
         "DJ Premier",
         "Ensilence",
         "Roc Marciano & The Alchemist",
+        "Spellspellspell",
         "K. Solar",
         "Monday Night & Henny L.O.",
         "Henny L.O. & Sycho Sid",
@@ -19444,7 +19550,7 @@
       "editorNotes": [
         {
           "title": "所蔵リストに残る記録",
-          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった3、12、23曲目は、曲番を残しました。 5、10、15〜22、24、25曲目は、聴取記録の曲順を発売元の参加者一覧と原曲の資料に照らして推定しました。"
+          "text": "掲載順は所蔵リストに従っています。曲名を確認できなかった3、23曲目は、曲番を残しました。 5、10、15〜22、24、25曲目は、聴取記録の曲順を発売元の参加者一覧と原曲の資料に照らして推定しました。"
         },
         {
           "title": "曲目を辿るために",

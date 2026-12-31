@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,816件、同じ表記をまとめると3,706項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,829件、同じ表記をまとめると3,718項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -1156,6 +1156,7 @@ WENOD掲載のMIX CD版ジャケット
 - 9　DJ Premier — I Don't Know
 - 10　Ensilence — Ghetto Gorgeous
 - 11　Roc Marciano & The Alchemist — Quantum Leap
+- 12　Spellspellspell — Fuzzydapanda
 - 13　K. Solar — LMP 2 YYZ (feat. Hugh Augustine)
 - 14　Monday Night & Henny L.O. — I Ain't Dying
 - 15　Henny L.O. & Sycho Sid — Like Like
@@ -2109,6 +2110,7 @@ DJ KIYO ／ 2019.05.30 ／ CD・配信
 - 14　B. Cool-Aid — Background
 - 16　K, Le Maestro — Toro
 - 17　B-Nice — Hey Hey!
+- 18　Bruno Mars — 24K Magic (Remix)
 - 19　Big Kahuna OG & Fly Anakin — Mind Games
 - 20　Nikobeats — Here to Tell You
 - 21　Nahh G — MoMa
@@ -2218,10 +2220,12 @@ WENOD掲載のMIX CD版ジャケット
 - 4　Pharoahe Monch — Haile Selassie Karate (feat. Mr. Porter)
 - 5　Pyramid Vritra — Track Three
 - 6　Bishop Nehru — No Idea
+- 7　MF DOOM — Gazzillion Ear
 - 8　DJ Cam — Love Junkee (J Dilla Remix) (feat. Cameo)
 - 9　Koolade — Dusk Till Dawn
 - 10　Mr. Carmack — Watch Me (feat. Adam Vida)
 - 11　Ruckazoid — Obey Da Lawd
+- 12　Tall Black Guy — Oh No (feat. Dee Jackson & YahMan)
 - 13　Flying Lotus — Keep It Moving (Instrumental)
 - 14　De La Soul — O'Shut Up
 - 15　Ahwlee — Yaw.[late]91
@@ -2960,25 +2964,27 @@ DJ KIYO ／ 2015.12.25 ／ CD
 DJ KIYO ／ 2015.11.28 ／ CD・配信
 シリーズ　MADNESS
 
-BluとKnxwledgeの共作から、NasとBig Lのブレンドへ。秋の一作目は四曲目からどうぞ。
+JonwayneからHodgy Beatsへ、二曲続けてKnxwledgeのビート。NasとBig Lのブレンドを聴く前に、ちょっと寄り道を。
 
 ディスクユニオン掲載のCD版
 
-[音楽評「7、8曲目に用のある方、4曲目からどうぞ」](https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/#review)
+[音楽評「四曲目と五曲目の、欄外にいる人」](https://djnaoyaman.github.io/djkiyo/mixes/autumn-madness-9f5ea0be/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Mack Wilds — Keepin It Real
 - 2　Def Dee — Mimetic Poly-Alloy
 - 3　Hubert Daviz — Getcheese
-- 4　Blu & Knxwledge — DraginBreff
-- 5　Knxwledge — tkekareofit
+- 4　Jonwayne — I'm a Poor Man (But Rich in the Mind)
+- 5　Hodgy Beats — To/Day/Morrow (feat. Bishop Nehru)
 - 6　The Game — Made In America (feat. Mvrcus Blvck)
 - 7　Nas — It Ain't Hard to Tell (Blend Mix)
 - 8　Big L — Flamboyant (Blend Mix)
 - 9　Mathematik — Get Up
 - 10　Jet Life — Life (feat. Trademark Da Skydiver & Young Roddy)
+- 11　Ethel Cee — The Talk
 - 12　Madvillain — Fire In the Hole
+- 13　Erick Arc Elliott — French
 - 14　Slum Village — Turnin' Me Off (feat. De La Soul)
 - 15　yU — Blind
 - 16　KanKick — Deleting Programs (feat. God's Gift)
@@ -3057,16 +3063,22 @@ Gato Barbieriのサックスで聴く「I Want You」。一枚のレコードを
 - 6　Mr. Brady — Make It
 - 7　Noveliss — Desert Storm Kazekage
 - 8　Illa J — Sounds Like Love (feat. Debi Nova)
-- 9　KMD — Sorcerers
+- 10　Choosey — All Good
 - 11　Kenn Starr — Product of the Basement (feat. Sean Born)
+- 12　Cookin Soul — Alive (Instrumental)
 - 13　Pro Era — Last Cypher
+- 14　Nick Wiz — Hermano
 - 15　Joey Bada$$ — Righteous Minds
 - 16　Liquid Crystal Project & J. Rawls — Simple Game Plan
 - 17　Guilty Simpson — Presence
 - 18　The Foundation — Getback
 - 19　Wordsworth — Point Blank (Oddisee Remix)
+- 20　Yasiin Bey — Marigolds (feat. Electric Wire Hustle)
 - 21　Gato Barbieri — I Want You
+- 22　MED — Classic (feat. Talib Kweli)
 - 23　Freddie Joachim — Childhood Memories
+- 24　Kev Brown — Ron Burgundy Music (Instrumental)
+- 25　The Nonce — The Greatest MC's (Instrumental)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/summer-madness-7836a55f/#sources)
 
@@ -3130,11 +3142,11 @@ MONEYMAKER INCの初回MIX CD。2017年の再発とは別。
 DJ KIYO ／ 2015.05.07 ／ CD・配信
 シリーズ　MADNESS
 
-Quelle ChrisとDIBIA$Eの「Quantize」から、BluとKnxwledgeへ。春と秋の二枚をつなぐ、黒い箱に入った三枚のシングル。
+DIBIA$Eを追いかけていたら、十二曲目で早くも「Summer Madness」。春の十七曲目には、De La Soulの「Mr. Big Mouth」が待っています。
 
 ディスクユニオン掲載のCD版
 
-[音楽評「春の3枚目、秋の1枚目」](https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/#review)
+[音楽評「春は十一曲でおしまいか」](https://djnaoyaman.github.io/djkiyo/mixes/spring-madness-8122cbc6/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
@@ -3152,6 +3164,7 @@ Quelle ChrisとDIBIA$Eの「Quantize」から、BluとKnxwledgeへ。春と秋�
 - 14　Blu, Big Twin, Killa Kali & Planet Asia — Palisades
 - 15　Mos Def — Crime & Medicine
 - 16　Raja Black — Peace
+- 17　De La Soul — Mr. Big Mouth
 - 18　Madlib — Static Invazion
 - 19　DJ QBert — Nautilus (Pleiadian)
 - 20　10th Letter — Golden Hour (Ride Out)

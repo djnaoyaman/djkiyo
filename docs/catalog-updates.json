@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "works": {
     "random-ep-607707a8": {
       "artist": "KILO a.k.a DJ KIYO",
@@ -30711,7 +30711,7 @@
       "formats": [
         "CD"
       ],
-      "synopsis": "タイトルを書いた罫線入りのシールと、赤いROYALTYのロゴ。所蔵者によると、この2003年の配布盤は曲ごとの頭出しができない仕様です。",
+      "synopsis": "The Beatnutsに始まり、Pete Rock & C.L. Smoothに至る21曲。『FOUR-MAT STUDIO 05152003』と同じミックスを収めた、手書きラベルのCD-Rです。",
       "editorNotes": [
         {
           "title": "ステッカーとケース",
@@ -30719,10 +30719,10 @@
           "sourceUrl": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/chill-out-jazzy-breaks-3b34fc77-source-a7d2afc8983b.webp"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "review": {
-        "headline": "EPMDのひとつ手前は誰ですか",
-        "text": "EPMDの名前を見つけたら、そこでひとつ上の行に戻ってみる。\n\n「Get Off the Bandwagon」の手前にレゲエを一曲。こう書くと、2003年のKIYOのミックスが二つ、候補に挙がります。\n\n『DEEP ROOTED』の9番にHorace Andy「Love Is the Light」。10番がEPMDのリミックス。もうひとつは『FOUR-MAT STUDIO 05152003』。DJ Naoyamanの所蔵表なら、Sister Nancyの「Bam Bam」からEPMD、続いてBeastie Boysの「Paul Revere」だ。\n\nところが、『Chill Out Jazzy Breaks』と『FOUR-MAT』を同じミックスとして紹介したJJJの曲表では、Redhead Kingpinの次がもうEPMD。ここで「Bam Bam」はどこへ行ったか。\n\n二枚の中身を確かめるなら、ぜひこのあたりから。同じ曲の前に、レゲエの歌とディージェイ、両方を試せるとしたら、今度は自分のレコード箱から誰を出すか、考えたくなる。",
+        "headline": "いましたよ、Sister Nancy。",
+        "text": "いましたよ、Sister Nancy。しかも、ずいぶん堂々と。\n\n『Chill Out Jazzy Breaks』の曲目を調べていて、Redhead Kingpinの次にもうEPMDとあるリストを見つけた。僕の手元の『FOUR-MAT STUDIO 05152003』には、その間に「Bam Bam」と書いてある。同じミックスのはずなのに、一曲多い。こういうとき、真っ先に疑うのは昔の自分のメモです。\n\n聴き直してみた。Redhead Kingpinの声の尻尾が何度も跳ね返って、そこへSister Nancyが割って入ってくる。ひとしきり歌わせたところで、EPMDの「Get Off the Bandwagon」。あの、ちょっと咳払いをしてからラップに入るところ。さっきまでの大声に比べて、ずいぶん近くで、こっちに向かってしゃべりだす。\n\nこの咳払いが、こんなにいいとはねえ。\n\n同じ年の『DEEP ROOTED』でも、KIYOは同じEPMDのリミックスの前にレゲエを一曲かけている。そちらはHorace Andyの「Love Is the Light」。こうなると、二枚を取っ替え引っ替えして、何度もEPMDの頭ばかり聴く羽目になる。\n\n何年もかけてトラックを探して、ようやく好きなところから聴けるようになった。ところが「Get Off the Bandwagon」を聴くのに、僕が押すのは、やっぱりひとつ手前の13番です。",
         "related": [
           "four-mat-studio-05152003-feeb778a",
           "deep-rooted-4ef9d6c8"
@@ -30739,14 +30739,235 @@
           {
             "label": "DJ Naoyaman ｜ 『DEEP ROOTED』の曲目",
             "url": "https://web.archive.org/web/20210125020558/http://djkiyo.naoyaman.jp/deep-rooted-dj-kiyo-royalty-2003/"
+          },
+          {
+            "label": "epmd「maniax キドアイラク」｜ FOUR-MAT STUDIO 05152003と別タイトルの盤",
+            "url": "https://ameblo.jp/kmdepmd/entry-12672540024.html"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2027-01-01",
+        "method": "所蔵する2枚の音源を聴き比べ、旧サイトの記録とJJJの曲目表を参照しました。"
       },
       "searchTerms": [
         "Chillout Breaks",
         "Chill Out Breaks"
-      ]
+      ],
+      "artistRoster": [
+        "The Beatnuts",
+        "Slick Rick",
+        "A Tribe Called Quest",
+        "Gang Starr",
+        "Kool G Rap & DJ Polo",
+        "Jeru the Damaja",
+        "Large Professor",
+        "Artifacts",
+        "KRS-One",
+        "Redhead Kingpin and the F.B.I.",
+        "Sister Nancy",
+        "EPMD",
+        "Beastie Boys",
+        "Lord Finesse & DJ Mike Smooth",
+        "Nas",
+        "Diamond and the Psychotic Neurotics",
+        "Pete Rock & C.L. Smooth"
+      ],
+      "trackBasis": "TRACKLIST",
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "The Beatnuts",
+          "title": "World's Famous Intro",
+          "searchEligible": true,
+          "entryNote": "同じThe Beatnutsの次曲と分けて掲載しています。",
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 2,
+          "artist": "The Beatnuts",
+          "title": "World's Famous feat. V.I.C.",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 3,
+          "artist": "Slick Rick",
+          "title": "It's a Boy (Large Professor Remix)",
+          "searchEligible": true,
+          "entryNote": "Large Professorのリミックス。",
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 4,
+          "artist": "A Tribe Called Quest",
+          "title": "Can I Kick It?",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 5,
+          "artist": "Gang Starr",
+          "title": "Gotta Get Over (Taking Loot)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 6,
+          "artist": "Kool G Rap & DJ Polo",
+          "title": "Ill Street Blues",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 7,
+          "artist": "Jeru the Damaja",
+          "title": "Come Clean (Instrumental)",
+          "searchEligible": true,
+          "entryNote": "「That Bullsh*t」へつなぐインスト部分。",
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 8,
+          "artist": "Large Professor",
+          "title": "That Bullsh*t",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 9,
+          "artist": "The Beatnuts",
+          "title": "Yeah You Get Props",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 10,
+          "artist": "Artifacts",
+          "title": "Wrong Side of da Tracks",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 11,
+          "artist": "KRS-One",
+          "title": "\"P\" Is Still Free",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 12,
+          "artist": "Redhead Kingpin and the F.B.I.",
+          "title": "Kilimanjaro Style",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 13,
+          "artist": "Sister Nancy",
+          "title": "Bam Bam",
+          "searchEligible": true,
+          "entryNote": "公開曲目の一部で抜けていた曲。所蔵音源でRedhead Kingpinの後、EPMDの前に確認しました。"
+        },
+        {
+          "number": 14,
+          "artist": "EPMD",
+          "title": "Get Off the Bandwagon (Remix)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 15,
+          "artist": "Beastie Boys",
+          "title": "Paul Revere",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 16,
+          "artist": "Lord Finesse & DJ Mike Smooth",
+          "title": "Here I Come",
+          "searchEligible": true,
+          "entryNote": "「Paul Revere」の後、Gang Starrの前に入る曲です。",
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 17,
+          "artist": "Gang Starr",
+          "title": "Flip the Script",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 18,
+          "artist": "A Tribe Called Quest",
+          "title": "Excursions",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 19,
+          "artist": "Nas",
+          "title": "Halftime",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 20,
+          "artist": "Diamond and the Psychotic Neurotics",
+          "title": "I Went for Mine",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        },
+        {
+          "number": 21,
+          "artist": "Pete Rock & C.L. Smooth",
+          "title": "In the Flesh",
+          "searchEligible": true,
+          "creditSources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
+          ]
+        }
+      ],
+      "recordingChecked": true,
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "『FOUR-MAT STUDIO 05152003』と所蔵音源を照合。冒頭のイントロを独立させ、13曲目の「Bam Bam」を含めて全21曲です。"
     },
     "cisco-r-b-fair-98-760dbaaf": {
       "formats": [
@@ -31981,13 +32202,13 @@
         ],
         "sourceRows": "02.Ian O’Brien / Homeless 03.Groove Armada / A Private Interlude 04.Fink / Green 05.Cybophonia / Azona Pop 06.Up,Bustle and Out / Little Soldier Boy 07.Boom Bip / Pulse All Over 08.Prefuse 73 / Busy Signal (Make You Go Bombing Mix) 11.Machine Drum / Izey Rael [ Icy Pail Remix ] 12.Caribou / Tits & Ass : The Great Canadian Weekend 13.Mike Ladd / Wipe Out On the Wave of Armageddon"
       },
-      "synopsis": "会場で配られた1トラックの『Live At Home』。所蔵者が同内容と記した『FOUR-MAT STUDIO 03252003』と比べてみると、三曲続けて番号がずれます。",
+      "synopsis": "会場で配られた、頭出しがひとつのCD-R。『FOUR-MAT STUDIO 03252003』と聴き比べ、イントロからThe Opusまでを14に分けました。",
       "review": {
-        "headline": "一枚のCDに、頭出しはひとつ",
-        "text": "一曲だけ人に教えたいときに限って、頭出しが一つしかない。\n\n「Little Soldier Boy」を聴こうと、6番を押す。ところがこの盤、1番しかないのだ。\n\nDJ Naoyamanによると『Live At Home』は会場で配布された1トラックのCD。中身は『FOUR-MAT STUDIO 03252003』と同じ、とある。旧記事に添えられた数字は、聴き進めるために所蔵者がつけた目印と読めば合点がいきます。\n\n面白いのがその先。Up, Bustle and Out、Boom Bip、Prefuse 73と来る三曲に、旧記事では6、7、8。『03252003』の所蔵表では8、9、10。二つずれていたはずが、Machine Drum「Izey Rael」のところで両方とも11番に戻っている。\n\n二枚の照合に使うなら、僕はPrefuse 73の「Busy Signal」。わざわざどちらにも残ってますからね、括弧の中の「Make You Go Bombing Mix」まで。",
+        "headline": "「Little Soldier Boy」の二曲前",
+        "text": "昔、自分で書いた曲目を見ていたら、6番が「Little Soldier Boy」になっていた。あれ。そんなに早く来たっけか。\n\nこのCD、頭出しはひとつしかない。Cybophoniaの「Azona Pop」まで来れば、あとはもうすぐだと思って聴いていると、ひと声ずつ、短く切った男の声が入る。合いの手みたいに、ピュン、と妙な音が飛んでくる。しばらくすると、今度はギターが一発、ワカッ、と鳴る。こいつがまた、忘れた頃に律儀にやって来る。\n\nこの間、ざっと十分。昔の僕は、ずいぶん気前よく二曲もすっ飛ばしたものです。\n\n同じミックスの『FOUR-MAT STUDIO 03252003』を横に置いてみると、Up, Bustle and Outの「Little Soldier Boy」はちゃんと8番にいた。聴きたい曲までひとっ飛び。便利になりました。\n\n困ったことに、いまいちばん聴きたいのは、その二曲である。\n\n後半、Boom Bipから、ぐっと腰の重いPrefuse 73の「Busy Signal」へ。こっちはDabryeとの共作で、ミックスの名前までわかる。曲名を探すのに何年もかけて、片や括弧の中まで埋まり、片やいまだに「ワカッ」。どなたか、このギターにお心当たりはありませんか。",
         "related": [
           "four-mat-studio-03252003-39ec13b4",
-          "output-studio-03122008-7e0f15bb"
+          "lougin-d9acb5a1"
         ],
         "sources": [
           {
@@ -31999,10 +32220,16 @@
             "url": "https://ameblo.jp/naoyaman/entry-11448565931.html"
           },
           {
-            "label": "ディスクユニオン ｜ 03252003のCD-R版",
-            "url": "https://diskunion.net/detail/1001257618"
+            "label": "Warp Records ｜ Prefuse 73『One Word Extinguisher』の共作表記",
+            "url": "https://warprecords.bandcamp.com/album/one-word-extinguisher"
+          },
+          {
+            "label": "Swallowed By Dust ｜ 『Half the Battle』A3の曲名",
+            "url": "https://swallowedbydust.com/release/machinedrum-half-the-battle/"
           }
-        ]
+        ],
+        "updated": "2027-01-01",
+        "method": "所蔵する『Live at HOME』と『FOUR-MAT STUDIO 03252003』を聴き比べ、旧サイトの曲目と原盤の表記を照合しました。"
       },
       "editorNotes": [
         {
@@ -32011,12 +32238,152 @@
           "sourceUrl": "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "sourceMemo": {
         "text": "epmdさんの比較では「Live At Home」はひと続きで、「FOUR-MAT STUDIO 03252003」はトラックごとに分割されています。",
         "source": "https://ameblo.jp/kmdepmd/entry-12672541252.html",
         "label": "epmd「maniax キドアイラク」｜ Four-Mat Studio 003252003・Live At Home / DJ KIYO"
-      }
+      },
+      "artistRoster": [
+        "Ian O'Brien",
+        "Groove Armada",
+        "Fink",
+        "Cybophonia",
+        "Up, Bustle and Out",
+        "Boom Bip",
+        "Prefuse 73",
+        "Machinedrum",
+        "Manitoba",
+        "Mike Ladd",
+        "The Opus"
+      ],
+      "trackBasis": "TRACKLIST",
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "DJ KIYO",
+          "title": "Intro",
+          "searchEligible": false,
+          "entryNote": "所蔵音源冒頭のイントロ。"
+        },
+        {
+          "number": 2,
+          "artist": "Ian O'Brien",
+          "title": "Homeless",
+          "searchEligible": true,
+          "creditSources": [
+            "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/"
+          ]
+        },
+        {
+          "number": 3,
+          "artist": "Groove Armada",
+          "title": "A Private Interlude",
+          "searchEligible": true,
+          "creditSources": [
+            "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/"
+          ]
+        },
+        {
+          "number": 4,
+          "artist": "Fink",
+          "title": "Green",
+          "searchEligible": true,
+          "creditSources": [
+            "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/"
+          ]
+        },
+        {
+          "number": 5,
+          "artist": "Cybophonia",
+          "title": "Azona Pop",
+          "searchEligible": true,
+          "creditSources": [
+            "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/"
+          ]
+        },
+        {
+          "number": 6,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown06",
+          "searchEligible": false,
+          "entryNote": "短い声の反復に電子音が重なる曲。曲名と名義は調査中です。"
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false,
+          "entryNote": "ギターのフレーズと打楽器が印象的な曲。曲名と名義は調査中です。"
+        },
+        {
+          "number": 8,
+          "artist": "Up, Bustle and Out",
+          "title": "Little Soldier Boy",
+          "searchEligible": true,
+          "entryNote": "旧記事の6番。今回の曲順は『FOUR-MAT STUDIO 03252003』と照合しました。",
+          "creditSources": [
+            "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/"
+          ]
+        },
+        {
+          "number": 9,
+          "artist": "Boom Bip",
+          "title": "Pulse All Over",
+          "searchEligible": true,
+          "creditSources": [
+            "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/"
+          ]
+        },
+        {
+          "number": 10,
+          "artist": "Prefuse 73",
+          "title": "Busy Signal (Make You Go Bombing Mix)",
+          "searchEligible": true,
+          "entryNote": "Warpの作品ページにはPrefuse 73とDabryeの共同制作とあります。",
+          "creditSources": [
+            "https://warprecords.bandcamp.com/album/one-word-extinguisher"
+          ]
+        },
+        {
+          "number": 11,
+          "artist": "Machinedrum",
+          "title": "Izey Rael (Icy Rail Remix)",
+          "searchEligible": true,
+          "entryNote": "『Half the Battle』の曲目に従い、旧記事の「Icy Pail」を「Icy Rail」としました。",
+          "creditSources": [
+            "https://swallowedbydust.com/release/machinedrum-half-the-battle/"
+          ]
+        },
+        {
+          "number": 12,
+          "artist": "Manitoba",
+          "title": "Tits & Ass: The Great Canadian Weekend",
+          "searchEligible": true,
+          "entryNote": "旧記事ではCaribou。『Start Breaking My Heart』発表当時のManitoba名義で掲載しました。",
+          "creditSources": [
+            "https://en.wikipedia.org/wiki/Start_Breaking_My_Heart"
+          ]
+        },
+        {
+          "number": 13,
+          "artist": "Mike Ladd",
+          "title": "Wipe Out on the Wave of Armageddon",
+          "searchEligible": true,
+          "creditSources": [
+            "https://web.archive.org/web/20210125014644/http://djkiyo.naoyaman.jp/live-at-home-dj-kiyo-novelty-2003/"
+          ]
+        },
+        {
+          "number": 14,
+          "artist": "The Opus",
+          "title": "Guide to the Other Side",
+          "searchEligible": true
+        }
+      ],
+      "recordingChecked": true,
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵する2枚の音源を照合しました。曲番は『FOUR-MAT STUDIO 03252003』に合わせています。6、7曲目は調査中です。"
     },
     "live-at-the-do-over-tokyo-2013-10-13-b1faed24": {
       "formats": [
@@ -32089,7 +32456,7 @@
       ],
       "label": "Royalty",
       "title": "Loungin'",
-      "synopsis": "青いケースの「HELLO my name is」に手書きでLOUNGIN。2003年のイベント限定CD-Rです。所蔵表では「lougin」、音源名には末尾のnが残っています。",
+      "synopsis": "青いケースに「HELLO my name is」のシール。2003年の会場限定CD-Rです。Skalpelで始まり、もう一度Skalpelを経て、最後はIan O’Brienの「Midday Sunshine」。",
       "editorNotes": [
         {
           "title": "手書きのラベル",
@@ -32097,18 +32464,18 @@
           "sourceUrl": "https://diskunion-shinjukusouldancemusicshop.blog.jp/archives/32700897.html"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "sourceMemo": {
         "text": "epmdさんの所蔵盤はトラック分けのない約56分の音源です。",
         "source": "https://ameblo.jp/kmdepmd/entry-12672542313.html",
         "label": "epmd「maniax キドアイラク」｜ Loungin / DJ KIYO"
       },
       "review": {
-        "headline": "28分のあたりで、裏返したくなるか",
-        "text": "二十八分。そわそわするのが耳なのか、テープに慣れた手のほうなのか。\n\n60分テープにミックスを録るとき、悩ましいのは片面にあと二分ぐらい残ったときです。もう一曲、頭だけ入れるか。きれいに終わったことにして、裏の一発目に取っておくか。\n\nKIYOの『CONCEPTION』なら、DJ Spinna「Deep Rooted」でA面を閉じて、裏はイントロからJoe Henderson Quintet。『Inspiration Box』なら、Erykah Badu「I Want You」でいったんおしまい。裏のイントロ明けにはWildchild「Kiana」のインストが待っている。\n\nさて、青いケースの『Loungin'』。epmdさんの盤は約56分で、頭出しは一か所。曲名はまだわかりませんが、私が知りたいのはちょうど半分、28分前後の選曲です。テープを裏返す手間がなくなったところで、KIYOはもうひとつの一曲目を用意するでしょうか。",
+        "headline": "裏の一曲目を探していたら",
+        "text": "テープなら、そろそろ裏返す頃だ。\n\n青いケースに入った、約56分の『Loungin’』。これを勝手に60分テープに見立てて、さて、裏の一曲目にKIYOは何を持ってくるだろう、と前にここに書いた。\n\n28分。Ursula Ruckerの「Supa Sista」の真っ最中。30分にはほんのちょっと早いところで、ドラムがザザザッと遠ざかり、一瞬、しんとする。入ってきたのはSkalpelの「Break In」。\n\nあれ、表の一曲目もSkalpelじゃないか。\n\nNinja Tuneから出た12インチ『Sculpture』をひっくり返すと、A面の頭が「Break In」、B面の頭が「Sculpture」。僕が架空のカセットを裏返しているあいだに、KIYOのほうはレコードの表と裏を逆に使っていた。いや、カセットの件は僕が勝手に言ってるだけですけど。\n\nこの盤も、使われている曲を探すのに何年もかかった。最後のほうで、鳥の声にまじって、ぽつりぽつりと鍵盤が鳴る。ここがIan O’Brienの「Eden」。ドラムが入って、ようやく曲が始まったと思ったら、そこからはもうJoe McDuphrey Experienceの「Solar Waves」だった。\n\nで、その次の「Midday Sunshine」は誰か。Ian O’Brienである。二度目ともなると、ちょっと笑ってしまう。",
         "related": [
-          "conception-460af379",
-          "inspiration-box-cbff62eb"
+          "live-at-home-2d54a227",
+          "conception-460af379"
         ],
         "sources": [
           {
@@ -32116,21 +32483,207 @@
             "url": "https://ameblo.jp/kmdepmd/entry-12672542313.html"
           },
           {
-            "label": "Royal Collective ｜ 『CONCEPTION』の表と裏",
-            "url": "https://royalcollective.stores.jp/items/5e43f96094cf7b0acc88c406"
+            "label": "Ninja Tune ｜ Skalpel『Sculpture』の曲順",
+            "url": "https://ninjatune.net/release/skalpel/sculpture"
           },
           {
-            "label": "Royal Collective ｜ 『Inspiration Box』の表と裏",
-            "url": "https://royalcollective.stores.jp/items/5e43f931cf327f50dbb8ff30"
+            "label": "ele-king ｜ Sherard Ingram本人が語る「Low Berth」の綴り",
+            "url": "https://www.ele-king.net/interviews/001046/index-3.php"
+          },
+          {
+            "label": "TICRO MARKET ｜ Deborah Andersonのインスト盤",
+            "url": "https://ticro.com/products/d00003229"
+          },
+          {
+            "label": "Joe McDuphrey Experience ｜ 「Solar Waves」",
+            "url": "https://yesterdaynewquintet.bandcamp.com/track/solar-waves"
+          },
+          {
+            "label": "Ian O’Brien ｜ 「Midday Sunshine」",
+            "url": "https://ianobrien.bandcamp.com/track/midday-sunshine"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2027-01-01",
+        "method": "手元のCD-Rを聴き、シングルやアルバムの収録順、レーベルの曲目と照合しました。"
       },
       "searchTerms": [
         "Lougin",
         "LOUNGIN",
         "Lounging"
-      ]
+      ],
+      "artistRoster": [
+        "Skalpel",
+        "Urban Tribe",
+        "Deborah Anderson",
+        "Phil Ranelin",
+        "Ursula Rucker",
+        "DJ Spooky",
+        "DJ Cam",
+        "Break Reform",
+        "George Katsiris & Borahm Lee",
+        "Dabrye",
+        "Ian O'Brien",
+        "Joe McDuphrey Experience"
+      ],
+      "trackBasis": "TRACKLIST",
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Skalpel",
+          "title": "Sculpture",
+          "searchEligible": true,
+          "entryNote": "12インチ『Sculpture』のB面1曲目。",
+          "creditSources": [
+            "https://ninjatune.net/release/skalpel/sculpture"
+          ]
+        },
+        {
+          "number": 2,
+          "artist": "Urban Tribe",
+          "title": "Low Berth",
+          "searchEligible": true,
+          "entryNote": "シングルでは「Low Birth」。Sherard Ingram本人の説明に合わせ、アルバムの「Low Berth」を採用しました。",
+          "creditSources": [
+            "https://www.ele-king.net/interviews/001046/index-3.php"
+          ]
+        },
+        {
+          "number": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false,
+          "entryNote": "管楽器の短いフレーズとスクラッチ。曲名と名義は調査中です。"
+        },
+        {
+          "number": 4,
+          "artist": "Deborah Anderson",
+          "title": "Lonely Without You (Sub Zero Instrumental)",
+          "searchEligible": true,
+          "entryNote": "Mo’ Waxのシングルに収録されたSub Zeroのインスト版。",
+          "creditSources": [
+            "https://ticro.com/products/d00003229"
+          ]
+        },
+        {
+          "number": 5,
+          "artist": "Phil Ranelin",
+          "title": "Wife (Pieces of Detroit Mix)",
+          "searchEligible": true,
+          "entryNote": "Phil Ranelin『Remixes』収録。リミックスはPrefuse 73。",
+          "creditSources": [
+            "https://kompaktkiste.de/hefty.htm"
+          ]
+        },
+        {
+          "number": 6,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown06",
+          "searchEligible": false,
+          "entryNote": "鍵盤とギターが重なる曲。曲名と名義は調査中です。"
+        },
+        {
+          "number": 7,
+          "artist": "Ursula Rucker",
+          "title": "Supa Sista",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.musica.com/letras.asp?letra=2560589"
+          ]
+        },
+        {
+          "number": 8,
+          "artist": "Skalpel",
+          "title": "Break In",
+          "searchEligible": true,
+          "entryNote": "1曲目と同じ12インチのA面1曲目。",
+          "creditSources": [
+            "https://ninjatune.net/release/skalpel/sculpture"
+          ]
+        },
+        {
+          "number": 9,
+          "artist": "DJ Spooky",
+          "title": "Reactive Switching Strategies for the Control of Uninhabited Air",
+          "searchEligible": true,
+          "entryNote": "『Optometry』収録。",
+          "creditSources": [
+            "https://ticro.com/products/d00003840"
+          ]
+        },
+        {
+          "number": 10,
+          "artist": "DJ Cam",
+          "title": "For Aaliyah",
+          "searchEligible": true,
+          "entryNote": "『Soulshine』収録。",
+          "creditSources": [
+            "https://music.amazon.com/albums/B001DXGZUW"
+          ]
+        },
+        {
+          "number": 11,
+          "artist": "Break Reform",
+          "title": "When It Came",
+          "searchEligible": true,
+          "entryNote": "『Fractures』収録。",
+          "creditSources": [
+            "https://www.phono.cz/en/electronic-vinyl-records-lps/break-reform-fractures"
+          ]
+        },
+        {
+          "number": 12,
+          "artist": "George Katsiris & Borahm Lee",
+          "title": "Get Ready",
+          "searchEligible": true,
+          "entryNote": "コンピレーション『Enjoy Detroit』の冒頭曲。",
+          "creditSources": [
+            "https://music.amazon.com/albums/B0CC2J5X76"
+          ]
+        },
+        {
+          "number": 13,
+          "artist": "Dabrye",
+          "title": "Take Me Home",
+          "searchEligible": true,
+          "entryNote": "『Instrmntl』収録。",
+          "creditSources": [
+            "https://dabrye.bandcamp.com/album/instrmntl"
+          ]
+        },
+        {
+          "number": 14,
+          "artist": "Ian O'Brien",
+          "title": "Eden",
+          "searchEligible": true,
+          "entryNote": "「Take Me Home」の終わりに重なる鍵盤から、次のドラムが入るまで。",
+          "creditSources": [
+            "https://www.fanfan1.com/products/detail/884309"
+          ]
+        },
+        {
+          "number": 15,
+          "artist": "Joe McDuphrey Experience",
+          "title": "Solar Waves",
+          "searchEligible": true,
+          "entryNote": "『Experience EP』収録。",
+          "creditSources": [
+            "https://yesterdaynewquintet.bandcamp.com/track/solar-waves"
+          ]
+        },
+        {
+          "number": 16,
+          "artist": "Ian O'Brien",
+          "title": "Midday Sunshine",
+          "searchEligible": true,
+          "entryNote": "Ian O’Brienの公式配信に合わせて表記しました。",
+          "creditSources": [
+            "https://ianobrien.bandcamp.com/track/midday-sunshine"
+          ]
+        }
+      ],
+      "recordingChecked": true,
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵CD-Rのミックスに沿って16曲に区切りました。終盤の「Eden」と「Solar Waves」は別々に掲載しています。3、6曲目は調査中です。"
     },
     "multiplex-d0170485": {
       "formats": [

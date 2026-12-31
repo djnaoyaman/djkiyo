@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,914件、同じ表記をまとめると3,797項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,960件、同じ表記をまとめると3,819項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -6083,13 +6083,35 @@ HIFANA／W+K Tokyo Labの配信元提供アルバム掲載日。DJ KIYOの単独
 DJ KIYO ／ 2003 ／ CD
 シリーズ　OTHER MIXES
 
-タイトルを書いた罫線入りのシールと、赤いROYALTYのロゴ。所蔵者によると、この2003年の配布盤は曲ごとの頭出しができない仕様です。
+The Beatnutsに始まり、Pete Rock & C.L. Smoothに至る21曲。『FOUR-MAT STUDIO 05152003』と同じミックスを収めた、手書きラベルのCD-Rです。
 
 所蔵者が2003年の配布盤として記録。曲ごとの区切りがない版。
 
-[音楽評「EPMDのひとつ手前は誰ですか」](https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/#review)
+[音楽評「いましたよ、Sister Nancy。」](https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 1　The Beatnuts — World's Famous Intro
+- 2　The Beatnuts — World's Famous feat. V.I.C.
+- 3　Slick Rick — It's a Boy (Large Professor Remix)
+- 4　A Tribe Called Quest — Can I Kick It?
+- 5　Gang Starr — Gotta Get Over (Taking Loot)
+- 6　Kool G Rap & DJ Polo — Ill Street Blues
+- 7　Jeru the Damaja — Come Clean (Instrumental)
+- 8　Large Professor — That Bullsh*t
+- 9　The Beatnuts — Yeah You Get Props
+- 10　Artifacts — Wrong Side of da Tracks
+- 11　KRS-One — "P" Is Still Free
+- 12　Redhead Kingpin and the F.B.I. — Kilimanjaro Style
+- 13　Sister Nancy — Bam Bam
+- 14　EPMD — Get Off the Bandwagon (Remix)
+- 15　Beastie Boys — Paul Revere
+- 16　Lord Finesse & DJ Mike Smooth — Here I Come
+- 17　Gang Starr — Flip the Script
+- 18　A Tribe Called Quest — Excursions
+- 19　Nas — Halftime
+- 20　Diamond and the Psychotic Neurotics — I Went for Mine
+- 21　Pete Rock & C.L. Smooth — In the Flesh
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/chill-out-jazzy-breaks-3b34fc77/#sources)
 
@@ -6136,13 +6158,25 @@ Crate AlmanacのRoyalty盤CDの年とDJ Naoyamanの非売品の記録が一致�
 DJ KIYO ／ 2003 ／ CD
 シリーズ　OTHER MIXES
 
-会場で配られた1トラックの『Live At Home』。所蔵者が同内容と記した『FOUR-MAT STUDIO 03252003』と比べてみると、三曲続けて番号がずれます。
+会場で配られた、頭出しがひとつのCD-R。『FOUR-MAT STUDIO 03252003』と聴き比べ、イントロからThe Opusまでを14に分けました。
 
 イベント配布の1トラック版。旧記事で2003年のノベルティと確認。
 
-[音楽評「一枚のCDに、頭出しはひとつ」](https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/#review)
+[音楽評「「Little Soldier Boy」の二曲前」](https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 2　Ian O'Brien — Homeless
+- 3　Groove Armada — A Private Interlude
+- 4　Fink — Green
+- 5　Cybophonia — Azona Pop
+- 8　Up, Bustle and Out — Little Soldier Boy
+- 9　Boom Bip — Pulse All Over
+- 10　Prefuse 73 — Busy Signal (Make You Go Bombing Mix)
+- 11　Machinedrum — Izey Rael (Icy Rail Remix)
+- 12　Manitoba — Tits & Ass: The Great Canadian Weekend
+- 13　Mike Ladd — Wipe Out on the Wave of Armageddon
+- 14　The Opus — Guide to the Other Side
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/live-at-home-2d54a227/#sources)
 
@@ -6151,13 +6185,28 @@ DJ KIYO ／ 2003 ／ CD
 DJ KIYO ／ 2003 ／ CD-R
 シリーズ　OTHER MIXES
 
-青いケースの「HELLO my name is」に手書きでLOUNGIN。2003年のイベント限定CD-Rです。所蔵表では「lougin」、音源名には末尾のnが残っています。
+青いケースに「HELLO my name is」のシール。2003年の会場限定CD-Rです。Skalpelで始まり、もう一度Skalpelを経て、最後はIan O’Brienの「Midday Sunshine」。
 
 CD版はCrate AlmanacとDJ Naoyamanの非売品の記録でともに2003年。両資料と所蔵音源名の綴りは「LOUNGIN」。
 
-[音楽評「28分のあたりで、裏返したくなるか」](https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/#review)
+[音楽評「裏の一曲目を探していたら」](https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 1　Skalpel — Sculpture
+- 2　Urban Tribe — Low Berth
+- 4　Deborah Anderson — Lonely Without You (Sub Zero Instrumental)
+- 5　Phil Ranelin — Wife (Pieces of Detroit Mix)
+- 7　Ursula Rucker — Supa Sista
+- 8　Skalpel — Break In
+- 9　DJ Spooky — Reactive Switching Strategies for the Control of Uninhabited Air
+- 10　DJ Cam — For Aaliyah
+- 11　Break Reform — When It Came
+- 12　George Katsiris & Borahm Lee — Get Ready
+- 13　Dabrye — Take Me Home
+- 14　Ian O'Brien — Eden
+- 15　Joe McDuphrey Experience — Solar Waves
+- 16　Ian O'Brien — Midday Sunshine
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/lougin-d9acb5a1/#sources)
 

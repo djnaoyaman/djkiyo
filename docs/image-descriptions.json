@@ -195,7 +195,7 @@
     "/assets/unbelievable-note.jpg": "白地に緑の円と王冠をかぶった女性を描いた再発CDのジャケット",
     "/assets/artwork-hires/day-night-4cd-reference-3aada84d1020.png": "フィルムを模した黒い枠の内側に紫と緑の文字を重ねた4枚組CDのジャケット",
     "/assets/catalog/blend-source-1996-reference.jpg": "黒地にオレンジの太字と白い線画を配し、下部に赤で「ONLY」と記したカセットの表紙",
-    "/assets/artwork-hires/higher-level-vol-1-4c1fc873-restored-efa4a51857c2.webp": "2本のカセットが入った半透明のケースと、表に貼られた緑と黒の文字の曲目表",
+    "/assets/artwork-hires/higher-level-vol-1-4c1fc873-restored-efa4a51857c2.webp": "HIGHER LEVEL MIXED TAPE VOL.1　DJ CELORYとDJ KIYOの選曲を掲載したジャケット",
     "/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-restored-ffe7d2221dba.webp": "青地に黒と白の立体ロゴを配したカセットの表紙から背表紙、折り返しまでを広げた図",
     "/assets/artwork-hires/instinct-rep-d91ef3b4-troopers-b1a420cbe10f.jpg": "上からピンク、水色、紺の三色に塗り分けたカセットのジャケット",
     "/assets/artwork-hires/once-upon-a-time-in-the-east-fbcbcf1e-restored-947e21e17959.webp": "白い紙面の右側に紫がかった街の写真を置き、白いタイトルを重ねたジャケット",
@@ -205,11 +205,10 @@
     "/assets/artwork-hires/bootleggers-paradise-22fe6d79-restored-4081e6b15776.webp": "濃紺の線画に白いタイトルを二段に重ねたジャケット",
     "/assets/artwork-hires/oreno-classic-a5b645b9c3ee.webp": "ベージュの地に握った手を黒い線で描き、下に「ORENO...」と記したジャケット",
     "/assets/artwork-hires/dj-kiyo-kilo-random-ep-3fe16f9f97dc.webp": "黄色の地に青い線で描いた、翼を広げた人物と三角形",
-    "/assets/artwork-hires/94-tape-21d339cb-cd-47494835f742.jpg": "TEACの黒いリールが二つ並ぶ透明カセット",
-    "/assets/artwork-hires/higher-level-vol-1-4c1fc873-cd-736ea9a97ed2.jpg": "クリーム色のラベルに緑でTAPE 2 of 2、DJ KIYOと印刷されたカセット",
     "/assets/artwork-hires/slow-mood-96-bonus-mix-32066566-cd-55386f693cd7.jpg": "手書きラベルが残るTDK CV-II 90のカセット",
     "/assets/artwork-hires/higher-level-vol-3-1cbb1e1d-cd-b7a838245e7a.jpg": "紫地にHIGHER LEVEL VOL.3の立体ロゴ",
-    "/assets/artwork-hires/instinct-rep-d91ef3b4-cd-ca5f0ff7714c.jpg": "手書きの吹き出しと紺、水色、ピンクの帯"
+    "/assets/artwork-hires/instinct-rep-d91ef3b4-cd-ca5f0ff7714c.jpg": "手書きの吹き出しと紺、水色、ピンクの帯",
+    "/assets/artwork-hires/94-tape-21d339cb-cd-e1a7145f51ed.jpg": "TEACの黒いリールと透明な外装を再現したカセット"
   },
   "photos": {
     "/assets/artwork-hires/lucky-cat-special-reverse-ee7d654e4b7e.jpg": "白いカセットのA面にROWANの文字。隣に猫の絵が並ぶケース",

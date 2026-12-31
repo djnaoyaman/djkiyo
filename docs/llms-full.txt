@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,023件、同じ表記をまとめると3,879項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,031件、同じ表記をまとめると3,887項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4791,9 +4791,18 @@ DJ KIYO & DJ MITSU THE BEATS ／ 2010.12.11 ／ CD
 
 福岡・club BASEでの「DADAISM」8周年。前売りチケットでの入場者に先着で配布。
 
-[音楽評「「On The Hill」を二枚、福岡で」](https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/#review)
+[音楽評「サイレンが鳴ったら、もう一度「On The Hill」」](https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 2　Shellz Corleone — All That (90s Baby)
+- 3　De La Soul feat. B-Real & Jay Dee — Peer Pressure
+- 4　The Cool Kids — Flying Kites
+- 5　Stalley — Hercules
+- 6　The Kid Daytona — On The Hill
+- 7　Sound Directions — On The Hill
+- 8　Pac Div — Overcome
+- 9　Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def — Just Begun
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/#sources)
 

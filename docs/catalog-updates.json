@@ -32103,7 +32103,7 @@
           "sourceUrl": "https://ticro.com/blogs/info/oil-works-mollweidegrafix-interview"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "aliases": [
         "DREAMMATCH",
         "DADAISM",
@@ -32111,8 +32111,8 @@
       ],
       "artist": "DJ KIYO & DJ MITSU THE BEATS",
       "review": {
-        "headline": "「On The Hill」を二枚、福岡で",
-        "text": "福岡で「On The Hill」と書いたメモを渡すなら、もう一言書き添えたい。\n\nフライヤーのいちばん上に、赤と黄色ででっかくDJ KIYO。その下、DJ MITSU THE BEATSの名前が二段にわたって続く。ずうっと下まで行くと、今度はふたりの名前が、虫眼鏡が欲しくなるほど小さな字で、もう一度。こっちが『Dream Match』の告知です。\n\n所蔵音源の長さを足すと74分44秒。ふたりで一枚なら、つい半分ずつと思うでしょう。KIYOの持ち分は28分36秒で、MITSUにはそこからまだ46分08秒もある。\n\nこの短いほうの真ん中に、妙な二行を見つけました。「maniax キドアイラク」のepmdさんが記した、12分20秒と16分のところ。\n\nThe Kid Daytona「On The Hill」\nSound Directions「On The Hill」\n\n一曲探していたら、同じ題でもう一枚出てきた。しかも続けてかかったらしい。DJBoothが2010年に紹介したところでは、Daytonaの曲の冒頭に使われているのは、The Beatlesのある曲のサビを別の人が演奏したもの。となると、もう一枚を聴く前に、ちょっと『The Beatles Beatlogy』のほうにも寄り道したくなる。\n\n三年後、Slum Villageの来日公演で配られたCDでKIYOの相手を務めたのはDJ KENTA。同じお題でふたりに選んでもらうと、今度はどのレコードがかぶるんでしょう。",
+        "headline": "サイレンが鳴ったら、もう一度「On The Hill」",
+        "text": "十六分のところでサイレンが鳴る。ああ、次の曲だ。そう思って曲名をメモすると、三分半前と同じことを書いている。\n\nThe Kid Daytona「On The Hill」。その次がSound Directions「On The Hill」。\n\n一度目には、声の合間を縫って、ぷわっと管が鳴る。こっちはラップを追いかけているから、いちいちその先までは聴いていない。サイレンが遠のいて、今度はその管のほうに用がある。何本も重なって、ずいぶん気持ちよさそうに吹いている。さっきのあれを、もうちょっと聴きたかったことに、ここでようやく気がつく。\n\n面白いのは、このあとだ。十九分を回ったあたりで、まだホーンが鳴っているうちに、ぼそぼそ人の声がしだす。Pac Divの「Overcome」。さっきまであれほど威勢のよかった連中が、今度は新しくやってきたラッパーの伴奏をちょっとだけ引き受けて、帰っていく。\n\nネタを教わると、つい元のレコードを探しに行きたくなる。ここは三枚目まで聴いてからにしたい。前の曲の脇役に一曲ぶんの花を持たせて、次の曲ではもう一度、脇に回ってもらう。こういう配役は、三枚を順番に買ってきただけでは、うちのステレオではやってくれない。\n\n福岡の「DADAISM」八周年。KIYOに与えられた二十八分三十六秒のうち、こんなに長く同じ丘のあたりをうろうろしている。で、最後の曲が「Just Begun」。このあと四十六分八秒もあるDJ MITSU THE BEATSには、まことに具合のいい曲名である。",
         "related": [
           "the-beatles-beatlogy-78463b84",
           "slum-village-j-dilla-a-k-a-jay-dee-mix-5eb4e267"
@@ -32143,63 +32143,97 @@
             "url": "https://djbooth.net/songs/kid-daytona-on-the-hill/"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2027-01-01",
+        "method": "所蔵音源のDJ KIYOサイドとepmdさんの記録を照合しました。"
       },
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Dreammatch / DJ KIYO DJ MITSU THE BEATS",
-        "source": "https://ameblo.jp/kmdepmd/entry-12759774977.html",
-        "note": "DJ KIYO担当の28分36秒のみ。時刻はこのパートの頭からの目安です。記事の1番は空欄で、DJ MITSU THE BEATSの担当分は含みません。",
-        "rows": [
-          {
-            "number": 2,
-            "title": "All That (90s Baby)",
-            "artist": "Shellz Corleone",
-            "cue": "2:15"
-          },
-          {
-            "number": 3,
-            "title": "Peer Pressure",
-            "artist": "De La Soul feat. B-Real & Jay Dee",
-            "cue": "3:50"
-          },
-          {
-            "number": 4,
-            "title": "Flying Kites",
-            "artist": "The Cool Kids",
-            "cue": "7:14"
-          },
-          {
-            "number": 5,
-            "title": "Hercules",
-            "artist": "Stalley",
-            "cue": "10:50"
-          },
-          {
-            "number": 6,
-            "title": "On The Hill",
-            "artist": "The Kid Daytona",
-            "cue": "12:20"
-          },
-          {
-            "number": 7,
-            "title": "On The Hill",
-            "artist": "Sound Directions",
-            "cue": "16:00"
-          },
-          {
-            "number": 8,
-            "title": "Overcome",
-            "artist": "Pac Div",
-            "cue": "19:00"
-          },
-          {
-            "number": 9,
-            "title": "Just Begun",
-            "artist": "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
-            "cue": "24:51"
-          }
-        ]
-      }
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 01",
+          "searchEligible": false,
+          "entryNote": "00:00 頃から。曲名と名義は調査中です。"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "Shellz Corleone",
+          "title": "All That (90s Baby)",
+          "searchEligible": true,
+          "entryNote": "02:14 頃から。"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "De La Soul feat. B-Real & Jay Dee",
+          "title": "Peer Pressure",
+          "searchEligible": true,
+          "entryNote": "03:45 頃から。"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "The Cool Kids",
+          "title": "Flying Kites",
+          "searchEligible": true,
+          "entryNote": "07:15 頃から。"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "Stalley",
+          "title": "Hercules",
+          "searchEligible": true,
+          "entryNote": "10:48 頃から。"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "The Kid Daytona",
+          "title": "On The Hill",
+          "searchEligible": true,
+          "entryNote": "12:18 頃から。"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Sound Directions",
+          "title": "On The Hill",
+          "searchEligible": true,
+          "entryNote": "15:59 頃から。"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "Pac Div",
+          "title": "Overcome",
+          "searchEligible": true,
+          "entryNote": "19:02 頃から。"
+        },
+        {
+          "number": 9,
+          "displayNumber": 9,
+          "artist": "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
+          "title": "Just Begun",
+          "searchEligible": true,
+          "entryNote": "24:50 頃から。"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "DJ KIYO サイドの曲順",
+      "listingNote": "所蔵音源の冒頭からの目安。epmdさんの聴き取りと照合しました。DJ MITSU THE BEATSの46分08秒はこの表に含みません。",
+      "artistRoster": [
+        "Shellz Corleone",
+        "De La Soul feat. B-Real & Jay Dee",
+        "The Cool Kids",
+        "Stalley",
+        "The Kid Daytona",
+        "Sound Directions",
+        "Pac Div",
+        "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def"
+      ]
     },
     "five-blunt-burning-side-a-db4863a5": {
       "formats": [

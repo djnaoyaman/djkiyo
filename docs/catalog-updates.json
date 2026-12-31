@@ -10208,8 +10208,8 @@
         }
       ],
       "review": {
-        "headline": "名前がわかった一曲は、1分19秒のインタールード",
-        "text": "ほんのひと休みのつもりで入ったような一曲が、いまは一番の手がかりだ。\n\n所蔵リストの32曲中、タイトルがわかったのは今のところ6曲目の「Luster」だけ。こうなると作者のEqualibrumを、どうも贔屓したくなる。\n\n元のビートテープ『Twenty Two』を調べたら、14曲目に小さく〈Interlude〉とある。前の曲が3分06秒、後ろの「Rufio」が2分40秒。そのあいだの、原盤でたった1分19秒です。KIYOのミックスではどこからどこまで使っているんだろう。とくに「Luster」の役目が済んだところへ、何が入ってくるのかがどうにも気になる。\n\n『SUBSTREAM』でQ-TipとArtifactsのインストを二曲並べて、Airに渡していた人が、とうとうインストだけで一枚作った。\n\n『Twenty Two』が出たのは2012年の8月。こちらのCD-Rは11月。三か月ほどで、もう14曲目にまで手が伸びてるんだなあ。",
+        "headline": "曲は続いているのに、番号がふたつ進んだ",
+        "text": "この一枚で最初に名前がわかったのは、6曲目の「Luster (Interlude)」。原盤の『Twenty Two』で、前の曲が3分06秒、後ろの「Rufio」が2分40秒。そのあいだに挟まった、たった1分19秒のEqualibrumでした。\n\nこんな短いのをわざわざ、と感心していたら、今度は逆のことが起きた。\n\n26曲目のdakim「thanks for flowa」。番号が27になっても、28になっても、まだ「thanks for flowa」なのだ。声が切れて、笛みたいな高い音がきて、下のほうで鳴っていたシンセの尻尾が次の頭に残る。原盤の『youstandit / leftrecord』を開いてみると、19曲目、4分01秒。ひとつの曲である。\n\nでは、ここを一曲にまとめてしまうか。いや、27番から聴くのが案外いいんですよ。せっかくそこに頭出しがあるんだから。",
         "sources": [
           {
             "url": "https://www.wenod.com/?pid=50728024",
@@ -10220,26 +10220,280 @@
             "label": "Equalibrum『Twenty Two』曲目と収録時間"
           },
           {
-            "url": "https://royalcollective.stores.jp/items/5e8338eb2a9a423f94657924",
-            "label": "Royal Collective『SUBSTREAM』再発盤曲目"
-          },
-          {
             "url": "https://royalcollective.stores.jp/items/5e43f109cf327f2ae7b90742",
             "label": "Royal Collective ｜ CD"
+          },
+          {
+            "url": "https://ddustdirect.bandcamp.com/album/youstandit-leftrecord",
+            "label": "dakim『youstandit / leftrecord』曲目と収録時間"
           }
         ],
         "related": [
-          "substream-8400a912",
+          "beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2",
           "beatstrumental-contemporary-vol-2-74acd5bd"
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "所蔵音源の曲順をもとに、原盤の曲目や発売時の資料と照合しました。曲番は所蔵盤に合わせています。"
       },
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/570dc2fd9e8f1fea6592.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "searchTerms": [
         "BEATSTRUMENTAL CONTEMPORARY VOL.1"
       ],
-      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.1"
+      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.1",
+      "synopsis": "Equalibrumの短いインタールードを6曲目に。26番からは、一曲の途中でトラック番号が二度変わる。全32トラック。",
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵音源の曲順です。未特定の曲は名義を「Unknown Artist or Original Edit」とし、曲名には「Unknown」に続けて2桁の曲番を付けています。収録曲索引には、曲名と名義がわかった曲だけを載せています。",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「BEATSTRUMENTAL CONTEMPORARY VOL.1」。曲単位のエントリ32件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "曲目の見方",
+          "text": "所蔵音源の曲順に沿って、確認できた曲の名義と曲名を記載しています。未特定の曲に付けた仮の名義は、DJ KIYOによるエディットと断定するものではありません。照合に使った資料は、該当する曲の詳細から開けます。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "amai",
+          "title": "counting raindrops",
+          "searchEligible": true,
+          "creditSources": [
+            "https://mineallminerecords.bandcamp.com/album/sweet"
+          ],
+          "entryNote": "『sweet』の4曲目。レーベルの曲目欄には曲名に続けて「eprerelease」とある。"
+        },
+        {
+          "number": 2,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown02",
+          "searchEligible": false
+        },
+        {
+          "number": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false
+        },
+        {
+          "number": 4,
+          "artist": "CVPELLV",
+          "title": "Night By Night",
+          "searchEligible": true,
+          "creditSources": [
+            "https://cvpellv.bandcamp.com/album/2012-a-space-odyssey"
+          ],
+          "entryNote": "『2012: A Space Odyssey』の11曲目。"
+        },
+        {
+          "number": 5,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown05",
+          "searchEligible": false
+        },
+        {
+          "number": 6,
+          "artist": "Equalibrum",
+          "title": "Luster (Interlude)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://equalibrum.bandcamp.com/album/twenty-two-beat-tape"
+          ],
+          "entryNote": "『Twenty Two (Beat Tape)』の14曲目。"
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false
+        },
+        {
+          "number": 8,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown08",
+          "searchEligible": false
+        },
+        {
+          "number": 9,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown09",
+          "searchEligible": false
+        },
+        {
+          "number": 10,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown10",
+          "searchEligible": false
+        },
+        {
+          "number": 11,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown11",
+          "searchEligible": false
+        },
+        {
+          "number": 12,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown12",
+          "searchEligible": false
+        },
+        {
+          "number": 13,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown13",
+          "searchEligible": false
+        },
+        {
+          "number": 14,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown14",
+          "searchEligible": false
+        },
+        {
+          "number": 15,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown15",
+          "searchEligible": false
+        },
+        {
+          "number": 16,
+          "artist": "CVPELLV",
+          "title": "Star Light",
+          "searchEligible": true,
+          "creditSources": [
+            "https://cvpellv.bandcamp.com/album/2012-a-space-odyssey"
+          ],
+          "entryNote": "4曲目と同じアルバムから。原盤ではこちらが先に流れる。"
+        },
+        {
+          "number": 17,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown17",
+          "searchEligible": false
+        },
+        {
+          "number": 18,
+          "artist": "amai",
+          "title": "outro/ a \"lil b\" intro",
+          "searchEligible": true,
+          "creditSources": [
+            "https://amai.bandcamp.com/album/moving-morning"
+          ],
+          "entryNote": "『Moving Morning』の最後に入っている曲。"
+        },
+        {
+          "number": 19,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown19",
+          "searchEligible": false
+        },
+        {
+          "number": 20,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown20",
+          "searchEligible": false
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false
+        },
+        {
+          "number": 22,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown22",
+          "searchEligible": false
+        },
+        {
+          "number": 23,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown23",
+          "searchEligible": false
+        },
+        {
+          "number": 24,
+          "artist": "Insightful",
+          "title": "Allah",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/tracks/B08HQ7LQWC"
+          ],
+          "entryNote": "『FE』収録。Vol.3では6曲目に登場する。"
+        },
+        {
+          "number": 25,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown25",
+          "searchEligible": false
+        },
+        {
+          "number": 26,
+          "artist": "dakim",
+          "title": "thanks for flowa",
+          "searchEligible": true,
+          "creditSources": [
+            "https://ddustdirect.bandcamp.com/album/youstandit-leftrecord"
+          ],
+          "entryNote": "原盤『youstandit / leftrecord』では19曲目の1曲。所蔵盤では26〜28番の三つにまたがる。"
+        },
+        {
+          "number": 27,
+          "artist": "dakim",
+          "title": "thanks for flowa",
+          "searchEligible": true,
+          "creditSources": [
+            "https://ddustdirect.bandcamp.com/album/youstandit-leftrecord"
+          ]
+        },
+        {
+          "number": 28,
+          "artist": "dakim",
+          "title": "thanks for flowa",
+          "searchEligible": true,
+          "creditSources": [
+            "https://ddustdirect.bandcamp.com/album/youstandit-leftrecord"
+          ]
+        },
+        {
+          "number": 29,
+          "artist": "Knxwledge",
+          "title": "Fruit",
+          "searchEligible": true,
+          "creditSources": [
+            "https://knxwledge.bandcamp.com/track/12-fruit"
+          ],
+          "entryNote": "『Old.Klouds.LP』の12曲目。"
+        },
+        {
+          "number": 30,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown30",
+          "searchEligible": false
+        },
+        {
+          "number": 31,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown31",
+          "searchEligible": false
+        },
+        {
+          "number": 32,
+          "artist": "Knxwledge",
+          "title": "Extrkt",
+          "searchEligible": true,
+          "creditSources": [
+            "https://allcity.bandcamp.com/track/extrkt"
+          ],
+          "entryNote": "All Cityから出た『Klouds』に収録。"
+        }
+      ]
     },
     "boot-leggin-dj-kiyo-remixes-c276466d": {
       "official": [
@@ -12883,8 +13137,8 @@
         }
       ],
       "review": {
-        "headline": "ICHIRO_を探しています",
-        "text": "最後の下線までが名前です。探し人は、ICHIRO_。\n\n「uouo」の次が「uiuu」。\n\nふざけてませんよ。KIYOが2011年に作った『ICHIRO_ TRADEMARK SOUND MIX』の最後の二曲だ。アルバム収録曲にアナログ限定のもの、未発表音源まで、ひとりで26曲。\n\n二年後のこの第2弾では、Oh No、Suff Daddy、OMSBたちに交じって、Royal Collectiveの収録アーティスト欄にICHIRO_の名前がぽつん。曲順はわからない。\n\nどの曲を聴いても正解だった一枚と、今度はどこがその人の出番だか、さっぱりわからない一枚。予習に26曲もあるんだから、ひとつぐらい当てたいじゃないですか。",
+        "headline": "10曲目から2曲目へ戻る",
+        "text": "同じ人の同じアルバムから二曲続けてかける。その順番に、つい興味がわいてしまう。\n\n11番の「Dog Show」と12番の「Habits」。Adjamanの『Dogonism』を買ってきて頭から聴くと、先に出てくるのは「Habits」のほうです。2曲目。そのままあと八つ進んで、やっと「Dog Show」に着く。KIYOはそこで一旦、2曲目まで戻ったわけだ。\n\n次がHarrisonの「Sundae」。こっちは『Prom King』の13曲目で、このミックスでも律儀に13曲目。妙なところで帳尻が合いました。\n\nところで、まだ探している人がいます。最後の下線までが名前の、ICHIRO_。\n\n「uouo」の次が「uiuu」。ふざけてませんよ。KIYOが2011年に作った『ICHIRO_ TRADEMARK SOUND MIX』の最後の二曲だ。あのときは、どこから聴いても正解だった。今度は収録者の欄にちゃんと名前があるというのに、どこで出てくるのか、これがさっぱりわからない。",
         "sources": [
           {
             "url": "https://royalcollective.stores.jp/items/5e3ead4194cf7b632974ef6b",
@@ -12897,19 +13151,287 @@
           {
             "url": "https://diskunion.net/detail/1005276579",
             "label": "ディスクユニオン ｜ Beatstrumental Contemporary Vol.2 の作品紹介"
+          },
+          {
+            "url": "https://adjaman.bandcamp.com/album/dogonism",
+            "label": "Adjaman『Dogonism』曲順"
+          },
+          {
+            "url": "https://prodbyharrison.bandcamp.com/album/prom-king",
+            "label": "Harrison『Prom King』曲順"
           }
         ],
         "related": [
           "ichiro-trademark-sound-mix-535ac59d",
           "beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2"
-        ]
+        ],
+        "updated": "2026-12-31",
+        "method": "所蔵音源の曲順をもとに、原盤の曲目や発売時の資料と照合しました。曲番は所蔵盤に合わせています。"
       },
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/07ad249faa2935f7af8a.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "searchTerms": [
         "BEATSTRUMENTAL CONTEMPORARY VOL.2"
       ],
-      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.2"
+      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.2",
+      "synopsis": "Adjamanの『Dogonism』から二曲続けて、Harrisonの「Sundae」へ。所蔵盤の区切りに沿って全35トラックを掲載。",
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "販売店のMother Moon Musicには全34曲とありますが、ここでは所蔵盤の区切りに合わせて35トラックを掲載しています。未特定の曲は名義を「Unknown Artist or Original Edit」とし、曲名には「Unknown」に続けて2桁の曲番を付けています。収録曲索引には、曲名と名義がわかった曲だけを載せています。",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「BEATSTRUMENTAL CONTEMPORARY VOL.2」。曲単位のエントリ35件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "Vol.2の曲数について",
+          "text": "Mother Moon Musicの販売ページでは全34曲。所蔵盤は35トラックに分かれているため、このページの曲番は所蔵盤に合わせました。",
+          "sourceUrl": "https://mothermoonmusic.com/?pid=60739938"
+        },
+        {
+          "title": "曲目の見方",
+          "text": "所蔵音源の曲順に沿って、確認できた曲の名義と曲名を記載しています。未特定の曲に付けた仮の名義は、DJ KIYOによるエディットと断定するものではありません。照合に使った資料は、該当する曲の詳細から開けます。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown01",
+          "searchEligible": false
+        },
+        {
+          "number": 2,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown02",
+          "searchEligible": false
+        },
+        {
+          "number": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false
+        },
+        {
+          "number": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false
+        },
+        {
+          "number": 5,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown05",
+          "searchEligible": false
+        },
+        {
+          "number": 6,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown06",
+          "searchEligible": false
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false
+        },
+        {
+          "number": 8,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown08",
+          "searchEligible": false
+        },
+        {
+          "number": 9,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown09",
+          "searchEligible": false
+        },
+        {
+          "number": 10,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown10",
+          "searchEligible": false
+        },
+        {
+          "number": 11,
+          "artist": "Adjaman",
+          "title": "Dog Show",
+          "searchEligible": true,
+          "creditSources": [
+            "https://adjaman.bandcamp.com/album/dogonism"
+          ],
+          "entryNote": "『Dogonism』の10曲目。"
+        },
+        {
+          "number": 12,
+          "artist": "Adjaman",
+          "title": "Habits",
+          "searchEligible": true,
+          "creditSources": [
+            "https://adjaman.bandcamp.com/album/dogonism"
+          ],
+          "entryNote": "同じ『Dogonism』の2曲目へ戻る。"
+        },
+        {
+          "number": 13,
+          "artist": "Harrison",
+          "title": "Sundae",
+          "searchEligible": true,
+          "creditSources": [
+            "https://prodbyharrison.bandcamp.com/album/prom-king"
+          ],
+          "entryNote": "『Prom King』でも13曲目。"
+        },
+        {
+          "number": 14,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown14",
+          "searchEligible": false
+        },
+        {
+          "number": 15,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown15",
+          "searchEligible": false
+        },
+        {
+          "number": 16,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown16",
+          "searchEligible": false
+        },
+        {
+          "number": 17,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown17",
+          "searchEligible": false
+        },
+        {
+          "number": 18,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown18",
+          "searchEligible": false
+        },
+        {
+          "number": 19,
+          "artist": "Oh No",
+          "title": "Cleansing",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/album/disrupted-ads/1151279410"
+          ],
+          "entryNote": "『Disrupted Ads』収録。"
+        },
+        {
+          "number": 20,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown20",
+          "searchEligible": false
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false
+        },
+        {
+          "number": 22,
+          "artist": "Constrobuz",
+          "title": "Sisters",
+          "searchEligible": true,
+          "creditSources": [
+            "https://constrobuz.bandcamp.com/album/the-great-struggle"
+          ],
+          "entryNote": "『The Great Struggle』の11曲目。"
+        },
+        {
+          "number": 23,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown23",
+          "searchEligible": false
+        },
+        {
+          "number": 24,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown24",
+          "searchEligible": false
+        },
+        {
+          "number": 25,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown25",
+          "searchEligible": false
+        },
+        {
+          "number": 26,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown26",
+          "searchEligible": false
+        },
+        {
+          "number": 27,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown27",
+          "searchEligible": false
+        },
+        {
+          "number": 28,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown28",
+          "searchEligible": false
+        },
+        {
+          "number": 29,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown29",
+          "searchEligible": false
+        },
+        {
+          "number": 30,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown30",
+          "searchEligible": false
+        },
+        {
+          "number": 31,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown31",
+          "searchEligible": false
+        },
+        {
+          "number": 32,
+          "artist": "Side B",
+          "title": "Can't Stop (feat. Weirddough)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://therealside-b.bandcamp.com/album/bodylanguage"
+          ],
+          "entryNote": "『Bodylanguage』の8曲目。"
+        },
+        {
+          "number": 33,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown33",
+          "searchEligible": false
+        },
+        {
+          "number": 34,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown34",
+          "searchEligible": false
+        },
+        {
+          "number": 35,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown35",
+          "searchEligible": false
+        }
+      ]
     },
     "before-after-d17668c5": {
       "official": [
@@ -15630,44 +16152,265 @@
         }
       ],
       "review": {
-        "headline": "Oh Noを探すうちにロンドンのパーティーに行き着く",
-        "text": "盤を一枚探すのに、ロンドンの夜の予定まで知ることになった。\n\nWENODに残っているこの盤の曲目欄、アーティストの名前がアルファベット順です。全32曲。誰が何曲目に出てくるのかは、お楽しみ。\n\n前の巻にもいたOh Noの名前を確かめにいって、途中で目が留まったのが「Ivy Lab & Tim Parker」。この二組、2016年の『Mixmag』を読むと、ロンドンのクラブ、Phonoxで開かれたIvy Labのパーティーに揃って名前が顔を出す。当時のIvy Labが凝っていたのが、ドラムンベースのハーフタイム。細かく刻むほうに合わせるか、その半分の速さでゆったり乗るか。一曲の途中で踊り方を替えてみたくなる、あれです。\n\n発売時の案内によると、当時KIYOがよく現場でかけていた曲も入っているそうだ。2作目から4年。次の巻でロンドンのフロアの話にまで寄り道できるとは思いませんだった。\n\n肝心のIvy LabとTim Parkerの曲は、まだタイトルも不明。私ならまず、足でとる拍を半分にしてみたくなる箇所があるか、そこから探します。",
+        "headline": "五年前の24曲目が、今夜は6曲目",
+        "text": "第1作の24曲目まで進めてから、この『Midnight Special』の6曲目をかけてみてください。\n\n同じ曲でしょう。Insightfulの「Allah」。ところが、頭を揃えてかけると、ぴたりとは重ならない。第1作のほうを十二秒ほど先に進めておくと、ようやく二枚の足並みが揃う。ミックスを二枚並べて聴く楽しみなんて、ずいぶん地味なものです。\n\n四年ぶりに出たこの第3作、発売時の案内には、当時KIYOが現場でよくかけていた曲も入っているとある。そこへ五年前の第1作で聴いた曲が、ずっと早い時間に顔を出す。同じ一曲でも、そろそろ終わりを気にする頃に聴くのと、まだ今夜は長いぞという頃に聴くのとでは、ずいぶん違う。\n\nもう一度、今度は28曲目から。Oh Noの「Elegant Smoke」でトランペットがくるくる回る。続いてMEDの「Special」。ラップが入ってくるつもりで待ち構えていると、いつまで経っても入ってこない。\n\nそうだ。これ、インストだけで一枚作るシリーズでした。",
         "sources": [
           {
             "url": "https://wenod.shop-pro.jp/?pid=115607278",
             "label": "WENOD『MIDNIGHT SPECIAL』収録者一覧と発売資料"
           },
           {
-            "url": "https://mixmag.net/read/premiere-ivy-lab-lash-out-another-scything-halftime-cut-music",
-            "label": "Mixmag 2016年のIvy LabとPhonox"
-          },
-          {
-            "url": "https://royalcollective.stores.jp/items/5e3ead4194cf7b632974ef6b",
-            "label": "Royal Collective『Beatstrumental Contemporary Vol.2』収録アーティスト"
-          },
-          {
-            "url": "https://www.stonesthrow.com/news/ohno-ethiopium/",
-            "label": "Stones ThrowによるOh Noのサンプリング作品解説"
-          },
-          {
-            "url": "https://clubberia.com/ja/interviews/618-DJ-KIYO/",
-            "label": "clubberia ｜ DJ KIYO インタビュー（2013年）"
-          },
-          {
             "url": "https://royalcollective.stores.jp/items/5e3eac7acf327f0f36daa190",
             "label": "Royal Collective ｜ CD"
+          },
+          {
+            "url": "https://music.amazon.com/tracks/B08HQ7LQWC",
+            "label": "Insightful「Allah」収録情報"
+          },
+          {
+            "url": "https://www.stonesthrow.com/news/oh-no-electrocutions-elegant-smoke/",
+            "label": "Stones Throw · Oh No「Elegant Smoke」"
+          },
+          {
+            "url": "https://www.stonesthrow.com/store/push-comes-to-shove-instrumentals/",
+            "label": "Stones Throw · MED『Push Comes To Shove Instrumentals』"
           }
         ],
         "related": [
           "beatstrumental-contemporary-vol-2-74acd5bd",
           "beatstrumental-contemporary-vol-1-890a4631"
-        ]
+        ],
+        "updated": "2026-12-31",
+        "method": "所蔵音源の曲順をもとに、原盤の曲目や発売時の資料と照合しました。曲番は所蔵盤に合わせています。"
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "searchTerms": [
         "BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-"
       ],
-      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.3 -MIDNIGHT SPECIAL-"
+      "title": "BEATSTRUMENTAL CONTEMPORARY Vol.3 -MIDNIGHT SPECIAL-",
+      "synopsis": "Vol.1の終盤で聴いたInsightfulの「Allah」が、今度は6曲目に。28曲目のOh NoからMEDへと続く『Midnight Special』。",
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵音源の曲順です。未特定の曲は名義を「Unknown Artist or Original Edit」とし、曲名には「Unknown」に続けて2桁の曲番を付けています。収録曲索引には、曲名と名義がわかった曲だけを載せています。",
+      "editorNotes": [
+        {
+          "title": "所蔵リストに残る記録",
+          "text": "原本のアルバム名は「BEATSTRUMENTAL CONTEMPORARY VOL.3 -MIDNIGHT SPECIAL-」。曲単位のエントリ32件が記録されています。ここでは原本の並びを保ち、曲目と音源ファイルを分けて紹介しています。",
+          "sourceUrl": null
+        },
+        {
+          "title": "曲目の見方",
+          "text": "所蔵音源の曲順に沿って、確認できた曲の名義と曲名を記載しています。未特定の曲に付けた仮の名義は、DJ KIYOによるエディットと断定するものではありません。照合に使った資料は、該当する曲の詳細から開けます。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown01",
+          "searchEligible": false
+        },
+        {
+          "number": 2,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown02",
+          "searchEligible": false
+        },
+        {
+          "number": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false
+        },
+        {
+          "number": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false
+        },
+        {
+          "number": 5,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown05",
+          "searchEligible": false
+        },
+        {
+          "number": 6,
+          "artist": "Insightful",
+          "title": "Allah",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/tracks/B08HQ7LQWC"
+          ],
+          "entryNote": "Vol.1の24曲目と同じ録音。曲の入り方が違う。"
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false
+        },
+        {
+          "number": 8,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown08",
+          "searchEligible": false
+        },
+        {
+          "number": 9,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown09",
+          "searchEligible": false
+        },
+        {
+          "number": 10,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown10",
+          "searchEligible": false
+        },
+        {
+          "number": 11,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown11",
+          "searchEligible": false
+        },
+        {
+          "number": 12,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown12",
+          "searchEligible": false
+        },
+        {
+          "number": 13,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown13",
+          "searchEligible": false
+        },
+        {
+          "number": 14,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown14",
+          "searchEligible": false
+        },
+        {
+          "number": 15,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown15",
+          "searchEligible": false
+        },
+        {
+          "number": 16,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown16",
+          "searchEligible": false
+        },
+        {
+          "number": 17,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown17",
+          "searchEligible": false
+        },
+        {
+          "number": 18,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown18",
+          "searchEligible": false
+        },
+        {
+          "number": 19,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown19",
+          "searchEligible": false
+        },
+        {
+          "number": 20,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown20",
+          "searchEligible": false
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false
+        },
+        {
+          "number": 22,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown22",
+          "searchEligible": false
+        },
+        {
+          "number": 23,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown23",
+          "searchEligible": false
+        },
+        {
+          "number": 24,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown24",
+          "searchEligible": false
+        },
+        {
+          "number": 25,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown25",
+          "searchEligible": false
+        },
+        {
+          "number": 26,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown26",
+          "searchEligible": false
+        },
+        {
+          "number": 27,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown27",
+          "searchEligible": false
+        },
+        {
+          "number": 28,
+          "artist": "Oh No",
+          "title": "Elegant Smoke",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.stonesthrow.com/news/oh-no-electrocutions-elegant-smoke/"
+          ],
+          "entryNote": "『Dr. No’s Kali Tornado Funk』収録。"
+        },
+        {
+          "number": 29,
+          "artist": "MED",
+          "title": "Special (Instrumental)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.stonesthrow.com/store/push-comes-to-shove-instrumentals/"
+          ],
+          "entryNote": "ラップの入らない音源を、Stones Throwのインスト盤『Push Comes To Shove Instrumentals』の表記に合わせた。"
+        },
+        {
+          "number": 30,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown30",
+          "searchEligible": false
+        },
+        {
+          "number": 31,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown31",
+          "searchEligible": false
+        },
+        {
+          "number": 32,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown32",
+          "searchEligible": false
+        }
+      ]
     },
     "dusk-till-dawn-8d0f3fe6": {
       "official": [

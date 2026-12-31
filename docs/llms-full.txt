@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,960件、同じ表記をまとめると3,819項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,018件、同じ表記をまとめると3,874項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -840,9 +840,20 @@ DJ KIYO ／ 1996年録音・2024年特典 ／ Digital
 
 Royal Collectiveの通販で『Healing Basics 6』（RYTMC-071）に付いた45分のダウンロード音源です。元のカセットは1996年の録音。特典の配布開始日は未確認です。
 
-[音楽評「Keith Sweatの次は、Mint Condition？」](https://djnaoyaman.github.io/djkiyo/mixes/slow-mood-96-bonus-mix-32066566/#review)
+[音楽評「電話の向こうのボビー・ブラウン」](https://djnaoyaman.github.io/djkiyo/mixes/slow-mood-96-bonus-mix-32066566/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 1　After 7 — Damn Thing Called Love
+- 2　Joe — All the Things (Your Man Won't Do)
+- 3　Babyface — Never Keeping Secrets
+- 4　Mint Condition — Breakin' My Heart (Pretty Brown Eyes)
+- 5　Dru Hill — Share My World
+- 6　Blackstreet — Before I Let You Go
+- 7　Keith Sweat — Twisted
+- 8　Chantay Savage — I Will Survive
+- 9　Bobby Brown — All Day All Night
+- 10　Johnny Gill — My, My, My
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/slow-mood-96-bonus-mix-32066566/#sources)
 
@@ -3255,9 +3266,27 @@ DJ KIYO ／ 1994年頃制作・2015年公開 ／ Cassette・Digital
 
 実家の屋根裏から出てきた自作テープ。DJ KIYOが2015年にPart 1とPart 2に分け、1週間限定でダウンロードできるようにしました。市販盤の発売記録はありません。
 
-[音楽評「屋根裏から、The Gap Bandが二曲」](https://djnaoyaman.github.io/djkiyo/mixes/94-tape-21d339cb/#review)
+[音楽評「屋根裏のThe Gap Band」](https://djnaoyaman.github.io/djkiyo/mixes/94-tape-21d339cb/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- Part 11　Curtis Mayfield — You're So Good to Me
+- Part 12　Heatwave — Mind Blowing Decisions
+- Part 13　The Gap Band — Outstanding
+- Part 14　Chaka Khan — Night Moods
+- Part 15　The Isley Brothers — For the Love of You
+- Part 16　Michael Jackson — I Can't Help It
+- Part 17　Mtume — Juicy Fruit
+- Part 21　The Isley Brothers — Between the Sheets
+- Part 22　DeBarge — I Like It
+- Part 23　Patrice Rushen — Remind Me
+- Part 24　Toto — Georgy Porgy
+- Part 25　Eugene Wilde — Gotta Get You Home Tonight
+- Part 26　Marvin Gaye — Sexual Healing
+- Part 27　Bobby Caldwell — What You Won't Do for Love
+- Part 28　Shirley Jones — Do You Get Enough Love
+- Part 29　Earth, Wind & Fire — After the Love Has Gone
+- Part 210　The Gap Band — Yearning for Your Love
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/94-tape-21d339cb/#sources)
 
@@ -6707,9 +6736,32 @@ DJ KIYO ／ 1998.03 ／ Cassette
 
 カセットにMARCH 1998の印字。フェアの開催期間は3月27日から29日。
 
-[音楽評「レコードを買うと、CISCO制作のカバーがついてくる」](https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/#review)
+[音楽評「レコード屋が一曲目を作った」](https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- A1　Shinichiro Murayama — End of the Road feat. Fake Jam, Sonny, Jun, Tomoka Nagano, Jelly Beans & Full Of Harmony
+- A2　DJ KIYO — KIYO's Flashback
+- A3　Zhané — Sending My Love (S.I.D.'s Mix)
+- A4　Changing Faces — Baby Your Love
+- A5　Angela Winbush — Treat U Right
+- A6　Titiyo — Back & Forth (Falcon Mix)
+- A7　Nerissa — In the Rain (Clark's Vocal Remix)
+- A8　Full Force — Nice 'N' Sleazy (Clark's Funky Eazy Hip Hop Mix) feat. Ski
+- A9　Cheryl "Pepsii" Riley — Guess I'm in Love (Marley Marl Remix)
+- A10　Soul for Real — Every Little Thing I Do (Trackmasters Bounce Mix) feat. Little Shawn
+- A11　Aaliyah — The Thing I Like
+- A12　R. Kelly — Your Body's Callin'
+- B1　Soul II Soul — Get a Life (12" Mix)
+- B2　Yasmin — Wanna Dance (UK Party Power Mix)
+- B3　Chantay Savage — Betcha'll Never Find
+- B4　The Affair — Are You Ready ('Clean Hands' R&B Flava Mix)
+- B5　George Michael — Fastlove (Part II – Fully Extended Mix)
+- B6　Veronica Lynn — Bring It On Home
+- B7　Lisa Lisa & Cult Jam — Let the Beat Hit 'Em
+- B8　Tevin Campbell — Just Ask Me To feat. Chubb Rock
+- B9　Mica Paris — Young Soul Rebels (Remix)
+- B10　Janet Jackson — Where Are You Now
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/cisco-r-b-fair-98-760dbaaf/#sources)
 
@@ -6989,17 +7041,16 @@ Royal Collectiveがカセットから配信したDJ KIYO担当分。A面8曲、B
 
 Higher Levelのオリジナル2カセット版。レーベルのテープ復刻資料による。
 
-[音楽評「テープをひっくり返すと、またDe La Soul」](https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-1-4c1fc873/#review)
+[音楽評「裏返すのに二曲かかる」](https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-1-4c1fc873/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- A1　DJ KIYO — Intro
 - A2　Aboriginals — Keep It Hot
 - A3　Organized Konfusion — Decisions
 - A4　Busta Rhymes — It's a Party
 - A5　Sadat X — Sauce for Birdheads
 - A6　LL Cool J — Summer Luv
-- A7　De La Soul — Stakes Is High
+- A7　De La Soul — Stakes Is High (DJ Spinna Remix)
 - A8　Lord Finesse — Gameplan
 - B1　Bahamadia — Paper Thin
 - B2　De La Soul — The Bizness
@@ -7019,7 +7070,7 @@ Royal Collectiveが1996年の作品として紹介する第3巻。カセット�
 
 Royal Collectiveがカセット版とその直接録音による配信版に記載した原作年。所蔵音源の一部には1997年の記録もある。
 
-[音楽評「Big Noydのあとに、もう一曲ありますか」](https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/#review)
+[音楽評「二度目のBig Noyd」](https://djnaoyaman.github.io/djkiyo/mixes/higher-level-vol-3-1cbb1e1d/#review)
 
 収録曲（全曲確認済み）
 
@@ -7082,11 +7133,22 @@ J-WAVEのオンエア記録と所蔵曲順が前半と後半で一致します�
 DJ KIYO ／ 発売時期未確認 ／ Cassette
 シリーズ　OTHER MIXES
 
-ピンク、水色、紺の三色で包まれた『Instinct Rep.』。裏の名義と、所蔵者がヒップホップやブレイクビーツのほかに聴き取ったRadioheadの話。
+AimからPortishead、Radioheadへと続くB面。両面を8区間ずつに分け、曲名がわかった10曲を掲載しました。
 
-[音楽評「三色の紙をひっくり返す」](https://djnaoyaman.github.io/djkiyo/mixes/instinct-rep-d91ef3b4/#review)
+[音楽評「「Roads」の次はどこへ行く」](https://djnaoyaman.github.io/djkiyo/mixes/instinct-rep-d91ef3b4/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- A2　Jeru the Damaja — Me or the Papes
+- A6　Attica Blues — It's Alright
+- A8　O.C. — Word...Life (Remix)
+- B1　Aim — Cold Water Music
+- B2　Portishead — Roads
+- B3　Radiohead — How to Disappear Completely
+- B5　Urge Overkill — Girl, You'll Be a Woman Soon
+- B6　INXS — By My Side
+- B7　Stone Temple Pilots — Kitchenware & Candybars
+- B8　Jane's Addiction — Thank You Boys
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/instinct-rep-d91ef3b4/#sources)
 

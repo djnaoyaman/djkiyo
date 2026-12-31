@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,031件、同じ表記をまとめると3,887項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,046件、同じ表記をまとめると3,900項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4795,14 +4795,16 @@ DJ KIYO & DJ MITSU THE BEATS ／ 2010.12.11 ／ CD
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 2　Shellz Corleone — All That (90s Baby)
-- 3　De La Soul feat. B-Real & Jay Dee — Peer Pressure
-- 4　The Cool Kids — Flying Kites
-- 5　Stalley — Hercules
-- 6　The Kid Daytona — On The Hill
-- 7　Sound Directions — On The Hill
-- 8　Pac Div — Overcome
-- 9　Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def — Just Begun
+- DJ KIYO2　Shellz Corleone — All That (90s Baby)
+- DJ KIYO3　De La Soul feat. B-Real & Jay Dee — Peer Pressure
+- DJ KIYO4　The Cool Kids — Flying Kites
+- DJ KIYO5　Stalley — Hercules
+- DJ KIYO6　The Kid Daytona — On The Hill
+- DJ KIYO7　Sound Directions — On The Hill
+- DJ KIYO8　Pac Div — Overcome
+- DJ KIYO9　Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def — Just Begun
+- DJ MITSU THE BEATS7　Eumir Deodato — Speak Low
+- DJ MITSU THE BEATS17　Up Hygh — Keep On feat. Phonte & Rapper Big Pooh
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/#sources)
 
@@ -4924,6 +4926,7 @@ DJ KIYO ／ 2010.08.19 ／ CD-R
 - 11　Machine Drum — Izey Rael [ Icy Pail Remix ]
 - 12　Caribou — Tits & Ass : The Great Canadian Weekend
 - 13　Mike Ladd — Wipe Out On the Wave of Armageddon
+- 14　The Opus — Guide To The Other Side
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/four-mat-studio-03252003-39ec13b4/#sources)
 
@@ -5142,6 +5145,7 @@ DJ KIYO ／ 2010 ／ CD
 - 15　Rubinho e Mauro Assumpção — Tá Tudo Aí
 - 17　Conjunto Som 4 — Consolação
 - 18　Baden Powell — Deixa
+- 19　Marcos Valle & Azymuth — Tema De Maria Helena
 - 20　Ivan Lins — Somos Todos Iguais Nesta Noite
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/brazil-brazil-9f688eec/#sources)
@@ -6259,9 +6263,19 @@ DJ KIYO ／ 2003 ／ Cassette
 
 所蔵者の版記録による年。タイトル中の数字は発売日とみなさない。
 
-[音楽評「そのスクラッチ、どっちのDJだろう」](https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/#review)
+[音楽評「テープをひっくり返す前に」](https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- A1　Da Lata — Pra Manhã
+- A2　The Irresistible Force — Nepalese Bliss (Jimpster Remix)
+- A3　Ian O’Brien — Midday Sunshine
+- A6　Steve Miller Band — Fly Like an Eagle
+- A7　Gil Scott-Heron & Brian Jackson — Home Is Where the Hatred Is
+- B4　Machinedrum — Thanks Very Much (All Bitches & Wheels Proemix)
+- B6　Mr. Oizo — Bad Start
+- B11　Boards of Canada — Alpha and Omega
+- B13　Manitoba — Tits and Ass: The Great Canadian Weekend
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/rotf-return-of-the-fat-030313-1-a993ef30/#sources)
 
@@ -7279,7 +7293,10 @@ DJ Naoyamanの聴き取りに残る「Freedom Dub」と「Undying Dub」。ワ�
 
 [音楽評「Wackiesの「Freedom Dub」、どっちだろう」](https://djnaoyaman.github.io/djkiyo/mixes/creation-rockers-06d8c21c/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 24　Morgan Heritage — Reggae Bring Back Love
+- 25　Morgan Heritage — Don’t Haffi Dread
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/creation-rockers-06d8c21c/#sources)
 

@@ -30128,7 +30128,7 @@
         "updated": "2026-12-17"
       },
       "synopsis": "2003年3月の日付を持つスタジオ録音。Ian O’BrienからPrefuse 73、Mike Laddへ至る所蔵曲目を、同年五月録音や後年のビート選曲と比較します。",
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "formats": [
         "CD-R"
       ],
@@ -30144,20 +30144,22 @@
           ],
           "title": "A Private Interlude",
           "note": "DJ Naoyamanが同内容と紹介した『Live At Home』の曲目と照合。"
+        },
+        {
+          "number": 14,
+          "before": [
+            "アーティスト未確認",
+            "トラック 14"
+          ],
+          "artist": "The Opus",
+          "title": "Guide To The Other Side",
+          "sources": [
+            "https://ameblo.jp/kmdepmd/entry-12672541252.html"
+          ],
+          "note": "所蔵音源の音響照合とepmdさんの記録が一致。",
+          "searchEligible": true
         }
       ],
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Four-Mat Studio 003252003・Live At Home / DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12672541252.html",
-        "note": "分割済みの「FOUR-MAT STUDIO」の候補です。記事では「Live At Home」は分割なしとしています。",
-        "rows": [
-          {
-            "number": 14,
-            "title": "Guide To The Other Side",
-            "artist": "The Opus"
-          }
-        ]
-      },
       "sources": [
         {
           "label": "epmd「maniax キドアイラク」｜ Four-Mat Studio 003252003・Live At Home / DJ KIYO",
@@ -31310,9 +31312,23 @@
             "https://immub.org/album/conjunto-som-4"
           ],
           "title": "Consolação"
+        },
+        {
+          "number": 19,
+          "before": [
+            "アーティスト未確認",
+            "トラック 19"
+          ],
+          "artist": "Marcos Valle & Azymuth",
+          "title": "Tema De Maria Helena",
+          "sources": [
+            "https://ameblo.jp/kmdepmd/entry-12189505869.html"
+          ],
+          "note": "所蔵音源の音響照合とepmdさんの記録が一致。",
+          "searchEligible": true
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "listenLog": {
         "label": "epmd「maniax キドアイラク」｜ Brazil Brazil / DJ KIYO",
         "source": "https://ameblo.jp/kmdepmd/entry-12189505869.html",
@@ -31352,11 +31368,6 @@
             "number": 16,
             "title": "O Telefone Tocou Novamente",
             "artist": "Som Três"
-          },
-          {
-            "number": 19,
-            "title": "Tema De Maria Helena",
-            "artist": "Marcos Valle & Azymuth"
           }
         ]
       }
@@ -32017,7 +32028,7 @@
       "synopsis": "DJ Naoyamanの聴き取りに残る「Freedom Dub」と「Undying Dub」。ワッキーズのLPを調べると、その間に入るクライヴ・フィールド・マーシャルにも同じレーベルの印がありました。",
       "review": {
         "headline": "Wackiesの「Freedom Dub」、どっちだろう",
-        "text": "「Freedom Dub」をお願いします。そう頼めば一枚出てくるものだと思っていた。\n\n「Freedom Dub」なら『Part Time Rockers』にも入ってますよ。そう言いかけて、名義を見直しました。あちらの29曲目はThe Upsetters。『Creation Rockers』のほうは、Wackiesと書いてある。\n\nさしあたって、WackiesのLPを二枚。\n\nDJ Naoyamanがこの会場限定盤から聴き取れた曲を順に挙げたところでは、「Freedom Dub」、Clive Field Marshallの「Ting-A-Ling A-Ling」、「Undying Dub」。全部の曲が判明しているわけではないので、途中にまだ何かあるかもしれない。\n\nこの両端の二曲、Wackies盤の『African Roots Act 1』に揃っているのだ。LPだと「Undying Dub」が3曲目で「Freedom Dub」が4曲目。4曲目から3曲目へ戻る途中で、Cliveの『Poor House Rockers』のA面最後に針を落とせば、三曲ともWackiesのレコードでかけられる。私はこの並べ方、ちょっと試してみたい。\n\nところが、同じシリーズの『African Roots Act 3』の8曲目にも「Freedom Dub」。",
+        "text": "「Freedom Dub」をお願いします。そう頼めば一枚出てくるものだと思っていた。\n\n「Freedom Dub」なら『Part Time Rockers』にも入ってますよ。そう言いかけて、名義を見直しました。あちらの29曲目はThe Upsetters。『Creation Rockers』のほうは、Wackiesと書いてある。\n\nさしあたって、WackiesのLPを二枚。\n\nDJ Naoyamanがこの会場限定盤から聴き取れた曲を順に挙げたところでは、「Freedom Dub」、Clive Field Marshallの「Ting-A-Ling A-Ling」、「Undying Dub」。全部の曲が判明しているわけではないので、途中にまだ何かあるかもしれない。\n\nこの両端の二曲、Wackies盤の『African Roots Act 1』に揃っているのだ。LPだと「Undying Dub」が3曲目で「Freedom Dub」が4曲目。4曲目から3曲目へ戻る途中で、Cliveの『Poor House Rockers』のA面最後に針を落とせば、三曲ともWackiesのレコードでかけられる。私はこの並べ方、ちょっと試してみたい。\n\nところが、同じシリーズの『African Roots Act 3』の8曲目にも「Freedom Dub」。\n\nそんなことを考えながら一時間ばかり聴いたところで、急に拍手と口笛が聞こえてきた。Morgan Heritageの「Reggae Bring Back Love」から「Don’t Haffi Dread」へ。ダブで、声が引っ込んだあとの音を追いかけていた耳が、ここへ来て、歌っている人の向こうにいるお客の声まで拾い始める。会場限定のCDを家で聴いていて、よその会場の客に交じってしまった。",
         "related": [
           "part-time-rockers-9b25991f"
         ],
@@ -32039,11 +32050,221 @@
             "label": "Royal Collective ｜ 『Part Time Rockers』CDの29曲目"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2027-01-01",
+        "method": "所蔵音源の終盤と旧記事の記録を参照しました。"
       },
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "searchTerms": [
         "ワッキーズ"
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 01",
+          "searchEligible": false,
+          "entryNote": "00:00 頃から。"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 02",
+          "searchEligible": false,
+          "entryNote": "01:40 頃から。"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 03",
+          "searchEligible": false,
+          "entryNote": "04:53 頃から。"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 04",
+          "searchEligible": false,
+          "entryNote": "07:57 頃から。"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 05",
+          "searchEligible": false,
+          "entryNote": "10:26 頃から。"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 06",
+          "searchEligible": false,
+          "entryNote": "12:13 頃から。"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 07",
+          "searchEligible": false,
+          "entryNote": "15:59 頃から。"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 08",
+          "searchEligible": false,
+          "entryNote": "18:24 頃から。"
+        },
+        {
+          "number": 9,
+          "displayNumber": 9,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 09",
+          "searchEligible": false,
+          "entryNote": "20:51 頃から。"
+        },
+        {
+          "number": 10,
+          "displayNumber": 10,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 10",
+          "searchEligible": false,
+          "entryNote": "23:40 頃から。"
+        },
+        {
+          "number": 11,
+          "displayNumber": 11,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 11",
+          "searchEligible": false,
+          "entryNote": "26:40 頃から。"
+        },
+        {
+          "number": 12,
+          "displayNumber": 12,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 12",
+          "searchEligible": false,
+          "entryNote": "31:23 頃から。"
+        },
+        {
+          "number": 13,
+          "displayNumber": 13,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 13",
+          "searchEligible": false,
+          "entryNote": "34:07 頃から。"
+        },
+        {
+          "number": 14,
+          "displayNumber": 14,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 14",
+          "searchEligible": false,
+          "entryNote": "36:16 頃から。"
+        },
+        {
+          "number": 15,
+          "displayNumber": 15,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 15",
+          "searchEligible": false,
+          "entryNote": "37:55 頃から。"
+        },
+        {
+          "number": 16,
+          "displayNumber": 16,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 16",
+          "searchEligible": false,
+          "entryNote": "40:17 頃から。"
+        },
+        {
+          "number": 17,
+          "displayNumber": 17,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 17",
+          "searchEligible": false,
+          "entryNote": "42:20 頃から。"
+        },
+        {
+          "number": 18,
+          "displayNumber": 18,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 18",
+          "searchEligible": false,
+          "entryNote": "44:18 頃から。"
+        },
+        {
+          "number": 19,
+          "displayNumber": 19,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 19",
+          "searchEligible": false,
+          "entryNote": "47:08 頃から。"
+        },
+        {
+          "number": 20,
+          "displayNumber": 20,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 20",
+          "searchEligible": false,
+          "entryNote": "49:40 頃から。"
+        },
+        {
+          "number": 21,
+          "displayNumber": 21,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 21",
+          "searchEligible": false,
+          "entryNote": "52:40 頃から。"
+        },
+        {
+          "number": 22,
+          "displayNumber": 22,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 22",
+          "searchEligible": false,
+          "entryNote": "55:12 頃から。"
+        },
+        {
+          "number": 23,
+          "displayNumber": 23,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 23",
+          "searchEligible": false,
+          "entryNote": "59:04 頃から。"
+        },
+        {
+          "number": 24,
+          "displayNumber": 24,
+          "artist": "Morgan Heritage",
+          "title": "Reggae Bring Back Love",
+          "searchEligible": true,
+          "entryNote": "62:17 頃から。"
+        },
+        {
+          "number": 25,
+          "displayNumber": 25,
+          "artist": "Morgan Heritage",
+          "title": "Don’t Haffi Dread",
+          "searchEligible": true,
+          "entryNote": "64:01 頃から。"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の再生位置と曲目",
+      "listingNote": "各録音の頭からの目安です。未特定区間には複数の曲が含まれる場合があります。",
+      "artistRoster": [
+        "Morgan Heritage"
       ]
     },
     "dream-match-94dcf9e2": {
@@ -32153,7 +32374,8 @@
           "artist": "Unknown Artist",
           "title": "Unknown Track 01",
           "searchEligible": false,
-          "entryNote": "00:00 頃から。曲名と名義は調査中です。"
+          "entryNote": "00:00 頃から。",
+          "side": "DJ KIYO"
         },
         {
           "number": 2,
@@ -32161,7 +32383,8 @@
           "artist": "Shellz Corleone",
           "title": "All That (90s Baby)",
           "searchEligible": true,
-          "entryNote": "02:14 頃から。"
+          "entryNote": "02:14 頃から。",
+          "side": "DJ KIYO"
         },
         {
           "number": 3,
@@ -32169,7 +32392,8 @@
           "artist": "De La Soul feat. B-Real & Jay Dee",
           "title": "Peer Pressure",
           "searchEligible": true,
-          "entryNote": "03:45 頃から。"
+          "entryNote": "03:45 頃から。",
+          "side": "DJ KIYO"
         },
         {
           "number": 4,
@@ -32177,7 +32401,8 @@
           "artist": "The Cool Kids",
           "title": "Flying Kites",
           "searchEligible": true,
-          "entryNote": "07:15 頃から。"
+          "entryNote": "07:15 頃から。",
+          "side": "DJ KIYO"
         },
         {
           "number": 5,
@@ -32185,7 +32410,8 @@
           "artist": "Stalley",
           "title": "Hercules",
           "searchEligible": true,
-          "entryNote": "10:48 頃から。"
+          "entryNote": "10:48 頃から。",
+          "side": "DJ KIYO"
         },
         {
           "number": 6,
@@ -32193,7 +32419,8 @@
           "artist": "The Kid Daytona",
           "title": "On The Hill",
           "searchEligible": true,
-          "entryNote": "12:18 頃から。"
+          "entryNote": "12:18 頃から。",
+          "side": "DJ KIYO"
         },
         {
           "number": 7,
@@ -32201,7 +32428,8 @@
           "artist": "Sound Directions",
           "title": "On The Hill",
           "searchEligible": true,
-          "entryNote": "15:59 頃から。"
+          "entryNote": "15:59 頃から。",
+          "side": "DJ KIYO"
         },
         {
           "number": 8,
@@ -32209,7 +32437,8 @@
           "artist": "Pac Div",
           "title": "Overcome",
           "searchEligible": true,
-          "entryNote": "19:02 頃から。"
+          "entryNote": "19:02 頃から。",
+          "side": "DJ KIYO"
         },
         {
           "number": 9,
@@ -32217,13 +32446,176 @@
           "artist": "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
           "title": "Just Begun",
           "searchEligible": true,
-          "entryNote": "24:50 頃から。"
+          "entryNote": "24:50 頃から。",
+          "side": "DJ KIYO"
+        },
+        {
+          "number": 10,
+          "displayNumber": 1,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 01",
+          "searchEligible": false,
+          "entryNote": "00:00 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 11,
+          "displayNumber": 2,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 02",
+          "searchEligible": false,
+          "entryNote": "03:19 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 12,
+          "displayNumber": 3,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 03",
+          "searchEligible": false,
+          "entryNote": "06:20 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 13,
+          "displayNumber": 4,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 04",
+          "searchEligible": false,
+          "entryNote": "08:17 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 14,
+          "displayNumber": 5,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 05",
+          "searchEligible": false,
+          "entryNote": "10:02 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 15,
+          "displayNumber": 6,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 06",
+          "searchEligible": false,
+          "entryNote": "12:06 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 16,
+          "displayNumber": 7,
+          "artist": "Eumir Deodato",
+          "title": "Speak Low",
+          "searchEligible": true,
+          "entryNote": "14:10 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 17,
+          "displayNumber": 8,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 08",
+          "searchEligible": false,
+          "entryNote": "18:22 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 18,
+          "displayNumber": 9,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 09",
+          "searchEligible": false,
+          "entryNote": "20:41 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 19,
+          "displayNumber": 10,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 10",
+          "searchEligible": false,
+          "entryNote": "22:02 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 20,
+          "displayNumber": 11,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 11",
+          "searchEligible": false,
+          "entryNote": "24:45 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 21,
+          "displayNumber": 12,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 12",
+          "searchEligible": false,
+          "entryNote": "26:45 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 22,
+          "displayNumber": 13,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 13",
+          "searchEligible": false,
+          "entryNote": "28:51 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 23,
+          "displayNumber": 14,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 14",
+          "searchEligible": false,
+          "entryNote": "30:24 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 24,
+          "displayNumber": 15,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 15",
+          "searchEligible": false,
+          "entryNote": "33:37 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 25,
+          "displayNumber": 16,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 16",
+          "searchEligible": false,
+          "entryNote": "36:48 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 26,
+          "displayNumber": 17,
+          "artist": "Up Hygh",
+          "title": "Keep On feat. Phonte & Rapper Big Pooh",
+          "searchEligible": true,
+          "entryNote": "39:13 頃から。",
+          "side": "DJ MITSU THE BEATS"
+        },
+        {
+          "number": 27,
+          "displayNumber": 18,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 18",
+          "searchEligible": false,
+          "entryNote": "43:07 頃から。",
+          "side": "DJ MITSU THE BEATS"
         }
       ],
       "recordingChecked": true,
       "trackBasis": "TRACKLIST",
-      "listingHeading": "DJ KIYO サイドの曲順",
-      "listingNote": "所蔵音源の冒頭からの目安。epmdさんの聴き取りと照合しました。DJ MITSU THE BEATSの46分08秒はこの表に含みません。",
+      "listingHeading": "所蔵音源の再生位置と曲目",
+      "listingNote": "各録音の頭からの目安です。未特定区間には複数の曲が含まれる場合があります。DJ KIYOのパートはepmdさんの聴き取りも参照しました。",
       "artistRoster": [
         "Shellz Corleone",
         "De La Soul feat. B-Real & Jay Dee",
@@ -32232,7 +32624,9 @@
         "The Kid Daytona",
         "Sound Directions",
         "Pac Div",
-        "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def"
+        "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
+        "Eumir Deodato",
+        "Up Hygh"
       ]
     },
     "five-blunt-burning-side-a-db4863a5": {
@@ -34435,10 +34829,10 @@
           "sourceUrl": "https://web.archive.org/web/20200930193500/http://djkiyo.naoyaman.jp/rotf-dj-kiyo-wdj-ackky-royalty-2003/"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "review": {
-        "headline": "そのスクラッチ、どっちのDJだろう",
-        "text": "手元が見えたら一度で済むのに、紙の上では二人の名前を行ったり来たりする。\n\n中野の「Return Of The Fat」。カセットのA面にACKKY、裏にKIYO。もう一人、サンフランシスコのDJ Questがいる。といっても、こちらはレコードの中の人です。\n\nDJ Naoyamanがこの日のテープから拾った五曲のひとつに、LiveHumanの「Alien Church Gospel」。ドラムとウッドベースとターンテーブルという三人組で、Questの持ち場がターンテーブル。これをDJの生録で聴くとなると、ずいぶん面白いことになる。\n\n盤の中でドラムを相手にQuestがやっていることと、中野のブースでその盤を回す人がやっていること。耳だけでどこまで区別がつくだろう。しかも五曲には面の記載がない。どっちがこの盤を選んだか、という楽しみまで残っている。まずはLiveHumanのBandcampで、Questの方を耳に入れておきたい。",
+        "headline": "テープをひっくり返す前に",
+        "text": "「Fly Like an Eagle」で、時計がどうしたこうしたと歌っていたスティーヴ・ミラーがいなくなって、ギル・スコット・ヘロンが家に帰りたくないと歌いだす。そろそろテープをひっくり返そうとしていた手を引っ込めた。\n\n中野の「Return Of The Fat」。KIYOのテープを買ったつもりでいるから、A面のDJ ACKKYにはずいぶん失礼な聴き方をしている。ところがこの「Home Is Where the Hatred Is」が長い。三十分を少し回ったところでかかって、四十分を過ぎてもまだやっている。あのベースが戻ってくるたびに、もうひと回り付き合うことになる。\n\n裏返す。こちらの三十分過ぎには、さっきのように歌を頼りに帰れるところがない。三十六分を過ぎたあたりで、Boards of Canadaの「Alpha and Omega」。同じところを何度も回っているうちに、どこが一拍目だったか怪しくなってくる。\n\n二人の出番をカセットの表裏に分けてくれたおかげで、同じくらいテープを巻き取ったところで何がかかっているか、聴き比べて遊べる。こうなると、どっちを先に聴くかが、ちょっとした問題である。",
         "related": [
           "primitivism-81a059dd",
           "heavysick-zero-10th-anniversary-live-mix-4b4ff86d"
@@ -34457,8 +34851,215 @@
             "url": "https://fatblog.jugem.jp/?month=201005"
           }
         ],
-        "updated": "2026-12-17"
-      }
+        "updated": "2027-01-01",
+        "method": "所蔵テープ両面の録音と音響照合結果をもとに構成しました。"
+      },
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "Da Lata",
+          "title": "Pra Manhã",
+          "searchEligible": true,
+          "entryNote": "00:00 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "The Irresistible Force",
+          "title": "Nepalese Bliss (Jimpster Remix)",
+          "searchEligible": true,
+          "entryNote": "06:44 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "Ian O’Brien",
+          "title": "Midday Sunshine",
+          "searchEligible": true,
+          "entryNote": "13:10 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 04",
+          "searchEligible": false,
+          "entryNote": "18:14 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 05",
+          "searchEligible": false,
+          "entryNote": "23:07 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "Steve Miller Band",
+          "title": "Fly Like an Eagle",
+          "searchEligible": true,
+          "entryNote": "27:04 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Gil Scott-Heron & Brian Jackson",
+          "title": "Home Is Where the Hatred Is",
+          "searchEligible": true,
+          "entryNote": "29:43 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 08",
+          "searchEligible": false,
+          "entryNote": "41:56 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 9,
+          "displayNumber": 1,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 01",
+          "searchEligible": false,
+          "entryNote": "00:00 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 10,
+          "displayNumber": 2,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 02",
+          "searchEligible": false,
+          "entryNote": "06:50 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 11,
+          "displayNumber": 3,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 03",
+          "searchEligible": false,
+          "entryNote": "11:29 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 12,
+          "displayNumber": 4,
+          "artist": "Machinedrum",
+          "title": "Thanks Very Much (All Bitches & Wheels Proemix)",
+          "searchEligible": true,
+          "entryNote": "13:13 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 13,
+          "displayNumber": 5,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 05",
+          "searchEligible": false,
+          "entryNote": "15:02 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 14,
+          "displayNumber": 6,
+          "artist": "Mr. Oizo",
+          "title": "Bad Start",
+          "searchEligible": true,
+          "entryNote": "17:49 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 15,
+          "displayNumber": 7,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 07",
+          "searchEligible": false,
+          "entryNote": "21:53 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 16,
+          "displayNumber": 8,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 08",
+          "searchEligible": false,
+          "entryNote": "24:07 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 17,
+          "displayNumber": 9,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 09",
+          "searchEligible": false,
+          "entryNote": "29:15 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 18,
+          "displayNumber": 10,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 10",
+          "searchEligible": false,
+          "entryNote": "32:29 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 19,
+          "displayNumber": 11,
+          "artist": "Boards of Canada",
+          "title": "Alpha and Omega",
+          "searchEligible": true,
+          "entryNote": "35:28 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 20,
+          "displayNumber": 12,
+          "artist": "Unknown Artist",
+          "title": "Unknown Track 12",
+          "searchEligible": false,
+          "entryNote": "42:38 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 21,
+          "displayNumber": 13,
+          "artist": "Manitoba",
+          "title": "Tits and Ass: The Great Canadian Weekend",
+          "searchEligible": true,
+          "entryNote": "44:22 頃から。",
+          "side": "B"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の再生位置と曲目",
+      "listingNote": "各録音の頭からの目安です。未特定区間には複数の曲が含まれる場合があります。A面はDJ ACKKY、B面はDJ KIYO。",
+      "artistRoster": [
+        "Da Lata",
+        "The Irresistible Force",
+        "Ian O’Brien",
+        "Steve Miller Band",
+        "Gil Scott-Heron & Brian Jackson",
+        "Machinedrum",
+        "Mr. Oizo",
+        "Boards of Canada",
+        "Manitoba"
+      ]
     },
     "sal-95ee0d3a": {
       "sources": [

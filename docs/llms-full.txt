@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,911件、同じ表記をまとめると3,794項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,914件、同じ表記をまとめると3,797項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4014,6 +4014,8 @@ DJ KIYO ／ 2012.12.10 ／ CD
 収録曲（曲名とアーティストの記録があるもの）
 
 - 3　Luisterwaar — Royal Flush
+- 11　Illuzual — QVE
+- 17　Karriem Riggins — Double Trouble
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/oilworks-technics-mix-2012-9e9a12ee/#sources)
 
@@ -4999,7 +5001,9 @@ DJ KIYO ／ 2010.08.19 ／ CD-R
 
 [音楽評「曲名を探して、スタジオに戻る」](https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 17　DZA — Flogram
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/output-studio-09112009-08536b6d/#sources)
 

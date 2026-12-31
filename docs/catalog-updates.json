@@ -32105,7 +32105,7 @@
           "artist": "Nora Dean",
           "title": "Barbwire",
           "searchEligible": true,
-          "entryNote": "01:40 頃から。"
+          "entryNote": "01:40 頃から。区間後半にはCarlton & The Shoes「Happy Land」の候補もあります。"
         },
         {
           "number": 3,
@@ -32129,7 +32129,7 @@
           "artist": "The Techniques",
           "title": "Man of My Word",
           "searchEligible": true,
-          "entryNote": "10:26 頃から。"
+          "entryNote": "10:26 頃から。曲名は前半の照合結果です。"
         },
         {
           "number": 6,
@@ -32169,7 +32169,7 @@
           "artist": "The Wackies Rhythm Force",
           "title": "Undying Dub",
           "searchEligible": true,
-          "entryNote": "23:40 頃から。"
+          "entryNote": "23:40 頃から。前半で「Undying Dub」を確認。"
         },
         {
           "number": 11,
@@ -32230,10 +32230,10 @@
         {
           "number": 18,
           "displayNumber": 18,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 18",
-          "searchEligible": false,
-          "entryNote": "44:18 頃から。"
+          "artist": "Impact All Stars",
+          "title": "Soulful Dub",
+          "searchEligible": true,
+          "entryNote": "44:18 頃から。区間内で「Soulful Dub」を確認。"
         },
         {
           "number": 19,
@@ -32304,6 +32304,7 @@
         "The Silvertones",
         "The Wackies Rhythm Force",
         "Augustus Pablo",
+        "Impact All Stars",
         "Joe Gibbs & The Professionals",
         "Bob Marley & The Wailers",
         "Morgan Heritage"
@@ -32647,9 +32648,9 @@
         {
           "number": 27,
           "displayNumber": 18,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 18",
-          "searchEligible": false,
+          "artist": "J Dilla",
+          "title": "It’s Like That feat. Hodge Podge & Lacks",
+          "searchEligible": true,
           "entryNote": "43:07 頃から。",
           "side": "DJ MITSU THE BEATS"
         }
@@ -32670,7 +32671,8 @@
         "Eumir Deodato",
         "Blue Mitchell",
         "Yukihiro Fukutomi",
-        "Up Hygh"
+        "Up Hygh",
+        "J Dilla"
       ]
     },
     "five-blunt-burning-side-a-db4863a5": {
@@ -35031,7 +35033,7 @@
           "artist": "Unknown Artist",
           "title": "Unknown Track 07",
           "searchEligible": false,
-          "entryNote": "21:53 頃から。",
+          "entryNote": "21:53 頃から。旧記事ではLatin Playboys「Same Brown Earth」。音響照合ではLos Lobos名義で同じ曲名が出たため、使用盤を確認中です。",
           "side": "B"
         },
         {
@@ -35055,10 +35057,10 @@
         {
           "number": 18,
           "displayNumber": 10,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 10",
-          "searchEligible": false,
-          "entryNote": "32:29 頃から。",
+          "artist": "3 Head",
+          "title": "Warning",
+          "searchEligible": true,
+          "entryNote": "32:29 頃から。区間後半で「Warning」を確認。",
           "side": "B"
         },
         {
@@ -35101,6 +35103,7 @@
         "Gil Scott-Heron & Brian Jackson",
         "Machinedrum",
         "Mr. Oizo",
+        "3 Head",
         "Boards of Canada",
         "Hrvatski",
         "Manitoba"

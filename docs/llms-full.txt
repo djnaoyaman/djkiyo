@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,846件、同じ表記をまとめると3,736項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,865件、同じ表記をまとめると3,751項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -2713,13 +2713,17 @@ DJ Naoyamanの所蔵リストに残る「The Boot Conductor-BOOTLEG EXCLUSIVE 19
 DJ KIYO ／ 2017.04.23 ／ CD
 シリーズ　BEATSTRUMENTAL CONTEMPORARY
 
-DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY Vol.3 -MIDNIGHT SPECIAL-」。2017年の記録として、曲単位のエントリ32件を掲載しています。うち32件は曲名の照合が必要です。
+Vol.1の終盤で聴いたInsightfulの「Allah」が、今度は6曲目に。28曲目のOh NoからMEDへと続く『Midnight Special』。
 
 ディスクユニオン掲載のCD版
 
-[音楽評「Oh Noを探すうちにロンドンのパーティーに行き着く」](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/#review)
+[音楽評「五年前の24曲目が、今夜は6曲目」](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 6　Insightful — Allah
+- 28　Oh No — Elegant Smoke
+- 29　MED — Special (Instrumental)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-3-midnight-special-2e6a30c2/#sources)
 
@@ -3653,13 +3657,20 @@ WENOD掲載のMIX CD版ジャケット
 DJ KIYO ／ 2013.06.15 ／ CD
 シリーズ　BEATSTRUMENTAL CONTEMPORARY
 
-DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY Vol.2」。2014年の記録として、曲単位のエントリ35件を掲載しています。うち35件は曲名の照合が必要です。
+Adjamanの『Dogonism』から二曲続けて、Harrisonの「Sundae」へ。所蔵盤の区切りに沿って全35トラックを掲載。
 
 ROYALTY PRODUCTION RYTFP010、MIX CD-R。所蔵リストの2014年とは区別。
 
-[音楽評「ICHIRO_を探しています」](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/#review)
+[音楽評「10曲目から2曲目へ戻る」](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 11　Adjaman — Dog Show
+- 12　Adjaman — Habits
+- 13　Harrison — Sundae
+- 19　Oh No — Cleansing
+- 22　Constrobuz — Sisters
+- 32　Side B — Can't Stop (feat. Weirddough)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-2-74acd5bd/#sources)
 
@@ -4058,15 +4069,25 @@ ROYALTY PRODUCTION RYTMC-024、MIX CD。
 DJ KIYO ／ 2012.11.05 ／ CD
 シリーズ　BEATSTRUMENTAL CONTEMPORARY
 
-DJ Naoyamanの所蔵リストに残る「BEATSTRUMENTAL CONTEMPORARY Vol.1」。2012年の記録として、曲単位のエントリ32件を掲載しています。うち31件は曲名の照合が必要です。
+Equalibrumの短いインタールードを6曲目に。26番からは、一曲の途中でトラック番号が二度変わる。全32トラック。
 
 ディスクユニオン掲載のCD-R版
 
-[音楽評「名前がわかった一曲は、1分19秒のインタールード」](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/#review)
+[音楽評「曲は続いているのに、番号がふたつ進んだ」](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 6　Equalibrum — Luster(Interlude)
+- 1　amai — counting raindrops
+- 4　CVPELLV — Night By Night
+- 6　Equalibrum — Luster (Interlude)
+- 16　CVPELLV — Star Light
+- 18　amai — outro/ a "lil b" intro
+- 24　Insightful — Allah
+- 26　dakim — thanks for flowa
+- 27　dakim — thanks for flowa
+- 28　dakim — thanks for flowa
+- 29　Knxwledge — Fruit
+- 32　Knxwledge — Extrkt
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/beatstrumental-contemporary-vol-1-890a4631/#sources)
 

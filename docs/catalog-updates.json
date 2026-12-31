@@ -3582,14 +3582,11 @@
           "mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744",
           "r-b-joint-day-night-5a79df08"
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-17",
+        "method": "曲順をもとに書いた後、所蔵音源の歌声や曲のつなぎを聴き直しました。"
       },
-      "updated": "2026-12-17",
-      "sourceMemo": {
-        "label": "epmd「maniax キドアイラク」｜ R&B Flava Mix '95 (Bonus Mix) / DJ KIYO",
-        "text": "テープとダウンロード用のカードが並ぶ写真で「Konica XR-I 60」の表記を確認できます。カードの日付はダウンロードの有効期限です。",
-        "source": "https://ameblo.jp/kmdepmd/entry-12879594482.html"
-      },
+      "updated": "2027-01-01",
+      "sourceMemo": "公式表記は30分。所蔵音源の終盤では、RogerのトークボックスからDeBargeの歌声へ移り、最後は「Stay with Me」の後奏が残ります。",
       "sources": [
         {
           "label": "epmd「maniax キドアイラク」｜ R&B Flava Mix '95 (Bonus Mix) / DJ KIYO",
@@ -3606,7 +3603,7 @@
       "editionFormats": [
         "Digital"
       ],
-      "publishedDuration": "30分（公式表記）",
+      "publishedDuration": "31分49秒（所蔵音源）",
       "official": [
         {
           "url": "https://royalcollective.stores.jp/items/6741b9071ef43000c1861d5f",
@@ -3616,6 +3613,103 @@
       "synopsis": "1995年のカセットから録った30分。2024年の『Mighty 90’s Beatlogy Vol.5』を公式ストアで買うと、このミックスのダウンロードコードが付いてきました。",
       "connections": [
         "mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744"
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "Mary J. Blige",
+          "title": "Reminisce",
+          "searchEligible": true,
+          "entryNote": "00:00 頃から。"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "Sounds of Blackness",
+          "title": "Everything Is Gonna Be Alright",
+          "searchEligible": true,
+          "entryNote": "04:03 頃から。"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "Sweet Sable",
+          "title": "Love Thang feat. Guru",
+          "searchEligible": true,
+          "entryNote": "07:53 頃から。"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Joya",
+          "title": "I Like (What You’re Doing to Me)",
+          "searchEligible": true,
+          "entryNote": "10:35 頃から。"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "Miss Jones",
+          "title": "Where I Wanna Be Boy",
+          "searchEligible": true,
+          "entryNote": "13:21 頃から。"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "Trellini",
+          "title": "I Wanna Be Yours",
+          "searchEligible": true,
+          "entryNote": "16:32 頃から。"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Brownstone",
+          "title": "If You Love Me (Characters Funk Remix - Extended Version)",
+          "searchEligible": true,
+          "entryNote": "19:03 頃から。"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "アーティスト未確認",
+          "title": "Free",
+          "searchEligible": false,
+          "entryNote": "22:05 頃から。歌唱者と使用盤を調査中です。"
+        },
+        {
+          "number": 9,
+          "displayNumber": 9,
+          "artist": "Roger",
+          "title": "I Want to Be Your Man",
+          "searchEligible": true,
+          "entryNote": "25:42 頃から。"
+        },
+        {
+          "number": 10,
+          "displayNumber": 10,
+          "artist": "DeBarge",
+          "title": "Stay with Me",
+          "searchEligible": true,
+          "entryNote": "28:04 頃から。"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "時刻は所蔵音源の冒頭からの目安です。重なりのある箇所は前後します。",
+      "artistRoster": [
+        "Mary J. Blige",
+        "Sounds of Blackness",
+        "Sweet Sable",
+        "Joya",
+        "Miss Jones",
+        "Trellini",
+        "Brownstone",
+        "Roger",
+        "DeBarge"
       ]
     },
     "blend-source-cb5a9802": {

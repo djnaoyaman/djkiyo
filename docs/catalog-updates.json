@@ -5683,9 +5683,45 @@
           "healing-basics-2-5-aae11b59",
           "primitivism-81a059dd"
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "この音楽評は、収録順と下記の資料をもとに書きました。曲ごとの名義や版の照合に使った資料は、トラックリストから辿れます。"
       },
       "corrections": [
+        {
+          "number": 1,
+          "before": [
+            "John Holt",
+            "I Will"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1435620013"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 2,
+          "before": [
+            "The Delfonics",
+            "La La Means I Love You"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/971951354"
+          ],
+          "searchEligible": true,
+          "title": "La-La Means I Love You"
+        },
+        {
+          "number": 3,
+          "before": [
+            "The Delfonics",
+            "Ready Or Not"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/250106310"
+          ],
+          "searchEligible": true,
+          "title": "Ready or Not Here I Come (Can't Hide from Love)"
+        },
         {
           "number": 4,
           "before": [
@@ -5695,7 +5731,8 @@
           "sources": [
             "https://music.apple.com/us/song/1440912125"
           ],
-          "artist": "Jackson 5"
+          "searchEligible": true,
+          "artist": "The Jackson 5"
         },
         {
           "number": 5,
@@ -5704,10 +5741,118 @@
             "Aretha,Sing One For Me"
           ],
           "sources": [
+            "https://music.amazon.com/tracks/B06WWDG6PG",
             "https://www.youtube.com/watch?v=HRMLD1O8xKk"
           ],
+          "searchEligible": true,
           "artist": "George Jackson",
           "title": "Aretha, Sing One for Me"
+        },
+        {
+          "number": 6,
+          "before": [
+            "Aretha Franklin",
+            "One Step Ahead"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1533476353"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 7,
+          "before": [
+            "Eddie Kendricks",
+            "Intimate Friends"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1551055793"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 8,
+          "before": [
+            "Soul Children",
+            "Move Over"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1464772656"
+          ],
+          "searchEligible": true,
+          "artist": "The Soul Children"
+        },
+        {
+          "number": 9,
+          "before": [
+            "The Main Ingredient",
+            "Prove My Love to You"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1056793749"
+          ],
+          "searchEligible": true,
+          "title": "Let Me Prove My Love to You"
+        },
+        {
+          "number": 10,
+          "before": [
+            "Dionne Warwick",
+            "You're Gonna Need Me"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/63805796"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 11,
+          "before": [
+            "Al Green",
+            "Free At Last"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1196510187"
+          ],
+          "searchEligible": true,
+          "title": "Free at Last"
+        },
+        {
+          "number": 12,
+          "before": [
+            "Willie Hutch",
+            "Love Theme"
+          ],
+          "sources": [
+            "https://royalcollective.stores.jp/items/5e43f275c78a533971ed9273",
+            "https://music.apple.com/us/song/1701175931"
+          ],
+          "searchEligible": true,
+          "note": "曲名はRoyal Collectiveの表記です。『Foxy Brown』の「Hospital Prelude of Love Theme」と同じ録音かどうかは未確認です。"
+        },
+        {
+          "number": 13,
+          "before": [
+            "Graham Nash",
+            "Chicago"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/290664350"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 14,
+          "before": [
+            "Max Romeo",
+            "I Chase The Devil"
+          ],
+          "sources": [
+            "https://www.universalmusic.it/popular-music/album/war-ina-babylon_30790747381/"
+          ],
+          "searchEligible": true,
+          "artist": "Max Romeo & The Upsetters",
+          "title": "Chase the Devil"
         },
         {
           "number": 15,
@@ -5716,9 +5861,93 @@
             "I Can't Stand The Rain"
           ],
           "sources": [
+            "https://music.apple.com/us/song/1216867842",
             "https://music.apple.com/us/album/i-cant-stand-the-rain/1074125635"
           ],
-          "artist": "Ann Peebles"
+          "searchEligible": true,
+          "artist": "Ann Peebles",
+          "title": "I Can't Stand the Rain"
+        },
+        {
+          "number": 16,
+          "before": [
+            "The Sylvers",
+            "I Wish I Could Talk To You"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1455970761"
+          ],
+          "searchEligible": true,
+          "title": "Wish That I Could Talk to You"
+        },
+        {
+          "number": 17,
+          "before": [
+            "Don Blackman",
+            "Holding You, Loving You"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1513465906"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 18,
+          "before": [
+            "Bobby Caldwell",
+            "My Flame"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1606447897"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 19,
+          "before": [
+            "Heatwave",
+            "Mind Blowin' Decision"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/202655032"
+          ],
+          "searchEligible": true,
+          "title": "Mind Blowing Decisions"
+        },
+        {
+          "number": 20,
+          "before": [
+            "Curtis Mayfield",
+            "Right On For The Darkness"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/59389104"
+          ],
+          "searchEligible": true,
+          "title": "Right on for the Darkness"
+        },
+        {
+          "number": 21,
+          "before": [
+            "Tom Brock",
+            "I Love You More And More"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1453120230"
+          ],
+          "searchEligible": true,
+          "title": "I Love You More and More"
+        },
+        {
+          "number": 22,
+          "before": [
+            "Curtis Mayfield",
+            "Tripping Out"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1182948346"
+          ],
+          "searchEligible": true
         },
         {
           "number": 23,
@@ -5727,13 +5956,16 @@
             "Wht's Going On"
           ],
           "sources": [
-            "https://music.apple.com/us/song/1475817727"
+            "https://royalcollective.stores.jp/items/5e43f275c78a533971ed9273",
+            "https://ticro.com/fr/products/m00005929"
           ],
-          "title": "What's Going On"
+          "searchEligible": true,
+          "note": "Royal Collectiveに記載のあるHip Hop Mixは、12インチ盤「What's Going On 2003」のA面2曲目にも収録されています。",
+          "title": "What's Going On (Hip Hop Mix)"
         }
       ],
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/89b5fde0417928007c88.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "artist": "The Boot Conductor",
       "displayCredit": true,
       "otherSeries": [
@@ -5743,6 +5975,46 @@
       "searchTerms": [
         "アレサ",
         "モス・デフ"
+      ],
+      "artistRoster": [
+        "John Holt",
+        "The Delfonics",
+        "The Jackson 5",
+        "George Jackson",
+        "Aretha Franklin",
+        "Eddie Kendricks",
+        "The Soul Children",
+        "The Main Ingredient",
+        "Dionne Warwick",
+        "Al Green",
+        "Willie Hutch",
+        "Graham Nash",
+        "Max Romeo & The Upsetters",
+        "Ann Peebles",
+        "The Sylvers",
+        "Don Blackman",
+        "Bobby Caldwell",
+        "Heatwave",
+        "Curtis Mayfield",
+        "Tom Brock",
+        "Marvin Gaye"
+      ],
+      "trackBasis": "TRACKLIST FROM THE COLLECTION",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "Royal Collectiveが公開した全23曲の曲順と照合しました。",
+      "tracklistEditionNote": "",
+      "trackNote": "最後の一曲はMarvin Gayeの「What's Going On (Hip Hop Mix)」。同じ曲のOhio Playersによるカヴァーが『Healing Basics 2』の最後を飾ります。",
+      "editorNotes": [
+        {
+          "title": "The Main Ingredientの曲名",
+          "text": "9曲目は「Let Me Prove My Love to You」。Royal Collectiveのリストでは冒頭の「Let Me」が省かれています。",
+          "sourceUrl": "https://music.apple.com/us/song/1056793749"
+        },
+        {
+          "title": "デルフォニックスが二曲続く",
+          "text": "John Holtの「I Will」の次は「La-La Means I Love You」。そのまま同じ三人の「Ready or Not Here I Come (Can't Hide from Love)」へ。二曲目に入って、甘い歌声が急に追いかけてくる。",
+          "sourceUrl": "https://music.apple.com/us/song/971951354"
+        }
       ]
     },
     "guideline-46f62598": {
@@ -5792,7 +6064,7 @@
       ],
       "review": {
         "headline": "Bobby Caldwellの先で、レゲエの棚を探す",
-        "text": "Bobby Caldwellを探していたはずの手が、レゲエの棚で止まる。\n\n1枚目の「My Flame」に続いて、またBobby Caldwellです。今度は「Open Your Eyes」が一曲目。J DillaがCommonの「The Light」に使った、あの曲だ。前の巻でArethaからMos Defを連想した方なら、そろそろネタ帳でも用意したくなる頃でしょう。\n\n4曲目、TOTO「Africa」。5曲目、Tracy Chapman「Fast Car」。6曲目、Lou Reed「Walk on the Wild Side」。\n\nいやあ、この三枚だけ先に見せられて、後半はレゲエですよ、と言われても。\n\nその後半で好きな並びをひとつ挙げるなら、Ken Bootheの「Everything I Own」から。Toots & The Maytalsを一曲挟んで、Doreen Shaffer「We’re All Alone」、Boris Gardiner「You Make Me Feel Brand New」。よく知っている歌のはずが、レコード屋で探すとなると、いつもと売り場が違うんですね。\n\nこのうち17曲目の「You Make Me Feel Brand New」は、KIYOのミックスだけで何通りも楽しめます。97年の『R&B Joint Day & Night』の夜の部ではBabyface。ここでBoris Gardinerの歌に出会って、2024年の『Healing Basics 6』の所蔵リストでは、同じ曲名の横にサックス奏者のEverette Harp。これ、三枚続けてかけてみたくなりませんか。",
+        "text": "Bobby Caldwellを探していたはずの手が、レゲエの棚で止まる。\n\n1枚目の「My Flame」に続いて、またBobby Caldwellです。今度は「Open Your Eyes」が一曲目。J DillaがCommonの「The Light」に使った、あの曲だ。前の巻でArethaからMos Defを連想した方なら、そろそろネタ帳でも用意したくなる頃でしょう。\n\n4曲目、Toto「Africa」。5曲目、Tracy Chapman「Fast Car」。6曲目、Lou Reed「Walk on the Wild Side」。\n\nいやあ、この三枚だけ先に見せられて、後半はレゲエですよ、と言われても。\n\nその後半で好きな並びをひとつ挙げるなら、Ken Bootheの「Everything I Own」から。Toots & The Maytalsを一曲挟んで、Doreen Shaffer「We're All Alone」、Boris Gardiner「You Make Me Feel Brand New」。よく知っている歌のはずが、レコード屋で探すとなると、いつもと売り場が違うんですね。\n\nこのうち17曲目の「You Make Me Feel Brand New」は、KIYOのミックスだけで何通りも楽しめます。97年の『R&B Joint Day & Night』の夜の部ではBabyface。ここでBoris Gardinerの歌に出会って、2024年の『Healing Basics 6』の所蔵リストでは、同じ曲名の横にサックス奏者のEverette Harp。これ、三枚続けてかけてみたくなりませんか。",
         "sources": [
           {
             "url": "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592",
@@ -5825,9 +6097,21 @@
           "healing-basics-6-7add04b4",
           "r-b-joint-day-night-5a79df08"
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "この音楽評は、収録順と下記の資料をもとに書きました。曲ごとの名義や版の照合に使った資料は、トラックリストから辿れます。"
       },
       "corrections": [
+        {
+          "number": 1,
+          "before": [
+            "Bobby Caldwell",
+            "Open Your Eyes"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1606781333"
+          ],
+          "searchEligible": true
+        },
         {
           "number": 2,
           "before": [
@@ -5835,9 +6119,35 @@
             "You And Me (Edited)"
           ],
           "sources": [
+            "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592",
             "https://www.youtube.com/watch?v=GC-FgxhApxo"
           ],
-          "artist": "George Duke"
+          "searchEligible": true,
+          "artist": "George Duke",
+          "title": "You and Me (Edited)"
+        },
+        {
+          "number": 3,
+          "before": [
+            "The Gap Band",
+            "Yearning For Your Love"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1669620275"
+          ],
+          "searchEligible": true,
+          "title": "Yearning for Your Love"
+        },
+        {
+          "number": 4,
+          "before": [
+            "Toto",
+            "Africa"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/890507696"
+          ],
+          "searchEligible": true
         },
         {
           "number": 5,
@@ -5848,6 +6158,7 @@
           "sources": [
             "https://music.apple.com/us/song/79565507"
           ],
+          "searchEligible": true,
           "artist": "Tracy Chapman"
         },
         {
@@ -5857,10 +6168,23 @@
             "Take A walk On The Wildside"
           ],
           "sources": [
+            "https://music.apple.com/us/song/1496346458",
             "https://www.youtube.com/watch?v=Qu6F-mMAQhk",
             "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592"
           ],
+          "searchEligible": true,
           "title": "Walk on the Wild Side"
+        },
+        {
+          "number": 7,
+          "before": [
+            "The Cyrkle",
+            "The Visit (She Was Here)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/797882937"
+          ],
+          "searchEligible": true
         },
         {
           "number": 8,
@@ -5869,8 +6193,11 @@
             "San Franciscan Night"
           ],
           "sources": [
+            "https://www.universalmusic.it/musica-jazz/album/wind-sky-and-diamonds_32509330680/",
             "https://music.apple.com/us/song/1443812634"
           ],
+          "searchEligible": true,
+          "artist": "Gábor Szabó & The California Dreamers",
           "title": "San Franciscan Nights"
         },
         {
@@ -5880,8 +6207,10 @@
             "We've Only Just Begun"
           ],
           "sources": [
+            "https://music.apple.com/us/song/276264576",
             "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592"
           ],
+          "searchEligible": true,
           "artist": "O'Donel Levy"
         },
         {
@@ -5890,11 +6219,12 @@
             "Ramsey Lewis Trio",
             "Wanderin' Rose"
           ],
-          "artist": "The Ramsey Lewis Trio",
           "sources": [
+            "https://soundsoftheuniverse.com/sjr/product/the-ramsey-lewis-trio-another-voyage-1969",
             "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592"
           ],
-          "note": "Royal CollectiveのCD版の表記。"
+          "searchEligible": true,
+          "artist": "The Ramsey Lewis Trio"
         },
         {
           "number": 11,
@@ -5902,11 +6232,34 @@
             "Willie Williams/Jackie Mittoo",
             "No One Can Stop Us"
           ],
-          "artist": "Willi Williams & Jackie Mittoo",
           "sources": [
             "https://royalcollective.stores.jp/items/5e7fa270e20b042ba6dcb592"
           ],
-          "note": "Royal CollectiveのCD版の表記。"
+          "searchEligible": true,
+          "artist": "Willi Williams & Jackie Mittoo"
+        },
+        {
+          "number": 12,
+          "before": [
+            "The Chosen Few",
+            "You Are Everything"
+          ],
+          "sources": [
+            "https://www.roots-archives.com/album/5718"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 13,
+          "before": [
+            "The Lewis Sisters",
+            "Love On A Two Way Street"
+          ],
+          "sources": [
+            "https://www.popsike.com/The-Lewis-Sisters-Love-On-A-Two-Way-Street-Tiger-Rare-Reggae-45/287717376733.html"
+          ],
+          "searchEligible": true,
+          "title": "Love on a Two Way Street"
         },
         {
           "number": 14,
@@ -5917,7 +6270,19 @@
           "sources": [
             "https://music.apple.com/us/song/354072869"
           ],
+          "searchEligible": true,
           "artist": "Ken Boothe"
+        },
+        {
+          "number": 15,
+          "before": [
+            "Toots & The Maytals",
+            "Love Is Gonna Let Me Down"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1442853405"
+          ],
+          "searchEligible": true
         },
         {
           "number": 16,
@@ -5926,9 +6291,11 @@
             "We're All Alone"
           ],
           "sources": [
+            "https://rockers.de/en/record/various-studio-one-lovers-lp-vinyl/",
             "https://www.youtube.com/watch?v=0AQdouavqik",
             "https://music.apple.com/us/album/the-first-lady-of-reggae/1504462522"
           ],
+          "searchEligible": true,
           "artist": "Doreen Shaffer"
         },
         {
@@ -5938,9 +6305,22 @@
             "You Make Me Feel Brand New"
           ],
           "sources": [
+            "https://ticro.com/products/b00003487",
             "https://www.youtube.com/watch?v=S9XMPNensec"
           ],
+          "searchEligible": true,
           "artist": "Boris Gardiner"
+        },
+        {
+          "number": 18,
+          "before": [
+            "Ohio Players",
+            "What's Going On"
+          ],
+          "sources": [
+            "https://ohioplayers.bandcamp.com/album/climax"
+          ],
+          "searchEligible": true
         }
       ],
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/b1b6febb18426ad9885f.jpg/fit=cover,w=920,h=920",
@@ -5950,8 +6330,8 @@
         "caption": "緑の「HEALING BASICS」の末尾は「2」。参考復元では字形が一部異なります。左下の「THE BOOT CONDUCTOR」は黒文字原画では黒く、公式写真では紙と同じ色に見えます。",
         "sha256": "834dd4fae93342a8c7cea79144b0f2e1ea6ddb89a9c289c24d2ca8a87a621cf1"
       },
-      "trackNote": "全18曲の並びをRoyal CollectiveのCD掲載順と照合しました。曲名と名義は、原曲のクレジットも参照しています。",
-      "updated": "2026-12-17",
+      "trackNote": "11曲目の「No One Can Stop Us」は、Royal Collectiveの表記に従いWilli Williams & Jackie Mittooの連名で掲載しました。",
+      "updated": "2026-12-31",
       "sourceMemo": {
         "text": "『Healing Basics 2』のジャケット違いを扱った記事。",
         "source": "https://ameblo.jp/kmdepmd/entry-12043871216.html",
@@ -5971,6 +6351,42 @@
       "series": "HEALING BASICS",
       "searchTerms": [
         "ボビー・コールドウェル"
+      ],
+      "artistRoster": [
+        "Bobby Caldwell",
+        "George Duke",
+        "The Gap Band",
+        "Toto",
+        "Tracy Chapman",
+        "Lou Reed",
+        "The Cyrkle",
+        "Gábor Szabó & The California Dreamers",
+        "O'Donel Levy",
+        "The Ramsey Lewis Trio",
+        "Willi Williams & Jackie Mittoo",
+        "The Chosen Few",
+        "The Lewis Sisters",
+        "Ken Boothe",
+        "Toots & The Maytals",
+        "Doreen Shaffer",
+        "Boris Gardiner",
+        "Ohio Players"
+      ],
+      "trackBasis": "TRACKLIST FROM THE COLLECTION",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "Royal CollectiveのCD版の曲目と、手元の全18曲を照合しました。",
+      "tracklistEditionNote": "",
+      "editorNotes": [
+        {
+          "title": "「San Franciscan Nights」の名義",
+          "text": "8曲目を収めた『Wind, Sky and Diamonds』。歌の入るこの一曲には、ギターのGábor Szabóと一緒にThe California Dreamersの名前もあります。",
+          "sourceUrl": "https://www.universalmusic.it/musica-jazz/album/wind-sky-and-diamonds_32509330680/"
+        },
+        {
+          "title": "一曲目と、前作の十八曲目",
+          "text": "Bobby Caldwellの「My Flame」は一枚目の後半にあった。今度は彼の「Open Your Eyes」から始まる。どちらもヒップホップを聴いていると、ふいに別のレコードから顔を出す曲だ。",
+          "sourceUrl": "https://music.apple.com/us/song/1606781333"
+        }
       ]
     },
     "healing-basics-2-5-aae11b59": {
@@ -5986,7 +6402,7 @@
       ],
       "review": {
         "headline": "三枚かけて、ようやくレコードを裏返す",
-        "text": "裏の曲が気になる。とはいえ表の三枚も、そう簡単には片づかない。\n\n『Healing Basics』、最初の三枚をお持ちの方は、ちょっと一緒に最後の曲だけ見てください。\n\n1枚目がMarvin Gayeの「What’s Going On」。で、2枚目も「What’s Going On」。ただし、こちらはOhio Playersのカヴァーです。\n\nとなると、2.5は誰の「What’s Going On」か。\n\nThe Isley Brothersの「Don’t Say Goodnight」が来て、いよいよあと一曲。Marvin Gayeに戻る。曲は「God Is Love」。\n\nこれ、タムラから出た「What’s Going On」の7インチのB面なんですよ。\n\nもちろん、KIYOがその盤を使ったかどうかは別の話。それにしても、三枚揃えたところで、もう一枚、そのシングルまで欲しくなるとは困ったもんです（笑）。",
+        "text": "裏の曲が気になる。とはいえ表の三枚も、そう簡単には片づかない。\n\n『Healing Basics』、最初の三枚をお持ちの方は、ちょっと一緒に最後の曲だけ見てください。\n\n1枚目がMarvin Gayeの「What's Going On (Hip Hop Mix)」。で、2枚目も「What's Going On」。ただし、こちらはOhio Playersのカヴァーです。\n\nとなると、2.5は誰の「What's Going On」か。\n\nThe Isley Brothersの「Don't Say Goodnight (It's Time for Love), Pts. 1 & 2」が来て、いよいよあと一曲。Marvin Gayeに戻る。曲は「God Is Love」。\n\nこれ、タムラから出た「What's Going On」の7インチのB面なんですよ。\n\nもちろん、KIYOがその盤を使ったかどうかは別の話。それにしても、三枚揃えたところで、もう一枚、そのシングルまで欲しくなるとは困ったもんです（笑）。",
         "sources": [
           {
             "url": "https://royalcollective.stores.jp/items/5e43f2bac78a536473ed9bae",
@@ -6010,7 +6426,8 @@
           "healing-basics-2-fbcbbf85",
           "the-beatles-beatlogy-2-remixes-b5301d54"
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "この音楽評は、収録順と下記の資料をもとに書きました。曲ごとの名義や版の照合に使った資料は、トラックリストから辿れます。"
       },
       "corrections": [
         {
@@ -6020,9 +6437,80 @@
             "Black Patch"
           ],
           "sources": [
+            "https://music.amazon.in/tracks/B004RF4VN6",
             "https://sp-m.mu-mo.net/music/6555593/"
           ],
+          "searchEligible": true,
           "artist": "The 5th Dimension"
+        },
+        {
+          "number": 2,
+          "before": [
+            "Harold Melvin & The Blue Notes",
+            "Wake Up Everybody"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/192481903"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 3,
+          "before": [
+            "The Trammps",
+            "Rubber Band"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1392108912"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 4,
+          "before": [
+            "The Blackbyrds",
+            "Love Is Love"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1443883088"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 5,
+          "before": [
+            "Minnie Riperton",
+            "Take A Little Trip"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1443067534"
+          ],
+          "searchEligible": true,
+          "title": "Take a Little Trip"
+        },
+        {
+          "number": 6,
+          "before": [
+            "Dynasty",
+            "Adventure In The Land Of Music"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/292714908"
+          ],
+          "searchEligible": true,
+          "title": "Adventures in the Land of Music"
+        },
+        {
+          "number": 7,
+          "before": [
+            "The Spinners",
+            "Ain`t No Price On Happiness"
+          ],
+          "sources": [
+            "https://music.amazon.com/tracks/B001PJ1SBK"
+          ],
+          "searchEligible": true,
+          "title": "Ain't No Price on Happiness"
         },
         {
           "number": 8,
@@ -6031,9 +6519,85 @@
             "That Ain`t The Way You Make Love"
           ],
           "sources": [
+            "https://music.apple.com/us/song/1443825837",
             "https://royalcollective.stores.jp/items/5e43f2bac78a536473ed9bae"
           ],
-          "artist": "Z.Z. Hill"
+          "searchEligible": true,
+          "artist": "Z.Z. Hill",
+          "title": "That Ain't the Way You Make Love"
+        },
+        {
+          "number": 9,
+          "before": [
+            "Stevie Wonder Feat. Q-Tip",
+            "Hey Love"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1443256746"
+          ],
+          "searchEligible": true,
+          "artist": "Stevie Wonder"
+        },
+        {
+          "number": 10,
+          "before": [
+            "Mel & Tim",
+            "Groovy Situation"
+          ],
+          "sources": [
+            "https://www.amoeba.com/good-guys-only-win-in-the-movies-1969-issue-lp-mel-tim/albums/4308845/"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 11,
+          "before": [
+            "Motherlode",
+            "Softshell"
+          ],
+          "sources": [
+            "https://music.amazon.com/tracks/B078X1SGX1"
+          ],
+          "searchEligible": true,
+          "title": "Soft Shell"
+        },
+        {
+          "number": 12,
+          "before": [
+            "The Family Tree",
+            "Tin Tin"
+          ],
+          "sources": [
+            "https://musicbrainz.org/release/d88b736d-4c12-47d6-9956-fc18decbaab8"
+          ],
+          "searchEligible": true,
+          "note": "Tin Tinがグループ名で、曲名は「Family Tree」です。",
+          "artist": "Tin Tin",
+          "title": "Family Tree"
+        },
+        {
+          "number": 13,
+          "before": [
+            "Gilbert O'Sullivan",
+            "Alone Again"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1716081329"
+          ],
+          "searchEligible": true,
+          "title": "Alone Again (Naturally)"
+        },
+        {
+          "number": 14,
+          "before": [
+            "Donal Leace",
+            "Today Won`t Come Again"
+          ],
+          "sources": [
+            "https://music.amazon.com/tracks/B0FSVB8QKZ"
+          ],
+          "searchEligible": true,
+          "title": "Today Won't Come Again"
         },
         {
           "number": 15,
@@ -6042,19 +6606,144 @@
             "Lay Lady Lay"
           ],
           "sources": [
+            "https://www.allmusic.com/album/plum-happy-mw0000854931",
             "https://royalcollective.stores.jp/items/5e43f2bac78a536473ed9bae"
           ],
+          "searchEligible": true,
           "artist": "David T. Walker"
+        },
+        {
+          "number": 16,
+          "before": [
+            "Gladys Knight & The Pips",
+            "The Way We Were"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/971925383"
+          ],
+          "searchEligible": true,
+          "title": "The Way We Were / Try to Remember"
+        },
+        {
+          "number": 17,
+          "before": [
+            "The Intruders",
+            "Memories Are Here To Stay"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1498134038"
+          ],
+          "searchEligible": true,
+          "title": "Memories Are Here to Stay"
+        },
+        {
+          "number": 18,
+          "before": [
+            "Bobby Womack",
+            "Trying To Prove My Love"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/724419614"
+          ],
+          "searchEligible": true,
+          "title": "I'm Through Trying to Prove My Love to You"
+        },
+        {
+          "number": 19,
+          "before": [
+            "The Jackson 5",
+            "All I Do Is Think For You"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1440664665"
+          ],
+          "searchEligible": true,
+          "title": "All I Do Is Think of You"
+        },
+        {
+          "number": 20,
+          "before": [
+            "Jerry Butler",
+            "Just Because I Really Love You"
+          ],
+          "sources": [
+            "https://music.amazon.com/tracks/B000VWC9RO"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 21,
+          "before": [
+            "The Isley Brothers",
+            "Don`t Say Goodnight"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/198025290"
+          ],
+          "searchEligible": true,
+          "title": "Don't Say Goodnight (It's Time for Love), Pts. 1 & 2"
+        },
+        {
+          "number": 22,
+          "before": [
+            "Marvin Gaye",
+            "God Is Love"
+          ],
+          "sources": [
+            "https://musicbrainz.org/release/2cd7d793-020f-4a1e-943f-416ca9f3662d"
+          ],
+          "searchEligible": true
         }
       ],
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/ae250b9d80c04a91bddf.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "artist": "The Boot Conductor",
       "displayCredit": true,
       "otherSeries": [
         "The Boot Conductor"
       ],
-      "series": "HEALING BASICS"
+      "series": "HEALING BASICS",
+      "artistRoster": [
+        "The 5th Dimension",
+        "Harold Melvin & The Blue Notes",
+        "The Trammps",
+        "The Blackbyrds",
+        "Minnie Riperton",
+        "Dynasty",
+        "The Spinners",
+        "Z.Z. Hill",
+        "Stevie Wonder",
+        "Mel & Tim",
+        "Motherlode",
+        "Tin Tin",
+        "Gilbert O'Sullivan",
+        "Donal Leace",
+        "David T. Walker",
+        "Gladys Knight & The Pips",
+        "The Intruders",
+        "Bobby Womack",
+        "The Jackson 5",
+        "Jerry Butler",
+        "The Isley Brothers",
+        "Marvin Gaye"
+      ],
+      "trackBasis": "TRACKLIST FROM THE COLLECTION",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "全22曲の並びをRoyal Collectiveの掲載順と照合し、曲名と名義は原盤の表記を参照しました。",
+      "tracklistEditionNote": "",
+      "trackNote": "12曲目はTin Tinの「Family Tree」。アルバム『Tin Tin』のB面を開くと、最初にこの曲が出てきます。",
+      "editorNotes": [
+        {
+          "title": "「God Is Love」の二つの版",
+          "text": "Marvin Gayeの「God Is Love」には、アルバムに収めた版とシングルのB面に入った版があります。このミックスで使われた版は未確認です。",
+          "sourceUrl": "https://musicbrainz.org/release/2cd7d793-020f-4a1e-943f-416ca9f3662d"
+        },
+        {
+          "title": "ジャクソン5の二曲",
+          "text": "一枚目に入っていた「Maybe Tomorrow」と、こちらの「All I Do Is Think of You」。同じグループのバラードを並べてみると、マイケルの声がずいぶん大人になっている。",
+          "sourceUrl": "https://music.apple.com/us/song/1440664665"
+        }
+      ]
     },
     "no-school-rules-9b99c6ec": {
       "official": [
@@ -7737,6 +8426,100 @@
     "healing-basics-3-5-e4dad1a0": {
       "corrections": [
         {
+          "number": 1,
+          "before": [
+            "Leon Ware",
+            "Long Time No See"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1443998019"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 2,
+          "before": [
+            "アーティスト未確認",
+            "トラック 02"
+          ],
+          "sources": [
+            "https://tuffcityrecords.bandcamp.com/album/get-off-in-chicago"
+          ],
+          "searchEligible": true,
+          "artist": "Harvey Mandel",
+          "title": "Springfield Station Theme"
+        },
+        {
+          "number": 3,
+          "before": [
+            "Otis Clay",
+            "The Woman Don't Live Here No More"
+          ],
+          "sources": [
+            "https://www.raresoulman.co.uk/248920-the-woman-don-t-live-here-no-more-you-can-t-escape-the-hands-of.html"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 4,
+          "before": [
+            "アーティスト未確認",
+            "トラック 04"
+          ],
+          "sources": [
+            "https://www.allmusic.com/album/do-you-see-what-i-see-mw0000183607"
+          ],
+          "searchEligible": true,
+          "artist": "The Bar-Kays",
+          "title": "It Ain't Easy"
+        },
+        {
+          "number": 5,
+          "before": [
+            "Cold Grits",
+            "It's Your Thing [ 2006 Remasterd ]"
+          ],
+          "sources": [
+            "https://music.bugs.co.kr/artist/8076094"
+          ],
+          "searchEligible": true,
+          "title": "It's Your Thing (2006 Remaster)"
+        },
+        {
+          "number": 6,
+          "before": [
+            "Ohio Players",
+            "Climax Aka Theme from 69"
+          ],
+          "sources": [
+            "https://open.spotify.com/album/5onYtlQpqFWlEzYmDidRzo"
+          ],
+          "searchEligible": true,
+          "title": "Climax a.k.a. Theme from 69"
+        },
+        {
+          "number": 7,
+          "before": [
+            "Al Green",
+            "I'm Glad You're Mine"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1133378682"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 8,
+          "before": [
+            "Funkadelic",
+            "Nappy Dugout"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1595220192"
+          ],
+          "searchEligible": true
+        },
+        {
           "number": 9,
           "before": [
             "Aarib Neville",
@@ -7745,6 +8528,7 @@
           "sources": [
             "https://music.apple.com/us/song/380739031"
           ],
+          "searchEligible": true,
           "artist": "Aaron Neville"
         },
         {
@@ -7754,15 +8538,83 @@
             "Tired Of Fighting"
           ],
           "sources": [
+            "https://music.apple.com/us/song/1484988576",
             "https://music.apple.com/us/song/1485051350"
           ],
-          "artist": "Menahan Street Band"
+          "searchEligible": true,
+          "artist": "Menahan Street Band",
+          "title": "Tired of Fighting"
+        },
+        {
+          "number": 11,
+          "before": [
+            "Booker T.Jones",
+            "Down In Memphis ( feat.Booker T)"
+          ],
+          "sources": [
+            "https://bookert.com/music/the-road-from-memphis/"
+          ],
+          "searchEligible": true,
+          "note": "原盤の曲目にある「feat. Booker T. on vocals」は、本人が歌っていることを示す注記です。",
+          "artist": "Booker T. Jones",
+          "title": "Down in Memphis"
+        },
+        {
+          "number": 12,
+          "before": [
+            "Brownout",
+            "Con El Cuete [ Second Sky and Thomas Blondet Remix ]"
+          ],
+          "sources": [
+            "https://brownoutmusic.bandcamp.com/album/aguilas-cobras-remixed-and-regrooved"
+          ],
+          "searchEligible": true,
+          "title": "Con El Cuete (Second Sky and Thomas Blondet Remix)"
+        },
+        {
+          "number": 13,
+          "before": [
+            "The Ambassadors",
+            "Ain't Got the Love ( Of One Girl On My Mind)"
+          ],
+          "sources": [
+            "https://www.ccmusic.com/ambassadors-soul-summit/647780400028"
+          ],
+          "searchEligible": true,
+          "title": "Ain't Got the Love (of One Girl on My Mind)"
+        },
+        {
+          "number": 14,
+          "before": [
+            "アーティスト未確認",
+            "トラック 14"
+          ],
+          "sources": [
+            "https://www.stonesthrow.com/news/summer-suite-news/",
+            "https://diskunion.net/detail/1000460316"
+          ],
+          "searchEligible": true,
+          "artist": "The Last Electro-Acoustic Space Jazz & Percussion Ensemble",
+          "title": "Summer Suite"
+        },
+        {
+          "number": 15,
+          "before": [
+            "Roy Ayers,Rick Holmes",
+            "Remember to Remember"
+          ],
+          "sources": [
+            "https://royayersunomelodic.bandcamp.com/track/remember-to-remember"
+          ],
+          "searchEligible": true,
+          "note": "歌い手はRick Holmes。Roy Ayersがプロデュースを手がけました。",
+          "artist": "Rick Holmes"
         }
       ],
       "synopsis": "THE BOOT CONDUCTOR名義の「Funky Jam Edition」。赤いシールには「100 COPIES ONLY!」の文字。11曲目はブッカー・T・ジョーンズ本人が歌う「Down in Memphis」。原盤の顔ぶれを調べると、『2.5』と『4』で二度かかるあのフィリー・ソウルに行き着きます。",
       "review": {
         "headline": "Booker T. Jones、歌のほうもご本人",
-        "text": "鍵盤の向こうにいる人が、マイクの前にもいる。\n\nBooker T. Jones「Down in Memphis」。曲名のあとに、わざわざ〈feat. Booker T. on vocals〉とあるのだ。そりゃあ、あのオルガンの人が歌うんだから、ひとこと断っておいてもらってもいいか。\n\n『Healing Basics 3.5』の11曲目だ。ひとつ前がMenahan Street Bandの「Tired of Fighting」。ダプトーンから2008年に出たアルバム『Make the Road by Walking』の2曲目。ここからメンフィスへ、と思ったら、Booker T.のアルバム『The Road from Memphis』で録音を担当したのもダプトーンのGabe Roth。バンドはThe Rootsです。\n\nひとつ気になるのが年代です。所蔵リストの『3.5』は2009年。epmdさんも2009年頃と見ている。ところが、11曲目をBooker T.のアルバムで探すと、2011年5月発売の『The Road from Memphis』の5曲目にある。すぐ後のBrownout「Con El Cuete」も、Second SkyとThomas Blondetのリミックスが出たのは2010年12月。どうも2009年では早すぎます。\n\nで、The Roots。シリーズの『4』を開くと、今度はJohn Legendと連名で3曲目にいます。「Wake Up Everybody」。『2.5』の2曲目でHarold Melvin & The Blue Notesが歌っていた、あの曲だ。\n\nこれで「Wake Up Everybody」を二度かけたい日の、間の一曲が決まった。",
+        "text": "鍵盤の向こうにいる人が、マイクの前にもいる。\n\nBooker T. Jones「Down in Memphis」。本人のサイトでアルバムの曲目を見ると、曲名のあとにわざわざ〈feat. Booker T. on vocals〉とあるのだ。そりゃあ、あのオルガンの人が歌うんだから、ひとこと断っておいてもらってもいいか。\n\n『Healing Basics 3.5』の11曲目だ。ひとつ前がMenahan Street Bandの「Tired of Fighting」。ダプトーンから2008年に出たアルバム『Make the Road by Walking』の2曲目。ここからメンフィスへ、と思ったら、Booker T.のアルバム『The Road from Memphis』で録音を担当したのもダプトーンのGabe Roth。バンドはThe Rootsです。\n\nひとつ気になるのが年代です。所蔵リストの『3.5』は2009年。epmdさんも2009年頃と見ている。ところが、11曲目をBooker T.のアルバムで探すと、2011年5月発売の『The Road from Memphis』の5曲目にある。すぐ後のBrownout「Con El Cuete」も、Second SkyとThomas Blondetのリミックスが出たのは2010年12月。どうも2009年では早すぎます。\n\nで、The Roots。シリーズの『4』を開くと、今度はJohn Legendと連名で3曲目にいます。「Wake Up Everybody」。『2.5』の2曲目でHarold Melvin & The Blue Notesが歌っていた、あの曲だ。\n\nこれで「Wake Up Everybody」を二度かけたい日の、間の一曲が決まった。",
         "related": [
           "healing-basics-2-5-aae11b59",
           "healing-basics-4-8384634f"
@@ -7774,7 +8626,7 @@
           },
           {
             "url": "https://ameblo.jp/kmdepmd/entry-12792183691.html",
-            "label": "maniax キドアイラク ｜ Funky Jam Editionの所蔵写真と聴取記録"
+            "label": "maniax キドアイラク ｜ Funky Jam Editionの所蔵写真と年代の記録"
           },
           {
             "url": "https://daptonerecords.com/discography/make-the-road-by-walking-2/",
@@ -7805,31 +8657,11 @@
             "url": "https://music.apple.com/us/album/the-road-from-memphis-deluxe-edition/1485052804"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "この音楽評は、収録順と下記の資料をもとに書きました。曲ごとの名義や版の照合に使った資料は、トラックリストから辿れます。"
       },
-      "updated": "2026-12-17",
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Healing Basics 3.5 / THE BOOT CONDUCTOR  DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12792183691.html",
-        "note": "Funky Jam Editionの記録。2番は記事にも曲名がありません。",
-        "rows": [
-          {
-            "number": 4,
-            "title": "It's Ain't Easy",
-            "artist": "Bar-Kays"
-          },
-          {
-            "number": 14,
-            "title": "Summer Suite",
-            "artist": "The Last Electro-Acoustic Space Jazz & Percussion Ensemble (Madlib)"
-          }
-        ]
-      },
+      "updated": "2026-12-31",
       "sources": [
-        {
-          "label": "epmd「maniax キドアイラク」｜ Healing Basics 3.5 / THE BOOT CONDUCTOR  DJ KIYO",
-          "url": "https://ameblo.jp/kmdepmd/entry-12792183691.html"
-        },
         {
           "label": "Apple Music ｜ 『The Road from Memphis』の米国発売日（2011年5月10日）",
           "url": "https://music.apple.com/us/album/the-road-from-memphis-deluxe-edition/1485052804"
@@ -7863,6 +8695,40 @@
       "series": "HEALING BASICS",
       "searchTerms": [
         "ブッカー・"
+      ],
+      "artistRoster": [
+        "Leon Ware",
+        "Harvey Mandel",
+        "Otis Clay",
+        "The Bar-Kays",
+        "Cold Grits",
+        "Ohio Players",
+        "Al Green",
+        "Funkadelic",
+        "Aaron Neville",
+        "Menahan Street Band",
+        "Booker T. Jones",
+        "Brownout",
+        "The Ambassadors",
+        "The Last Electro-Acoustic Space Jazz & Percussion Ensemble",
+        "Rick Holmes"
+      ],
+      "trackBasis": "TRACKLIST FROM THE COLLECTION",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵リストで曲名が空欄だった2、4、14曲目を補い、全15曲を掲載しました。",
+      "tracklistEditionNote": "",
+      "trackNote": "14曲目はMadlibが手がけた組曲「Summer Suite」。後半の波形がディスクユニオンの試聴音源4番と一致します。",
+      "editorNotes": [
+        {
+          "title": "「Springfield Station Theme」の前後",
+          "text": "Leon WareからOtis Clayへ。その間の一曲がHarvey Mandelの「Springfield Station Theme」。4曲目はThe Bar-Kaysの「It Ain't Easy」です。",
+          "sourceUrl": "https://tuffcityrecords.bandcamp.com/album/get-off-in-chicago"
+        },
+        {
+          "title": "最後に声が入る",
+          "text": "「Summer Suite」のあとに続くのは、Rick Holmesの「Remember to Remember」。ここまでたっぷり楽器を聴かせておいて、最後に出てくる人は、歌うよりもずっと長く語っている。",
+          "sourceUrl": "https://royayersunomelodic.bandcamp.com/track/remember-to-remember"
+        }
       ]
     },
     "night-shift-keep-in-music-project-vol-1-d1681259": {
@@ -9631,7 +10497,7 @@
       ],
       "artist": "The Boot Conductor",
       "displayCredit": true,
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "otherSeries": [
         "The Boot Conductor"
       ],
@@ -9660,10 +10526,209 @@
             "url": "https://royalcollective.stores.jp/items/5e8338eb2a9a423f94657924"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "この音楽評は、収録順と下記の資料をもとに書きました。曲ごとの名義や版の照合に使った資料は、トラックリストから辿れます。"
       },
       "searchTerms": [
         "マイケル"
+      ],
+      "corrections": [
+        {
+          "number": 1,
+          "before": [
+            "Earth Wind & Fire",
+            "Can't Hide Love"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/523232040"
+          ],
+          "searchEligible": true,
+          "artist": "Earth, Wind & Fire"
+        },
+        {
+          "number": 2,
+          "before": [
+            "D'Angelo",
+            "Brown Sugar"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/live-at-the-jazz-cafe-london/1443124407"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 3,
+          "before": [
+            "John Legend & The Roots",
+            "Wake Up Everybody"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=Lxwzmx5MpjU"
+          ],
+          "searchEligible": true,
+          "note": "この公演のゲストは未確認です。Royal Collective掲載の連名で記しました。"
+        },
+        {
+          "number": 4,
+          "before": [
+            "Jamiroquai",
+            "Blow Your Mind"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1675541501"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 5,
+          "before": [
+            "Sade",
+            "Kiss Of Life"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/257526039"
+          ],
+          "searchEligible": true,
+          "title": "Kiss of Life"
+        },
+        {
+          "number": 6,
+          "before": [
+            "Isaac Hayes",
+            "Ellie's Love Theme"
+          ],
+          "sources": [
+            "https://isaachayes.bandcamp.com/album/live-at-the-sahara-tahoe?label=84180723&tab=music"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 7,
+          "before": [
+            "Grover Washington Jr.",
+            "Just The Two Of Us"
+          ],
+          "sources": [
+            "https://www.moshpit.com/grover-washington-jr-philadelphia-pa-jun-27-1981/"
+          ],
+          "searchEligible": true,
+          "note": "この公演の歌い手は未確認です。",
+          "artist": "Grover Washington, Jr.",
+          "title": "Just the Two of Us"
+        },
+        {
+          "number": 8,
+          "before": [
+            "Barry White",
+            "Playing Your Game,Baby"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1422950380"
+          ],
+          "searchEligible": true,
+          "title": "Playing Your Game, Baby"
+        },
+        {
+          "number": 9,
+          "before": [
+            "Kool & The Gang",
+            "Summer Madness"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1775748155"
+          ],
+          "searchEligible": true,
+          "note": "どの公演の録音かは未確認です。"
+        },
+        {
+          "number": 10,
+          "before": [
+            "Stevie Wonder",
+            "People Make The World Go Round"
+          ],
+          "sources": [
+            "https://musicbrainz.org/release/251839f7-0138-455b-9fec-0ee3408914a3"
+          ],
+          "searchEligible": true,
+          "title": "People Make the World Go Round"
+        },
+        {
+          "number": 11,
+          "before": [
+            "Stevie Wonder",
+            "Knocks Me Off My Feet"
+          ],
+          "sources": [
+            "https://critiquebrainz.org/release-group/a90946ad-3a70-4a94-8d49-01a97d535ad1"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 12,
+          "before": [
+            "Michael Jackson",
+            "Human Nature"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/655271672"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 13,
+          "before": [
+            "The Gap Band",
+            "Yearning For Your Love"
+          ],
+          "sources": [
+            "https://open.spotify.com/album/6H3FX8GnTGPquC5pCgAdEQ"
+          ],
+          "searchEligible": true,
+          "title": "Yearning for Your Love"
+        },
+        {
+          "number": 14,
+          "before": [
+            "Marvin Gaye",
+            "What's Going On"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1643138262"
+          ],
+          "searchEligible": true
+        }
+      ],
+      "artistRoster": [
+        "Earth, Wind & Fire",
+        "D'Angelo",
+        "John Legend & The Roots",
+        "Jamiroquai",
+        "Sade",
+        "Isaac Hayes",
+        "Grover Washington, Jr.",
+        "Barry White",
+        "Kool & The Gang",
+        "Stevie Wonder",
+        "Michael Jackson",
+        "The Gap Band",
+        "Marvin Gaye"
+      ],
+      "trackBasis": "TRACKLIST FROM THE COLLECTION",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "ライブ音源を集めた全14曲。曲順はRoyal CollectiveのCD版と照合しました。",
+      "tracklistEditionNote": "",
+      "trackNote": "10曲目の「People Make the World Go Round」はThe Stylisticsの曲をStevie Wonderが歌ったものです。",
+      "editorNotes": [
+        {
+          "title": "二度目の「Wake Up Everybody」",
+          "text": "『2.5』ではHarold Melvin & The Blue Notesが歌った「Wake Up Everybody」。ここではJohn Legend & The Rootsが3曲目に登場します。",
+          "sourceUrl": "https://www.youtube.com/watch?v=Lxwzmx5MpjU"
+        },
+        {
+          "title": "同じ曲をステージで",
+          "text": "『2』の三曲目にあったThe Gap Bandの「Yearning for Your Love」が、今度は最後から二曲目に出てくる。スタジオとステージで一曲の長さがほとんど倍になる。",
+          "sourceUrl": "https://open.spotify.com/album/6H3FX8GnTGPquC5pCgAdEQ"
+        }
       ]
     },
     "melting-body-music-vol-1-336fe7c3": {
@@ -11517,7 +12582,7 @@
         }
       ],
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/c27306f28f9a259b9a1e.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "artist": "The Boot Conductor",
       "displayCredit": true,
       "otherSeries": [
@@ -11548,10 +12613,256 @@
             "url": "https://royalcollective.stores.jp/items/5e3ead0094cf7b7b8574efc3"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "この音楽評は、収録順と下記の資料をもとに書きました。曲ごとの名義や版の照合に使った資料は、トラックリストから辿れます。"
       },
       "searchTerms": [
         "スティーヴィー"
+      ],
+      "corrections": [
+        {
+          "number": 1,
+          "before": [
+            "Al Green",
+            "Jesus Is Waiting"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1196509619"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 2,
+          "before": [
+            "Jeru the Damaja",
+            "Will Grow Interlude"
+          ],
+          "sources": [
+            "https://www.brunswickrecords.com/the-lost-generation"
+          ],
+          "searchEligible": true,
+          "artist": "The Lost Generation",
+          "title": "The Sly, Slick and the Wicked"
+        },
+        {
+          "number": 3,
+          "before": [
+            "The Chi-Lites",
+            "A Lonely Man"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/186108622"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 4,
+          "before": [
+            "The Delfonics",
+            "Didn't (Blow Your Mind This Time)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/250106904"
+          ],
+          "searchEligible": true,
+          "title": "Didn't I (Blow Your Mind This Time)"
+        },
+        {
+          "number": 5,
+          "before": [
+            "The Isley Brothers",
+            "The Highays of My Life"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1030452488"
+          ],
+          "searchEligible": true,
+          "title": "The Highways of My Life"
+        },
+        {
+          "number": 6,
+          "before": [
+            "Stevie Wonder",
+            "Send One Your Love"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1440757559"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 7,
+          "before": [
+            "Billy Joel",
+            "Just the Way You Are"
+          ],
+          "sources": [
+            "https://www.billyjoel.com/song/just-way-you-are-0/"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 8,
+          "before": [
+            "Stanley Clarke,George Duke",
+            "Sweet Baby"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/200242496"
+          ],
+          "searchEligible": true,
+          "artist": "Stanley Clarke & George Duke"
+        },
+        {
+          "number": 9,
+          "before": [
+            "Ramsey Lewis",
+            "I Dig You"
+          ],
+          "sources": [
+            "https://music.amazon.com.au/albums/B002HMZMFW"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 10,
+          "before": [
+            "Earth Wind & Fire",
+            "Love's Holiday"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/523223741"
+          ],
+          "searchEligible": true,
+          "artist": "Earth, Wind & Fire"
+        },
+        {
+          "number": 11,
+          "before": [
+            "The S.O.S. Band",
+            "Weekend Girl"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1844387499"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 12,
+          "before": [
+            "Isley Jasper Isley",
+            "Insatiable Woman"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1097991877"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 13,
+          "before": [
+            "Herbie Hancock",
+            "Tonight's the Night"
+          ],
+          "sources": [
+            "https://www.herbiehancock.com/music/discography/album/magic-windows/"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 14,
+          "before": [
+            "Bob James",
+            "Friends"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1437983343"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 15,
+          "before": [
+            "Carole King",
+            "Brother,Brother"
+          ],
+          "sources": [
+            "https://www.caroleking.com/discography/songs/brother-brother"
+          ],
+          "searchEligible": true,
+          "title": "Brother, Brother"
+        },
+        {
+          "number": 16,
+          "before": [
+            "Ahmad Jamal",
+            "M.A.S.H Theme [Instrumental Version]"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1743285361"
+          ],
+          "searchEligible": true,
+          "title": "M.A.S.H. Theme (Instrumental)"
+        },
+        {
+          "number": 17,
+          "before": [
+            "Warren Wolf",
+            "Overjoyed"
+          ],
+          "sources": [
+            "https://musicbase.net/incredible-jazz-vibes-0atd2rr"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 18,
+          "before": [
+            "Stevie Wonder,Rick Rowe,Joan Decola",
+            "Seems So Long"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=udwP-95lEUk"
+          ],
+          "searchEligible": true,
+          "artist": "Stevie Wonder"
+        }
+      ],
+      "artistRoster": [
+        "Al Green",
+        "The Lost Generation",
+        "The Chi-Lites",
+        "The Delfonics",
+        "The Isley Brothers",
+        "Stevie Wonder",
+        "Billy Joel",
+        "Stanley Clarke & George Duke",
+        "Ramsey Lewis",
+        "Earth, Wind & Fire",
+        "The S.O.S. Band",
+        "Isley Jasper Isley",
+        "Herbie Hancock",
+        "Bob James",
+        "Carole King",
+        "Ahmad Jamal",
+        "Warren Wolf"
+      ],
+      "trackBasis": "TRACKLIST FROM THE COLLECTION",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "手元の音源の順に全18曲を掲載しました。",
+      "tracklistEditionNote": "",
+      "trackNote": "2曲目はThe Lost Generationの「The Sly, Slick and the Wicked」。Al Greenの「Jesus Is Waiting」とThe Chi-Litesの「A Lonely Man」の間に入ります。",
+      "editorNotes": [
+        {
+          "title": "作曲者から辿る二曲",
+          "text": "17曲目「Overjoyed」の演奏はWarren Wolf。その曲を書いたStevie Wonderが、最後の「Seems So Long」を歌います。",
+          "sourceUrl": "https://musicbase.net/incredible-jazz-vibes-0atd2rr"
+        },
+        {
+          "title": "二組のシカゴ・ソウル",
+          "text": "The Lost Generationの次にThe Chi-Lites。ともにシカゴのBrunswickに録音を残したグループで、ストリングスの向こうから聞こえてくる声の重なりを聴き比べられる。",
+          "sourceUrl": "https://www.brunswickrecords.com/the-lost-generation"
+        }
       ]
     },
     "knxwledge-mixed-by-dj-kiyo-f644c7be": {
@@ -17606,27 +18917,241 @@
       ],
       "corrections": [
         {
+          "number": 1,
+          "before": [
+            "Patti Austin",
+            "Stop, Look, Listen"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1727182147"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 2,
+          "before": [
+            "Phyllis Hyman",
+            "First Time Together"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/933347884"
+          ],
+          "searchEligible": true
+        },
+        {
           "number": 3,
           "before": [
             "Alexander O''Neal",
             "If You Were Here Tonight [Remix]"
           ],
           "sources": [
+            "https://www.soundcharts.com/en/song/c52c4032-4dfd-11ea-b487-801844ee83a6",
             "https://music.apple.com/us/song/1789605804"
           ],
-          "artist": "Alexander O'Neal"
+          "searchEligible": true,
+          "artist": "Alexander O'Neal",
+          "title": "If You Were Here Tonight (Single Version)"
+        },
+        {
+          "number": 4,
+          "before": [
+            "Herb Alpert",
+            "Making Love In The Rain"
+          ],
+          "sources": [
+            "https://www.onamrecords.com/artists/herb-alpert/discography/united-states/a-m-records/sp-12247/making-love-in-the-rain-diamonds-keep-your-eye-on-me"
+          ],
+          "searchEligible": true,
+          "note": "リードを歌うのはLisa Keith。Janet Jacksonはバックヴォーカルで参加しています。",
+          "title": "Making Love in the Rain (feat. Lisa Keith & Janet Jackson)"
+        },
+        {
+          "number": 5,
+          "before": [
+            "Roy Ayers",
+            "Programmed for love"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1124196956"
+          ],
+          "searchEligible": true,
+          "title": "Programmed for Love"
+        },
+        {
+          "number": 6,
+          "before": [
+            "Lonnie Liston Smith",
+            "Obsession feat.Phyllis Hyman"
+          ],
+          "sources": [
+            "https://nextrecordsjapan.net/products/260766"
+          ],
+          "searchEligible": true,
+          "title": "Obsession (feat. Phyllis Hyman)"
+        },
+        {
+          "number": 7,
+          "before": [
+            "Patrice Rushen",
+            "Heartache Heartbreak"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1319519913"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 8,
+          "before": [
+            "Ya Ya",
+            "Duck One Time"
+          ],
+          "sources": [
+            "https://music.amazon.com/tracks/B0013CSY9S"
+          ],
+          "searchEligible": true,
+          "artist": "Mtume",
+          "title": "You Are My Sunshine"
+        },
+        {
+          "number": 9,
+          "before": [
+            "Gerald Alston",
+            "I've Waited All Night"
+          ],
+          "sources": [
+            "https://www.hhv.de/records/artikel/gerald-alston-gerald-alston-368905"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 10,
+          "before": [
+            "Kashif",
+            "Kathryn (Instrumental Version)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/love-changes-expanded-edition/929902431"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 11,
+          "before": [
+            "Jeffrey Osborne",
+            "Only human"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1445728347"
+          ],
+          "searchEligible": true,
+          "title": "Only Human"
+        },
+        {
+          "number": 12,
+          "before": [
+            "New Edition",
+            "Boys to Men"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1440651533"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 13,
+          "before": [
+            "Anita Baker",
+            "Mystery"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1018521360"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 14,
+          "before": [
+            "Kashif",
+            "Midnight Mood"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=fictJwbHwQw"
+          ],
+          "searchEligible": true,
+          "note": "オリジナル盤はKashif名義。ここでは『Love Changes』拡張版の連名に合わせました。",
+          "artist": "Kenny G & Kashif"
+        },
+        {
+          "number": 15,
+          "before": [
+            "After 7",
+            "Truly Something Special"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=emhPoTTXmsU"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 16,
+          "before": [
+            "Portrait",
+            "On and On"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1443261386"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 17,
+          "before": [
+            "Rene & Angela",
+            "You Don't Have To Cry"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1374676760"
+          ],
+          "searchEligible": true,
+          "artist": "René & Angela",
+          "title": "You Don't Have to Cry"
+        },
+        {
+          "number": 18,
+          "before": [
+            "Chaka Khan",
+            "Through the Fire"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/140250886"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 19,
+          "before": [
+            "Chaka Khan",
+            "kang Kumis"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=1oEYHAiENSY"
+          ],
+          "searchEligible": true,
+          "artist": "Ben Tankard",
+          "title": "If U Need Somebody (feat. Tribe of Benjamin)"
         }
       ],
       "artist": "The Boot Conductor",
       "displayCredit": true,
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "otherSeries": [
         "The Boot Conductor"
       ],
       "series": "HEALING BASICS",
       "review": {
         "headline": "Janet Jacksonを探すなら、Herb Alpertのところへ",
-        "text": "Janetのレコードを探しに来て、Hの棚の前にしゃがみ込む。\n\n『Healing Basics 6』の五曲目で、Janet Jacksonが「Come Back to Me」と言っている。では、前の巻のどこにいたんだろう。\n\n『5』の所蔵リストでは四曲目にいました。Herb Alpert「Making Love in the Rain」。トランペット奏者の名前を頼りにレコードを探すと、リードを歌うのがLisa Keithで、バックにJanet Jackson。あの「Diamonds」と二曲一緒に入った米盤の12インチもある。「Diamonds」ではLisa KeithとJanet Jacksonの役が入れ替わります。\n\nこうなると、前後の楽器奏者のレコードも一枚ずつ裏返したくなる。Roy Ayersを挟んだ六曲目、Lonnie Liston Smithの「Obsession」。こっちは所蔵リストにも歌手の名前がちゃんと書いてある。\n\nPhyllis Hyman。二曲目の「First Time Together」で、すでに一曲、歌ってくれていた人だ。",
+        "text": "Janetのレコードを探しに来て、Hの棚の前にしゃがみ込む。\n\n『Healing Basics 6』の五曲目で、Janet Jacksonが「Come Back to Me」と言っている。では、前の巻のどこにいたんだろう。\n\n『5』の四曲目にいました。Herb Alpert「Making Love in the Rain」。トランペット奏者の名前を頼りにレコードを探すと、リードを歌うのがLisa Keithで、バックにJanet Jackson。あの「Diamonds」と二曲一緒に入った米盤の12インチもある。「Diamonds」ではLisa KeithとJanet Jacksonの役が入れ替わります。\n\nこうなると、前後の楽器奏者のレコードも一枚ずつ裏返したくなる。Roy Ayersを挟んだ六曲目、Lonnie Liston Smithの「Obsession」。こちらの歌い手にも、ついさっき会ったばかりだ。\n\nPhyllis Hyman。二曲目の「First Time Together」で、すでに一曲、歌ってくれていた人だ。",
         "related": [
           "healing-basics-6-7add04b4"
         ],
@@ -17652,11 +19177,50 @@
             "url": "https://danceculture1818.blogspot.com/2016/02/herb-alpert-featuring-janet-jackson.html"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "この音楽評は、収録順と下記の資料をもとに書きました。曲ごとの名義や版の照合に使った資料は、トラックリストから辿れます。"
       },
       "searchTerms": [
         "ジャネット",
         "ハーブ・アルパート"
+      ],
+      "artistRoster": [
+        "Patti Austin",
+        "Phyllis Hyman",
+        "Alexander O'Neal",
+        "Herb Alpert",
+        "Roy Ayers",
+        "Lonnie Liston Smith",
+        "Patrice Rushen",
+        "Mtume",
+        "Gerald Alston",
+        "Kashif",
+        "Jeffrey Osborne",
+        "New Edition",
+        "Anita Baker",
+        "Kenny G & Kashif",
+        "After 7",
+        "Portrait",
+        "René & Angela",
+        "Chaka Khan",
+        "Ben Tankard"
+      ],
+      "trackBasis": "TRACKLIST FROM THE COLLECTION",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵音源とRoyal Collectiveの参加アーティスト一覧を照合し、全19曲を掲載しました。",
+      "tracklistEditionNote": "",
+      "trackNote": "Chaka Khanの「Through the Fire」に続く最後の一曲は、Ben Tankardの「If U Need Somebody (feat. Tribe of Benjamin)」です。",
+      "editorNotes": [
+        {
+          "title": "「You Are My Sunshine」の収録盤",
+          "text": "8曲目はMtumeのアルバム『You, Me and He』に入っている「You Are My Sunshine」。その前がPatrice Rushen、次がGerald Alstonです。",
+          "sourceUrl": "https://music.amazon.com/tracks/B0013CSY9S"
+        },
+        {
+          "title": "フィリス・ハイマンをもう一度",
+          "text": "二曲目の「First Time Together」を歌うPhyllis Hymanは、六曲目でまた登場する。今度はLonnie Liston Smithの「Obsession」に客演している。",
+          "sourceUrl": "https://music.apple.com/us/song/933347884"
+        }
       ]
     },
     "j-dilla-dedication-mix-were-yancy-children-re-issue-45393340": {
@@ -21347,7 +22911,7 @@
       ],
       "review": {
         "headline": "Bobby Brownの次に、十二曲も入った",
-        "text": "Bobby Brownのあとに十二曲も割り込めば、もう立派な別の夜だ。\n\n97年の『R&B Joint Day & Night』、夜の部の曲目の、最後の三行が好きだ。Bobby Brown「Rock Wit’cha」、Babyface「You Make Me Feel Brand New」、Surface「The First Time」。この三曲の並び、ちょっと覚えておいてください。\n\n27年後。『Healing Basics 6』はRogerの「Emotions」で始まって、二曲目がもう「Rock Wit’cha」だ。おや、もう？じゃあ「You Make Me Feel Brand New」はどこへ行ったかと探すと、こっちは一歩も動いていない。やっぱり後ろから二曲目。\n\n今度は、サックスのEverette Harpの盤です。続くBen Tankardの「Like the Dew」にも、サックスのGerald Albrightの名前がある。『Healing Basics 2』でBoris Gardinerが歌ったときとも、ずいぶん顔ぶれが違います。\n\n以前はBobby Brownのすぐ次だった一曲まで、SWVにJanet Jackson、Anita Baker、Johnny Gillと、間に十二曲。あのテープで隣り合っていた二曲の隙間に、スローのミックスがもう一本入ってしまいました。",
+        "text": "Bobby Brownのあとに十二曲も割り込めば、もう立派な別の夜だ。\n\n97年の『R&B Joint Day & Night』、夜の部の曲目の、最後の三行が好きだ。Bobby Brown「Rock Wit'cha」、Babyface「You Make Me Feel Brand New」、Surface「The First Time」。この三曲の並び、ちょっと覚えておいてください。\n\n27年後。『Healing Basics 6』はRogerの「Emotions」で始まって、二曲目がもう「Rock Wit'cha (L.A. & Babyface Remix)」だ。おや、もう？じゃあ「You Make Me Feel Brand New」はどこへ行ったかと探すと、こっちは一歩も動いていない。やっぱり後ろから二曲目。\n\n今度は、サックスのEverette Harpの盤です。続くBen Tankardの「Like the Dew」にも、サックスのGerald Albrightの名前がある。『Healing Basics 2』でBoris Gardinerが歌ったときとも、ずいぶん顔ぶれが違います。\n\n以前はBobby Brownのすぐ次だった一曲まで、SWVにJanet Jackson、Anita Baker、Johnny Gillと、間に十二曲。あのテープで隣り合っていた二曲の隙間に、スローのミックスがもう一本入ってしまいました。",
         "sources": [
           {
             "url": "https://royalcollective.stores.jp/items/6741ba969b0fd513875d6473",
@@ -21375,9 +22939,10 @@
           "healing-basics-2-fbcbbf85",
           "slow-mood-96-bonus-mix-32066566"
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "この音楽評は、収録順と下記の資料をもとに書きました。曲ごとの名義や版の照合に使った資料は、トラックリストから辿れます。"
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "artist": "The Boot Conductor",
       "displayCredit": true,
       "otherSeries": [
@@ -21391,6 +22956,228 @@
       ],
       "searchTerms": [
         "ボビー・ブラウン"
+      ],
+      "corrections": [
+        {
+          "number": 1,
+          "before": [
+            "Roger",
+            "Emotions"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1456377027"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 2,
+          "before": [
+            "Bobby Brown",
+            "Rock Wit'cha"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1443343904",
+            "https://musicbase.net/the-boot-conductor-healing-basics-6"
+          ],
+          "searchEligible": true,
+          "title": "Rock Wit'cha (L.A. & Babyface Remix)"
+        },
+        {
+          "number": 3,
+          "before": [
+            "SWV",
+            "That's What I Need"
+          ],
+          "sources": [
+            "https://music.apple.com/us/album/its-about-time/266799911"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 4,
+          "before": [
+            "Heavy D & The Boyz",
+            "Got Me Waiting"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=jXb1aqapPtw",
+            "https://musicbase.net/the-boot-conductor-healing-basics-6"
+          ],
+          "searchEligible": true,
+          "title": "Got Me Waiting (Remix)"
+        },
+        {
+          "number": 5,
+          "before": [
+            "Janet Jackson",
+            "Come Back to Me (I'm Beggin' You Mix)"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=xqPvI0b7F5s",
+            "https://musicbase.net/the-boot-conductor-healing-basics-6"
+          ],
+          "searchEligible": true,
+          "note": "版名は所蔵リストに基づきます。MusicBaseのCD-R版の曲目には版名の記載がありません。",
+          "title": "Come Back to Me (I'm Beggin You Mix)"
+        },
+        {
+          "number": 6,
+          "before": [
+            "Vertical Hold",
+            "7,6,5 (For Love)"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1681199694"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 7,
+          "before": [
+            "The Whispers",
+            "Is It Good to You"
+          ],
+          "sources": [
+            "https://thelegendarywhispers.com/discography"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 8,
+          "before": [
+            "Impromp2",
+            "Get Me Off"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1443216242"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 9,
+          "before": [
+            "Glenn Jones",
+            "Call Me"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1443582522"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 10,
+          "before": [
+            "Mary Davis",
+            "Separate Ways"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1433972852"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 11,
+          "before": [
+            "Anita Baker",
+            "I Apologize"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/300205589"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 12,
+          "before": [
+            "Tina Moore",
+            "Color Me Blue"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1499158810"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 13,
+          "before": [
+            "Johnny Gill",
+            "My, My, My"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=vJkArktKJKs",
+            "https://musicbase.net/the-boot-conductor-healing-basics-6"
+          ],
+          "searchEligible": true,
+          "title": "My, My, My (Reprise)"
+        },
+        {
+          "number": 14,
+          "before": [
+            "Brian McKnight",
+            "On the Floor"
+          ],
+          "sources": [
+            "https://musicbrainz.org/release/0f11a9e1-2795-499d-90d6-6acc7d74aae3"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 15,
+          "before": [
+            "Everette Harp",
+            "You Make Me Feel Brand New"
+          ],
+          "sources": [
+            "https://music.apple.com/us/song/1500650935"
+          ],
+          "searchEligible": true
+        },
+        {
+          "number": 16,
+          "before": [
+            "Ben Tankard",
+            "Like the Dew (feat. Gerald Albright)"
+          ],
+          "sources": [
+            "https://www.youtube.com/watch?v=zhgy0L3B2cQ"
+          ],
+          "searchEligible": true
+        }
+      ],
+      "artistRoster": [
+        "Roger",
+        "Bobby Brown",
+        "SWV",
+        "Heavy D & The Boyz",
+        "Janet Jackson",
+        "Vertical Hold",
+        "The Whispers",
+        "Impromp2",
+        "Glenn Jones",
+        "Mary Davis",
+        "Anita Baker",
+        "Tina Moore",
+        "Johnny Gill",
+        "Brian McKnight",
+        "Everette Harp",
+        "Ben Tankard"
+      ],
+      "trackBasis": "TRACKLIST FROM THE COLLECTION",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "全16曲の並びはMusicBaseのCD-R版の記録と一致します。",
+      "tracklistEditionNote": "",
+      "trackNote": "2曲目のBobby Brown「Rock Wit'cha (L.A. & Babyface Remix)」と13曲目のJohnny Gill「My, My, My (Reprise)」は、CD-R版の資料にある版名を添えました。",
+      "editorNotes": [
+        {
+          "title": "二枚を結ぶBen Tankard",
+          "text": "『5』の最後に「If U Need Somebody」があり、『6』の最後には「Like the Dew (feat. Gerald Albright)」。二枚続けて最後を任されたのがBen Tankardです。",
+          "sourceUrl": "https://www.youtube.com/watch?v=zhgy0L3B2cQ"
+        },
+        {
+          "title": "一曲分のリプライズ",
+          "text": "Tina Mooreの「Color Me Blue」とBrian McKnightの「On the Floor」の間に、Johnny Gillの「My, My, My (Reprise)」だけが入る。本編をかけずにリプライズから聴かせるのが面白い。",
+          "sourceUrl": "https://www.youtube.com/watch?v=vJkArktKJKs"
+        }
       ]
     },
     "mighty-90-s-beatlogy-vol-5-r-b-edition-1faf1744": {

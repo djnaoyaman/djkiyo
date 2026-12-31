@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,829件、同じ表記をまとめると3,718項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,832件、同じ表記をまとめると3,722項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -540,10 +540,10 @@ WENOD掲載のMIX CDR版ジャケット
 収録曲（全曲確認済み）
 
 - 1　Roger — Emotions
-- 2　Bobby Brown — Rock Wit'cha
+- 2　Bobby Brown — Rock Wit'cha (L.A. & Babyface Remix)
 - 3　SWV — That's What I Need
-- 4　Heavy D & The Boyz — Got Me Waiting
-- 5　Janet Jackson — Come Back to Me (I'm Beggin' You Mix)
+- 4　Heavy D & The Boyz — Got Me Waiting (Remix)
+- 5　Janet Jackson — Come Back to Me (I'm Beggin You Mix)
 - 6　Vertical Hold — 7,6,5 (For Love)
 - 7　The Whispers — Is It Good to You
 - 8　Impromp2 — Get Me Off
@@ -551,7 +551,7 @@ WENOD掲載のMIX CDR版ジャケット
 - 10　Mary Davis — Separate Ways
 - 11　Anita Baker — I Apologize
 - 12　Tina Moore — Color Me Blue
-- 13　Johnny Gill — My, My, My
+- 13　Johnny Gill — My, My, My (Reprise)
 - 14　Brian McKnight — On the Floor
 - 15　Everette Harp — You Make Me Feel Brand New
 - 16　Ben Tankard — Like the Dew (feat. Gerald Albright)
@@ -1639,23 +1639,23 @@ THE BOOT CONDUCTOR名義のMIX CD RCMC005。
 
 - 1　Patti Austin — Stop, Look, Listen
 - 2　Phyllis Hyman — First Time Together
-- 3　Alexander O'Neal — If You Were Here Tonight [Remix]
-- 4　Herb Alpert — Making Love In The Rain
-- 5　Roy Ayers — Programmed for love
-- 6　Lonnie Liston Smith — Obsession feat.Phyllis Hyman
+- 3　Alexander O'Neal — If You Were Here Tonight (Single Version)
+- 4　Herb Alpert — Making Love in the Rain (feat. Lisa Keith & Janet Jackson)
+- 5　Roy Ayers — Programmed for Love
+- 6　Lonnie Liston Smith — Obsession (feat. Phyllis Hyman)
 - 7　Patrice Rushen — Heartache Heartbreak
-- 8　Ya Ya — Duck One Time
+- 8　Mtume — You Are My Sunshine
 - 9　Gerald Alston — I've Waited All Night
 - 10　Kashif — Kathryn (Instrumental Version)
-- 11　Jeffrey Osborne — Only human
+- 11　Jeffrey Osborne — Only Human
 - 12　New Edition — Boys to Men
 - 13　Anita Baker — Mystery
-- 14　Kashif — Midnight Mood
+- 14　Kenny G & Kashif — Midnight Mood
 - 15　After 7 — Truly Something Special
 - 16　Portrait — On and On
-- 17　Rene & Angela — You Don't Have To Cry
+- 17　René & Angela — You Don't Have to Cry
 - 18　Chaka Khan — Through the Fire
-- 19　Chaka Khan — kang Kumis
+- 19　Ben Tankard — If U Need Somebody (feat. Tribe of Benjamin)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-5-11819117/#sources)
 
@@ -3312,23 +3312,23 @@ DJ Naoyamanの所蔵リストに残る「Healing Basics 4.5」。2014年の記�
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Al Green — Jesus Is Waiting
-- 2　Jeru the Damaja — Will Grow Interlude
+- 2　The Lost Generation — The Sly, Slick and the Wicked
 - 3　The Chi-Lites — A Lonely Man
-- 4　The Delfonics — Didn't (Blow Your Mind This Time)
-- 5　The Isley Brothers — The Highays of My Life
+- 4　The Delfonics — Didn't I (Blow Your Mind This Time)
+- 5　The Isley Brothers — The Highways of My Life
 - 6　Stevie Wonder — Send One Your Love
 - 7　Billy Joel — Just the Way You Are
-- 8　Stanley Clarke,George Duke — Sweet Baby
+- 8　Stanley Clarke & George Duke — Sweet Baby
 - 9　Ramsey Lewis — I Dig You
-- 10　Earth Wind & Fire — Love's Holiday
+- 10　Earth, Wind & Fire — Love's Holiday
 - 11　The S.O.S. Band — Weekend Girl
 - 12　Isley Jasper Isley — Insatiable Woman
 - 13　Herbie Hancock — Tonight's the Night
 - 14　Bob James — Friends
-- 15　Carole King — Brother,Brother
-- 16　Ahmad Jamal — M.A.S.H Theme [Instrumental Version]
+- 15　Carole King — Brother, Brother
+- 16　Ahmad Jamal — M.A.S.H. Theme (Instrumental)
 - 17　Warren Wolf — Overjoyed
-- 18　Stevie Wonder,Rick Rowe,Joan Decola — Seems So Long
+- 18　Stevie Wonder — Seems So Long
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-5-9bb00519/#sources)
 
@@ -4200,19 +4200,19 @@ THE BOOT CONDUCTOR名義のMIX CD RYTMC-022。
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 1　Earth Wind & Fire — Can't Hide Love
+- 1　Earth, Wind & Fire — Can't Hide Love
 - 2　D'Angelo — Brown Sugar
 - 3　John Legend & The Roots — Wake Up Everybody
 - 4　Jamiroquai — Blow Your Mind
-- 5　Sade — Kiss Of Life
+- 5　Sade — Kiss of Life
 - 6　Isaac Hayes — Ellie's Love Theme
-- 7　Grover Washington Jr. — Just The Two Of Us
-- 8　Barry White — Playing Your Game,Baby
+- 7　Grover Washington, Jr. — Just the Two of Us
+- 8　Barry White — Playing Your Game, Baby
 - 9　Kool & The Gang — Summer Madness
-- 10　Stevie Wonder — People Make The World Go Round
+- 10　Stevie Wonder — People Make the World Go Round
 - 11　Stevie Wonder — Knocks Me Off My Feet
 - 12　Michael Jackson — Human Nature
-- 13　The Gap Band — Yearning For Your Love
+- 13　The Gap Band — Yearning for Your Love
 - 14　Marvin Gaye — What's Going On
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-4-8384634f/#sources)
@@ -4553,17 +4553,20 @@ THE BOOT CONDUCTOR名義の「Funky Jam Edition」。赤いシールには「100
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Leon Ware — Long Time No See
+- 2　Harvey Mandel — Springfield Station Theme
 - 3　Otis Clay — The Woman Don't Live Here No More
-- 5　Cold Grits — It's Your Thing [ 2006 Remasterd ]
-- 6　Ohio Players — Climax Aka Theme from 69
+- 4　The Bar-Kays — It Ain't Easy
+- 5　Cold Grits — It's Your Thing (2006 Remaster)
+- 6　Ohio Players — Climax a.k.a. Theme from 69
 - 7　Al Green — I'm Glad You're Mine
 - 8　Funkadelic — Nappy Dugout
 - 9　Aaron Neville — Hercules
-- 10　Menahan Street Band — Tired Of Fighting
-- 11　Booker T.Jones — Down In Memphis ( feat.Booker T)
-- 12　Brownout — Con El Cuete [ Second Sky and Thomas Blondet Remix ]
-- 13　The Ambassadors — Ain't Got the Love ( Of One Girl On My Mind)
-- 15　Roy Ayers,Rick Holmes — Remember to Remember
+- 10　Menahan Street Band — Tired of Fighting
+- 11　Booker T. Jones — Down in Memphis
+- 12　Brownout — Con El Cuete (Second Sky and Thomas Blondet Remix)
+- 13　The Ambassadors — Ain't Got the Love (of One Girl on My Mind)
+- 14　The Last Electro-Acoustic Space Jazz & Percussion Ensemble — Summer Suite
+- 15　Rick Holmes — Remember to Remember
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-3-5-e4dad1a0/#sources)
 
@@ -5652,18 +5655,18 @@ DJ Naoyamanの所蔵リストに残る「Healing Basics 2」。2004年の記録�
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Bobby Caldwell — Open Your Eyes
-- 2　George Duke — You And Me (Edited)
-- 3　The Gap Band — Yearning For Your Love
+- 2　George Duke — You and Me (Edited)
+- 3　The Gap Band — Yearning for Your Love
 - 4　Toto — Africa
 - 5　Tracy Chapman — Fast Car
 - 6　Lou Reed — Walk on the Wild Side
 - 7　The Cyrkle — The Visit (She Was Here)
-- 8　Gabor Szabo — San Franciscan Nights
+- 8　Gábor Szabó & The California Dreamers — San Franciscan Nights
 - 9　O'Donel Levy — We've Only Just Begun
 - 10　The Ramsey Lewis Trio — Wanderin' Rose
 - 11　Willi Williams & Jackie Mittoo — No One Can Stop Us
 - 12　The Chosen Few — You Are Everything
-- 13　The Lewis Sisters — Love On A Two Way Street
+- 13　The Lewis Sisters — Love on a Two Way Street
 - 14　Ken Boothe — Everything I Own
 - 15　Toots & The Maytals — Love Is Gonna Let Me Down
 - 16　Doreen Shaffer — We're All Alone
@@ -5689,23 +5692,23 @@ DJ Naoyamanの所蔵リストに残る「Healing Basics 2.5」。2005年の記�
 - 2　Harold Melvin & The Blue Notes — Wake Up Everybody
 - 3　The Trammps — Rubber Band
 - 4　The Blackbyrds — Love Is Love
-- 5　Minnie Riperton — Take A Little Trip
-- 6　Dynasty — Adventure In The Land Of Music
-- 7　The Spinners — Ain`t No Price On Happiness
-- 8　Z.Z. Hill — That Ain`t The Way You Make Love
-- 9　Stevie Wonder Feat. Q-Tip — Hey Love
+- 5　Minnie Riperton — Take a Little Trip
+- 6　Dynasty — Adventures in the Land of Music
+- 7　The Spinners — Ain't No Price on Happiness
+- 8　Z.Z. Hill — That Ain't the Way You Make Love
+- 9　Stevie Wonder — Hey Love
 - 10　Mel & Tim — Groovy Situation
-- 11　Motherlode — Softshell
-- 12　The Family Tree — Tin Tin
-- 13　Gilbert O'Sullivan — Alone Again
-- 14　Donal Leace — Today Won`t Come Again
+- 11　Motherlode — Soft Shell
+- 12　Tin Tin — Family Tree
+- 13　Gilbert O'Sullivan — Alone Again (Naturally)
+- 14　Donal Leace — Today Won't Come Again
 - 15　David T. Walker — Lay Lady Lay
-- 16　Gladys Knight & The Pips — The Way We Were
-- 17　The Intruders — Memories Are Here To Stay
-- 18　Bobby Womack — Trying To Prove My Love
-- 19　The Jackson 5 — All I Do Is Think For You
+- 16　Gladys Knight & The Pips — The Way We Were / Try to Remember
+- 17　The Intruders — Memories Are Here to Stay
+- 18　Bobby Womack — I'm Through Trying to Prove My Love to You
+- 19　The Jackson 5 — All I Do Is Think of You
 - 20　Jerry Butler — Just Because I Really Love You
-- 21　The Isley Brothers — Don`t Say Goodnight
+- 21　The Isley Brothers — Don't Say Goodnight (It's Time for Love), Pts. 1 & 2
 - 22　Marvin Gaye — God Is Love
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-2-5-aae11b59/#sources)
@@ -5882,28 +5885,28 @@ DJ Naoyamanの所蔵リストに残る「Healing Basics」。2004年の記録と
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　John Holt — I Will
-- 2　The Delfonics — La La Means I Love You
-- 3　The Delfonics — Ready Or Not
-- 4　Jackson 5 — Maybe Tomorrow
+- 2　The Delfonics — La-La Means I Love You
+- 3　The Delfonics — Ready or Not Here I Come (Can't Hide from Love)
+- 4　The Jackson 5 — Maybe Tomorrow
 - 5　George Jackson — Aretha, Sing One for Me
 - 6　Aretha Franklin — One Step Ahead
 - 7　Eddie Kendricks — Intimate Friends
-- 8　Soul Children — Move Over
-- 9　The Main Ingredient — Prove My Love to You
+- 8　The Soul Children — Move Over
+- 9　The Main Ingredient — Let Me Prove My Love to You
 - 10　Dionne Warwick — You're Gonna Need Me
-- 11　Al Green — Free At Last
+- 11　Al Green — Free at Last
 - 12　Willie Hutch — Love Theme
 - 13　Graham Nash — Chicago
-- 14　Max Romeo — I Chase The Devil
-- 15　Ann Peebles — I Can't Stand The Rain
-- 16　The Sylvers — I Wish I Could Talk To You
+- 14　Max Romeo & The Upsetters — Chase the Devil
+- 15　Ann Peebles — I Can't Stand the Rain
+- 16　The Sylvers — Wish That I Could Talk to You
 - 17　Don Blackman — Holding You, Loving You
 - 18　Bobby Caldwell — My Flame
-- 19　Heatwave — Mind Blowin' Decision
-- 20　Curtis Mayfield — Right On For The Darkness
-- 21　Tom Brock — I Love You More And More
+- 19　Heatwave — Mind Blowing Decisions
+- 20　Curtis Mayfield — Right on for the Darkness
+- 21　Tom Brock — I Love You More and More
 - 22　Curtis Mayfield — Tripping Out
-- 23　Marvin Gaye — What's Going On
+- 23　Marvin Gaye — What's Going On (Hip Hop Mix)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/healing-basics-46ed1093/#sources)
 

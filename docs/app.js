@@ -234,7 +234,7 @@
     }
     const tape = (hi?.artworkFormat === 'Cassette' || (m.formats?.includes('Cassette') && !m.formats.includes('CD'))) ? ' data-tape-jacket' : '';
     const front=window.KIYO_ARTWORK_FRONTS?.[m.id];
-    if(front){
+    if(front && !hi?.cdDesign){
       const [w,h]=front.sourceSize.map(Number);
       const [fw,fh]=front.frame||[1000,1000];
       return `<span class="front-on" data-art-key="${e(m.id)}" data-frame-width="${fw}" style="aspect-ratio:${fw}/${fh};--fit-width:${Math.min(100,100*fw/fh)}%"><img src="${e(appUrl(front.asset))}" alt="${alt}" width="${w}" height="${h}" style="width:${w}px;height:${h}px;transform:scale(var(--front-scale,0)) matrix3d(${e(front.transform)})" ${opts.priority?'fetchpriority="high"':opts.decorative?'decoding="async"':'loading="lazy" decoding="async"'}></span>`;
@@ -565,6 +565,7 @@
     if(hi.ownerSupplied) return `画像提供　${e(hi.sourceName)}　${zoom}`;
     if(hi.boxSources)return `3本組ボックス　外箱（参考復元）　${zoom}`;
     if(hi.pairedCovers)return `${e(hi.sourceName)}　${external(appUrl(enlarged),'原画像を開く（'+hi.width+'×'+hi.height+'）','artwork-zoom')}`;
+    if(hi.cdDesign) return `DJ Naoyaman Collection　アーカイブ版　${zoom}`;
     if(hi.referenceViews && hi.artworkFormat==='Cassette') return `カセット版の参考復元　${zoom}`;
     if(hi.referenceViews && hi.kind==='reconstruction' && hi.alt) return `AIによる参考復元　${zoom}`;
     if(hi.referenceViews) return `実物資料をもとにした参考復元　${zoom}${hi.previous?'　'+external(hi.previousSourceUrl,'旧掲載元','text-link')+'　'+imageLink(m,hi.previous,'旧画像'):''}`;

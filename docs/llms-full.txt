@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,018件、同じ表記をまとめると3,874項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,019件、同じ表記をまとめると3,875項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -820,14 +820,15 @@ Royal Collectiveの通販で『Mighty 90’s Beatlogy Vol.5 -R&B EDITION-』（R
 
 収録曲（曲名とアーティストの記録があるもの）
 
-- 2　Mary J. Blige — Reminisce
-- 3　Sounds Of Blackness — Everything Is Gonna Be Alright
-- 5　Joya — I Like (What You're Doing To Me)
-- 6　M.Jones — Where I Wanna Be Boy
-- 7　Trellini — I Wanna Be Yours
-- 8　Brownstone — If You Love Me (Characters Funk Remix - Extended Version)
-- 10　Roger — I Want to Be Your Man
-- 11　DeBarge — Stay with Me
+- 1　Mary J. Blige — Reminisce
+- 2　Sounds of Blackness — Everything Is Gonna Be Alright
+- 3　Sweet Sable — Love Thang feat. Guru
+- 4　Joya — I Like (What You’re Doing to Me)
+- 5　Miss Jones — Where I Wanna Be Boy
+- 6　Trellini — I Wanna Be Yours
+- 7　Brownstone — If You Love Me (Characters Funk Remix - Extended Version)
+- 9　Roger — I Want to Be Your Man
+- 10　DeBarge — Stay with Me
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/r-b-flava-mix-95-bonus-mix-bcaf53c8/#sources)
 

@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,062件、同じ表記をまとめると3,915項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,065件、同じ表記をまとめると3,918項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4808,6 +4808,7 @@ DJ KIYO & DJ MITSU THE BEATS ／ 2010.12.11 ／ CD
 - DJ MITSU THE BEATS9　Blue Mitchell — Melody to Thelma
 - DJ MITSU THE BEATS16　Yukihiro Fukutomi — Is It … feat. Lori Fine (breakthrough Remix)
 - DJ MITSU THE BEATS17　Up Hygh — Keep On feat. Phonte & Rapper Big Pooh
+- DJ MITSU THE BEATS18　J Dilla — It’s Like That feat. Hodge Podge & Lacks
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/dream-match-94dcf9e2/#sources)
 
@@ -6280,6 +6281,7 @@ DJ KIYO ／ 2003 ／ Cassette
 - A7　Gil Scott-Heron & Brian Jackson — Home Is Where the Hatred Is
 - B4　Machinedrum — Thanks Very Much (All Bitches & Wheels Proemix)
 - B6　Mr. Oizo — Bad Start
+- B10　3 Head — Warning
 - B11　Boards of Canada — Alpha and Omega
 - B12　Hrvatski — Epoxy
 - B13　Manitoba — Tits and Ass: The Great Canadian Weekend
@@ -7309,6 +7311,7 @@ DJ Naoyamanの聴き取りに残る「Freedom Dub」と「Undying Dub」。ワ�
 - 6　The Silvertones — Financial Crisis
 - 10　The Wackies Rhythm Force — Undying Dub
 - 13　Augustus Pablo — Unfinished Melody
+- 18　Impact All Stars — Soulful Dub
 - 19　Joe Gibbs & The Professionals — Financial Business
 - 23　Bob Marley & The Wailers — Time Will Tell
 - 24　Morgan Heritage — Reggae Bring Back Love

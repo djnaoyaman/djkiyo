@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,020件、同じ表記をまとめると3,876項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,023件、同じ表記をまとめると3,879項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -7159,15 +7159,16 @@ AimからPortishead、Radioheadへと続くB面。両面を8区間ずつに分�
 DJ KIYO ／ 発売時期未確認 ／ 形式未確認
 シリーズ　OTHER MIXES
 
-「Bucktown」の二人がすぐ次の「1, 2 Pass It」にも。D&D All Starsの顔ぶれと、2005年の『No School Rules』にも入ったNas「On the Real」を追います。
+Jay-Zのひと言が、二度目にはもう短くなっている。十四曲目の四十秒あたりから、最後のインストまで。
 
-[音楽評「「Bucktown」の二人、もう一曲あります」](https://djnaoyaman.github.io/djkiyo/mixes/once-upon-a-time-in-the-east-fbcbcf1e/#review)
+[音楽評「もう一度、そこをお願いします」](https://djnaoyaman.github.io/djkiyo/mixes/once-upon-a-time-in-the-east-fbcbcf1e/#review)
 
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Smif-N-Wessun — Bucktown
 - 2　D&D All Stars — 1, 2 Pass It
 - 3　Nas — On the Real
+- 4　KRS-One — Ah Yeah (Diamond D Remix)
 - 5　Lord Finesse — Yes You May (Remix) feat. Big L
 - 6　Kool G Rap & DJ Polo — Ill Street Blues
 - 7　Gang Starr — Ex-Girl to Next Girl
@@ -7177,8 +7178,10 @@ DJ KIYO ／ 発売時期未確認 ／ 形式未確認
 - 11　Q Ball & Curt Cazal — My Kinda Moves
 - 12　Lords of the Underground — Flow On (Pete Rock Remix)
 - 13　Blahzay Blahzay — Danger
+- 14　Jay-Z — I Can't Get Wid Dat
 - 15　Group Home — Tha Realness
 - 16　Scientifik — Jungles of Da East
+- 17　Big Red & Diamond D — How They Want It (Instrumental)
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/once-upon-a-time-in-the-east-fbcbcf1e/#sources)
 

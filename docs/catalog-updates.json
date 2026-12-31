@@ -15865,14 +15865,87 @@
         }
       ],
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/7ae15c9316ea62e7d4a1.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "aliases": [
         "HEAD GEAR"
       ],
       "catalogNumber": "RYTMC-030",
       "label": "ROYALTY PRODUCTION",
-      "synopsis": "黒い紙スリーヴに金の「HEADGEAR」。2016年11月29日発売のミックスCDです。J Dilla「Dillatronic 02」の前後を、所蔵表と「maniax キドアイラク」の曲目からたどります。",
-      "trackComparison": {
+      "synopsis": "黒い紙スリーヴに金の「HEADGEAR」。一分九秒の曲が倍に伸び、眠れない男の三時間が一分余りで過ぎていく。J Dillaの次の一曲を探していたら、なぜか十二曲目に戻ってきた。",
+      "editorNotes": [
+        {
+          "title": "シールに並んだ名前",
+          "text": "ジャケットの右上には品番RYTMC-030。Isaiah Rashad、Fly Anakin、Knxwledgeに始まり、最後はCapital STEEZ、Max Wonders、18senseと続きます。Royal Collectiveの商品ページにはアーティスト名がアルファベット順で載っています。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/5e3eac99c78a530fe4d67625"
+        },
+        {
+          "title": "照合前の所蔵リストに残る9曲",
+          "text": "DJ Naoyamanの所蔵リストで曲名が入っていたのは次の9曲です。ほかの21枠はトラック番号のみでした。03 Dyme-A-Duzin「Baggin A Bestfriend」、05 Afta-1「Candy Box (Interlude)」、06 Isaiah Rashad「Webbie Flow (U Like)」、14 GrandeMarshall「Never Change」、15 Ferow Picasso「August 12th in Manhattan 1988」、16 Afta-1「The Facts」、20 J Dilla「Dillatronic 02」、23 Busta Rhymes「Enjoy Da Ride ( Instrumental )」、30 Like「Leanin'」。",
+          "sourceUrl": null
+        },
+        {
+          "title": "二つの記録と今回の照合",
+          "text": "ブログの曲目メモと照合前の所蔵リストは、当時の表記を残しています。収録曲索引には、上のトラックリストで確認できた曲だけを載せています。未特定の曲の仮名義は、DJ KIYOによるエディットと断定するものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "review": {
+        "headline": "手短に、と二度言う男",
+        "text": "ごく手短にやります、と五曲目の男が言う。\n\nこういうことを言う人の話は、たいてい長い。\n\n案の定、ひとしきり針を行ったり来たりさせたあげく、一分近くたったところで、男はもう一度、ごく手短にやります、と言った。やっと話しだしたかと思ったら、金曜日に百万ドルあったらどうしよう、という話である。こりゃあ、土曜の朝までかかるぞ。\n\nところが、SKYの「Perfect Thought」を調べてみたら、原曲は一分九秒。律儀な人だった。長くしたのはKIYOである。で、僕の手元の曲目表には、これだけ喋った男の名前が影も形もない。Afta-1「Candy Box (Interlude)」と書いてある。ひどい話だ。\n\n十二曲目のAirøspaceは、西海岸はいま十一時半だ、と言い出す。「Insomnia」。眠れない。ひとしきりラップして、時計を見ると、もう夜中の二時三十六分。母親に電話をかけたくなる。よせばいいのに、と思うこちらの耳に、もう次の曲の、スリー、ツー、という声が入ってくる。\n\nこの人の三時間が、さっきの男の前置きとだいたい同じ長さで済んでしまった。\n\nさて、以前ここに、J Dillaの次に誰をかける？　と書いた。二十曲目「Dillatronic 02」の、笛みたいな音がひと節、二十一曲目にまではみ出している。その下からヨウ、ヨウ、と声がして、レコードをギュッとやったところで、ラップが飛び出す。Fly AnakinとKoncept Jack$onの「Dreamcast」だ。\n\n曲名がわかってうれしかったのはもちろんだけれど、もっと愉快だったのは、これを作ったDIBIA$Eという人の名前を、さっきもどこかに書き込んだ気がして、曲目表を上へ上へとたぐっていったときだ。\n\nいた。夜中の二時三十六分に。",
+        "related": [
+          "we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8"
+        ],
+        "sources": [
+          {
+            "url": "https://gr8sky.bandcamp.com/track/perfect-thought",
+            "label": "SKY ｜ 「Perfect Thought」"
+          },
+          {
+            "url": "https://airospace.bandcamp.com/track/insomnia-paige-the-fader-prod-dibia-e",
+            "label": "Airøspace ｜ 「Insomnia」の歌詞と制作"
+          },
+          {
+            "url": "https://naturesounds.bandcamp.com/album/dillatronic",
+            "label": "J Dilla ｜ 『Dillatronic』"
+          },
+          {
+            "url": "https://flyanakin.bandcamp.com/track/dreamcast-prod-dibia-e",
+            "label": "Fly Anakin ｜ 「Dreamcast」の客演と制作"
+          },
+          {
+            "url": "https://royalcollective.stores.jp/items/5e3eac99c78a530fe4d67625",
+            "label": "Royal Collective ｜ 『HEADGEAR』CD版"
+          }
+        ],
+        "updated": "2026-12-31",
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
+      },
+      "sources": [
+        {
+          "label": "epmd「maniax キドアイラク」｜ Headgear / DJ KIYO",
+          "url": "https://ameblo.jp/kmdepmd/entry-12227199312.html"
+        },
+        {
+          "label": "提供写真 ｜ HEADGEARの赤いシールと品番",
+          "url": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-collection-cc0ffae1423a.jpeg"
+        },
+        {
+          "label": "ディスクユニオン ｜ HEAD GEAR、CD版の発売日と品番",
+          "url": "https://diskunion.net/detail/1007248869"
+        },
+        {
+          "label": "提供写真 ｜ 絵柄が見える正面写真（300px）",
+          "url": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-sleeve-65c26320260d.jpeg"
+        },
+        {
+          "label": "提供写真 ｜ スリーヴの厚みがわかる斜めの写真（200px）",
+          "url": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-angle-04123c8e7fb6.jpeg"
+        }
+      ],
+      "searchTerms": [
+        "ディラ"
+      ],
+      "listenLog": {
         "source": "https://ameblo.jp/kmdepmd/entry-12227199312.html",
         "label": "epmd「maniax キドアイラク」",
         "rows": [
@@ -16027,74 +16100,359 @@
             "artist": "Like"
           }
         ],
-        "note": "両方の記録を同じ番号で並べました。ブログは30枠中27枠に曲名があり、1・13・18は空欄です。5・15・16・23などは名義や曲名に違いがあります。候補は公式曲順や収録曲索引に含めていません。"
+        "note": "ブログの記録は全30枠で、1・13・18番は空欄です。下のトラックリストには、当アーカイブで別途、音源を照合した結果を掲載しています。"
       },
-      "editorNotes": [
-        {
-          "title": "シールに並んだ名前",
-          "text": "ジャケットの右上には品番RYTMC-030。Isaiah Rashad、Fly Anakin、Knxwledgeに始まり、最後はCapital STEEZ、Max Wonders、18senseと続きます。Royal Collectiveの商品ページにはアーティスト名がアルファベット順で載っています。",
-          "sourceUrl": "https://royalcollective.stores.jp/items/5e3eac99c78a530fe4d67625"
-        },
-        {
-          "title": "同じ15番で、名義が違う",
-          "text": "「August 12th In Manhattan 1988」は所蔵表ではFerow Picasso、ブログではDJ Relly Rell。23番も「Enjoy Da Ride」のあとに、所蔵表は「Instrumental」、ブログは「Ruff Drafted」とあります。音源や版の特定は保留しています。",
-          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12227199312.html"
-        }
+      "artistRoster": [
+        "brandUn DeShay",
+        "Dyme-A-Duzin",
+        "GrandeMarshall",
+        "SKY",
+        "Isaiah Rashad",
+        "Dutchmassive",
+        "Azizi Gibson",
+        "Danny Watts",
+        "Airøspace",
+        "DJ RELLYRELL",
+        "AFTA-1",
+        "Capital STEEZ",
+        "Kirk Knight",
+        "J Dilla",
+        "Fly Anakin",
+        "DJ Stresh",
+        "Akili",
+        "Knxwledge",
+        "Max Wonders",
+        "Lucki Eck$",
+        "Like"
       ],
-      "review": {
-        "headline": "J Dillaの次に誰をかける？",
-        "text": "J Dillaを選ぶところまでは意見が合う。問題はその先だ。\n\n20番、J Dillaの「Dillatronic 02」。このあとの一曲が知りたくて所蔵表を見ると、21番も、22番も空振り。次に名前が出てくるのは23番のBusta Rhymesです。\n\nそこで「maniax キドアイラク」の曲目メモを開いてみる。20番はやっぱり「Dillatronic 02」。その次にFly AnakinとKoncept Jack$onの「Dreamcast」、22番にSiRの「Never Felt Anything That Good」とある。赤いシールにFly Anakinの名前があったのは、ここかもしれない。\n\n『We’re Yancy Children』のほうでは、Slum VillageやIlla Jが出てくるたびに、こちらからJ Dillaを探しに行く。『HEADGEAR』で僕がやりたいのは逆で、大好きなJ Dillaを目印にして、その先の二枚を教わりたいのだ。\n\nちなみに『Dillatronic』が出たのは2015年。『HEADGEAR』の前年です。2016年のヒップホップを集めた棚で、J Dillaの名前がちっとも古くない。",
-        "related": [
-          "we-re-yancey-children-dedicated-to-j-dilla-mix-vol-1-cf88d8c8"
-        ],
-        "sources": [
-          {
-            "label": "epmd「maniax キドアイラク」｜ Headgear / DJ KIYO",
-            "url": "https://ameblo.jp/kmdepmd/entry-12227199312.html"
-          },
-          {
-            "label": "提供写真 ｜ HEADGEARの赤いシールと品番",
-            "url": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-collection-cc0ffae1423a.jpeg"
-          },
-          {
-            "label": "Royal Collective ｜ Headgear、CD版",
-            "url": "https://royalcollective.stores.jp/items/5e3eac99c78a530fe4d67625"
-          },
-          {
-            "label": "Bugs ｜ J Dilla『Dillatronic』の曲順と発表年",
-            "url": "https://music.bugs.co.kr/album/20005379"
-          },
-          {
-            "url": "https://royalcollective.stores.jp/items/5e82f6202a9a4224879132b3",
-            "label": "Royal Collective『We’re Yancy Children』"
-          }
-        ],
-        "updated": "2026-12-17"
-      },
-      "sources": [
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵盤の全30トラックを収録順に掲載しました。曲名と名義は所蔵音源と原盤の資料を照らし合わせて確認しています。未特定の曲は「Unknown」に2桁の曲番を付け、名義を「Unknown Artist or Original Edit」としました。これらは収録曲索引から除いています。",
+      "listeningList": [
         {
-          "label": "epmd「maniax キドアイラク」｜ Headgear / DJ KIYO",
-          "url": "https://ameblo.jp/kmdepmd/entry-12227199312.html"
+          "number": 1,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown01",
+          "searchEligible": false,
+          "entryNote": "スクラッチと効果音で始まり、管楽器のフレーズが繰り返される。原盤は未確認。"
         },
         {
-          "label": "提供写真 ｜ HEADGEARの赤いシールと品番",
-          "url": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-collection-cc0ffae1423a.jpeg"
+          "number": 2,
+          "artist": "brandUn DeShay",
+          "title": "a goldUn Prayer///a goldUn Morning (金朝。)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.youtube.com/watch?v=X-Ue4rdbQgo",
+            "https://lyricsweb.com/song/brandun-deshay/brandun-deshay-a-goldun-prayer-a-goldun-morning"
+          ],
+          "entryNote": "『goldUn Child』1曲目。前半のラップと日本語の語りを確認。"
         },
         {
-          "label": "ディスクユニオン ｜ HEAD GEAR、CD版の発売日と品番",
-          "url": "https://diskunion.net/detail/1007248869"
+          "number": 3,
+          "artist": "Dyme-A-Duzin",
+          "title": "Baggin A Best Friend",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.in/tracks/B0C3V6J516",
+            "https://mixtapemonkey.com/1153/dyme-a-duzin-a-portrait-of-donnovan"
+          ],
+          "entryNote": "『A Portrait of Donnovan』8曲目。冒頭の名乗りとヴァースで確認。"
         },
         {
-          "label": "提供写真 ｜ 絵柄が見える正面写真（300px）",
-          "url": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-sleeve-65c26320260d.jpeg"
+          "number": 4,
+          "artist": "GrandeMarshall",
+          "title": "Terre's Theme",
+          "searchEligible": true,
+          "creditSources": [
+            "https://thesource.com/2015/12/02/exclusive-grandemarshall-speaks-on-my-brothers-keeper-learning-from-his-elders/",
+            "https://groove.pl/grande-marshall/terres-theme/piosenka/"
+          ],
+          "entryNote": "本人が『The Source』の取材で言及。State Roadのくだりを含め歌詞が一致。"
         },
         {
-          "label": "提供写真 ｜ スリーヴの厚みがわかる斜めの写真（200px）",
-          "url": "https://djnaoyaman.github.io/djkiyo/assets/artwork-hires/headgear-angle-04123c8e7fb6.jpeg"
+          "number": 5,
+          "artist": "SKY",
+          "title": "Perfect Thought",
+          "searchEligible": true,
+          "creditSources": [
+            "https://gr8sky.bandcamp.com/track/perfect-thought"
+          ],
+          "entryNote": "『TranQuil』4曲目。手元の曲目はAfta-1「Candy Box (Interlude)」。同じ語りをスクラッチで何度も繰り返したあと、ラップが続くため、SKYの名義を採った。"
+        },
+        {
+          "number": 6,
+          "artist": "Isaiah Rashad",
+          "title": "Webbie Flow (U Like)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/807204236",
+            "https://www.lyricdown.com/lrc/isaiah-rashad-webbie-flow-u-like-2658262"
+          ],
+          "entryNote": "『Cilvia Demo』収録。後半のヴァースが歌詞と一致。"
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false,
+          "creditSources": [
+            "https://ameblo.jp/kmdepmd/entry-12227199312.html",
+            "https://mothermoonmusic.com/?pid=110566050",
+            "https://18sense.bandcamp.com/"
+          ],
+          "entryNote": "候補は18sense.「RepeatedOften. (feat. Dialect)」。発売時の資料に18sense.の名前がある。ラップと原盤を照合できず、曲名は保留。"
+        },
+        {
+          "number": 8,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown08",
+          "searchEligible": false,
+          "creditSources": [
+            "https://ameblo.jp/kmdepmd/entry-12227199312.html",
+            "https://thehitandrun.bandcamp.com/track/samurai"
+          ],
+          "entryNote": "候補はSeven Davis Jr.「Samurai」。『ROAD KILL Vol. 1』に収録されているが、同じ音源かどうかは未確認。"
+        },
+        {
+          "number": 9,
+          "artist": "Dutchmassive",
+          "title": "The Love",
+          "searchEligible": true,
+          "creditSources": [
+            "https://chongwizard.bandcamp.com/track/16-dutchmassive-the-love-prod-by-remot",
+            "https://dutchmassive.bandcamp.com/music"
+          ],
+          "entryNote": "『Eclectic Relaxation (A Tribute To A Tribe Called Quest)』16曲目。Remot制作。"
+        },
+        {
+          "number": 10,
+          "artist": "Azizi Gibson",
+          "title": "Phc La La",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.youtube.com/watch?v=NJa1iZP8PaA",
+            "https://audiomack.com/azizigibson/album/ghost-in-the-shell"
+          ],
+          "entryNote": "『Ghost in the Shell』収録。公式音源に掲載された歌詞とヴァースが一致。"
+        },
+        {
+          "number": 11,
+          "artist": "Danny Watts",
+          "title": "Messenger",
+          "searchEligible": true,
+          "creditSources": [
+            "https://cosmic-compositions.bandcamp.com/track/messenger-produced-by-tony-douglas"
+          ],
+          "entryNote": "『Messenger Series Vol.1』4曲目。Tony Douglas制作。"
+        },
+        {
+          "number": 12,
+          "artist": "Airøspace",
+          "title": "Insomnia [paige the fader]",
+          "searchEligible": true,
+          "creditSources": [
+            "https://airospace.bandcamp.com/track/insomnia-paige-the-fader-prod-dibia-e"
+          ],
+          "entryNote": "『戦場ヶ原 ひたぎ [vol. III]』4曲目。本人掲載のヴァースとサビが一致。"
+        },
+        {
+          "number": 13,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown13",
+          "searchEligible": false,
+          "entryNote": "十二曲目の終わりからすでに聴こえるカウントの声が、何度も戻ってくる。原盤は未確認。"
+        },
+        {
+          "number": 14,
+          "artist": "GrandeMarshall",
+          "title": "Never Change",
+          "searchEligible": true,
+          "creditSources": [
+            "https://foolsgoldrecs.bandcamp.com/track/never-change"
+          ],
+          "entryNote": "『My Brother’s Keeper』収録。終わり際に曲名を繰り返す。"
+        },
+        {
+          "number": 15,
+          "artist": "DJ RELLYRELL",
+          "title": "August 12th In Manhattan 1988",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.djrellyrell.com/products/dj-rellyrell-27-club-instrumental-album?variant=50346607247645",
+            "https://www.wenod.com/?pid=109612270",
+            "https://ameblo.jp/kmdepmd/entry-12227199312.html"
+          ],
+          "entryNote": "DJ RELLYRELL『27 CLUB』の10曲目。発売時の資料と本人の曲目を照合し、本人の名義を採った。"
+        },
+        {
+          "number": 16,
+          "artist": "AFTA-1",
+          "title": "Flyerthanshe",
+          "searchEligible": true,
+          "creditSources": [
+            "https://nutriot.com/archive/news/afta-1-undefined/",
+            "https://api.hooktheory.com/theorytab/view/afta-1/flyerthanshe"
+          ],
+          "entryNote": "『U N D E F I N E D』5曲目。音の高さとテンポが合い、当時の曲目の記録とも一致するため、この曲を採った。編集の詳細は未確認。"
+        },
+        {
+          "number": 17,
+          "artist": "Capital STEEZ",
+          "title": "47 Elements",
+          "searchEligible": true,
+          "creditSources": [
+            "https://songsear.ch/song/Capital-STEEZ/47-Elements/2141107",
+            "https://www.youtube.com/watch?v=weFYUJ1kZlE"
+          ],
+          "entryNote": "『AmeriKKKan Korruption』収録曲。後半のラップが歌詞と一致。"
+        },
+        {
+          "number": 18,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown18",
+          "searchEligible": false,
+          "entryNote": "約89 BPMのホーンを含むインスト。音源から原盤を特定できず。"
+        },
+        {
+          "number": 19,
+          "artist": "Kirk Knight",
+          "title": "3030",
+          "searchEligible": true,
+          "creditSources": [
+            "https://kirkknight.bandcamp.com/album/dust-2013",
+            "https://www.wenod.com/?pid=109612270",
+            "https://ameblo.jp/kmdepmd/entry-12227199312.html"
+          ],
+          "entryNote": "『DUST [2013]』7曲目。ピアノと台詞の入るインスト。掲載資料と原盤の表記が一致。"
+        },
+        {
+          "number": 20,
+          "artist": "J Dilla",
+          "title": "Dillatronic 02",
+          "searchEligible": true,
+          "creditSources": [
+            "https://naturesounds.bandcamp.com/album/dillatronic",
+            "https://ameblo.jp/kmdepmd/entry-12227199312.html"
+          ],
+          "entryNote": "『Dillatronic』2曲目。原盤の曲番号、尺、既存資料を照合。"
+        },
+        {
+          "number": 21,
+          "artist": "Fly Anakin",
+          "title": "Dreamcast (feat. Koncept Jack$on)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://flyanakin.bandcamp.com/track/dreamcast-prod-dibia-e",
+            "https://flyanakin.bandcamp.com/album/velvet-type-joints"
+          ],
+          "entryNote": "『Velvet Type Joints』4曲目。DIBIA$E制作。本人ページの客演表記と実音の2人のラップを確認。"
+        },
+        {
+          "number": 22,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown22",
+          "searchEligible": false,
+          "creditSources": [
+            "https://ameblo.jp/kmdepmd/entry-12227199312.html",
+            "https://music.amazon.co.uk/albums/B076XVYZMS",
+            "https://lyricsweb.com/song/sir/sir-never-felt-anything-that-good"
+          ],
+          "entryNote": "候補はSiR「Never Felt Anything That Good」。ギターと短い掛け声を繰り返す箇所で、歌が入る前に次の曲へ移る。原盤との一致は未確認。"
+        },
+        {
+          "number": 23,
+          "artist": "DJ Stresh",
+          "title": "Enjoy Da Ride (Ruff Drafted)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://beatxchangers.bandcamp.com/track/dj-stresh-enjoy-da-ride-ruff-drafted",
+            "https://www.wenod.com/?pid=109612270",
+            "https://ameblo.jp/kmdepmd/entry-12227199312.html"
+          ],
+          "entryNote": "『X Years Tribute (D. inspires Dope)』13曲目。Busta Rhymesの原曲と区別し、編集音と発売時の名義一覧からDJ Stresh版を採用。"
+        },
+        {
+          "number": 24,
+          "artist": "Akili",
+          "title": "Rap vs. Hip Hop",
+          "searchEligible": true,
+          "creditSources": [
+            "https://akili.bandcamp.com/track/rap-vs-hip-hop",
+            "https://akili.bandcamp.com/album/22-years",
+            "https://www.wenod.com/?pid=109612270"
+          ],
+          "entryNote": "『22 Years』17曲目。発売資料の名義と本人の曲目を照合。"
+        },
+        {
+          "number": 25,
+          "artist": "Knxwledge",
+          "title": "bownus.rownmywai[WTT]176.sewhood_[FU]",
+          "searchEligible": true,
+          "creditSources": [
+            "https://knxwledge.bandcamp.com/track/8-bownus-rownmywai-wtt-176-sewhood-fu",
+            "https://knxwledge.bandcamp.com/album/hx-88"
+          ],
+          "entryNote": "『HX.8.8』8曲目。Project PatとTeedra Mosesの歌声が重なる編集。曲番を除き本人の表記を採用。"
+        },
+        {
+          "number": 26,
+          "artist": "Isaiah Rashad",
+          "title": "Bday (feat. Deacon Blues & Kari Faux)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://pitchfork.com/news/67824-isaiah-rashad-shares-new-song-park-listen/",
+            "https://tone.tr/en/song/bday-feat-deacon-blues-kari-faux"
+          ],
+          "entryNote": "『The Sun’s Tirade』7曲目。前半と終盤の歌詞、客演2名を照合。"
+        },
+        {
+          "number": 27,
+          "artist": "Max Wonders",
+          "title": "Fantasy (feat. Marco McKinnis)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/1153510273",
+            "https://music.amazon.in/albums/B01M0JHXUW",
+            "https://lyricsweb.com/song/max-wonders/max-wonders-fantasy"
+          ],
+          "entryNote": "『Hues to Blame』3曲目。サビと2番の歌詞を照合し、客演名を補完。"
+        },
+        {
+          "number": 28,
+          "artist": "Lucki Eck$",
+          "title": "Stevie Wonder (feat. Chance the Rapper)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://livemixtapes.com/mixtape/lucki-ecks-x",
+            "https://www.lyricdown.com/lrc/lucki-stevie-wonder-feat-chance-the-rapper-9085274"
+          ],
+          "entryNote": "『X』発表時の名義を採用。2人のラップを歌詞と照合。"
+        },
+        {
+          "number": 29,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown29",
+          "searchEligible": false,
+          "creditSources": [
+            "https://ameblo.jp/kmdepmd/entry-12227199312.html",
+            "https://www.wenod.com/?pid=111109014",
+            "https://music.amazon.com/en-ar/albums/B01IPISLT0"
+          ],
+          "entryNote": "候補はMike SB & Golddigga「Alive?」。ラップにフロリダとカリフォルニアが出てくるが、曲名の裏付けは取れていない。"
+        },
+        {
+          "number": 30,
+          "artist": "Like",
+          "title": "Leanin'",
+          "searchEligible": true,
+          "creditSources": [
+            "https://jakartarecords-label.bandcamp.com/track/leanin",
+            "https://jakartarecords-label.bandcamp.com/album/songs-made-while-high",
+            "https://lyrhub.com/en/track/Like-4/Leanin"
+          ],
+          "entryNote": "『Songs Made While High』収録。レーベルの表記と中盤のラップを照合。"
         }
-      ],
-      "searchTerms": [
-        "ディラ"
       ]
     },
     "mighty-90-s-beatlogy-vol-3-adc19845": {

@@ -29306,7 +29306,7 @@
     "output-studio-09112009-08536b6d": {
       "review": {
         "headline": "曲名を探して、スタジオに戻る",
-        "text": "三十一曲も入っていて、所蔵リストにいちばん几帳面に書き込んであったのが、日付である。\n\n『OUTPUT STUDIO 09112009』。末尾は二〇〇九年九月十一日と読んできた。ディスクユニオンで同じ題名のCD-Rを探すと、発売日の欄に二〇一〇年八月十九日とある。こちらの日付に合わせて親切に直そうものなら、題名まで新しくなってしまう。\n\nこういうとき、昔の自分が役に立つこともある。二〇一三年に書いたミックスCDのリストを開くと、この題名のうしろに、OILWORKSから出た『They Comeout From Their Space』と同じ内容だと書いてある。そこまで書くなら、せめて一曲ぐらい名前も書いといてくれればよかったのに。\n\nTROOP RECORDSに残っているのは、そちらのほうの発売案内。DADAISMというイベントの会場で売っていた盤が、OILWORKSの要望で、枚数を限って店頭に並んだという。未発表の音源が大半だったそうだ。\n\n収録者の欄を読んでいく。Knxwledge、Mndsgn、Elaquent。気の早い僕などはもう、上から順に番号を振りたくなる。ところがBasikが二度出てくる。何曲ずつ入っているのかも書いてない。鉛筆の出番は、まだ先だ。\n\nその下に、ミックスをした人と、絵を描いた人の名前。さらに一行、どこでミックスしたかが書いてあった。\n\nOUTPUT STUDIO。\n\n曲名を探しに出かけて、わざわざ題名の先頭まで帰ってきてしまった。",
+        "text": "三十一曲も入っていて、所蔵リストにいちばん几帳面に書き込んであったのが、日付である。\n\n『OUTPUT STUDIO 09112009』。末尾は二〇〇九年九月十一日と読んできた。ディスクユニオンで同じ題名のCD-Rを探すと、発売日の欄に二〇一〇年八月十九日とある。こちらの日付に合わせて親切に直そうものなら、題名まで新しくなってしまう。\n\nこういうとき、昔の自分が役に立つこともある。二〇一三年に書いたミックスCDのリストを開くと、この題名のうしろに、OILWORKSから出た『They Comeout From Their Space』と同じ内容だと書いてある。そこまで書くなら、せめて一曲ぐらい名前も書いといてくれればよかったのに。\n\nTROOP RECORDSに残っているのは、そちらのほうの発売案内。DADAISMというイベントの会場で売っていた盤が、OILWORKSの要望で、枚数を限って店頭に並んだという。未発表の音源が大半だったそうだ。\n\n収録者の欄を読んでいく。Knxwledge、Mndsgn、Elaquent。気の早い僕などはもう、上から順に番号を振りたくなる。ところがBasikが二度出てくる。何曲ずつ入っているのかも書いてない。そこでいったん、鉛筆を置いた。\n\n十七曲目で、ようやく「Flogram」という曲名が出てきた。名義はCut2Kill。そんな名前、どこにもない。と思ったら、この二人組の片方がDZAで、本人のところへ行くと「Flogram」がちゃんとある。\n\nDZAの横に、ちいさく17と書き込んだ。\n\nその下に、ミックスをした人と、絵を描いた人の名前。さらに一行、どこでミックスしたかが書いてあった。\n\nOUTPUT STUDIO。\n\n曲名を探しに出かけて、わざわざ題名の先頭まで帰ってきてしまった。",
         "related": [
           "they-comeout-from-their-space-8d340cff",
           "output-studio-03122008-7e0f15bb",
@@ -29324,6 +29324,14 @@
           {
             "url": "https://diskunion.net/detail/1001257619",
             "label": "ディスクユニオン ｜ CD-R版の資料"
+          },
+          {
+            "url": "https://dizza.bandcamp.com/track/flogram",
+            "label": "DZA ｜ Flogram"
+          },
+          {
+            "url": "https://www.themoscowtimes.com/2010/02/19/sketching-the-sounds-of-the-city-in-bass-and-beat-a400128",
+            "label": "The Moscow Times ｜ Cut2Killの二人"
           }
         ],
         "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。",
@@ -29334,7 +29342,9 @@
       "formats": [
         "CD-R"
       ],
-      "artistRoster": [],
+      "artistRoster": [
+        "DZA"
+      ],
       "recordingChecked": true,
       "trackBasis": "TRACKLIST",
       "listingHeading": "所蔵音源の曲順",
@@ -29455,9 +29465,15 @@
         },
         {
           "number": 17,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown17",
-          "searchEligible": false
+          "artist": "DZA",
+          "title": "Flogram",
+          "searchEligible": true,
+          "creditSources": [
+            "https://dizza.bandcamp.com/track/flogram",
+            "https://www.trooprecords.net/?pid=23450835",
+            "https://www.themoscowtimes.com/2010/02/19/sketching-the-sounds-of-the-city-in-bass-and-beat-a400128"
+          ],
+          "entryNote": "別々の箇所でCut2Kill「Flogram」と一致。Cut2Killのメンバーで、ミックスの参加者にも名を連ねるDZAの公式リリースに合わせた。収録テイクの異同は未確認。"
         },
         {
           "number": 18,
@@ -29655,7 +29671,9 @@
         "2013"
       ],
       "artistRoster": [
-        "Luisterwaar"
+        "Luisterwaar",
+        "Illuzual",
+        "Karriem Riggins"
       ],
       "label": "OILWORKS REC.",
       "recordingChecked": true,
@@ -29746,10 +29764,14 @@
         },
         {
           "number": 11,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown11",
-          "searchEligible": false,
-          "entryNote": "音源認識ではIlluzual「QVE」が候補に出たものの、検出区間が前後の曲にまたがるため保留。"
+          "artist": "Illuzual",
+          "title": "QVE",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.last.fm/music/Sinoptic%2BMusic",
+            "https://www.thewordisbond.com/freeness-illuzual-cassette-tape-uk/"
+          ],
+          "entryNote": "曲の前半と後半をそれぞれ照合して同じ曲名を確認。Sinoptic Musicの曲目では「Illuzual - qve」と表記。収録盤の版は未確認。"
         },
         {
           "number": 12,
@@ -29783,10 +29805,13 @@
         },
         {
           "number": 17,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown17",
-          "searchEligible": false,
-          "entryNote": "音源認識の候補はKarriem Riggins「Double Trouble」。短い区間の一致にとどまり、原盤は未確認。"
+          "artist": "Karriem Riggins",
+          "title": "Double Trouble",
+          "searchEligible": true,
+          "creditSources": [
+            "https://karriem-riggins.bandcamp.com/album/alone"
+          ],
+          "entryNote": "テンポを補正して別々の箇所を照合。Karriem Riggins『Alone』の15曲目。"
         },
         {
           "number": 18,

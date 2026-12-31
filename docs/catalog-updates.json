@@ -3780,8 +3780,8 @@
         "source": "https://royalcollective.stores.jp/items/617245889dbfee163eae51f0"
       },
       "review": {
-        "headline": "テープをひっくり返すと、またDe La Soul",
-        "text": "裏返すときにほんの少し、部屋の音がする。で、またDe La Soul。\n\nDe La Soulの『Stakes Is High』から二曲選んで、一曲をA面、もう一曲をB面に振り分ける。どれくらい離れると思います？\n\n1996年、DJ CELORYと一本ずつ受け持った二本組。KIYOのほうはA面の後ろから二曲目が、J Dillaの手がけた「Stakes Is High」だ。Lord Finesseの「Gameplan」で片面おしまい。テープを返してBahamadiaの「Paper Thin」。その次がもう、Commonを迎えたDe La Soulの「The Bizness」だった。\n\n間に二曲。と、テープをひっくり返す時間が少々。\n\n同じ年に出たアルバムのほうを、De La Soulの公式配信で確かめてみると「The Bizness」が三曲目で「Stakes Is High」は十七曲目。順番は逆だし、間には十三曲もある。アルバムの頭と尻から一曲ずつ持ってきて、テープの折り返しに両方使ってしまう。いっぺんこっちの順で覚えたら、アルバムの「The Bizness」の前でBahamadiaが恋しくなりそうだ。\n\nずっとあとの『BACK ON THE TRAIL 1993–1995』では、Nasの『Illmatic』で隣り合う「N.Y. State of Mind」と「Life’s a Bitch」を、イントロ明けと大トリまで引き離している。こっちは間に三十曲。",
+        "headline": "裏返すのに二曲かかる",
+        "text": "『Stakes Is High』を聴くとき、僕は時々、Bahamadiaが出てこないのを不思議に思う。入っているわけがない。De La Soulのアルバムだ。\n\n犯人はこのテープである。A面、LL Cool Jの「Summer Luv」のあとに、DJ Spinnaがいじった「Stakes Is High」。B面の二曲目には、同じアルバムから「The Bizness」が入っている。\n\n間に挟まっているのが、Lord Finesseの「Gameplan」と、テープを裏返して一発目の「Paper Thin」。ずいぶん太い声でしゃべる人のあとに、わざわざ耳を近づけたくなるような声の人を持ってきた。しかも二人の間には、カセットを取り出すこっちの都合で、何秒でも間があく。\n\n今回、曲ごとに頭出しができるようになった。試しにDe La Soulの二曲だけ続けてみた。やっぱり、二人ともいてくれたほうがいい。",
         "related": [
           "back-on-the-trail-1993-1995-fe179651",
           "royalty-30th-anniv"
@@ -3800,15 +3800,162 @@
             "label": "Apple Music ｜ Nas『Illmatic』"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2027-01-01",
+        "method": "所蔵音源を聴き直し、曲のつながりと収録順を確認しました。"
       },
       "synopsis": "Royal Collectiveがカセットから配信したDJ KIYO担当分。A面8曲、B面6曲。2本組のもう一方はDJ CELORYが担当。",
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "searchTerms": [
         "HIGHER LEVEL VOL.1",
         "デ・ラ・ソウル"
       ],
-      "title": "HIGHER LEVEL Vol.1"
+      "title": "HIGHER LEVEL Vol.1",
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "DJ KIYO",
+          "title": "Intro",
+          "searchEligible": false,
+          "entryNote": "A 00:00 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "Aboriginals",
+          "title": "Keep It Hot",
+          "searchEligible": true,
+          "entryNote": "A 03:46 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "Organized Konfusion",
+          "title": "Decisions",
+          "searchEligible": true,
+          "entryNote": "A 07:18 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Busta Rhymes",
+          "title": "It's a Party",
+          "searchEligible": true,
+          "entryNote": "A 10:44 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "Sadat X",
+          "title": "Sauce for Birdheads",
+          "searchEligible": true,
+          "entryNote": "A 14:49 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "LL Cool J",
+          "title": "Summer Luv",
+          "searchEligible": true,
+          "entryNote": "A 18:52 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "De La Soul",
+          "title": "Stakes Is High (DJ Spinna Remix)",
+          "searchEligible": true,
+          "entryNote": "A 23:30 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "Lord Finesse",
+          "title": "Gameplan",
+          "searchEligible": true,
+          "entryNote": "A 27:54 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 9,
+          "displayNumber": 1,
+          "artist": "Bahamadia",
+          "title": "Paper Thin",
+          "searchEligible": true,
+          "entryNote": "B 00:00 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 10,
+          "displayNumber": 2,
+          "artist": "De La Soul",
+          "title": "The Bizness",
+          "searchEligible": true,
+          "entryNote": "B 03:21 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 11,
+          "displayNumber": 3,
+          "artist": "2 Face",
+          "title": "Hey Hey Hey",
+          "searchEligible": true,
+          "entryNote": "B 09:53 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 12,
+          "displayNumber": 4,
+          "artist": "A Tribe Called Quest",
+          "title": "1nce Again",
+          "searchEligible": true,
+          "entryNote": "B 14:59 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 13,
+          "displayNumber": 5,
+          "artist": "O.C. & Buckwild",
+          "title": "What I Represent",
+          "searchEligible": true,
+          "entryNote": "B 20:00 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 14,
+          "displayNumber": 6,
+          "artist": "Jay-Z",
+          "title": "Dead Presidents II",
+          "searchEligible": true,
+          "entryNote": "B 22:43 頃から。",
+          "side": "B"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "公式配信版。時刻は各録音の冒頭からの目安です。",
+      "artistRoster": [
+        "Aboriginals",
+        "Organized Konfusion",
+        "Busta Rhymes",
+        "Sadat X",
+        "LL Cool J",
+        "De La Soul",
+        "Lord Finesse",
+        "Bahamadia",
+        "2 Face",
+        "A Tribe Called Quest",
+        "O.C. & Buckwild",
+        "Jay-Z"
+      ]
     },
     "once-upon-a-time-in-the-east-fbcbcf1e": {
       "corrections": [
@@ -3945,8 +4092,8 @@
     },
     "slow-mood-96-bonus-mix-32066566": {
       "review": {
-        "headline": "Keith Sweatの次は、Mint Condition？",
-        "text": "次はあの曲、と勝手に口が歌う。テープのほうにも言い分がある。\n\nダウンロードのおまけに、元のカセットの傷み具合まで書いてある。こういう断り書きには弱いのだ。\n\n『Healing Basics 6』の通販特典に付いた、1996年のスロー集、45分。Royal Collectiveによると、途中でテープの劣化のために大きく音が乱れるそうだ。収録アーティストは10組で、最後のほうがJohnny Gill、Keith Sweat、Mint Condition。あれ、これ、翌年の『R&B Joint Day & Night』の夜の部とまったく同じ並びじゃないですか。\n\nと、喜んだところで小さな「A〜Z」の文字に気がつきました。並んでいるのはアルファベット順。早とちりです。\n\nそれでも、Keith SweatとMint Conditionの二組は覚えておいてください。夜の部ではKeith Sweatの「Make It Last Forever」からMint Conditionへ。そこから15年経った『Melting Body Music』の第1弾、頭の二曲がMint Conditionの「Never Hurt Again」にKeith Sweatの「Put Your Lovin’ Through the Test」。順番が逆なのだ。\n\nさて、96年のKeith Sweatの次。epmdさんの「maniax キドアイラク」を見ると、7番に「Twisted」、8番にはChantay Savageの「I Will Survive」。Mint Conditionだと早合点していたところへ、まさかのGloria Gaynorのカヴァーです。",
+        "headline": "電話の向こうのボビー・ブラウン",
+        "text": "九曲目の頭で電話がかかってくる。さっきまでChantay Savageがあれだけの声を張り上げていたところへ、男がごく普通の声で、これからそっちへ行こうかと思って、と切り出す。\n\nBobby Brownの「All Day All Night」。電話のやりとりを聴いているうちに、つい相手の女の人の返事を待ってしまう。歌の途中では少々の雑音は気にならないくせに、こういうところでテープのサーッという音が、急に気になりだす。われながら、なかなかの野次馬です。\n\n『Healing Basics 6』の通販のおまけについてきた、九六年のスロー集。Keith Sweatの「Twisted」、Chantay Savageの「I Will Survive」、この電話。三曲ぶんの恋愛相談に乗ったような気分のところへ、最後にJohnny Gillが出てきて「My, My, My」。\n\nご本人には悪いが、僕にはもう、相槌にしか聞こえない。",
         "sources": [
           {
             "url": "https://royalcollective.stores.jp/items/6741ba969b0fd513875d6473",
@@ -3970,66 +4117,10 @@
           "melting-body-music-vol-1-336fe7c3",
           "healing-basics-6-7add04b4"
         ],
-        "updated": "2026-12-17"
+        "updated": "2027-01-01",
+        "method": "所蔵音源を聴き直し、曲のつながりと収録順を確認しました。"
       },
-      "updated": "2026-12-17",
-      "listenLog": {
-        "label": "epmd「maniax キドアイラク」｜ Slow Mood '96 (Bonus Mix) / DJ KIYO",
-        "source": "https://ameblo.jp/kmdepmd/entry-12879594099.html",
-        "note": "1996年のスローミックスを収めた特典音源。公式のアルファベット順の名義一覧とは別に、聴き取り順を掲載しています。",
-        "rows": [
-          {
-            "number": 1,
-            "title": "Damn Thing Called Love",
-            "artist": "After 7"
-          },
-          {
-            "number": 2,
-            "title": "All The Things (Your Man Won't Do)",
-            "artist": "Joe"
-          },
-          {
-            "number": 3,
-            "title": "Never Keeping Secrets",
-            "artist": "Babyface"
-          },
-          {
-            "number": 4,
-            "title": "Breakin' My Heart (Pretty Brown Eyes)",
-            "artist": "Mint Condition"
-          },
-          {
-            "number": 5,
-            "title": "Share My World",
-            "artist": "Dru Hill"
-          },
-          {
-            "number": 6,
-            "title": "Before I Let You Go",
-            "artist": "Blackstreet"
-          },
-          {
-            "number": 7,
-            "title": "Twisted",
-            "artist": "Keith Sweat"
-          },
-          {
-            "number": 8,
-            "title": "I Will Survive",
-            "artist": "Chantay Savage"
-          },
-          {
-            "number": 9,
-            "title": "All Day All Night",
-            "artist": "Bobby Brown"
-          },
-          {
-            "number": 10,
-            "title": "My, My, My",
-            "artist": "Johnny Gill"
-          }
-        ]
-      },
+      "updated": "2027-01-01",
       "sources": [
         {
           "label": "epmd「maniax キドアイラク」｜ Slow Mood '96 (Bonus Mix) / DJ KIYO",
@@ -4037,15 +4128,10 @@
         }
       ],
       "synopsis": "『Healing Basics 6』の通販特典になった1996年のスローミックス。公式のアーティスト一覧とepmdさんの10曲の聴き取りを照合しました。",
-      "sourceMemo": {
-        "label": "epmd「maniax キドアイラク」｜ Slow Mood '96 (Bonus Mix) / DJ KIYO",
-        "text": "テープとダウンロード用のカードが並ぶ写真で「TDK CV-II 90」の表記を確認できます。カードの日付はダウンロードの有効期限です。",
-        "source": "https://ameblo.jp/kmdepmd/entry-12879594099.html"
-      },
       "editorNotes": [
         {
           "title": "曲目の読み方",
-          "text": "元はカセットに録音されたミックス。通販特典の音源に収録された曲の候補を、公式の参加者一覧とは別に掲載しています。",
+          "text": "所蔵音源の10曲をepmdさんの聴き取りと照合しました。",
           "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12879594099.html"
         }
       ],
@@ -4069,6 +4155,104 @@
       ],
       "connections": [
         "healing-basics-6-7add04b4"
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "After 7",
+          "title": "Damn Thing Called Love",
+          "searchEligible": true,
+          "entryNote": "00:00 頃から。"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "Joe",
+          "title": "All the Things (Your Man Won't Do)",
+          "searchEligible": true,
+          "entryNote": "04:38 頃から。"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "Babyface",
+          "title": "Never Keeping Secrets",
+          "searchEligible": true,
+          "entryNote": "09:26 頃から。"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Mint Condition",
+          "title": "Breakin' My Heart (Pretty Brown Eyes)",
+          "searchEligible": true,
+          "entryNote": "14:17 頃から。"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "Dru Hill",
+          "title": "Share My World",
+          "searchEligible": true,
+          "entryNote": "19:23 頃から。"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "Blackstreet",
+          "title": "Before I Let You Go",
+          "searchEligible": true,
+          "entryNote": "23:48 頃から。"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Keith Sweat",
+          "title": "Twisted",
+          "searchEligible": true,
+          "entryNote": "28:40 頃から。"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "Chantay Savage",
+          "title": "I Will Survive",
+          "searchEligible": true,
+          "entryNote": "33:36 頃から。"
+        },
+        {
+          "number": 9,
+          "displayNumber": 9,
+          "artist": "Bobby Brown",
+          "title": "All Day All Night",
+          "searchEligible": true,
+          "entryNote": "37:00 頃から。"
+        },
+        {
+          "number": 10,
+          "displayNumber": 10,
+          "artist": "Johnny Gill",
+          "title": "My, My, My",
+          "searchEligible": true,
+          "entryNote": "41:23 頃から。"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "時刻は各録音の冒頭からの目安です。",
+      "artistRoster": [
+        "After 7",
+        "Joe",
+        "Babyface",
+        "Mint Condition",
+        "Dru Hill",
+        "Blackstreet",
+        "Keith Sweat",
+        "Chantay Savage",
+        "Bobby Brown",
+        "Johnny Gill"
       ]
     },
     "higher-level-vol-3-1cbb1e1d": {
@@ -4090,10 +4274,10 @@
         }
       ],
       "synopsis": "Royal Collectiveが1996年の作品として紹介する第3巻。カセットの両面に加えて、原テープから直接録音した配信版もあり、所蔵表にはA面、B面ごとに複数の音源が残っています。",
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "review": {
-        "headline": "Big Noydのあとに、もう一曲ありますか",
-        "text": "曲が終わってもしばらく、停止ボタンに指をのせたままでいたい。\n\n1996年のKIYOのテープで、Big Noydの「Usual Suspect」が入ってるやつ。こう頼まれたら、次にSadat Xが来たかどうかを訊きたい。\n\n来たら『BLEND SOURCE』。Bush Babeesの「The Love Song」とSadat Xの「The Lump Lump」の間に、Stretch Armstrong版の「The Usual Suspects」がある。\n\n来なかったら『HIGHER LEVEL Vol.3』のB面。A Tribe Called Questの「What Really Goes On」に続いて、今度はKIYO自身のリミックス。次のレコードは、もうない。\n\nA面の頭にはMummy-D、TWIGY、KREVAらのフリースタイル。裏返してもT.O.P. RANKAZのフリースタイル。両面とも出だしに、日本のMCたちにマイクを渡しておいて、テープが終わる間際にも、もうひとつ。同じ年の二本を揃えてみると、最後の一曲にもずいぶん奮発したのがわかる。",
+        "headline": "二度目のBig Noyd",
+        "text": "一九九六年のKIYOで、Big Noydの「Usual Suspect」が入っているやつ。これだけでレコード屋さんに探しに行っても、話が二通りになってしまう。\n\n『BLEND SOURCE』なら、このあとにSadat Xが来る。『HIGHER LEVEL VOL.3』だと、待てど暮らせど次の人は出てきません。ここでテープが終わるからだ。\n\nちょっと手前に戻す。A Tribe Called Questの「What Really Goes On」がかかっている。あの、言葉の端っこをひょいと持ち上げるようなラップのあとだと、Big Noydの一言一言が、やけに角張って聞こえる。しかもこの最後の一曲が、KIYO自身のリミックスときた。\n\nA面の頭にはMummy-D、TWIGY、KREVAらがいて、裏面の頭にはT.O.P. RANKAZ。両面の一曲目をあんなに賑やかにしておいて、自分の名前を小さく入れる場所が、B面のいちばんおしまいの、曲名のあとの括弧の中。いい場所を取ったなあ。",
         "related": [
           "blend-source-cb5a9802"
         ],
@@ -4107,13 +4291,232 @@
             "url": "https://royalcollective.stores.jp/items/617254dca92a782446b2b6a6"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2027-01-01",
+        "method": "所蔵音源を聴き直し、曲のつながりと収録順を確認しました。"
       },
       "searchTerms": [
         "HIGHER LEVEL VOL.3",
         "ビッグ・ノイド"
       ],
-      "title": "HIGHER LEVEL Vol.3"
+      "title": "HIGHER LEVEL Vol.3",
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "Mummy-D, Twigy, Macka-Chin, Kreva, Naked Artz, Rappagariya, MC Shiro & Kohei Japan",
+          "title": "Free Style",
+          "searchEligible": true,
+          "entryNote": "A 00:00 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "Mountain Brothers",
+          "title": "Paper Chase",
+          "searchEligible": true,
+          "entryNote": "A 10:50 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "Group Home feat. Brainsick Enterprize",
+          "title": "East NY Theory",
+          "searchEligible": true,
+          "entryNote": "A 13:06 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Ak Skills",
+          "title": "East Ta West",
+          "searchEligible": true,
+          "entryNote": "A 17:57 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "MC Eiht",
+          "title": "Thuggin It Up (DJ Spinna Remix)",
+          "searchEligible": true,
+          "entryNote": "A 19:58 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "The Roots",
+          "title": "Ital (The Universal Side)",
+          "searchEligible": true,
+          "entryNote": "A 22:54 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Keith Murray feat. 50 Grand",
+          "title": "Dangerous Ground",
+          "searchEligible": true,
+          "entryNote": "A 26:31 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "Circle of Power",
+          "title": "Get Da Paper",
+          "searchEligible": true,
+          "entryNote": "A 29:30 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 9,
+          "displayNumber": 9,
+          "artist": "Da Bush Babees",
+          "title": "Gravity",
+          "searchEligible": true,
+          "entryNote": "A 32:50 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 10,
+          "displayNumber": 10,
+          "artist": "J-Live",
+          "title": "Can I Get It?",
+          "searchEligible": true,
+          "entryNote": "A 37:06 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 11,
+          "displayNumber": 11,
+          "artist": "B-Real, Busta Rhymes, Coolio, LL Cool J & Method Man",
+          "title": "Hit ’Em High (Track Masters’ Remix)",
+          "searchEligible": true,
+          "entryNote": "A 42:12 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 12,
+          "displayNumber": 1,
+          "artist": "T.O.P. Rankaz",
+          "title": "T.O.P. of the Head",
+          "searchEligible": true,
+          "entryNote": "B 00:00 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 13,
+          "displayNumber": 2,
+          "artist": "No I.D.",
+          "title": "The Real Weight",
+          "searchEligible": true,
+          "entryNote": "B 09:01 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 14,
+          "displayNumber": 3,
+          "artist": "Science of Sound",
+          "title": "No Diggidy",
+          "searchEligible": true,
+          "entryNote": "B 12:59 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 15,
+          "displayNumber": 4,
+          "artist": "Jeru the Damaja",
+          "title": "Too Perverted",
+          "searchEligible": true,
+          "entryNote": "B 16:22 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 16,
+          "displayNumber": 5,
+          "artist": "KRS-One",
+          "title": "The MC",
+          "searchEligible": true,
+          "entryNote": "B 18:16 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 17,
+          "displayNumber": 6,
+          "artist": "World-N-San",
+          "title": "Tit 4 Tat",
+          "searchEligible": true,
+          "entryNote": "B 21:09 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 18,
+          "displayNumber": 7,
+          "artist": "Emar feat. Shamus",
+          "title": "Death",
+          "searchEligible": true,
+          "entryNote": "B 25:16 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 19,
+          "displayNumber": 8,
+          "artist": "Keith Murray",
+          "title": "Manifique (Original Rules)",
+          "searchEligible": true,
+          "entryNote": "B 30:12 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 20,
+          "displayNumber": 9,
+          "artist": "A Tribe Called Quest",
+          "title": "What Really Goes On",
+          "searchEligible": true,
+          "entryNote": "B 33:34 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 21,
+          "displayNumber": 10,
+          "artist": "Big Noyd",
+          "title": "Usual Suspect (DJ Kiyo Remix)",
+          "searchEligible": true,
+          "entryNote": "B 39:14 頃から。",
+          "side": "B"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "公式配信版。時刻は各録音の冒頭からの目安です。",
+      "artistRoster": [
+        "Mummy-D, Twigy, Macka-Chin, Kreva, Naked Artz, Rappagariya, MC Shiro & Kohei Japan",
+        "Mountain Brothers",
+        "Group Home feat. Brainsick Enterprize",
+        "Ak Skills",
+        "MC Eiht",
+        "The Roots",
+        "Keith Murray feat. 50 Grand",
+        "Circle of Power",
+        "Da Bush Babees",
+        "J-Live",
+        "B-Real, Busta Rhymes, Coolio, LL Cool J & Method Man",
+        "T.O.P. Rankaz",
+        "No I.D.",
+        "Science of Sound",
+        "Jeru the Damaja",
+        "KRS-One",
+        "World-N-San",
+        "Emar feat. Shamus",
+        "Keith Murray",
+        "A Tribe Called Quest",
+        "Big Noyd"
+      ]
     },
     "r-b-joint-day-night-5a79df08": {
       "review": {
@@ -30344,8 +30747,8 @@
       },
       "synopsis": "1994年頃の自作テープに、The Gap Bandが二度。旧記事の「Yearning for Your Love」を手がかりに、後年の『Healing Basics』2作を開きます。",
       "review": {
-        "headline": "屋根裏から、The Gap Bandが二曲",
-        "text": "屋根裏の片づけは、きっと進まない。The Gap Bandが二曲も出てきたら。\n\n一曲だけ選ぶなら「Outstanding」か「Yearning for Your Love」か。こういうの、いつまでたっても決まりません。\n\n実家の屋根裏から出てきた、1994年頃の自作テープ。DJ Naoyamanが旧サイトに残した曲目には、両方あるのだ。Part 1の三番に「Outstanding」。HeatwaveとChaka Khanの間です。もう一曲はPart 2のいちばん下。Earth, Wind & Fireの「After the Love Has Gone」に続いて、The Gap Band「Yearning for Your Love」。\n\nこの二曲目のほう、のちの『Healing Basics』で何回か出番がある。2ではGeorge Dukeの次、4ではMichael Jackson「Human Nature」の次。じゃあ、次に何をかけるのか。2はTOTOの「Africa」、4はMarvin Gayeの「What’s Going On」だ。\n\n古いテープの曲表が終わったところから、二通りも先が聴ける。僕ならまず、TOTOのほう。",
+        "headline": "屋根裏のThe Gap Band",
+        "text": "The Gap Bandを二曲かけてもいい、と言われたら。僕ならまず「Outstanding」をかける。で、もう一枚を脇によけたまま、すっかり忘れてしまうと思う。\n\n実家の屋根裏から出てきたという、1994年頃のテープ。三曲目にその「Outstanding」があって、あの手拍子に調子を合わせていると、いつの間にかチャカ・カーンが耳もとで歌っている。「Night Moods」である。手のやり場に困る。\n\n二曲目のThe Gap Bandが出てくるのは、それから四十分以上もあとのこと。Earth, Wind & Fireの「After the Love Has Gone」で、たいへん結構な大団円を迎えた、と思ったところに「Yearning for Your Love」。まだ未練があるらしい。\n\nここでテープはおしまい。ところが『Healing Basics 2』ではこのあとにTOTOの「Africa」がかかる。さっき「Georgy Porgy」を聴いたばかりなのに、またTOTOの盤を出してこなくちゃいけない。",
         "related": [
           "healing-basics-2-fbcbbf85",
           "healing-basics-4-8384634f"
@@ -30368,7 +30771,8 @@
             "url": "https://royalcollective.stores.jp/items/5e3ead0094cf7b7b8574efc3"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2027-01-01",
+        "method": "所蔵音源を聴き直し、曲のつながりと収録順を確認しました。"
       },
       "editorNotes": [
         {
@@ -30377,7 +30781,7 @@
           "sourceUrl": "https://web.archive.org/web/20210125002735/http://djkiyo.naoyaman.jp/94-tape-dj-kiyo-no-label-1994/"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2027-01-01",
       "artist": "DJ KIYO",
       "displayCredit": true,
       "searchTerms": [
@@ -30389,6 +30793,182 @@
       "editionFormats": [
         "Cassette",
         "Digital"
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "Curtis Mayfield",
+          "title": "You're So Good to Me",
+          "searchEligible": true,
+          "entryNote": "Part 1 00:00 頃から。",
+          "side": "Part 1"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "Heatwave",
+          "title": "Mind Blowing Decisions",
+          "searchEligible": true,
+          "entryNote": "Part 1 03:44 頃から。",
+          "side": "Part 1"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "The Gap Band",
+          "title": "Outstanding",
+          "searchEligible": true,
+          "entryNote": "Part 1 06:00 頃から。",
+          "side": "Part 1"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Chaka Khan",
+          "title": "Night Moods",
+          "searchEligible": true,
+          "entryNote": "Part 1 09:22 頃から。",
+          "side": "Part 1"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "The Isley Brothers",
+          "title": "For the Love of You",
+          "searchEligible": true,
+          "entryNote": "Part 1 12:06 頃から。",
+          "side": "Part 1"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "Michael Jackson",
+          "title": "I Can't Help It",
+          "searchEligible": true,
+          "entryNote": "Part 1 15:37 頃から。",
+          "side": "Part 1"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Mtume",
+          "title": "Juicy Fruit",
+          "searchEligible": true,
+          "entryNote": "Part 1 19:10 頃から。",
+          "side": "Part 1"
+        },
+        {
+          "number": 8,
+          "displayNumber": 1,
+          "artist": "The Isley Brothers",
+          "title": "Between the Sheets",
+          "searchEligible": true,
+          "entryNote": "Part 2 00:00 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 9,
+          "displayNumber": 2,
+          "artist": "DeBarge",
+          "title": "I Like It",
+          "searchEligible": true,
+          "entryNote": "Part 2 04:56 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 10,
+          "displayNumber": 3,
+          "artist": "Patrice Rushen",
+          "title": "Remind Me",
+          "searchEligible": true,
+          "entryNote": "Part 2 08:48 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 11,
+          "displayNumber": 4,
+          "artist": "Toto",
+          "title": "Georgy Porgy",
+          "searchEligible": true,
+          "entryNote": "Part 2 12:08 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 12,
+          "displayNumber": 5,
+          "artist": "Eugene Wilde",
+          "title": "Gotta Get You Home Tonight",
+          "searchEligible": true,
+          "entryNote": "Part 2 13:36 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 13,
+          "displayNumber": 6,
+          "artist": "Marvin Gaye",
+          "title": "Sexual Healing",
+          "searchEligible": true,
+          "entryNote": "Part 2 16:23 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 14,
+          "displayNumber": 7,
+          "artist": "Bobby Caldwell",
+          "title": "What You Won't Do for Love",
+          "searchEligible": true,
+          "entryNote": "Part 2 17:26 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 15,
+          "displayNumber": 8,
+          "artist": "Shirley Jones",
+          "title": "Do You Get Enough Love",
+          "searchEligible": true,
+          "entryNote": "Part 2 21:17 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 16,
+          "displayNumber": 9,
+          "artist": "Earth, Wind & Fire",
+          "title": "After the Love Has Gone",
+          "searchEligible": true,
+          "entryNote": "Part 2 24:47 頃から。",
+          "side": "Part 2"
+        },
+        {
+          "number": 17,
+          "displayNumber": 10,
+          "artist": "The Gap Band",
+          "title": "Yearning for Your Love",
+          "searchEligible": true,
+          "entryNote": "Part 2 29:07 頃から。",
+          "side": "Part 2"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "時刻は各録音の冒頭からの目安です。",
+      "artistRoster": [
+        "Curtis Mayfield",
+        "Heatwave",
+        "The Gap Band",
+        "Chaka Khan",
+        "The Isley Brothers",
+        "Michael Jackson",
+        "Mtume",
+        "DeBarge",
+        "Patrice Rushen",
+        "Toto",
+        "Eugene Wilde",
+        "Marvin Gaye",
+        "Bobby Caldwell",
+        "Shirley Jones",
+        "Earth, Wind & Fire"
       ]
     },
     "a-takahiro-morita-film-original-motion-picture-soundtrack-underground-broadcas-47112fcd": {
@@ -31025,8 +31605,8 @@
       },
       "synopsis": "1998年3月のCISCO購入特典。国内の歌い手が参加した「End of the Road」と、『Urban Eskimo』にも登場するThe Affairの12インチを辿ります。",
       "review": {
-        "headline": "レコードを買うと、CISCO制作のカバーがついてくる",
-        "text": "中身が欲しくて買ったはずが、何年もたってから外側の話で盛り上がる。\n\nお目当てのレコードを買いに行ったら、お店のほうでも一曲作っていた。『CISCO R&B Fair ’98』の面白いところだ。\n\n1998年3月27日から29日までのフェアのチラシに、買い物をした人に配るミックステープの告知がある。カセットの表には「End of the Road」とあり、その下にProduced by CISCO、Remixed by SHINICHIRO MURAYAMA。R&B SOURCEの曲表によれば、A面はこのBoyz II Menのカバーから。参加者にデビュー前のFull Of Harmonyがいます。前年の『R&B JOINT』でBoyz II Menを選んでいたKIYOが、今度は日本の歌い手たちによるカバーで始めるんですね。\n\nで、レコード屋で探すなら、僕はB面のThe Affair「Are You Ready」。同じ年の『Urban Eskimo』にも入っている。二本とも同じ盤の同じ溝を使ったのかな、と気になるじゃないですか。\n\nR&B SOURCEがこちらのテープで挙げたのは「’Clean Hands’ R&B Flava Mix」。FATMAN RECORDSの扱った12インチだと、裏の三曲の真ん中です。両脇はSoulshockのミックスとダブ。『Urban Eskimo』の所蔵表にはバージョンがないので、まずこの三つを聴き比べたいところだ。",
+        "headline": "レコード屋が一曲目を作った",
+        "text": "レコードを買いに行く。おまけにテープをもらう。家に帰ってかけてみたら、一曲目から、さっきの店で買えそうもないレコードが鳴り出した。困るじゃないですか。\n\n一九九八年三月のCISCO。Boyz II Menの「End of the Road」を、Fake JamやFull Of Harmonyらが歌っている。これだけで七分近くある。おまけの、そのまた一曲目に、いったい何人集めたんだろう。\n\nそのあとに「KIYO’s Flashback」があって、ようやくZhanéの「Sending My Love」に辿り着く。こちらはS.I.D.’s Mix。レコード屋で探せる曲がかかるまでに、もう九分半が過ぎている。\n\n裏の四曲目、The Affairの「Are You Ready」は、十二インチのB面の真ん中に入っている「’Clean Hands’ R&B Flava Mix」。こういうのが一曲わかると、今度はその両脇のミックスも聴きたくなる。つくづく、よくできた買い物のおまけだと思う。",
         "related": [
           "r-b-joint-day-night-5a79df08",
           "urban-eskimo-79aa306c"
@@ -31052,9 +31632,239 @@
             "label": "DJ Naoyaman ｜ 旧サイトの所蔵記録",
             "url": "https://web.archive.org/web/20201125220501/http://djkiyo.naoyaman.jp/cisco-rb-fair-dj-kiyo-novelty-1998/"
           }
-        ]
+        ],
+        "updated": "2027-01-01",
+        "method": "所蔵音源を聴き直し、曲のつながりと収録順を確認しました。"
       },
-      "updated": "2026-12-17"
+      "updated": "2027-01-01",
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "Shinichiro Murayama",
+          "title": "End of the Road feat. Fake Jam, Sonny, Jun, Tomoka Nagano, Jelly Beans & Full Of Harmony",
+          "searchEligible": true,
+          "entryNote": "A 00:00 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "DJ KIYO",
+          "title": "KIYO's Flashback",
+          "searchEligible": true,
+          "entryNote": "A 06:47 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "Zhané",
+          "title": "Sending My Love (S.I.D.'s Mix)",
+          "searchEligible": true,
+          "entryNote": "A 09:26 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Changing Faces",
+          "title": "Baby Your Love",
+          "searchEligible": true,
+          "entryNote": "A 11:01 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "Angela Winbush",
+          "title": "Treat U Right",
+          "searchEligible": true,
+          "entryNote": "A 12:03 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "Titiyo",
+          "title": "Back & Forth (Falcon Mix)",
+          "searchEligible": true,
+          "entryNote": "A 14:05 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Nerissa",
+          "title": "In the Rain (Clark's Vocal Remix)",
+          "searchEligible": true,
+          "entryNote": "A 14:56 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "Full Force",
+          "title": "Nice 'N' Sleazy (Clark's Funky Eazy Hip Hop Mix) feat. Ski",
+          "searchEligible": true,
+          "entryNote": "A 17:18 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 9,
+          "displayNumber": 9,
+          "artist": "Cheryl \"Pepsii\" Riley",
+          "title": "Guess I'm in Love (Marley Marl Remix)",
+          "searchEligible": true,
+          "entryNote": "A 18:58 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 10,
+          "displayNumber": 10,
+          "artist": "Soul for Real",
+          "title": "Every Little Thing I Do (Trackmasters Bounce Mix) feat. Little Shawn",
+          "searchEligible": true,
+          "entryNote": "A 20:59 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 11,
+          "displayNumber": 11,
+          "artist": "Aaliyah",
+          "title": "The Thing I Like",
+          "searchEligible": true,
+          "entryNote": "A 23:21 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 12,
+          "displayNumber": 12,
+          "artist": "R. Kelly",
+          "title": "Your Body's Callin'",
+          "searchEligible": true,
+          "entryNote": "A 25:34 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 13,
+          "displayNumber": 1,
+          "artist": "Soul II Soul",
+          "title": "Get a Life (12\" Mix)",
+          "searchEligible": true,
+          "entryNote": "B 00:00 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 14,
+          "displayNumber": 2,
+          "artist": "Yasmin",
+          "title": "Wanna Dance (UK Party Power Mix)",
+          "searchEligible": true,
+          "entryNote": "B 02:09 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 15,
+          "displayNumber": 3,
+          "artist": "Chantay Savage",
+          "title": "Betcha'll Never Find",
+          "searchEligible": true,
+          "entryNote": "B 04:20 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 16,
+          "displayNumber": 4,
+          "artist": "The Affair",
+          "title": "Are You Ready ('Clean Hands' R&B Flava Mix)",
+          "searchEligible": true,
+          "entryNote": "B 07:06 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 17,
+          "displayNumber": 5,
+          "artist": "George Michael",
+          "title": "Fastlove (Part II – Fully Extended Mix)",
+          "searchEligible": true,
+          "entryNote": "B 09:11 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 18,
+          "displayNumber": 6,
+          "artist": "Veronica Lynn",
+          "title": "Bring It On Home",
+          "searchEligible": true,
+          "entryNote": "B 13:06 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 19,
+          "displayNumber": 7,
+          "artist": "Lisa Lisa & Cult Jam",
+          "title": "Let the Beat Hit 'Em",
+          "searchEligible": true,
+          "entryNote": "B 15:36 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 20,
+          "displayNumber": 8,
+          "artist": "Tevin Campbell",
+          "title": "Just Ask Me To feat. Chubb Rock",
+          "searchEligible": true,
+          "entryNote": "B 20:21 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 21,
+          "displayNumber": 9,
+          "artist": "Mica Paris",
+          "title": "Young Soul Rebels (Remix)",
+          "searchEligible": true,
+          "entryNote": "B 22:23 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 22,
+          "displayNumber": 10,
+          "artist": "Janet Jackson",
+          "title": "Where Are You Now",
+          "searchEligible": true,
+          "entryNote": "B 24:50 頃から。",
+          "side": "B"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "時刻は各録音の冒頭からの目安です。",
+      "artistRoster": [
+        "Shinichiro Murayama",
+        "DJ KIYO",
+        "Zhané",
+        "Changing Faces",
+        "Angela Winbush",
+        "Titiyo",
+        "Nerissa",
+        "Full Force",
+        "Cheryl \"Pepsii\" Riley",
+        "Soul for Real",
+        "Aaliyah",
+        "R. Kelly",
+        "Soul II Soul",
+        "Yasmin",
+        "Chantay Savage",
+        "The Affair",
+        "George Michael",
+        "Veronica Lynn",
+        "Lisa Lisa & Cult Jam",
+        "Tevin Campbell",
+        "Mica Paris",
+        "Janet Jackson"
+      ]
     },
     "creation-rockers-06d8c21c": {
       "sources": [
@@ -31982,7 +32792,7 @@
       "formats": [
         "Cassette"
       ],
-      "synopsis": "ピンク、水色、紺の三色で包まれた『Instinct Rep.』。裏の名義と、所蔵者がヒップホップやブレイクビーツのほかに聴き取ったRadioheadの話。",
+      "synopsis": "AimからPortishead、Radioheadへと続くB面。両面を8区間ずつに分け、曲名がわかった10曲を掲載しました。",
       "sources": [
         {
           "label": "Mix Tape Troopers",
@@ -31990,8 +32800,8 @@
         }
       ],
       "review": {
-        "headline": "三色の紙をひっくり返す",
-        "text": "紙は三色。表だけ見てしまい込むには、ちょっと惜しい。\n\nピンク、水色、紺。表には曲名どころか、DJの名前さえ見当たりません。\n\n『Mix Tape Troopers』の筆者が裏のインデックスに見つけたのがDJ KIYOの名前で、テープをかけてみて出てきたのが、ヒップホップ、ブレイクビーツ、それにRadiohead。こっちの耳がそばだつのは、やっぱり最後の一組です。しかも記事には曲名がない。\n\n僕なら、Radioheadのひとつ前に何をかけたかも一緒に教えてほしい。というのも、KIYOの『Substream』には、AIRの「Modulor Mix」の手前で二曲続けてラップのレコードからインストを取った箇所がある。Q-Tip「Higher」、Artifacts「It’s Getting Hot」のDJ Spinnaリミックス。カセットのA面、三曲目からの話だ。\n\n『Instinct Rep.』にはTONE CREWとPHORGUN POSSEの名もある。誰の選曲かはわかりませんが、Radioheadの直前にまだ誰かがラップしていたら、僕の予想は大外れです。",
+        "headline": "「Roads」の次はどこへ行く",
+        "text": "Radioheadの前に誰がラップしているのか。前にここで、そんなことを気にしていた。ようやくわかりました。歌っていたのはPortisheadのベス・ギボンズです。\n\nB面の頭、Aimの「Cold Water Music」で、ぽん、ぽん、と鍵盤が跳ねる。四分半ほどすると、今度は鍵盤のほうが、ぐにゃりと曲がる。あの頼りない「Roads」の出だし。両手を鍵盤に置いたまま、椅子ごと揺すられているような気がする。\n\nベスが最後のひと言をずいぶん長いこと引っぱる。そこへ生のギターがジャカジャカ入ってくる。Radioheadの「How to Disappear Completely」。このギターが、こんなに明るい音だったとは。\n\nピンク、水色、紺の紙を裏返すと、TONE CREW、DJ KIYO、PHORGUN POSSE。さて、この二曲をつないだのは三人のうちの誰だろう。曲がわかると、またひとつ、訊きたいことが増えた。",
         "related": [
           "substream-cassette-royalty-006"
         ],
@@ -32008,9 +32818,173 @@
             "url": "https://www.discogs.com/release/19789471-DJ-Kiyo-Substream",
             "label": "Discogs ｜ 『Substream』カセット版A面の曲順"
           }
-        ]
+        ],
+        "updated": "2027-01-01",
+        "method": "所蔵音源を聴き直し、曲のつながりと収録順を確認しました。"
       },
-      "updated": "2026-12-16"
+      "updated": "2027-01-01",
+      "listeningList": [
+        {
+          "number": 1,
+          "displayNumber": 1,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown01",
+          "searchEligible": false,
+          "entryNote": "A 00:00 頃から。曲名と名義は調査中です。",
+          "side": "A"
+        },
+        {
+          "number": 2,
+          "displayNumber": 2,
+          "artist": "Jeru the Damaja",
+          "title": "Me or the Papes",
+          "searchEligible": true,
+          "entryNote": "A 00:32 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 3,
+          "displayNumber": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false,
+          "entryNote": "A 05:58 頃から。曲名と名義は調査中です。",
+          "side": "A"
+        },
+        {
+          "number": 4,
+          "displayNumber": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false,
+          "entryNote": "A 11:11 頃から。曲名と名義は調査中です。",
+          "side": "A"
+        },
+        {
+          "number": 5,
+          "displayNumber": 5,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown05",
+          "searchEligible": false,
+          "entryNote": "A 16:09 頃から。曲名と名義は調査中です。",
+          "side": "A"
+        },
+        {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "Attica Blues",
+          "title": "It's Alright",
+          "searchEligible": true,
+          "entryNote": "A 19:26 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 7,
+          "displayNumber": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false,
+          "entryNote": "A 24:30 頃から。曲名と名義は調査中です。",
+          "side": "A"
+        },
+        {
+          "number": 8,
+          "displayNumber": 8,
+          "artist": "O.C.",
+          "title": "Word...Life (Remix)",
+          "searchEligible": true,
+          "entryNote": "A 25:50 頃から。",
+          "side": "A"
+        },
+        {
+          "number": 9,
+          "displayNumber": 1,
+          "artist": "Aim",
+          "title": "Cold Water Music",
+          "searchEligible": true,
+          "entryNote": "B 00:00 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 10,
+          "displayNumber": 2,
+          "artist": "Portishead",
+          "title": "Roads",
+          "searchEligible": true,
+          "entryNote": "B 04:38 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 11,
+          "displayNumber": 3,
+          "artist": "Radiohead",
+          "title": "How to Disappear Completely",
+          "searchEligible": true,
+          "entryNote": "B 09:32 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 12,
+          "displayNumber": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false,
+          "entryNote": "B 15:12 頃から。曲名と名義は調査中です。",
+          "side": "B"
+        },
+        {
+          "number": 13,
+          "displayNumber": 5,
+          "artist": "Urge Overkill",
+          "title": "Girl, You'll Be a Woman Soon",
+          "searchEligible": true,
+          "entryNote": "B 20:01 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 14,
+          "displayNumber": 6,
+          "artist": "INXS",
+          "title": "By My Side",
+          "searchEligible": true,
+          "entryNote": "B 23:04 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 15,
+          "displayNumber": 7,
+          "artist": "Stone Temple Pilots",
+          "title": "Kitchenware & Candybars",
+          "searchEligible": true,
+          "entryNote": "B 26:06 頃から。",
+          "side": "B"
+        },
+        {
+          "number": 16,
+          "displayNumber": 8,
+          "artist": "Jane's Addiction",
+          "title": "Thank You Boys",
+          "searchEligible": true,
+          "entryNote": "B 29:09 頃から。",
+          "side": "B"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "6区間は曲名を調査中です。時刻は各録音の冒頭からの目安です。",
+      "artistRoster": [
+        "Jeru the Damaja",
+        "Attica Blues",
+        "O.C.",
+        "Aim",
+        "Portishead",
+        "Radiohead",
+        "Urge Overkill",
+        "INXS",
+        "Stone Temple Pilots",
+        "Jane's Addiction"
+      ]
     },
     "link-premiere-party-live-mix-73635c2a": {
       "sources": [

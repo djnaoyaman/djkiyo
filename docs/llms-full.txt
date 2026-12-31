@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,832件、同じ表記をまとめると3,722項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2026-12-31 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は3,846件、同じ表記をまとめると3,736項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -697,15 +697,16 @@ WENOD掲載のMIX CD版ジャケット
 収録曲（曲名とアーティストの記録があるもの）
 
 - 1　Dee Tree — Don't Play (Harry Wolfman Remix)
-- 3　Reading Rainbow — Reading Rainbow Theme Song
+- 2　Slum Village — 2U4U
+- 3　Sir Froderick — twiceashigh
 - 4　Iman Omari — Right
 - 5　BLK ODYSSY — HANG LOW (feat. James Robinson)
 - 6　KIRBY — Pineapple Cognac
 - 7　Larry June & Harry Fraud — Let Me Sing to You
-- 8　Tufu — Merve
+- 8　Terrace Martin — I Hate U
 - 9　The Cool Kids & Chuck Inglish — THE LIGHTS (feat. Arin Ray)
 - 10　Rhea & Rejjie Snow — Star in the Making
-- 11　R.Smoove — New Jersey Drive
+- 11　Tall Black Guy — There's No More Soul (feat. Diggs Duke)
 - 12　Jamma-Dee — Jamma's Jam (feat. Mndsgn & Swarvy)
 - 13　Bluestaeb — MOVIN' (feat. Mick Jenkins & Aréna)
 - 14　Joey Bada$$ — Passports & Suitcases (feat. KayCyy)
@@ -717,7 +718,7 @@ WENOD掲載のMIX CD版ジャケット
 - 20　YL — Jordans, No Pips
 - 21　Hit-Boy & Curren$y — Tony Fontana III
 - 22　Kendrick Lamar — Chapter Six
-- 23　DIRTY$UGARCAN — Singboutmeh
+- 23　Knxwledge. — singabtme.
 - 24　NxWorries — OutTheWay (feat. Rae Khalil)
 - 25　1Yohan — Pavement Freestyle (Instrumental)
 
@@ -1194,11 +1195,13 @@ WENOD掲載のMIX CD版ジャケット
 - 7　Isaiah Rashad — Claymore (feat. Smino)
 - 8　Kendrick Lamar, Summer Walker & Ghostface Killah — Purple Hearts
 - 9　Alicia Keys — LALA (Unlocked) (feat. Swae Lee)
+- 10　IAMNOBODI — Moment For Music
 - 11　DUCKWRTH — Super Bounce (feat. EARTHGANG)
 - 12　Pale Jay — Shameful Game
 - 13　Chris Keys — Suspended
 - 14　Reuben James — My Line (feat. Col3trane, Jay Prince, Vula & Soweto Kinch)
 - 15　Kaelin Ellis — Noise
+- 16　Arin Ray — Fuck Y'all (feat. SiR)
 - 17　Stimulator Jones — Arrive
 - 18　OXP, Onra & Pomrad — California (feat. Domino)
 - 19　Boney James — Coastin’ (feat. Lalah Hathaway)
@@ -1384,6 +1387,7 @@ WENOD掲載のMIX CD版ジャケット
 
 収録曲（曲名とアーティストの記録があるもの）
 
+- 1　Budgie — Ipanema Angelica
 - 2　Sebastian Mikael — Rain (feat. $ean Wire)
 - 3　emawk — MIND
 - 4　Galimatias — Shy Dancer
@@ -1407,6 +1411,7 @@ WENOD掲載のMIX CD版ジャケット
 - 22　SiR — Footsteps in the Dark, Pts. 1 & 2
 - 23　Vooo & Slowya.roll — Aqua
 - 24　Kiefer — Superhero
+- 25　Knxwledge. — whippdkream
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/neo-comfort-vol-10-8b415b05/#sources)
 
@@ -2264,11 +2269,14 @@ Sabaの『CARE FOR ME』をひろげて、「GREY」の次にかける一曲を�
 - 6　Kiefer — Reinvent Yo Self
 - 7　lojii & Swarvy — northern organix
 - 8　Erykah Badu — Window Seat
+- 9　McCallaman — BAIA
+- 10　Phoelix — Settle Down (feat. Dax)
 - 11　Arin Ray — Old School
 - 12　NxWorries — Get Bigger / Do U Luv
 - 13　SiR — In the Sky (feat. Fat Ron)
 - 14　Jamila Woods — Lonely (feat. Lorine Chia)
 - 15　Frank Ocean — Close to You
+- 16　B-Nice — Slow Rocka
 - 17　Anderson .Paak — Might Be
 - 18　Kali Uchis — After the Storm (feat. Tyler, The Creator & Bootsy Collins)
 - 19　Patrick Paige II — On My Mind / Charge It to the Game (feat. Syd & Kari Faux)
@@ -2828,6 +2836,7 @@ Erykah Baduから朝いちばんの「Hello」。The Isley Brothersのどこを�
 - 2　Tyler, The Creator — FIND YOUR WINGS (feat. Roy Ayers, Sydney Bennett & Kali Uchis)
 - 3　Roy Ayers Ubiquity — Everybody Loves the Sunshine (9th Wonder Remix)
 - 4　Butcher Brown — Goin' Home
+- 5　Butcher Brown — Highway One
 - 6　Wildcookie — Serious Drug
 - 7　Anderson .Paak — The Bird
 - 8　Taylor McFerrin — Already There (feat. Robert Glasper & Thundercat)
@@ -2841,7 +2850,7 @@ Erykah Baduから朝いちばんの「Hello」。The Isley Brothersのどこを�
 - 16　Flamingosis — Sun Whisperer
 - 17　Mndsgn — Transport
 - 18　The Last Electro-Acoustic Space Jazz & Percussion Ensemble — One For The Monica Lingas Band
-- 19　Cozy 3 — Sound Of Music
+- 19　The Roots — Oh! O!
 - 20　Taylor McFerrin — The Song I Promised You
 - 21　Mick Jenkins — Comfortable (feat. Noname)
 
@@ -3490,7 +3499,7 @@ ROYALTY PRODUCTION限定MIX CD-R。
 - 23　TOKiMONSTA — Waiting For The Break Of Dawn
 - 24　AM & Shawn Lee — Steppin' Out
 - 25　Jesse Boykins III — Be All Truth
-- 26　DJ Cam — Uncomfortable (feat. Chris James)
+- 26　DJ Cam — Uncomfortable (feat. Chris James) [Second Date Remix]
 - 27　Big Sean — I'm Gonna Be (feat. Jhené Aiko)
 - 28　Kanye West — Everything I Am (feat. DJ Premier)
 
@@ -3526,16 +3535,20 @@ WENOD掲載のMIX CD版ジャケット
 
 - 1　Nick Wisdom — ATCQ - 1nce Again Remix
 - 2　Mar — Her Past
+- 3　Era Hardaway — The Trill Is Back
 - 4　Kendrick Lamar — Sing About Me, I'm Dying Of Thirst
+- 5　Anemonen — Dash
 - 6　Drake — Crew Love (feat. The Weeknd)
 - 7　Heavy D — Love in a Bottle
 - 8　Alicia Keys — Un-thinkable (I'm Ready)
+- 9　The Notorious B.I.G. — Suicidal Thoughts
 - 10　Daru & Rena — Masterplan pt2 (Dreams Mix)
 - 11　Gabriel Teodros — Chili Sauce
 - 12　Nosaj Thing — Light #3
 - 13　Chrome Sparks — Marijuana
 - 14　Ta-ku — Mahal (feat. Chet Faker)
 - 15　Toro y Moi — Freak Love
+- 16　Chief — Another Brazilian Beat
 - 17　Potatohead People — Love Hz
 - 18　Slum Village — Closer (feat. Dwele)
 - 19　Dwele — Truth
@@ -3545,6 +3558,7 @@ WENOD掲載のMIX CD版ジャケット
 - 23　Chief Navaho — Kicking Rocks
 - 24　Frank Ocean — Novacane
 - 25　Tall Black Guy — From Home, to Work, and Back...
+- 26　The Roots — The Juice of Chicago
 - 27　Darryl Reeves — Paradise (feat. Rasheeda Ali & Carmen Rodgers)
 - 28　The Internet — The Garden
 - 29　Frank Ocean — Thinking About You

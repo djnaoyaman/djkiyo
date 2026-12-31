@@ -32405,7 +32405,12 @@
           "artist": "Unknown Artist or Original Edit",
           "title": "Unknown01",
           "searchEligible": false,
-          "entryNote": "冒頭15秒。スクラッチと声が中心。正式な曲名は未確認。"
+          "creditSources": [
+            "https://www.youtube.com/watch?v=dMIXAYBoGBM",
+            "https://www.ohhla.com/anonymous/common/rm_bside/one_nine.cms.txt",
+            "https://www.ohjeanrecords.com/products/1999-like-they-used-to-say"
+          ],
+          "entryNote": "15秒のイントロ。後半の声はCommon「1-9-9-9」冒頭のTalib Kweliの台詞に似ている。出典は未確認。"
         },
         {
           "number": 2,
@@ -32413,7 +32418,8 @@
           "title": "Unknown02",
           "searchEligible": false,
           "creditSources": [
-            "https://www.youtube.com/watch?v=BhJCMKXzGv8"
+            "https://www.youtube.com/watch?v=BhJCMKXzGv8",
+            "https://eil.com/shop/moreinfo.asp?catalogid=381580"
           ],
           "entryNote": "ラップはDe La Soul「Stakes Is High」。1分40秒前後のフックと次のヴァース冒頭を公式音源の歌詞と照合。伴奏は未特定。"
         },
@@ -32423,9 +32429,10 @@
           "title": "Unknown03",
           "searchEligible": false,
           "creditSources": [
-            "https://readdork.com/lyrics/organized-konfusion-somehow-someway"
+            "https://readdork.com/lyrics/organized-konfusion-somehow-someway",
+            "https://slash-record.com/?pid=180093351"
           ],
-          "entryNote": "ラップはOrganized Konfusion「Somehow, Someway」。1分23秒付近、Pharoahe Monchのヴァースで連続する4行が一致。伴奏は未特定。"
+          "entryNote": "ラップはOrganized Konfusion「Somehow, Someway」。開始21秒付近のフックと1分23秒付近、Pharoahe Monchのヴァースを照合。伴奏は未特定。"
         },
         {
           "number": 4,
@@ -32433,9 +32440,11 @@
           "title": "Unknown04",
           "searchEligible": false,
           "creditSources": [
-            "https://hiptankrecords.com/?pid=104652222"
+            "https://volt.fm/album/14768598/check-it-out-by-oh-no",
+            "https://www.druhslawek.com/pdf-pteka/plyty_ALL.pdf#page=231",
+            "https://ameblo.jp/kmdepmd/entry-12672126761.html"
           ],
-          "entryNote": "Kali Wildの名が聞こえる。ラップの曲名とビートは未確認。"
+          "entryNote": "1分35秒付近からスクラッチで繰り返すフックが、Oh No & Kazi「You Wanna Take This」に似ている。ラップ、伴奏ともに未確認。"
         },
         {
           "number": 5,
@@ -32444,7 +32453,8 @@
           "searchEligible": true,
           "creditSources": [
             "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4",
-            "https://kooladekoolade.bandcamp.com/album/beautiful-ft-masta-ace-follow-ft-el-da-sensei-ep"
+            "https://kooladekoolade.bandcamp.com/album/beautiful-ft-masta-ace-follow-ft-el-da-sensei-ep",
+            "https://lyricsweb.com/song/slum-village/slum-village-get-dis-money"
           ],
           "entryNote": "ラップはSlum Village「Get Dis Money」。『Blend Exclusive』再発盤の19曲目と、声も伴奏も一致。"
         },
@@ -32454,9 +32464,10 @@
           "title": "Unknown06",
           "searchEligible": false,
           "creditSources": [
-            "https://ohhla.com/anonymous/artifact/thtsthem/of_facts.art.txt"
+            "https://ohhla.com/anonymous/artifact/thtsthem/of_facts.art.txt",
+            "https://kokarecords.theshop.jp/items/141243394"
           ],
-          "entryNote": "ラップはArtifacts「Art of Facts」。40秒と2分18秒付近の異なるヴァースを歌詞データベースと照合。伴奏は未特定。"
+          "entryNote": "ラップはArtifacts「Art of Facts」。40秒と2分18秒付近の異なるヴァースを歌詞データベースと照合。 米国盤『Art of Facts』B3にアカペラを収録。伴奏は未特定。"
         },
         {
           "number": 7,
@@ -32464,7 +32475,8 @@
           "title": "Unknown07",
           "searchEligible": false,
           "creditSources": [
-            "https://readdork.com/lyrics/tha-alkaholiks-the-next-level-1995"
+            "https://readdork.com/lyrics/tha-alkaholiks-the-next-level-1995",
+            "https://www.youtube.com/watch?v=7wPzNr1Vf0w"
           ],
           "entryNote": "ラップはTha Alkaholiks「The Next Level」。33秒と1分25秒付近、ラップの冒頭とグループ名を刻むフックを照合。伴奏は未特定。"
         },
@@ -32494,7 +32506,8 @@
           "title": "Unknown10",
           "searchEligible": false,
           "creditSources": [
-            "https://lyrhub.com/it/track/J-Live-3/Longevity-main-mix/translation/de"
+            "https://lyrhub.com/it/track/J-Live-3/Longevity-main-mix/translation/de",
+            "https://ticro.com/products/j00001777"
           ],
           "entryNote": "ラップはJ-Live「Longevity」。1分40秒と2分37秒付近のヴァースを歌詞と照合。伴奏は未特定。"
         },
@@ -32505,9 +32518,10 @@
           "searchEligible": true,
           "creditSources": [
             "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4",
-            "https://www.stonesthrow.com/store/rock-unorthodox-instrumental/"
+            "https://www.stonesthrow.com/store/rock-unorthodox-instrumental/",
+            "https://www.youtube.com/watch?v=UV0Lsf6CbZg"
           ],
-          "entryNote": "ラップはThe High & Mighty, Mos Def & Mad Skillz「B-Boy Document 99」。『Blend Exclusive』再発盤の6曲目と、声も伴奏も一致。"
+          "entryNote": "ラップはThe High & Mighty, Mos Def & Mad Skillz「B-Boy Document ’99」。『Blend Exclusive』再発盤の6曲目と、声も伴奏も一致。"
         },
         {
           "number": 12,
@@ -32537,7 +32551,8 @@
           "title": "Unknown14",
           "searchEligible": false,
           "creditSources": [
-            "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4"
+            "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4",
+            "https://ticro.com/es/products/m00004204"
           ],
           "entryNote": "ラップはLarge Professor「Radio Active」。『Blend Exclusive』2番との間でフックとヴァースが一致。RECDでは別のビートに乗るため、Maspykeの「Step」とは断定できない。"
         },
@@ -32558,10 +32573,11 @@
           "title": "Unknown16",
           "searchEligible": false,
           "creditSources": [
+            "https://www.cribrecords.jp/product/26",
             "https://recordlike.base.shop/items/71146371",
             "https://defjammoredefhiphop.seesaa.net/article/8358016.html"
           ],
-          "entryNote": "ラップはAsheru & Blue Black of The Unspoken Heard feat. J. Sands「Think About It」。28秒と1分32秒付近でJ. Sands、J. Rawls、Asheruが登場。サビの言葉と『Soon Come...』曲目を照合。当時の紹介には「Think About」の表記も。伴奏は未特定。"
+          "entryNote": "ラップはAsheru feat. J. Sands「Think About」。28秒と1分32秒付近でJ. Sands、J. Rawls、Asheruの名が出る。2003年の日本盤12インチ『Is This What U Want』A2「Think About」、B4のアカペラに整合。アルバムには「Think About It」の表記も。伴奏は未特定。"
         },
         {
           "number": 17,
@@ -32571,7 +32587,7 @@
           "creditSources": [
             "https://www.lyricdown.com/lyrics/jurassic-5-high-fidelity-539878"
           ],
-          "entryNote": "ラップはJurassic 5「High Fidelity」。34秒付近のZaakirからMarc 7への受け渡しと、1分24秒付近のサビが一致。伴奏は未特定。"
+          "entryNote": "ラップはJurassic 5「High Fidelity」。34秒付近のZaakirからMarc 7への受け渡しと、1分24秒付近のサビが一致。 後半のビートは次の18番冒頭にも続く。"
         },
         {
           "number": 18,
@@ -32582,7 +32598,7 @@
             "https://kevbrown.bandcamp.com/track/power-bars-featuring-grap-luva",
             "https://ticro.com/en/products/k00000838"
           ],
-          "entryNote": "ラップはKev Brown & Grap Luva「Power Bars」。1分42秒前後の歌詞で名義と曲名がそろう。『Nitefall』のB3にはアカペラを収録。伴奏は未特定。"
+          "entryNote": "ラップはKev Brown & Grap Luva「Power Bars」。1分42秒前後の歌詞で名義と曲名がそろう。『Nitefall』のB3にはアカペラを収録。 冒頭は17番後半と同じビート。"
         },
         {
           "number": 19,
@@ -32590,7 +32606,8 @@
           "title": "Unknown19",
           "searchEligible": false,
           "creditSources": [
-            "https://www.musica.com/letras.asp?letra=1803515"
+            "https://www.musica.com/letras.asp?letra=1803515",
+            "https://www.stereo-records.com/detail.php?itemCd=54160"
           ],
           "entryNote": "ラップはEl Da Sensei, Pharoahe Monch, Mike Zoot, F.T. & Prince Po「Frontline」。1分3秒付近でMike ZootからF.T.に交代する箇所を照合。伴奏は未特定。"
         },
@@ -32600,7 +32617,8 @@
           "title": "Unknown20",
           "searchEligible": false,
           "creditSources": [
-            "https://www.lyricdown.com/lyrics/the-beatnuts-big-pun-cuban-link-off-the-books-feat-big-pun-cuban-link-30375136"
+            "https://www.lyricdown.com/lyrics/the-beatnuts-big-pun-cuban-link-off-the-books-feat-big-pun-cuban-link-30375136",
+            "https://www.youtube.com/watch?v=poB12fNGK28"
           ],
           "entryNote": "ラップはThe Beatnuts, Big Pun & Cuban Link「Off the Books」。1分17秒付近のヴァースの受け渡しと次の4行を照合。伴奏は未特定。"
         },
@@ -32610,7 +32628,8 @@
           "title": "Unknown21",
           "searchEligible": false,
           "creditSources": [
-            "https://www.cifraclub.com/gang-starr/562352/letra/"
+            "https://www.cifraclub.com/gang-starr/562352/letra/",
+            "https://www.youtube.com/watch?v=vlhx1dDKU1E"
           ],
           "entryNote": "ラップはGang Starr「Just to Get a Rep」。1分5秒付近でGuruがネックレスの強奪を描くヴァースと曲名にあたる一節を確認。伴奏は未特定。"
         },

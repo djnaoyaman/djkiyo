@@ -12383,7 +12383,7 @@
     "jipang-beats-28a42637": {
       "review": {
         "headline": "春はMitsuからEVISBEATSへ。暮れはその逆",
-        "text": "春に送ってくれた人を、年の瀬にはこちらが送り届けるような曲順だ。\n\n50曲中の37曲目なんて、曲目を眺める時にはつい読み飛ばすあたりです。ここにEVISBEATSの「祈り」がある。『ひとつになるとき』をお持ちの方には、アルバムをかけると真っ先に出てくる、あの一曲だ。\n\n頭に来る曲を途中で使うんなら、ひとつ前に何をかけよう。\n\nKIYOが選んだのは、DJ Mitsu the Beatsの「A Little Piano」。こちらは『Beat Installments』の7曲目。二枚とも前年の2012年に出たアルバムです。BLACK SMOKERから出たこの『JIPANG BEATS』、発売案内には初リリースを控えた人の未発表曲まで入っているとある。35組もいるのに、なぜこの二枚の話をするかといいますと。\n\n同じ年の暮れに出る『NIPPON RAW CUISINE』の29曲目、DENGARYUを迎えた「ゆれる」も『ひとつになるとき』に入っている。次の曲はGAGLE。そう、Mitsuのいるグループです。\n\n私なら『ひとつになるとき』のケースの内側に、鉛筆で「祈りの前にMitsu、ゆれるのあとにもMitsu」と書いた紙を挟んでおきます。",
+        "text": "レコード屋に行って、アルバムの一曲目を試聴させてもらう。気に入ったので、ひとつ前の曲もお願いします、と言ったら、店の人は困るだろう。\n\nEVISBEATSの『ひとつになるとき』をかけると、真っ先に出てくるのが「祈り」。ところがKIYOの『JIPANG BEATS』では、これが三十七曲目だ。ひとつ前が、ちゃんとある。\n\n三十六曲目、DJ Mitsu the Beatsの「A Little Piano」。『Beat Installments』の七曲目で、両方とも前年の二〇一二年に出た。こちらのアルバムで「A Little Piano」の次に何が来るか、うっかりすると、僕はもう「祈り」と答えそうです。\n\n初めてのレコードを出す前の人まで含めて、全国から三十五組、五十トラック。せっかくの大人数なのに二人の話ばかりするのには、わけがある。\n\n同じ年の暮れに出た『NIPPON RAW CUISINE』の二十九番と三十番を、続けてかけてみてください。まずEVISBEATSが田我流を迎えた「ゆれる」。これも『ひとつになるとき』の曲だ。次がGAGLEの「聞える」。今度はMitsuが、仲間を連れて迎えに来た。\n\n『ひとつになるとき』のケースの内側に、鉛筆で「祈りの前にMitsu、ゆれるのあとにもMitsu」と書いた紙を挟んでおこうと思う。",
         "sources": [
           {
             "url": "https://www.wenod.com/?pid=56414515",
@@ -12400,15 +12400,380 @@
           {
             "url": "https://www.gagle-official.com/",
             "label": "GAGLE 公式プロフィール"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=RLfEDh8i3p4",
+            "label": "GAGLE ｜ 「聞える（Good to Go）」"
           }
         ],
         "related": [
           "nippon-raw-cuisine-7b76ae93",
           "beatstrumental-contemporary-vol-1-890a4631"
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
       },
-      "updated": "2026-12-17"
+      "updated": "2026-12-31",
+      "artistRoster": [
+        "BudaMunk",
+        "Fumitake Tamura",
+        "MONO x MONKEY",
+        "DJ Mitsu the Beats",
+        "EVISBEATS"
+      ],
+      "formats": [
+        "CD"
+      ],
+      "label": "BLACK SMOKER RECORDS",
+      "catalogNumber": "BSMX-045",
+      "sources": [
+        {
+          "label": "TROOP RECORDS ｜ CDの品番と発売時の紹介",
+          "url": "https://www.trooprecords.net/?pid=76970228"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵盤の全50トラックを収録順に掲載しました。未特定の曲は「Unknown」に2桁の曲番を付け、名義を「Unknown Artist or Original Edit」としました。これらは収録曲索引から除いています。",
+      "editorNotes": [
+        {
+          "title": "35組、50トラック",
+          "text": "発売時の案内によると、初めてのリリースを控えたアーティストの未発表曲も含まれます。50という数字はCDのトラック数です。",
+          "sourceUrl": "https://www.wenod.com/?pid=56414515"
+        },
+        {
+          "title": "未特定曲の表記",
+          "text": "「Unknown Artist or Original Edit」は仮の名義です。DJ KIYO本人によるエディットだと確認したものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown01",
+          "searchEligible": false
+        },
+        {
+          "number": 2,
+          "artist": "BudaMunk",
+          "title": "Waterfall Meditation",
+          "searchEligible": true,
+          "creditSources": [
+            "https://jazzysport.com/news/nr/budamunk/KTRCD-001/index.html",
+            "https://www.wenod.com/?pid=40773839"
+          ],
+          "entryNote": "Jazzy Sportの『Blunted Monkey Fist』12曲目。12インチ『Blunted Monkey Fist EP1』ではB面1曲目。"
+        },
+        {
+          "number": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false,
+          "entryNote": "所蔵記録にはMista Majestic「Make Something」とあるものの、この名義と曲名の組み合わせで原盤を確認できず。"
+        },
+        {
+          "number": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false
+        },
+        {
+          "number": 5,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown05",
+          "searchEligible": false
+        },
+        {
+          "number": 6,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown06",
+          "searchEligible": false
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false
+        },
+        {
+          "number": 8,
+          "artist": "Fumitake Tamura",
+          "title": "Leo de virgo",
+          "searchEligible": true,
+          "creditSources": [
+            "https://buntamura.bandcamp.com/album/tamura-1-kayabe"
+          ],
+          "entryNote": "本人の『TAMURA -1 Kayabe』4曲目。制作クレジットにはBun / Fumitake Tamuraと表記。"
+        },
+        {
+          "number": 9,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown09",
+          "searchEligible": false
+        },
+        {
+          "number": 10,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown10",
+          "searchEligible": false
+        },
+        {
+          "number": 11,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown11",
+          "searchEligible": false
+        },
+        {
+          "number": 12,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown12",
+          "searchEligible": false
+        },
+        {
+          "number": 13,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown13",
+          "searchEligible": false
+        },
+        {
+          "number": 14,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown14",
+          "searchEligible": false
+        },
+        {
+          "number": 15,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown15",
+          "searchEligible": false
+        },
+        {
+          "number": 16,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown16",
+          "searchEligible": false
+        },
+        {
+          "number": 17,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown17",
+          "searchEligible": false
+        },
+        {
+          "number": 18,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown18",
+          "searchEligible": false
+        },
+        {
+          "number": 19,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown19",
+          "searchEligible": false
+        },
+        {
+          "number": 20,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown20",
+          "searchEligible": false
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false
+        },
+        {
+          "number": 22,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown22",
+          "searchEligible": false
+        },
+        {
+          "number": 23,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown23",
+          "searchEligible": false
+        },
+        {
+          "number": 24,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown24",
+          "searchEligible": false
+        },
+        {
+          "number": 25,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown25",
+          "searchEligible": false
+        },
+        {
+          "number": 26,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown26",
+          "searchEligible": false
+        },
+        {
+          "number": 27,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown27",
+          "searchEligible": false
+        },
+        {
+          "number": 28,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown28",
+          "searchEligible": false
+        },
+        {
+          "number": 29,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown29",
+          "searchEligible": false
+        },
+        {
+          "number": 30,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown30",
+          "searchEligible": false
+        },
+        {
+          "number": 31,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown31",
+          "searchEligible": false
+        },
+        {
+          "number": 32,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown32",
+          "searchEligible": false
+        },
+        {
+          "number": 33,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown33",
+          "searchEligible": false
+        },
+        {
+          "number": 34,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown34",
+          "searchEligible": false
+        },
+        {
+          "number": 35,
+          "artist": "MONO x MONKEY",
+          "title": "Clap!!",
+          "searchEligible": true,
+          "creditSources": [
+            "https://musicbase.net/mo-mentous",
+            "https://www.wenod.com/?pid=92713565"
+          ],
+          "entryNote": "MONOm.i.cとMonkey_Sequence.19による『Mo-Mentous』6曲目。松竹梅レコーズの10周年ミックスでは「Clap」と記載。"
+        },
+        {
+          "number": 36,
+          "artist": "DJ Mitsu the Beats",
+          "title": "A Little Piano",
+          "searchEligible": true,
+          "creditSources": [
+            "https://ototoy.jp/_/default/p/501613"
+          ],
+          "entryNote": "『Beat Installments』7曲目。"
+        },
+        {
+          "number": 37,
+          "artist": "EVISBEATS",
+          "title": "祈り",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.ultra-vybe.co.jp/release/4526180114369/"
+          ],
+          "entryNote": "『ひとつになるとき』の冒頭曲。"
+        },
+        {
+          "number": 38,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown38",
+          "searchEligible": false
+        },
+        {
+          "number": 39,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown39",
+          "searchEligible": false
+        },
+        {
+          "number": 40,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown40",
+          "searchEligible": false
+        },
+        {
+          "number": 41,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown41",
+          "searchEligible": false
+        },
+        {
+          "number": 42,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown42",
+          "searchEligible": false
+        },
+        {
+          "number": 43,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown43",
+          "searchEligible": false
+        },
+        {
+          "number": 44,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown44",
+          "searchEligible": false
+        },
+        {
+          "number": 45,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown45",
+          "searchEligible": false
+        },
+        {
+          "number": 46,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown46",
+          "searchEligible": false
+        },
+        {
+          "number": 47,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown47",
+          "searchEligible": false
+        },
+        {
+          "number": 48,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown48",
+          "searchEligible": false
+        },
+        {
+          "number": 49,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown49",
+          "searchEligible": false
+        },
+        {
+          "number": 50,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown50",
+          "searchEligible": false
+        }
+      ],
+      "synopsis": "日本各地の35組を集めたBLACK SMOKERの一枚。DJ Mitsu the BeatsからEVISBEATSへと渡る春の二曲。その続きを、年の暮れの別のミックスで見つけた。"
     },
     "neo-comfort-vol-3-moon-light-32491477": {
       "official": [
@@ -13017,8 +13382,8 @@
         }
       ],
       "review": {
-        "headline": "12月30日の一曲目は、1月23日のレコード",
-        "text": "年の瀬も押し詰まって、針を落とす先は一月のレコード。\n\n年末に今年のベストを選ぶとなると、どうも秋口からあとのレコードが有利な気がします。1月に何が出たか、すぐ言えます？\n\n2013年12月30日発売の『NIPPON RAW CUISINE』。頭に来たのは、1月23日に出た5lackとOlive Oilのアルバム『- 5 0 -』から「愛しの福岡」。二人が福岡でほぼ一枚分を作ったというアルバムです。WENODに残っている発売当時の紹介文にも、この年とりわけよく聴いた一曲だとある。\n\n同じ年にclubberiaがKIYOにインタビューをしている。日本でもラッパーとビートメイカーがもっと近づけばいい、とKIYOは言うんですね。どういうふうにビートにラップを乗せるか、と聞き返されて、いや、人と人の付き合いの話だと。\n\n春に日本各地のビートを集めた『JIPANG BEATS』を出して、暮れには各地でもらったデモまで交えたラップ中心の一枚。こうなると、誰と誰が一緒にやっているのか、名前を拾うのが楽しくなる。\n\n9曲目には、5lackがISSUGI、BudaMunkと組んだSick Teamで「Smoke Town Cruise」。じゃあ、「愛しの福岡」のもう一人はどこへ行ったか。\n\nいちばん下、40曲目にOlive Oil。「Love My Life」で、今度はSNEEEZEとTAKE-Tが一緒です。",
+        "headline": "一月のレコードを、十二月の一曲目に",
+        "text": "暮れも押し詰まって、今年のベストを選ぶ。どうも秋口からあとのレコードが有利な気がする。一月に何が出たか、すぐ言えますか。\n\nKIYOが年の瀬のミックスで最初にかけたのは、ほとんど一年さかのぼったところにある一枚だ。二〇一三年一月二十三日発売、5lackとOlive Oilの『- 5 0 -』。ほぼ全編を福岡で作ったというアルバムで、イントロの次に入っているのが「愛しの福岡」です。\n\n十一月にclubberiaがKIYOにインタビューしている。日本でもラッパーとビートメイカーがもっと近づいたらいい、と言う。ビートにどうラップを乗せるかという話ですか、と訊かれると、いや、人と人の付き合いの話だと。\n\nそこでもう一度、一曲目の二人を追いかけてみた。\n\n九曲目の「Smoke Town Cruise」。ここで5lackはISSUGI、BudaMunkと一緒です。曲目表の九番に三人の名前がないのは、揃うとSick Teamになるからだ。\n\n二十四曲目の「Riddim come from refugee」は16FLIP。ここにも、さっきの三人のうちの一人がいる。ISSUGIがビートを作るときの、もう一つの名前です。二十八曲目の「-緩-」で、ようやく5lackが一人で出てきた。と思ったら、こちらのビートを作ったのはGradis Nice。\n\nじゃあ、Olive Oilのほうはどこへ行ったか。\n\n四十曲目。「LOVE MY LIFE」で、今度はSNEEEZEとTAKE-Tが一緒だ。出席者の数が、どうも勘定と合わない。あのインタビューのとき、KIYOはもう、こういう忘年会の席順を考えていたんじゃないかしら。",
         "sources": [
           {
             "url": "https://royalcollective.stores.jp/items/5e3eacc6cf327f2dbbda9b1e",
@@ -13037,18 +13402,28 @@
             "label": "Qetic「LOVE MY LIFE」とOlive Oil、SNEEEZEの共作歴"
           },
           {
-            "url": "https://www.youtube.com/watch?v=RLfEDh8i3p4",
-            "label": "GAGLE ｜ 「聞える（Good to Go）」"
-          },
-          {
             "url": "https://clubberia.com/ja/interviews/618-DJ-KIYO/",
             "label": "clubberia ｜ DJ KIYOが語る日本のラッパーとビートメイカー"
+          },
+          {
+            "url": "https://p-vine.jp/news/20110427-144300",
+            "label": "P-VINE ｜ Sick Teamのメンバーと曲目"
+          },
+          {
+            "url": "https://p-vine.jp/news/20180620-130000",
+            "label": "P-VINE ｜ 16FLIPとISSUGI、『Smokytown Callin』の再発"
+          },
+          {
+            "url": "https://www.cdjournal.com/news/slack/53367",
+            "label": "CDJournal ｜ 5lack『5 sence』の制作陣"
           }
         ],
         "related": [
           "jipang-beats-28a42637",
           "beatstrumental-contemporary-vol-1-890a4631"
-        ]
+        ],
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。",
+        "updated": "2026-12-31"
       },
       "corrections": [
         {
@@ -13091,7 +13466,465 @@
         }
       ],
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/5b83aa721e6d742d0907.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-31"
+      "updated": "2026-12-31",
+      "artistRoster": [
+        "5lack × Olive Oil",
+        "Count Bass D",
+        "JUNONKOALA",
+        "MACKA-CHIN",
+        "DJ OLDFASHION",
+        "Sick Team",
+        "FULLMEMBER",
+        "HiNaLow",
+        "B.I.G. JOE",
+        "DJ JUCO",
+        "DJ PERRO",
+        "LIVING DEAD",
+        "RITTO",
+        "LowPass",
+        "16FLIP",
+        "仙人掌",
+        "5lack",
+        "EVISBEATS",
+        "GAGLE",
+        "L.U.G",
+        "MURO",
+        "Bugseed",
+        "KGE the Shadowmen & HIMUKI",
+        "Majestic Two",
+        "FREEZ",
+        "Olive Oil"
+      ],
+      "label": "ROYALTY PRODUCTION",
+      "catalogNumber": "RYTMC-027",
+      "sources": [
+        {
+          "label": "ディスクユニオン ｜ CDの品番と発売日表記",
+          "url": "https://diskunion.net/detail/1006045127"
+        }
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵盤の全40トラックを収録順に掲載しました。未特定の曲は「Unknown」に2桁の曲番を付け、名義を「Unknown Artist or Original Edit」としました。これらは収録曲索引から除いています。",
+      "editorNotes": [
+        {
+          "title": "年の瀬の二つの日付",
+          "text": "WENODの発売案内は2013年12月30日、ディスクユニオンの登録は同月28日です。このページにはWENODの発売日を記載しています。",
+          "sourceUrl": "https://www.wenod.com/?pid=68319157"
+        },
+        {
+          "title": "名前の並びと曲の並び",
+          "text": "Royal Collectiveの一覧には、参加アーティストがアルファベット順に並んでいます。ここでの曲番は所蔵盤に合わせました。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/5e3eacc6cf327f2dbbda9b1e"
+        },
+        {
+          "title": "未特定曲の表記",
+          "text": "「Unknown Artist or Original Edit」は仮の名義です。DJ KIYO本人によるエディットだと確認したものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "5lack × Olive Oil",
+          "title": "愛しの福岡",
+          "searchEligible": true,
+          "creditSources": [
+            "https://oilworks-store.com/products/5lack-x-olive-oil-5-0-cd"
+          ],
+          "entryNote": "『- 5 0 -』2曲目。福岡で制作を進めた二人の共作。"
+        },
+        {
+          "number": 2,
+          "artist": "Count Bass D",
+          "title": "Jussa Playa",
+          "searchEligible": true,
+          "creditSources": [
+            "https://countbassd.bandcamp.com/track/jussa-playa",
+            "https://microchop.substack.com/p/count-bass-ds-journey-from-pre-life"
+          ],
+          "entryNote": "『Dwight Spitz』の冒頭曲。本人が解説したピアノを歌う声のサンプルと所蔵盤の旧記録が一致。ミックスで使った版は未確認。"
+        },
+        {
+          "number": 3,
+          "artist": "JUNONKOALA",
+          "title": "Flow life",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.wenod.com/?pid=43281918",
+            "https://www.wenod.com/?pid=68319157"
+          ],
+          "entryNote": "旧記録は『Concrete Jungle Smile EP』4曲目。ビートはMASS-HOLE。ここは約91秒のインスト部分で、ラップ入り原盤と同じ版かは未確認。"
+        },
+        {
+          "number": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false,
+          "creditSources": [
+            "https://ototoy.jp/_/default/p/62846",
+            "https://www.beatport.com/de/label/flnation/245199/tracks?page=1&per_page=25",
+            "https://mastered.jp/news/oilmusik-flashbacks/"
+          ],
+          "entryNote": "候補はFla$hBackS「Oil Musik」。冒頭の名乗りと2分過ぎのラップから、jjjが手がけた『FL$8KS』3曲目が有力。原曲の配信情報は88 BPM、ミックスでは約84.9 BPM。原盤との直接照合は未了。"
+        },
+        {
+          "number": 5,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown05",
+          "searchEligible": false
+        },
+        {
+          "number": 6,
+          "artist": "MACKA-CHIN",
+          "title": "宇宙ミネラル",
+          "searchEligible": true,
+          "creditSources": [
+            "https://p-vine.jp/news/20130917-180000"
+          ],
+          "entryNote": "『Incompleteness Theorem』4曲目。"
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false
+        },
+        {
+          "number": 8,
+          "artist": "DJ OLDFASHION",
+          "title": "Exodus (feat. あるま)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://diskunion.net/detail/1001248505"
+          ],
+          "entryNote": "『The Old Straight Tracks』3曲目。ラップはあるま。"
+        },
+        {
+          "number": 9,
+          "artist": "Sick Team",
+          "title": "Smoke Town Cruise",
+          "searchEligible": true,
+          "creditSources": [
+            "https://p-vine.jp/news/20110427-144300"
+          ],
+          "entryNote": "『Sick Team』7曲目。"
+        },
+        {
+          "number": 10,
+          "artist": "FULLMEMBER",
+          "title": "Exhausto",
+          "searchEligible": true,
+          "creditSources": [
+            "https://ultra-shibuya.com/shop/g/g4526180124733/"
+          ],
+          "entryNote": "『After December』5曲目。"
+        },
+        {
+          "number": 11,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown11",
+          "searchEligible": false
+        },
+        {
+          "number": 12,
+          "artist": "HiNaLow",
+          "title": "akachago (feat. RITTO & CHEEBA)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/albums/B00KGO5E2E",
+            "https://item.rakuten.co.jp/castle-records/10005003/"
+          ],
+          "entryNote": "翌年の『Blood & Blaq』に収録。ビートはOlive Oil。"
+        },
+        {
+          "number": 13,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown13",
+          "searchEligible": false,
+          "creditSources": [
+            "https://blog.livedoor.jp/kcyb_kyoto/archives/1698050.html",
+            "https://bbrecords.thebase.in/items/7340670",
+            "https://www.wenod.com/?pid=68319157"
+          ],
+          "entryNote": "候補はBONG BROS「Back 2 The Future」。宇治から京都への道筋を歌う2人のラップ。BONG BROSのアルバム『The Pains of Childverse』7曲目に参加したHYBRID BROTHERSが候補。曲名の裏付けは未了。"
+        },
+        {
+          "number": 14,
+          "artist": "B.I.G. JOE",
+          "title": "アンサーはいつも",
+          "searchEligible": true,
+          "creditSources": [
+            "https://trooprecords.net/?pid=54817792"
+          ],
+          "entryNote": "『HEARTBEAT』7曲目。ラップが入る前の約11秒に独立した頭出しが付く。"
+        },
+        {
+          "number": 15,
+          "artist": "B.I.G. JOE",
+          "title": "アンサーはいつも",
+          "searchEligible": true,
+          "creditSources": [
+            "https://ototoy.jp/_/default/p/36107"
+          ],
+          "entryNote": "14曲目から同じビートが続いて、ここでB.I.G. JOEのラップが入る。"
+        },
+        {
+          "number": 16,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown16",
+          "searchEligible": false
+        },
+        {
+          "number": 17,
+          "artist": "DJ JUCO",
+          "title": "The Haze (feat. FULLMEMBER & raythought)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.wenod.com/?pid=68319157"
+          ],
+          "entryNote": "所蔵盤の旧記録。冒頭にDJ JUCOの名乗りがあり、ラップで「Smokin’ Lounge」を繰り返す。発売時の参加者一覧にはDJ JUCO、FULLMEMBERの記載がある。"
+        },
+        {
+          "number": 18,
+          "artist": "DJ PERRO",
+          "title": "Uranus + (改)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.wenod.com/?pid=54915106"
+          ],
+          "entryNote": "2013年の『Uranus +』11曲目。"
+        },
+        {
+          "number": 19,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown19",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.wenod.com/?pid=68319157",
+            "https://blog.livedoor.jp/souplabo/",
+            "https://ameblo.jp/mazelinks/page-3.html"
+          ],
+          "entryNote": "約20秒のところでCRANK UPPERの名が聞こえる。仙台のSOUP LABOに参加する3人組。『SLOW DRAG』収録曲との対応は未確認。"
+        },
+        {
+          "number": 20,
+          "artist": "LIVING DEAD",
+          "title": "Weekend Soldier -Part1-",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.neowing.co.jp/product/MONOAD-9"
+          ],
+          "entryNote": "『Private Anthem』6曲目。同作10曲目はPart2。"
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false,
+          "creditSources": [
+            "https://akazuchi.shopselect.net/items/834501"
+          ],
+          "entryNote": "前の曲の終盤からシンセが入り、約34秒からは次の「o.m Gazimaru」の声が重なる。間のビートは未特定。"
+        },
+        {
+          "number": 22,
+          "artist": "RITTO",
+          "title": "o.m Gazimaru",
+          "searchEligible": true,
+          "creditSources": [
+            "https://akazuchi.shopselect.net/items/834501"
+          ],
+          "entryNote": "『Mi far Yu』2曲目。ビートはOMSB。"
+        },
+        {
+          "number": 23,
+          "artist": "LowPass",
+          "title": "Yesterday",
+          "searchEligible": true,
+          "creditSources": [
+            "https://p-vine.jp/music/pcd-93699"
+          ],
+          "entryNote": "『Mirrorz』9曲目。"
+        },
+        {
+          "number": 24,
+          "artist": "16FLIP",
+          "title": "Riddim come from refugee",
+          "searchEligible": true,
+          "creditSources": [
+            "https://p-vine.jp/news/20121105-133900"
+          ],
+          "entryNote": "『Smokytown Callin』10曲目。"
+        },
+        {
+          "number": 25,
+          "artist": "仙人掌",
+          "title": "Watch Your Step",
+          "searchEligible": true,
+          "creditSources": [
+            "https://diskunion.net/detail/1005469101"
+          ],
+          "entryNote": "『Be In One’s Element』2曲目。曲名を繰り返す声が聞こえる。"
+        },
+        {
+          "number": 26,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown26",
+          "searchEligible": false
+        },
+        {
+          "number": 27,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown27",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.wenod.com/?pid=68319157",
+            "https://banguard.stores.jp/items/5bbb1fc85496ff51c5000456",
+            "https://www.wenod.com/?pid=133868519"
+          ],
+          "entryNote": "冒頭の声にGRADIS NICEの名があり、続く呼び込みと参加者一覧から大阪のMADSが有力。「16 bars」という声は聞き取れるが、正式な曲名とは確認できていない。"
+        },
+        {
+          "number": 28,
+          "artist": "5lack",
+          "title": "-緩-（ゆるむ）",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.cdjournal.com/news/slack/53367"
+          ],
+          "entryNote": "『5 sence』8曲目。Gradis Niceが制作。"
+        },
+        {
+          "number": 29,
+          "artist": "EVISBEATS",
+          "title": "ゆれる (feat. 田我流)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.co.jp/tracks/B07MJQZJ1M"
+          ],
+          "entryNote": "『ひとつになるとき』収録。"
+        },
+        {
+          "number": 30,
+          "artist": "GAGLE",
+          "title": "聞える (Good to Go)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.youtube.com/watch?v=RLfEDh8i3p4",
+            "https://jazzysport.com/news/nr/gagle/kikoeru/12inch.html"
+          ],
+          "entryNote": "シングルの表記は「聞える」。"
+        },
+        {
+          "number": 31,
+          "artist": "L.U.G",
+          "title": "Woo Child",
+          "searchEligible": true,
+          "creditSources": [
+            "https://editors-saga.jp/editors/cogaatsushi/20220602_1398.html",
+            "https://www.wenod.com/?pid=80752864"
+          ],
+          "entryNote": "FLAGGとmochieのユニット。FLAGGが取材で曲作りを振り返っている。"
+        },
+        {
+          "number": 32,
+          "artist": "MURO",
+          "title": "東京地下道 (feat. RINO & GAMA)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://kokarecords.theshop.jp/items/147533944",
+            "https://w.atwiki.jp/japanesehiphop/pages/693.html",
+            "https://filerecords.com/archives/238"
+          ],
+          "entryNote": "MICROPHONE PAGER名義の12インチに収録。盤面の曲別クレジットはMURO。"
+        },
+        {
+          "number": 33,
+          "artist": "Bugseed",
+          "title": "blotting map remix",
+          "searchEligible": true,
+          "creditSources": [
+            "https://huhwhatwhere.bandcamp.com/track/blotting-map-remix",
+            "https://huhwhatwhere.bandcamp.com/album/critical-moment"
+          ],
+          "entryNote": "HW&W Recordingsから2012年に発表された『Critical Moment』の3曲目。原曲は2分20秒で、作曲とプロデュースはBugseed。"
+        },
+        {
+          "number": 34,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown34",
+          "searchEligible": false,
+          "creditSources": [
+            "https://p-vine.jp/music/dgp-383"
+          ],
+          "entryNote": "約51秒から35・36曲目の「PARTY & BULLSHIT」のビートが重なる。前半に聞こえる打楽器の曲は未特定。"
+        },
+        {
+          "number": 35,
+          "artist": "KGE the Shadowmen & HIMUKI",
+          "title": "PARTY & BULLSHIT (feat. BULDAWGS)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://p-vine.jp/music/dgp-383"
+          ],
+          "entryNote": "次の曲のビートを先に聴かせる約31秒。後半のラップの下にも同じ音が聞こえる。"
+        },
+        {
+          "number": 36,
+          "artist": "KGE the Shadowmen & HIMUKI",
+          "title": "PARTY & BULLSHIT (feat. BULDAWGS)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://p-vine.jp/music/dgp-383"
+          ],
+          "entryNote": "『2nd IMPACT』13曲目。BULDAWGSはJBM、B.D.、MIKRISの3人。"
+        },
+        {
+          "number": 37,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown37",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.qobuz.com/au-en/album/presenting-milt-buckner-milt-buckner/dfnh47f1llx4a"
+          ],
+          "entryNote": "候補はMilt Buckner「The Beast」。ビートの原盤は未確認。"
+        },
+        {
+          "number": 38,
+          "artist": "Majestic Two",
+          "title": "Daybreak (feat. Aruma)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://linkco.re/22YnGYTB?lang=en"
+          ],
+          "entryNote": "『Daybreak / Break of Dawn』収録。配信の客演表記はAruma。"
+        },
+        {
+          "number": 39,
+          "artist": "FREEZ",
+          "title": "MICROPHONE 1",
+          "searchEligible": true,
+          "creditSources": [
+            "https://freezrambcamp.jimdofree.com/it-s-all-ova-credit-all-lyrics/",
+            "https://www.wenod.com/?pid=100849471"
+          ],
+          "entryNote": "『IT’S ALL OVA』の冒頭。本人公開の歌詞と一致。リミックスの有無は未確認。"
+        },
+        {
+          "number": 40,
+          "artist": "Olive Oil",
+          "title": "LOVE MY LIFE (feat. SNEEEZE & TAKE-T)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://ototoy.jp/_/default/p/34318",
+            "https://qetic.jp/music/oliveoil-sneeeze-220221/425146/"
+          ],
+          "entryNote": "『Left & Right』2曲目。SNEEEZE、TAKE-Tの二人が参加。"
+        }
+      ],
+      "synopsis": "年末に選んだ一曲目は、年明けに出た5lackとOlive Oilの「愛しの福岡」。二人がそれぞれ誰と組んで帰ってくるか、四十曲の名義を追ってみた。"
     },
     "plug-researcher-9e4ccdb7": {
       "review": {
@@ -17298,7 +18131,7 @@
       "listenLog": {
         "label": "epmd「maniax キドアイラク」｜ Dusk Till Dawn / DJ KIYO",
         "source": "https://ameblo.jp/kmdepmd/entry-12319593202.html",
-        "note": "",
+        "note": "17番から23番までの当時のメモをそのまま残しました。下のトラックリストは当アーカイブで所蔵音源と資料を照合した結果です。",
         "rows": [
           {
             "number": 17,
@@ -17341,39 +18174,339 @@
         {
           "label": "epmd「maniax キドアイラク」｜ Dusk Till Dawn / DJ KIYO",
           "url": "https://ameblo.jp/kmdepmd/entry-12319593202.html"
+        },
+        {
+          "label": "ディスクユニオン ｜ ROYALTY PRODUCTIONの品番と発売日",
+          "url": "https://diskunion.net/label/3020?nors=1&pageno=4"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "review": {
-        "headline": "Company Flowの次にThe Notorious B.I.G.を呼ぶ",
-        "text": "この二組を同じ晩に呼べたら。ミックスなら、待ち時間もほとんどいらない。\n\n『MIGHTY 90’S BEATLOGY』のILL編で、Company Flow「Vital Nerve」の次に来るのはArtifacts。ここの二枚、ひと続きでレコード袋に入れておきたいくらいです。\n\nその十年後の『DUSK TILL DAWN』。所蔵リストの十三曲目に同じCompany Flowの「8 Steps to Perfection」があって、次の行にJunior M.A.F.I.A.の「Player’s Anthem」。こっちの二枚は、僕なら別々の袋に入れてしまう。\n\nEl-Pがレッドブルの講義で、当時いかに自分たちだけのヒップホップを作りたかったかと話した直後に、会場でかかったのが「8 Steps」。かたや「Player’s Anthem」はThe Notorious B.I.G.が仲間たちに加勢して、早くもラップ・チャートの十位だと、95年の夏に『ロサンゼルス・タイムズ』が報じた曲だ。\n\n2017年の新譜も交えたミックスの、ちょうど真ん中。この二曲ぐらいは、同じ袋に入れておこうかな。",
+        "headline": "二曲続けて、半分ずつ正解",
+        "text": "十三曲目と十四曲目の曲名を、二つとも書き直しました。ついでに、ここに書いてあった解説まで取り替える羽目になった。\n\nCompany Flowの「8 Steps to Perfection」の次に、Junior M.A.F.I.A.の「Player’s Anthem」が来る。僕なら別々のレコード袋に入れてしまう二枚を、KIYOは続けてかける。そういう話を書いたんです。\n\nビートのほうは、二曲とも合っていた。\n\n十三曲目。マイクを回しているのはクイーンズのWorld’s Fairで、二〇一一年に発表した「Company Fair」です。ご丁寧に、向こうの組の名前を半分、自分たちの名前を半分、くっつけてある。\n\nメンバーのCody B. Wareが『Interview』誌で、この最初のシングルについて話している。Company Flowを聴いていたのはメンバーの一部だったけど、あの一曲に、自分たちのやりたかったことが詰まっていたんだそうだ。\n\n十四曲目。今度はビギーの声がするのを待っているうちに、終わりのほうで「Jet Life」と聞こえた。あら、Curren$yだ。\n\n「Junior Mints」。こちらも律儀に、題名の頭にJuniorだけ残してある。二〇一七年七月の『The Champagne Files』の三曲目。『DUSK TILL DAWN』が出る、ほんの二か月前です。\n\n二曲続けて早とちりをしたので、今度は声のほうを覚えてから、もう一度十三曲目に戻ってみた。\n\n十七秒ばかり待って、ビートが替わる。\n\nおっ、Company Flowだ。",
         "related": [
           "mighty-90-s-beatlogy-ill-ead5c163"
         ],
         "sources": [
           {
-            "label": "WENOD ｜ 『DUSK TILL DAWN』の選曲と発売時期",
-            "url": "https://www.wenod.com/?pid=122326698"
+            "url": "https://www.wenod.com/?pid=122326698",
+            "label": "WENOD ｜ 『DUSK TILL DAWN』の選曲と発売時期"
           },
           {
-            "label": "Red Bull Music Academy ｜ El-Pが語るCompany Flowの制作と当時のNY",
-            "url": "https://www.redbullmusicacademy.com/lectures/el-p-lecture/"
+            "url": "https://hypebeast.com/2011/12/worlds-fair-company-fair",
+            "label": "Hypebeast ｜ World’s Fair「Company Fair」のビートとMV"
           },
           {
-            "label": "Los Angeles Times ｜ 「Player’s Anthem」発売当時の報道",
-            "url": "https://www.latimes.com/archives/la-xpm-1995-07-29-ca-29118-story.html"
+            "url": "https://www.interviewmagazine.com/music/discovery-worlds-fair",
+            "label": "Interview ｜ Cody B. Wareが語る最初のシングル"
           },
           {
-            "label": "『MIGHTY 90’S BEATLOGY』ILL編 ｜ 「Vital Nerve」の次の曲",
-            "url": "https://djnaoyaman.github.io/djkiyo/mixes/mighty-90-s-beatlogy-ill-ead5c163/#tracklist"
+            "url": "https://fcvulture.com/records/curren-y/the-champagne-files",
+            "label": "FC Vulture ｜ 『The Champagne Files』の収録曲と「Junior Mints」の引用元"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=64NkfMnE120",
+            "label": "Curren$y ｜ 「Junior Mints」"
+          },
+          {
+            "url": "https://www.latimes.com/archives/la-xpm-1995-07-29-ca-29118-story.html",
+            "label": "Los Angeles Times ｜ 「Player’s Anthem」発売当時の報道"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
       },
       "searchTerms": [
         "カンパニー・フロウ",
-        "ビギー"
-      ]
+        "ビギー",
+        "ワールズ・フェア",
+        "カレンシー",
+        "Currensy"
+      ],
+      "artistRoster": [
+        "Willie Evans Jr.",
+        "Medslaus",
+        "Myth Syzer & Perrion",
+        "Blue November",
+        "Talib Kweli & 9th Wonder",
+        "Tash",
+        "O.C.",
+        "Mr. Brady",
+        "Waldo",
+        "SMC (Shae Money & Chuuwee)",
+        "Company Flow",
+        "Junior M.A.F.I.A.",
+        "Figub Brazlevič",
+        "L.A.Z",
+        "Dizzy Wright",
+        "AKTHESAVIOR",
+        "Count Bass D",
+        "Berner & Styles P",
+        "El-Shareef & Derelle Rideout",
+        "Wiz Khalifa & Curren$y"
+      ],
+      "label": "ROYALTY PRODUCTION",
+      "catalogNumber": "RYTMC-034",
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵盤の全23トラックを収録順に掲載しました。未特定の曲は「Unknown」に2桁の曲番を付け、名義を「Unknown Artist or Original Edit」としました。これらは収録曲索引から除いています。",
+      "editorNotes": [
+        {
+          "title": "後半の7曲",
+          "text": "所蔵リストの17番から23番には曲名が入っていませんでした。ブログに残る聴き取りメモと今回の照合結果は区別して掲載しました。",
+          "sourceUrl": "https://ameblo.jp/kmdepmd/entry-12319593202.html"
+        },
+        {
+          "title": "ビートとマイク",
+          "text": "13、14曲目はビートの原曲名に、ラップを重ねた人の名前を添えました。発表時の曲名はそれぞれ「Company Fair」「Junior Mints」です。",
+          "sourceUrl": null
+        },
+        {
+          "title": "未特定曲の表記",
+          "text": "「Unknown Artist or Original Edit」は仮の名義です。DJ KIYO本人によるエディットだと確認したものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Willie Evans Jr.",
+          "title": "Gamma Whip",
+          "searchEligible": true,
+          "creditSources": [
+            "https://fullplate.bandcamp.com/track/gamma-whip"
+          ],
+          "entryNote": "『Clean Plate Club Vol. 2』収録。"
+        },
+        {
+          "number": 2,
+          "artist": "Medslaus",
+          "title": "T.W.I.M.C.",
+          "searchEligible": true,
+          "creditSources": [
+            "https://lyricsweb.com/song/medslaus/medslaus-twimc",
+            "https://www.albumoftheyear.org/album/150420-medslaus-greys-in-yellow.php",
+            "https://www.thefader.com/2017/05/26/poorboy-premiere-medslaus-interview"
+          ],
+          "entryNote": "『Greys in Yellow』の冒頭。MedhaneとSlauson Maloneのユニット名義。"
+        },
+        {
+          "number": 3,
+          "artist": "Myth Syzer & Perrion",
+          "title": "Penguins",
+          "searchEligible": true,
+          "creditSources": [
+            "https://mythsyzermusic.bandcamp.com/album/from-paris-with-love",
+            "https://lyrics.az/myth-syzer/-/penguins.html"
+          ],
+          "entryNote": "『From Paris With Love』16曲目。冒頭のヴァースから最後の比喩までPerrionの歌詞に一致。"
+        },
+        {
+          "number": 4,
+          "artist": "Blue November",
+          "title": "City Slicker",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.tumgik.com/trio-fi"
+          ],
+          "entryNote": "本人の名乗りと曲名を確認。"
+        },
+        {
+          "number": 5,
+          "artist": "Talib Kweli & 9th Wonder",
+          "title": "Don't Be Afraid (feat. Rapsody, Problem & Bad Lucc)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://talibkweli.com/indie-500/"
+          ],
+          "entryNote": "『Indie 500』収録。客演の3人はTalib Kweliの公式曲目で確認。"
+        },
+        {
+          "number": 6,
+          "artist": "Tash",
+          "title": "Smokefest 1999 (feat. B-Real, OutKast & Phil the Agony)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/218864756"
+          ],
+          "entryNote": "『Rap Life』収録。Big BoiとAndré 3000はOutKast名義。"
+        },
+        {
+          "number": 7,
+          "artist": "O.C.",
+          "title": "Evaridae (feat. Pharoahe Monch)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://omarcredle.bandcamp.com/track/evaridae-feat-pharaohe-monch"
+          ],
+          "entryNote": "『Starchild』収録。本人の配信ではPharoahe Monchを客演に記載。"
+        },
+        {
+          "number": 8,
+          "artist": "Mr. Brady",
+          "title": "Evening",
+          "searchEligible": true,
+          "creditSources": [
+            "https://mrbrady-producer-emcee.bandcamp.com/album/speechless"
+          ],
+          "entryNote": "『Speechless』7曲目。"
+        },
+        {
+          "number": 9,
+          "artist": "Waldo",
+          "title": "'97 Ford Expedition (feat. Joose the Conqueror)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://elmanana.ru/music/waldo"
+          ],
+          "entryNote": "WaldoとJoose the Conquerorの共演。"
+        },
+        {
+          "number": 10,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown10",
+          "searchEligible": false,
+          "creditSources": [
+            "https://skryptom.bandcamp.com/album/r-silience-lp"
+          ],
+          "entryNote": "候補はMaxime Dangles「Ventricule」。所蔵音源と原盤の一致は未確認。"
+        },
+        {
+          "number": 11,
+          "artist": "SMC (Shae Money & Chuuwee)",
+          "title": "Lots of Stuff",
+          "searchEligible": true,
+          "creditSources": [
+            "https://shaemoneybags.bandcamp.com/track/lots-of-stuff",
+            "https://smchiphop.bandcamp.com/album/the-great-gatzby"
+          ],
+          "entryNote": "『The Great GatZby』2曲目。曲名を繰り返すフックと約3分20秒の収録時間を照合。"
+        },
+        {
+          "number": 12,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown12",
+          "searchEligible": false,
+          "entryNote": "Mutant Academyへの言及と、次の曲の冒頭まで続く高い音のリフが手掛かり。曲名は未確認。"
+        },
+        {
+          "number": 13,
+          "artist": "Company Flow",
+          "title": "8 Steps to Perfection feat. World's Fair",
+          "searchEligible": true,
+          "creditSources": [
+            "https://hypebeast.com/2011/12/worlds-fair-company-fair",
+            "https://lirik.web.id/w/worlds-fair/lirik-lagu-worlds-fair-company-fair/"
+          ],
+          "entryNote": "このビートでラップするのはWorld's Fair。発表時の題名は「Company Fair」。冒頭は前の曲のビートが残る。"
+        },
+        {
+          "number": 14,
+          "artist": "Junior M.A.F.I.A.",
+          "title": "Player's Anthem feat. Curren$y",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.youtube.com/watch?v=64NkfMnE120",
+            "https://fcvulture.com/records/curren-y/the-champagne-files"
+          ],
+          "entryNote": "このビートでラップするのはCurren$y。発表時の題名は「Junior Mints」。『The Champagne Files』の3曲目。"
+        },
+        {
+          "number": 15,
+          "artist": "Figub Brazlevič",
+          "title": "Moonlight District",
+          "searchEligible": true,
+          "creditSources": [
+            "https://figubbrazlevic.bandcamp.com/track/moonlight-district"
+          ],
+          "entryNote": "『Oldschool Future LP』収録。"
+        },
+        {
+          "number": 16,
+          "artist": "L.A.Z",
+          "title": "Celestial Vibes",
+          "searchEligible": true,
+          "creditSources": [
+            "https://belowsystem.bandcamp.com/album/no-paperwork"
+          ],
+          "entryNote": "『No Paperwork』1曲目。"
+        },
+        {
+          "number": 17,
+          "artist": "Dizzy Wright",
+          "title": "The Intermission (feat. Euroz, Demrick & Reezy)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/album/the-intermission-feat-euroz-demrick-reezy-single/1664979662",
+            "https://www.hotnewhiphop.com/596826-euroz-the-intermission-feat-demrick-reezy-and-dizzy-wright-new-song"
+          ],
+          "entryNote": "当時の紹介はEurozが筆頭。レーベルの再配信ではDizzy Wright名義。"
+        },
+        {
+          "number": 18,
+          "artist": "AKTHESAVIOR",
+          "title": "Inner Peace",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.youtube.com/watch?v=A9eGSK0dhI4",
+            "https://music.apple.com/us/song/1534918914"
+          ],
+          "entryNote": "『Blessings in the Grey 2』収録。"
+        },
+        {
+          "number": 19,
+          "artist": "Dizzy Wright",
+          "title": "Make Moves Wit Me (feat. Demrick)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.com/tracks/B0HS936D7N"
+          ],
+          "entryNote": "『The Golden Age 2』収録。客演はDemrick。"
+        },
+        {
+          "number": 20,
+          "artist": "Count Bass D",
+          "title": "Too Much Pressure (feat. Snoop Dogg)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://countbassd.bandcamp.com/track/too-much-pressure-feat-snoop-dogg"
+          ],
+          "entryNote": "2017年のシングル。本人公開の歌詞と一致。"
+        },
+        {
+          "number": 21,
+          "artist": "Berner & Styles P",
+          "title": "Know the Half (feat. Dyce Payne)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/song/1245978750"
+          ],
+          "entryNote": "『Vibes』収録。客演はDyce Payne。"
+        },
+        {
+          "number": 22,
+          "artist": "El-Shareef & Derelle Rideout",
+          "title": "Uniform Souls",
+          "searchEligible": true,
+          "creditSources": [
+            "https://radiojuicy.bandcamp.com/track/uniform-souls"
+          ],
+          "entryNote": "『Matching Verts』収録。"
+        },
+        {
+          "number": 23,
+          "artist": "Wiz Khalifa & Curren$y",
+          "title": "For Her (Cookin' Soul Jetmix)",
+          "searchEligible": true,
+          "creditSources": [
+            "https://musicbrainz.org/release/389432ff-6935-46b5-841e-168d4b9d6e30",
+            "https://hypebeast.com/2013/5/wiz-khalifa-curreny-for-her-cookin-soul-jetmix"
+          ],
+          "entryNote": "冒頭にCookin’ Soulの声のタグ。2013年の『Live en concierto: The Jetmixes』に収録されたリミックス。"
+        }
+      ],
+      "synopsis": "Company Flowの次にJunior M.A.F.I.A.。レコード袋の中身まで考えたところで、二曲ともマイクを握っている人が違うことに気がついた。"
     },
     "fresh-dirty-3-7e693e01": {
       "official": [
@@ -28172,8 +29305,8 @@
     },
     "output-studio-09112009-08536b6d": {
       "review": {
-        "headline": "スタジオの録音がOILWORKSの一枚になるまで",
-        "text": "スタジオで録った日のことと、盤になって人の手に渡る日のこと。そのあいだを辿ってみる。\n\n曲表には31の番号だけが残っていて、曲名をまだ特定できていない。こういう作品こそ、別の版の存在が大切になる。\n\nDJ Naoyamanが2013年に書いたリストでは、この録音と『They Comeout From Their Space』の内容が同じと記されている。後者についてTROOP RECORDSは、OILWORKSとの企画で、イベントDADAISMの物販から限定での一般販売につながったと説明している。スタジオの録音を会場で配り、別の図案をまとわせて手に取れる作品にする。二枚を関連づけたくなる資料です。ただし、こちらの2009年版と2010年のOILWORKS版の音源を直接照合したわけではない。\n\n店の紹介文には未発表曲が多いことも書かれている。題名が把握できた曲だけを並べた所蔵表では、その面白さの全てに届かないかもしれない。まずは白黒の円形文字が印象的なOILWORKS版と、この赤地に青の図案を並べて、どのような関係のある録音なのか追いかけることから。",
+        "headline": "曲名を探して、スタジオに戻る",
+        "text": "三十一曲も入っていて、所蔵リストにいちばん几帳面に書き込んであったのが、日付である。\n\n『OUTPUT STUDIO 09112009』。末尾は二〇〇九年九月十一日と読んできた。ディスクユニオンで同じ題名のCD-Rを探すと、発売日の欄に二〇一〇年八月十九日とある。こちらの日付に合わせて親切に直そうものなら、題名まで新しくなってしまう。\n\nこういうとき、昔の自分が役に立つこともある。二〇一三年に書いたミックスCDのリストを開くと、この題名のうしろに、OILWORKSから出た『They Comeout From Their Space』と同じ内容だと書いてある。そこまで書くなら、せめて一曲ぐらい名前も書いといてくれればよかったのに。\n\nTROOP RECORDSに残っているのは、そちらのほうの発売案内。DADAISMというイベントの会場で売っていた盤が、OILWORKSの要望で、枚数を限って店頭に並んだという。未発表の音源が大半だったそうだ。\n\n収録者の欄を読んでいく。Knxwledge、Mndsgn、Elaquent。気の早い僕などはもう、上から順に番号を振りたくなる。ところがBasikが二度出てくる。何曲ずつ入っているのかも書いてない。鉛筆の出番は、まだ先だ。\n\nその下に、ミックスをした人と、絵を描いた人の名前。さらに一行、どこでミックスしたかが書いてあった。\n\nOUTPUT STUDIO。\n\n曲名を探しに出かけて、わざわざ題名の先頭まで帰ってきてしまった。",
         "related": [
           "they-comeout-from-their-space-8d340cff",
           "output-studio-03122008-7e0f15bb",
@@ -28192,12 +29325,229 @@
             "url": "https://diskunion.net/detail/1001257619",
             "label": "ディスクユニオン ｜ CD-R版の資料"
           }
-        ]
+        ],
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。",
+        "updated": "2026-12-31"
       },
-      "synopsis": "2009年9月の日付を持つスタジオ録音。所有者の記録で関係が示されたOILWORKS版と、未確認の31項目を区別して追います。",
-      "updated": "2026-12-16",
+      "synopsis": "所蔵盤に残ったのは31個の番号と、題名の末尾にある8桁の数字。もう一枚のCDの発売資料を開くと、いちばん下に同じスタジオの名前があった。",
+      "updated": "2026-12-31",
       "formats": [
         "CD-R"
+      ],
+      "artistRoster": [],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵盤の全31トラックを収録順に掲載しました。未特定の曲は「Unknown」に2桁の曲番を付け、名義を「Unknown Artist or Original Edit」としました。これらは収録曲索引から除いています。",
+      "editorNotes": [
+        {
+          "title": "作品名の日付",
+          "text": "末尾の8桁は当アーカイブでは2009年9月11日と読んでいます。ディスクユニオンのCD-Rに付いた日付は2010年8月19日です。最初に配られた日は確認できていません。",
+          "sourceUrl": "https://diskunion.net/detail/1001257619"
+        },
+        {
+          "title": "もう一つの題名",
+          "text": "2013年の所蔵記録には『They Comeout From Their Space』と同内容とあります。所蔵の通し盤と分割盤を比べ、29曲の冒頭寄り、中ほど、終わり寄りの計87か所で波形が一致しました。曲番は31トラックの分割盤に合わせています。",
+          "sourceUrl": "https://ameblo.jp/naoyaman/entry-11448565931.html"
+        },
+        {
+          "title": "未特定曲の表記",
+          "text": "「Unknown Artist or Original Edit」は仮の名義です。DJ KIYO本人によるエディットだと確認したものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown01",
+          "searchEligible": false
+        },
+        {
+          "number": 2,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown02",
+          "searchEligible": false
+        },
+        {
+          "number": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false
+        },
+        {
+          "number": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false
+        },
+        {
+          "number": 5,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown05",
+          "searchEligible": false
+        },
+        {
+          "number": 6,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown06",
+          "searchEligible": false
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false
+        },
+        {
+          "number": 8,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown08",
+          "searchEligible": false
+        },
+        {
+          "number": 9,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown09",
+          "searchEligible": false
+        },
+        {
+          "number": 10,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown10",
+          "searchEligible": false
+        },
+        {
+          "number": 11,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown11",
+          "searchEligible": false
+        },
+        {
+          "number": 12,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown12",
+          "searchEligible": false
+        },
+        {
+          "number": 13,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown13",
+          "searchEligible": false
+        },
+        {
+          "number": 14,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown14",
+          "searchEligible": false
+        },
+        {
+          "number": 15,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown15",
+          "searchEligible": false
+        },
+        {
+          "number": 16,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown16",
+          "searchEligible": false
+        },
+        {
+          "number": 17,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown17",
+          "searchEligible": false
+        },
+        {
+          "number": 18,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown18",
+          "searchEligible": false
+        },
+        {
+          "number": 19,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown19",
+          "searchEligible": false
+        },
+        {
+          "number": 20,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown20",
+          "searchEligible": false
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false
+        },
+        {
+          "number": 22,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown22",
+          "searchEligible": false
+        },
+        {
+          "number": 23,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown23",
+          "searchEligible": false
+        },
+        {
+          "number": 24,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown24",
+          "searchEligible": false
+        },
+        {
+          "number": 25,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown25",
+          "searchEligible": false
+        },
+        {
+          "number": 26,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown26",
+          "searchEligible": false
+        },
+        {
+          "number": 27,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown27",
+          "searchEligible": false
+        },
+        {
+          "number": 28,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown28",
+          "searchEligible": false
+        },
+        {
+          "number": 29,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown29",
+          "searchEligible": false
+        },
+        {
+          "number": 30,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown30",
+          "searchEligible": false
+        },
+        {
+          "number": 31,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown31",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.youtube.com/watch?v=4-QIHE1PXFI",
+            "https://lyricsweb.com/song/jay-z/jay-z-i-know"
+          ],
+          "entryNote": "ラップはJAY-Z「I Know」。Pharrell Williamsのフックも聞こえる。伴奏とリミックスの名義は未確認。"
+        }
       ]
     },
     "four-mat-studio-03252003-39ec13b4": {
@@ -28260,28 +29610,34 @@
       ]
     },
     "oilworks-technics-mix-2012-9e9a12ee": {
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "review": {
-        "headline": "一曲わかると、別のレーベルに着いた",
-        "text": "一曲わかれば、そこでおしまいのはずだった。次のレーベル名をメモするまでは。\n\nOILWORKSのミックスから一曲探しに出たら、SATURATE!のカタログをめくる羽目になった。\n\n所蔵リストの22枠のうち、名前まで書き留めてあるのは三つ目のLuisterwaar「Royal Flush」だけ。2012年の春に出た九曲入りの『Illuminants』を開けば、ちゃんとそこにいる。あちらでは四曲目、二分二十二秒。元の並びでひとつ前の「When I Flew My Vimana」まで、ついでに拾って帰りたい。\n\nさて、イベント用に作られたこのミックス。OLIVE OILやRLPの曲を選ぶほかに、KIYOはFREEZにわざわざシャウトを頼み、自分でも専用のリミックスを作っている。\n\n一曲ごとに出どころを追えば、よそのレーベルまで遊びに行ける。そこへこの日のための声を入れたら、ぐっと身内のパーティーになる。DJが一枚の看板を背負って、どこまで遠出ができるか。三曲目からもう、面白くなってきた。",
+        "headline": "前売券で、もう一軒",
+        "text": "OILWORKSの十周年の前売券を買うと、DJ KIYOのミックスCDが付いてくる。会場は西麻布のeleven。日取りは二〇一二年十二月二十九日。家でこの盤を何度もかけてしまって、当日までにはすっかり行った気になっていた人が、一人ぐらいいたんじゃないかと思う。\n\n手元の古いリストに、曲名まで書いてあったのは三曲目の「Royal Flush」ひとつだけ。作った人の名前はLuisterwaar。これだけ綴りを間違えやすそうな名前が、よくぞ一つ残ってくれた。\n\nところが、そこから辿り着いたレーベルは、SATURATE!だった。\n\n三月に出た『Illuminants』という九曲入りの四曲目。ひとつ前に「When I Flew My Vimana」がある。ちょっと題名が気になって、今度はそっちの三曲目にも戻りたくなる。こういうことをやっていると、二十二曲入りのミックスを一曲調べるたびに、聴かなきゃいけない曲が八曲ずつ増えていく。\n\nところでこの晩のために、KIYOはFREEZにシャウトを頼んでいる。OLIVE OILやRLP、HIMURO YOSHITERUの曲を選んで、自分でもリミックスを作り、遠くまでレコードを探しに出かけて、最後に知っている人の声を入れる。\n\n一枚の看板を背負ってどこまで遠出できるか。三曲目でもう、ずいぶん遠くまで来た。",
         "related": [
           "lazy-replay-mixed-by-dj-kiyo-b70b0755"
         ],
         "sources": [
           {
-            "label": "WENOD ｜ OILWORKSのイベント用ミックスとFREEZの参加経緯",
-            "url": "https://wenod.shop-pro.jp/?pid=54264203"
+            "url": "https://wenod.shop-pro.jp/?pid=54264203",
+            "label": "WENOD ｜ OILWORKSのイベント用ミックスとFREEZの参加経緯"
           },
           {
-            "label": "SATURATE! ｜ Luisterwaar『Illuminants』収録曲とクレジット",
-            "url": "https://saturaterecords.bandcamp.com/album/illuminants-strtep011"
+            "url": "https://saturaterecords.bandcamp.com/album/illuminants-strtep011",
+            "label": "SATURATE! ｜ Luisterwaar『Illuminants』収録曲とクレジット"
+          },
+          {
+            "url": "https://diskunion.net/artist/72312982",
+            "label": "ディスクユニオン ｜ 公演日と前売券の販売記録"
           }
-        ]
+        ],
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。",
+        "updated": "2026-12-31"
       },
       "formats": [
         "CD"
       ],
-      "synopsis": "西麻布elevenでのOILWORKS 10周年イベント。300枚限定の前売券に付いたDJ KIYOのミックスが、翌年にはCD単体で店頭に並びます。",
+      "synopsis": "西麻布elevenの前売券に付いてきたOILWORKSの10周年ミックス。所蔵リストに一曲だけ残った名前を頼りに、別のレーベルの九曲入りに辿り着いた。",
       "sources": [
         {
           "label": "ディスクユニオン ｜ CD付き前売券の発売日と公演日",
@@ -28297,6 +29653,171 @@
         "eleven",
         "前売券",
         "2013"
+      ],
+      "artistRoster": [
+        "Luisterwaar"
+      ],
+      "label": "OILWORKS REC.",
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵盤の全22トラックを収録順に掲載しました。未特定の曲は「Unknown」に2桁の曲番を付け、名義を「Unknown Artist or Original Edit」としました。これらは収録曲索引から除いています。",
+      "editorNotes": [
+        {
+          "title": "前売券とミックスCD",
+          "text": "2012年12月29日、西麻布elevenで開かれたOILWORKSの10周年イベント。ミックスCDが付いた前売券は300枚限定でした。",
+          "sourceUrl": "https://diskunion.net/artist/72312982"
+        },
+        {
+          "title": "CDだけでの販売",
+          "text": "WENODには2013年のCD単体版の記録があります。300枚という数字はイベントの前売券の枚数です。",
+          "sourceUrl": "https://www.wenod.com/?pid=54264203"
+        },
+        {
+          "title": "未特定曲の表記",
+          "text": "「Unknown Artist or Original Edit」は仮の名義です。DJ KIYO本人によるエディットだと確認したものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown01",
+          "searchEligible": false
+        },
+        {
+          "number": 2,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown02",
+          "searchEligible": false
+        },
+        {
+          "number": 3,
+          "artist": "Luisterwaar",
+          "title": "Royal Flush",
+          "searchEligible": true,
+          "creditSources": [
+            "https://saturaterecords.bandcamp.com/album/illuminants-strtep011"
+          ],
+          "entryNote": "SATURATE!から2012年3月に出た『Illuminants』4曲目。"
+        },
+        {
+          "number": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false
+        },
+        {
+          "number": 5,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown05",
+          "searchEligible": false
+        },
+        {
+          "number": 6,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown06",
+          "searchEligible": false
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false
+        },
+        {
+          "number": 8,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown08",
+          "searchEligible": false
+        },
+        {
+          "number": 9,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown09",
+          "searchEligible": false
+        },
+        {
+          "number": 10,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown10",
+          "searchEligible": false
+        },
+        {
+          "number": 11,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown11",
+          "searchEligible": false,
+          "entryNote": "音源認識ではIlluzual「QVE」が候補に出たものの、検出区間が前後の曲にまたがるため保留。"
+        },
+        {
+          "number": 12,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown12",
+          "searchEligible": false
+        },
+        {
+          "number": 13,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown13",
+          "searchEligible": false
+        },
+        {
+          "number": 14,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown14",
+          "searchEligible": false
+        },
+        {
+          "number": 15,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown15",
+          "searchEligible": false
+        },
+        {
+          "number": 16,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown16",
+          "searchEligible": false
+        },
+        {
+          "number": 17,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown17",
+          "searchEligible": false,
+          "entryNote": "音源認識の候補はKarriem Riggins「Double Trouble」。短い区間の一致にとどまり、原盤は未確認。"
+        },
+        {
+          "number": 18,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown18",
+          "searchEligible": false
+        },
+        {
+          "number": 19,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown19",
+          "searchEligible": false
+        },
+        {
+          "number": 20,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown20",
+          "searchEligible": false
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false
+        },
+        {
+          "number": 22,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown22",
+          "searchEligible": false
+        }
       ]
     },
     "true-school-underground-contemporary-mix-vol-3-87a28efc": {
@@ -30804,10 +32325,10 @@
       "formats": [
         "CD-R"
       ],
-      "synopsis": "ディスクユニオン柏店で販売された35枚の『RECD』。盤面にある「Blend Exclusive」の文字を頼りに、声と伴奏を別々に追いかけます。",
+      "synopsis": "ディスクユニオン柏店で35枚だけ売られたという『RECD』。紙ジャケと盤面の題名が違う。曲を調べ始めると、一曲ごとにもう一枚、別のレコードが要る。",
       "review": {
         "headline": "柏で売った〈未発表版〉",
-        "text": "柏で三十五枚だけ売ったという、未発表版。買えた人にとっては、ずいぶん具体的な「未発表」だ。\n\n紙ジャケには大きく「RECD」。中から出てくる白い盤には「Blend Exclusive」。中古屋の値札にどっちの名前が書いてあっても、見落としたくない一枚です。\n\nDJ Naoyamanの所蔵記事によると、ディスクユニオン柏店でのインストア・ライブの際に35枚限定で販売された〈Unreleased Version〉。アカペラと別の曲のインストを組み合わせたブレンド集で、所蔵リストに残るのは「トラック 01」から「トラック 24」までです。\n\nこういうとき、歌やラップのほうは後回しにして、オケだけで何曲わかるか、やってみたいのだ。\n\n96年のカセット『Blend Source』なら、B面の十曲のうち五曲に〈KIYO’s Original Blend〉の印があって、Heather B.やShadesの名前はわかっても、伴奏の答えは伏せてある。ずっと親切なのが『Blend Exclusive』の2019年再発CD。たとえば20曲目のBlackalicious「Make You Feel That Way」の相方は、ヒューマンビートボックスのAFRA「Digital Breath」。オケを当てるのに、人の口まで勘定に入れなくちゃいけない。\n\nさて、柏の盤は全24トラック。再発CDは全21トラック。曲の組み合わせがどこまで共通するかもわからないのに、先に再発の曲目表を読んだのは失敗だったかな。私ならもう、一曲目からAFRAを探しちゃいます。",
+        "text": "柏で三十五枚だけ売ったという、未発表版。買えた人にとっては、ずいぶん具体的な「未発表」だ。\n\n紙ジャケには大きく「RECD」。中から出てくる白い盤には「Blend Exclusive」。中古屋の値札にどっちの名前が書いてあっても、見落としたくない一枚です。\n\nディスクユニオン柏店のインストア・ライブで売られたこの盤には、アカペラと別のレコードの伴奏を重ねたブレンドが入っている。曲目を調べるには、まず歌っている人を当て、次にオケを当てればいい。簡単でしょう。\n\n困るのは、先に歌がわかったときだ。元のレコードを引っ張り出してきて、針を落とす。探していた声がする。大喜びで聴いているうちに、さっきまで頭の中で鳴っていた伴奏が、こっちの伴奏にすっかり入れ替わってしまう。\n\n五曲目にSlum Villageの「Get Dis Money」がかかる。手元の『Fantastic, Vol. 2』に針を落とすと、いつものようにハービー・ハンコックが出てくる。ところが柏の盤では、待てど暮らせど出てこない。\n\n代わりに出てきたのは、クロアチアのKoolade。曲は「Follow」。二〇一九年に再発された『Blend Exclusive』の十九曲目に、同じ二枚の組み合わせがあった。\n\nこれであとは早い、と思った。\n\n十三曲目にいるGrand AgentとPete Rockは、再発盤の九曲目にもいる。十四曲目のLarge Professorは、二曲目にちゃんといる。どちらも同じところで息を継ぎ、同じところで韻を踏む。\n\nオケが二曲とも違う。\n\nさっき引っ張り出したレコードが、床に出しっぱなしになっている。しまおうとして、ちょっと考えた。ハービー・ハンコックまで聴いたところで、いったい今日は何を調べていたんだっけ。",
         "related": [
           "blend-source-cb5a9802",
           "the-boot-conductor-blend-exclusive-1994-2004-0fe1f157"
@@ -30828,11 +32349,20 @@
           {
             "url": "https://www.sonymusic.co.jp/artist/afranisokabe/profile/",
             "label": "ソニーミュージック ｜ AFRAと『Digital Breath』"
+          },
+          {
+            "url": "https://kooladekoolade.bandcamp.com/album/beautiful-ft-masta-ace-follow-ft-el-da-sensei-ep",
+            "label": "Koolade ｜ 「Follow」のインストを収めたEP"
+          },
+          {
+            "url": "https://www.cribrecords.jp/product/5658",
+            "label": "Grand Agent & Pete Rock ｜ アカペラ収録盤"
           }
         ],
-        "updated": "2026-12-17"
+        "updated": "2026-12-31",
+        "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-31",
       "searchTerms": [
         "The Boot Conductor",
         "Blend Exclusive",
@@ -30841,7 +32371,283 @@
         "1/15限定CD",
         "柏店"
       ],
-      "label": "ROYALTY PRODUCTION"
+      "label": "ROYALTY PRODUCTION",
+      "artistRoster": [
+        "Koolade",
+        "Peanut Butter Wolf",
+        "Kankick",
+        "Group Home"
+      ],
+      "recordingChecked": true,
+      "trackBasis": "TRACKLIST",
+      "listingHeading": "所蔵音源の曲順",
+      "listingNote": "所蔵盤の全24トラックを収録順に掲載しました。未特定の曲は「Unknown」に2桁の曲番を付け、名義を「Unknown Artist or Original Edit」としました。これらは収録曲索引から除いています。",
+      "editorNotes": [
+        {
+          "title": "柏店の限定盤",
+          "text": "手元の盤は全24トラック。2019年に再発された『Blend Exclusive』の曲目は全21トラックで、番号をそのまま対応させることはできません。",
+          "sourceUrl": "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4"
+        },
+        {
+          "title": "声と伴奏",
+          "text": "ブレンドは伴奏のアーティスト名を立て、曲名の後ろの「feat.」でラップの名義を示しました。声だけがわかった曲は、各曲の注記に出典を残しました。",
+          "sourceUrl": "https://web.archive.org/web/20210118040351/http://djkiyo.naoyaman.jp/recd-dj-kiyo-royalty-2005/"
+        },
+        {
+          "title": "未特定曲の表記",
+          "text": "「Unknown Artist or Original Edit」は仮の名義です。DJ KIYO本人によるエディットだと確認したものではありません。",
+          "sourceUrl": null
+        }
+      ],
+      "listeningList": [
+        {
+          "number": 1,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown01",
+          "searchEligible": false,
+          "entryNote": "冒頭15秒。スクラッチと声が中心。正式な曲名は未確認。"
+        },
+        {
+          "number": 2,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown02",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.youtube.com/watch?v=BhJCMKXzGv8"
+          ],
+          "entryNote": "ラップはDe La Soul「Stakes Is High」。1分40秒前後のフックと次のヴァース冒頭を公式音源の歌詞と照合。伴奏は未特定。"
+        },
+        {
+          "number": 3,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown03",
+          "searchEligible": false,
+          "creditSources": [
+            "https://readdork.com/lyrics/organized-konfusion-somehow-someway"
+          ],
+          "entryNote": "ラップはOrganized Konfusion「Somehow, Someway」。1分23秒付近、Pharoahe Monchのヴァースで連続する4行が一致。伴奏は未特定。"
+        },
+        {
+          "number": 4,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown04",
+          "searchEligible": false,
+          "creditSources": [
+            "https://hiptankrecords.com/?pid=104652222"
+          ],
+          "entryNote": "Kali Wildの名が聞こえる。ラップの曲名とビートは未確認。"
+        },
+        {
+          "number": 5,
+          "artist": "Koolade",
+          "title": "Follow feat. Slum Village",
+          "searchEligible": true,
+          "creditSources": [
+            "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4",
+            "https://kooladekoolade.bandcamp.com/album/beautiful-ft-masta-ace-follow-ft-el-da-sensei-ep"
+          ],
+          "entryNote": "ラップはSlum Village「Get Dis Money」。『Blend Exclusive』再発盤の19曲目と、声も伴奏も一致。"
+        },
+        {
+          "number": 6,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown06",
+          "searchEligible": false,
+          "creditSources": [
+            "https://ohhla.com/anonymous/artifact/thtsthem/of_facts.art.txt"
+          ],
+          "entryNote": "ラップはArtifacts「Art of Facts」。40秒と2分18秒付近の異なるヴァースを歌詞データベースと照合。伴奏は未特定。"
+        },
+        {
+          "number": 7,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown07",
+          "searchEligible": false,
+          "creditSources": [
+            "https://readdork.com/lyrics/tha-alkaholiks-the-next-level-1995"
+          ],
+          "entryNote": "ラップはTha Alkaholiks「The Next Level」。33秒と1分25秒付近、ラップの冒頭とグループ名を刻むフックを照合。伴奏は未特定。"
+        },
+        {
+          "number": 8,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown08",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.cribrecords.jp/product/6067"
+          ],
+          "entryNote": "ラップはPlanet Asia「Livin’ It Up」。1分57秒前後のフック、2分25秒付近のHi-Tekへの言及。2001年盤B4のアカペラと整合。伴奏は未特定。"
+        },
+        {
+          "number": 9,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown09",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.cribrecords.jp/product/4251"
+          ],
+          "entryNote": "ラップはMaspyke「54th Regiment」。35秒付近のグループ名、1分10秒付近の連隊名を含むフックが一致。2001年盤A4にアカペラ。伴奏は未特定。"
+        },
+        {
+          "number": 10,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown10",
+          "searchEligible": false,
+          "creditSources": [
+            "https://lyrhub.com/it/track/J-Live-3/Longevity-main-mix/translation/de"
+          ],
+          "entryNote": "ラップはJ-Live「Longevity」。1分40秒と2分37秒付近のヴァースを歌詞と照合。伴奏は未特定。"
+        },
+        {
+          "number": 11,
+          "artist": "Peanut Butter Wolf",
+          "title": "Rock Unorthodox feat. The High & Mighty, Mos Def & Mad Skillz",
+          "searchEligible": true,
+          "creditSources": [
+            "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4",
+            "https://www.stonesthrow.com/store/rock-unorthodox-instrumental/"
+          ],
+          "entryNote": "ラップはThe High & Mighty, Mos Def & Mad Skillz「B-Boy Document 99」。『Blend Exclusive』再発盤の6曲目と、声も伴奏も一致。"
+        },
+        {
+          "number": 12,
+          "artist": "Kankick",
+          "title": "Pensive feat. Inspectah Deck",
+          "searchEligible": true,
+          "creditSources": [
+            "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4",
+            "https://beatsofallnations.bandcamp.com/merch/kankick-cal-i-foreigner-ep-limited-edition-805-classic"
+          ],
+          "entryNote": "ラップはInspectah Deck「R.E.C. Room」。『Blend Exclusive』再発盤の4曲目と、声も伴奏も一致。"
+        },
+        {
+          "number": 13,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown13",
+          "searchEligible": false,
+          "creditSources": [
+            "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4",
+            "https://www.cribrecords.jp/product/5658"
+          ],
+          "entryNote": "ラップはGrand Agent & Pete Rock「This Is What They Meant」。RECDの27秒と1分10秒付近に『Blend Exclusive』9番と同じ両者のヴァース。伴奏は別で、再発盤の曲名を流用できない。"
+        },
+        {
+          "number": 14,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown14",
+          "searchEligible": false,
+          "creditSources": [
+            "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4"
+          ],
+          "entryNote": "ラップはLarge Professor「Radio Active」。『Blend Exclusive』2番との間でフックとヴァースが一致。RECDでは別のビートに乗るため、Maspykeの「Step」とは断定できない。"
+        },
+        {
+          "number": 15,
+          "artist": "Group Home",
+          "title": "Up Against tha Wall feat. O.C.",
+          "searchEligible": true,
+          "creditSources": [
+            "https://royalcollective.stores.jp/items/5e3eac2d94cf7b7b8574efb4",
+            "https://ticro.com/products/g021382"
+          ],
+          "entryNote": "ラップはO.C.「Born to Live」。『Blend Exclusive』再発盤の10曲目と、声も伴奏も一致。「Up Against tha Wall」の使用バージョンは未確認。"
+        },
+        {
+          "number": 16,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown16",
+          "searchEligible": false,
+          "creditSources": [
+            "https://recordlike.base.shop/items/71146371",
+            "https://defjammoredefhiphop.seesaa.net/article/8358016.html"
+          ],
+          "entryNote": "ラップはAsheru & Blue Black of The Unspoken Heard feat. J. Sands「Think About It」。28秒と1分32秒付近でJ. Sands、J. Rawls、Asheruが登場。サビの言葉と『Soon Come...』曲目を照合。当時の紹介には「Think About」の表記も。伴奏は未特定。"
+        },
+        {
+          "number": 17,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown17",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.lyricdown.com/lyrics/jurassic-5-high-fidelity-539878"
+          ],
+          "entryNote": "ラップはJurassic 5「High Fidelity」。34秒付近のZaakirからMarc 7への受け渡しと、1分24秒付近のサビが一致。伴奏は未特定。"
+        },
+        {
+          "number": 18,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown18",
+          "searchEligible": false,
+          "creditSources": [
+            "https://kevbrown.bandcamp.com/track/power-bars-featuring-grap-luva",
+            "https://ticro.com/en/products/k00000838"
+          ],
+          "entryNote": "ラップはKev Brown & Grap Luva「Power Bars」。1分42秒前後の歌詞で名義と曲名がそろう。『Nitefall』のB3にはアカペラを収録。伴奏は未特定。"
+        },
+        {
+          "number": 19,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown19",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.musica.com/letras.asp?letra=1803515"
+          ],
+          "entryNote": "ラップはEl Da Sensei, Pharoahe Monch, Mike Zoot, F.T. & Prince Po「Frontline」。1分3秒付近でMike ZootからF.T.に交代する箇所を照合。伴奏は未特定。"
+        },
+        {
+          "number": 20,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown20",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.lyricdown.com/lyrics/the-beatnuts-big-pun-cuban-link-off-the-books-feat-big-pun-cuban-link-30375136"
+          ],
+          "entryNote": "ラップはThe Beatnuts, Big Pun & Cuban Link「Off the Books」。1分17秒付近のヴァースの受け渡しと次の4行を照合。伴奏は未特定。"
+        },
+        {
+          "number": 21,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown21",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.cifraclub.com/gang-starr/562352/letra/"
+          ],
+          "entryNote": "ラップはGang Starr「Just to Get a Rep」。1分5秒付近でGuruがネックレスの強奪を描くヴァースと曲名にあたる一節を確認。伴奏は未特定。"
+        },
+        {
+          "number": 22,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown22",
+          "searchEligible": false,
+          "creditSources": [
+            "https://whoisqued.com/product/quite-delicious-vynil/",
+            "https://musicbase.net/quite-delicious-0xm53sa"
+          ],
+          "entryNote": "ラップはQue.D & Frank Nitt「Cash Flow」。55秒付近のQue.Dの名乗りと1分15秒付近のサビ、次の声を確認。Que.D公式の参加表記と旧盤B3のアカペラに整合。伴奏は未特定。"
+        },
+        {
+          "number": 23,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown23",
+          "searchEligible": false,
+          "creditSources": [
+            "https://documents.manchester.ac.uk/display.aspx?DocID=38244#page=3",
+            "https://www.youtube.com/watch?v=hxce_qvhi5I"
+          ],
+          "entryNote": "ラップはNas「One Love」。1分58秒付近、Elmiraの刑務所に宛てた手紙を読む箇所。マンチェスター大学の歌詞資料と照合。伴奏は未特定。"
+        },
+        {
+          "number": 24,
+          "artist": "Unknown Artist or Original Edit",
+          "title": "Unknown24",
+          "searchEligible": false,
+          "creditSources": [
+            "https://www.vagalume.com.br/talib-kweli/bridge-to-bama-hi-tek-remix.html",
+            "https://hiptankrecords.com/?pid=192213307"
+          ],
+          "entryNote": "ラップはTalib Kweli「Bridge to ’Bama (Hi-Tek Remix)」。1分49秒付近の歌詞を照合。ラップの出典はSouliveのHi-Tekリミックス。伴奏は未特定。"
+        }
+      ]
     },
     "rotf-return-of-the-fat-030313-1-a993ef30": {
       "sources": [

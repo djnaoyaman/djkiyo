@@ -32517,10 +32517,10 @@
         {
           "number": 12,
           "displayNumber": 3,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 03",
-          "searchEligible": false,
-          "entryNote": "06:20 頃から。",
+          "artist": "Pete Rock",
+          "title": "Niggaz Know feat. J Dilla",
+          "searchEligible": true,
+          "entryNote": "06:20 頃から。J DillaからPete Rockへマイクが渡る。",
           "side": "DJ MITSU THE BEATS"
         },
         {
@@ -32672,6 +32672,7 @@
         "Sound Directions",
         "Pac Div",
         "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
+        "Pete Rock",
         "Gang Starr",
         "Eumir Deodato",
         "Blue Mitchell",

@@ -5901,6 +5901,20 @@
             "https://music.apple.com/us/song/1435628707"
           ],
           "artist": "Pete Rock & C.L. Smooth"
+        },
+        {
+          "number": 16,
+          "before": [
+            "アーティスト未確認",
+            "トラック 16"
+          ],
+          "artist": "Lord Finesse & DJ Mike Smooth",
+          "title": "Here I Come",
+          "sources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html",
+            "https://open.spotify.com/album/3EybHkODqu3wEe15t38c2U"
+          ],
+          "searchEligible": true
         }
       ],
       "review": {
@@ -5932,18 +5946,7 @@
       "formats": [
         "CD-R"
       ],
-      "trackNote": "第三者の曲表ではBeastie Boys「Paul Revere」とGang Starr「Flip the Script」の間にLord Finesseを記載。所蔵リスト第16項目の候補で、未確認です。",
-      "provisional": [
-        {
-          "number": 16,
-          "artist": "Lord Finesse",
-          "title": "Here I Come",
-          "sources": [
-            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html",
-            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
-          ]
-        }
-      ],
+      "trackNote": "「Paul Revere」から「Flip the Script」へ渡す一曲は、Lord Finesse & DJ Mike Smooth「Here I Come」。『Chill Out Jazzy Breaks』の37分22秒からの録音と冒頭、中盤、終盤が一致した。",
       "sourceMemo": {
         "text": "関連盤3点を並べた記録。うち「Classics Vol.1」の写真には筆者による加工との注記があります。",
         "source": "https://ameblo.jp/kmdepmd/entry-12672540024.html",

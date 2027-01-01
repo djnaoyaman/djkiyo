@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,065件、同じ表記をまとめると3,918項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,066件、同じ表記をまとめると3,918項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4962,6 +4962,7 @@ Beatnuts、Slick Rick、Tribe、Gang Starr。2003年五月の録音に残る90�
 - 13　Sister Nancy — Bam Bam
 - 14　EPMD — Get off the Bandwagon
 - 15　Beastie Boys — Paul Revere
+- 16　Lord Finesse & DJ Mike Smooth — Here I Come
 - 17　Gang Starr — Flip the Script
 - 18　A Tribe Called Quest — Excursions
 - 19　Nas — Halftime

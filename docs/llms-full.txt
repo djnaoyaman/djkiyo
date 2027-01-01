@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,065件、同じ表記をまとめると3,918項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,069件、同じ表記をまとめると3,920項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -4804,6 +4804,8 @@ DJ KIYO & DJ MITSU THE BEATS ／ 2010.12.11 ／ CD
 - DJ KIYO7　Sound Directions — On The Hill
 - DJ KIYO8　Pac Div — Overcome
 - DJ KIYO9　Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def — Just Begun
+- DJ MITSU THE BEATS3　Pete Rock — Niggaz Know feat. J Dilla
+- DJ MITSU THE BEATS5　Gang Starr — Flip the Script (Instrumental)
 - DJ MITSU THE BEATS7　Eumir Deodato — Speak Low
 - DJ MITSU THE BEATS9　Blue Mitchell — Melody to Thelma
 - DJ MITSU THE BEATS16　Yukihiro Fukutomi — Is It … feat. Lori Fine (breakthrough Remix)
@@ -4962,6 +4964,7 @@ Beatnuts、Slick Rick、Tribe、Gang Starr。2003年五月の録音に残る90�
 - 13　Sister Nancy — Bam Bam
 - 14　EPMD — Get off the Bandwagon
 - 15　Beastie Boys — Paul Revere
+- 16　Lord Finesse & DJ Mike Smooth — Here I Come
 - 17　Gang Starr — Flip the Script
 - 18　A Tribe Called Quest — Excursions
 - 19　Nas — Halftime
@@ -7311,6 +7314,7 @@ DJ Naoyamanの聴き取りに残る「Freedom Dub」と「Undying Dub」。ワ�
 - 6　The Silvertones — Financial Crisis
 - 10　The Wackies Rhythm Force — Undying Dub
 - 13　Augustus Pablo — Unfinished Melody
+- 16　Max Romeo — Fire Fi the Vatican
 - 18　Impact All Stars — Soulful Dub
 - 19　Joe Gibbs & The Professionals — Financial Business
 - 23　Bob Marley & The Wailers — Time Will Tell

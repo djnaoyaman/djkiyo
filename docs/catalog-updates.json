@@ -5901,6 +5901,20 @@
             "https://music.apple.com/us/song/1435628707"
           ],
           "artist": "Pete Rock & C.L. Smooth"
+        },
+        {
+          "number": 16,
+          "before": [
+            "アーティスト未確認",
+            "トラック 16"
+          ],
+          "artist": "Lord Finesse & DJ Mike Smooth",
+          "title": "Here I Come",
+          "sources": [
+            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html",
+            "https://open.spotify.com/album/3EybHkODqu3wEe15t38c2U"
+          ],
+          "searchEligible": true
         }
       ],
       "review": {
@@ -5932,18 +5946,7 @@
       "formats": [
         "CD-R"
       ],
-      "trackNote": "第三者の曲表ではBeastie Boys「Paul Revere」とGang Starr「Flip the Script」の間にLord Finesseを記載。所蔵リスト第16項目の候補で、未確認です。",
-      "provisional": [
-        {
-          "number": 16,
-          "artist": "Lord Finesse",
-          "title": "Here I Come",
-          "sources": [
-            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html",
-            "https://letthebrainzblog.blogspot.com/2014/08/dj-kiyo-four-mat-studio-05152003-320-kbs.html"
-          ]
-        }
-      ],
+      "trackNote": "「Paul Revere」から「Flip the Script」へ渡す一曲は、Lord Finesse & DJ Mike Smooth「Here I Come」。『Chill Out Jazzy Breaks』の37分22秒からの録音と冒頭、中盤、終盤が一致した。",
       "sourceMemo": {
         "text": "関連盤3点を並べた記録。うち「Classics Vol.1」の写真には筆者による加工との注記があります。",
         "source": "https://ameblo.jp/kmdepmd/entry-12672540024.html",
@@ -32214,10 +32217,10 @@
         {
           "number": 16,
           "displayNumber": 16,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 16",
-          "searchEligible": false,
-          "entryNote": "40:17 頃から。"
+          "artist": "Max Romeo",
+          "title": "Fire Fi the Vatican",
+          "searchEligible": true,
+          "entryNote": "40:17 頃から。ヴァチカンを名指すリフレインに、短い声が合いの手を入れる。使用盤は未確認。"
         },
         {
           "number": 17,
@@ -32304,6 +32307,7 @@
         "The Silvertones",
         "The Wackies Rhythm Force",
         "Augustus Pablo",
+        "Max Romeo",
         "Impact All Stars",
         "Joe Gibbs & The Professionals",
         "Bob Marley & The Wailers",
@@ -32513,10 +32517,10 @@
         {
           "number": 12,
           "displayNumber": 3,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 03",
-          "searchEligible": false,
-          "entryNote": "06:20 頃から。",
+          "artist": "Pete Rock",
+          "title": "Niggaz Know feat. J Dilla",
+          "searchEligible": true,
+          "entryNote": "06:20 頃から。J DillaからPete Rockへマイクが渡る。",
           "side": "DJ MITSU THE BEATS"
         },
         {
@@ -32531,10 +32535,10 @@
         {
           "number": 14,
           "displayNumber": 5,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 05",
-          "searchEligible": false,
-          "entryNote": "10:02 頃から。",
+          "artist": "Gang Starr",
+          "title": "Flip the Script (Instrumental)",
+          "searchEligible": true,
+          "entryNote": "10:02 頃から。『FOUR-MAT STUDIO 05152003』17曲目と同じビート。ここではラップの入らない部分が続く。使用盤は未確認。",
           "side": "DJ MITSU THE BEATS"
         },
         {
@@ -32668,6 +32672,8 @@
         "Sound Directions",
         "Pac Div",
         "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
+        "Pete Rock",
+        "Gang Starr",
         "Eumir Deodato",
         "Blue Mitchell",
         "Yukihiro Fukutomi",

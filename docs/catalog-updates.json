@@ -33553,11 +33553,23 @@
         },
         {
           "title": "関連作品　HydeOut Sound Lab（別音源）",
-          "text": "2002年の別盤『HydeOut Sound Lab』はNujabes & DJ Ryowの名義。所蔵の通し録音は79分50秒。前半は『Ristorante』A面と多数の地点で連続一致（速度差約1.5%）。DJ KIYOは後半冒頭曲If I Was Your Micのリミキサーとして資料に記載されています。MusicBaseの公開曲目は前半13曲・後半22曲ですが、所蔵の『FAMILY』『Pleasure-Unplugged』との照合では同資料にないLyrics No Stress（40分台）とThe Levy Jive（51分台）に一致する音響も確認。AudioTagは41:20でPase Rock「Old Light (Inst.)」（84%）、41:45でFunky DL「Day By Day (Inst.)」（82%）、43:48でSubstantial「Remembering Dave」Instrumental／TV Version（100%）を検出。公開曲順は参考資料で、個別の曲境界と使用版は未確定です。"
+          "text": "2002年の別盤『HydeOut Sound Lab』はNujabes & DJ Ryowの名義。所蔵の通し録音は79分50秒。前半は『Ristorante』A面と多数の地点で連続一致（速度差約1.5%）。DJ KIYOは後半冒頭曲If I Was Your Micのリミキサーとして資料に記載されています。MusicBaseの公開曲目は前半13曲・後半22曲ですが、所蔵の『FAMILY』『Pleasure-Unplugged』との照合では同資料にないLyrics No Stress（40分台）とThe Levy Jive（51分台）に一致する音響も確認。AudioTagは41:20でPase Rock「Old Light (Inst.)」（84%）、41:45でFunky DL「Day By Day (Inst.)」（82%）、43:48でSubstantial「Remembering Dave」Instrumental／TV Version（100%）を検出。さらに42:35でPase Rock & L-Universe「Messing with My Head (Inst.)」（92%）を検出。55:47はLatitude (Fat Jon Remix Instrumental)（30%）で、後続のDon't Even Try Itは手元の音源と長く連続一致したため、資料上の別リミックスを機械的に独立させていません。所蔵の録音を40区間（前半13・後半27）に分け、35区間に曲名または資料候補を記録し、音響照合で曲名を確認できない5区間はUnknownとしました。時刻はクロスフェードを含む分割候補で、完全確定したものではありません。"
         },
         {
           "title": "別音源の照合曲",
           "text": "Scott Air、Dust、Point to B、Crocodileleather T.I.E.、CIM、Luv(sic.)、Two Fisted Pianistics、Four Square、Make Way for the Originals、Get Some of This、Red Sunshine、Latitude、Don't Even Try It、Cold Water Music、Vem Para Ficar、Paradise、Beautiful Loveなどは、所蔵音源との比較で一致または候補を裏付ける音響を確認しました。"
+        },
+        {
+          "title": "別音源の曲順　前半（01–13）",
+          "text": "01 0:00 Moonstarr — Scarborough RT（資料） ／ 02 4:35 Madrid de los Austrias — Brooklyn Ole (Nickodemus & Osiris Remix)（資料） ／ 03 8:57 Ben Human — Scott Air (Traveling Light Mix)（照合） ／ 04 12:54 Moonstarr — Dust（照合） ／ 05 16:22 Native Force — Rain（資料） ／ 06 19:52 Diversion Tactics — Some Product（資料） ／ 07 22:42 UNKLE — Rabbit in Your Headlights (Underdog Instrumental)（資料） ／ 08 25:04 Galliano — Prince of Peace (Attica's BP Instrumental)（資料） ／ 09 26:01 Prefuse 73 — Point to B（照合） ／ 10 27:41 CYNE — African Elephants（資料） ／ 11 30:31 88-Keys — The Scott Steinway Trio (Montreux, 76)（資料） ／ 12 33:30 Da Damn Phreak Noiz Phunk — Crocodileleather T.I.E.（照合） ／ 13 36:00 Tranquility Bass — Cantamilla（資料）"
+        },
+        {
+          "title": "別音源の曲順　後半（14–27）",
+          "text": "14 39:57 Unknown Artist — Unknown14（未特定） ／ 15 40:46 Funky DL — Lyrics No Stress feat. Guile & Versatile E (Dimention Ball Remix Instrumental)（照合） ／ 16 41:12 Pase Rock — The Old Light (Instrumental)（照合） ／ 17 41:35 Funky DL — Day By Day (Instrumental)（照合） ／ 18 41:54 Unknown Artist — Unknown18（未特定） ／ 19 42:15 Substantial — Remembering Dave (Monorisick Remix Instrumental)（候補） ／ 20 42:31 Pase Rock & L-Universe — Messing with My Head (Instrumental)（照合） ／ 21 42:50 Substantial — CIM (Instrumental)（照合） ／ 22 43:08 Substantial — Home Sweet Home (Instrumental)（照合） ／ 23 43:26 Unknown Artist — Unknown23（未特定） ／ 24 43:46 Substantial — Remembering Dave (Instrumental)（照合） ／ 25 44:07 Nujabes feat. Shing02 — Luv(sic.) (Instrumental)（照合） ／ 26 45:04 Dr. Rubberfunk — Two Fisted Pianistics（照合） ／ 27 47:04 Starving Artists Crew — Four Square (Instrumental)（照合）"
+        },
+        {
+          "title": "別音源の曲順　後半（28–40）",
+          "text": "28 48:58 Izit — Make Way for the Originals（照合） ／ 29 49:57 Pablo — Get Some of This（照合） ／ 30 50:58 The Collectables — The Levy Jive（照合） ／ 31 51:45 Caural — Red Sunshine（照合） ／ 32 53:05 Five Deez — Latitude (Fat Jon Remix Instrumental)（照合） ／ 33 56:03 Funky DL — Don't Even Try It（照合） ／ 34 59:10 Aim — Cold Water Music（照合） ／ 35 60:44 Lava — Vem Para Ficar（照合） ／ 36 64:25 Unknown Artist — Unknown36（未特定） ／ 37 68:03 Common Ground — Angels Never Fall in Love（候補） ／ 38 69:19 Sade — Paradise（候補） ／ 39 71:30 Unknown Artist — Unknown39（未特定） ／ 40 74:10 Adeva — Beautiful Love (Extended)（照合）"
         }
       ],
       "listeningList": [

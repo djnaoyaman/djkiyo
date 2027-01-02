@@ -488,35 +488,7 @@ const fronts={
    ]
   ]
  },
- "maintain-the-focus-104638e9": {
-  "asset": "/assets/artwork/maintain-the-focus-104638e9-535c177a2918.webp",
-  "sourceSize": [
-   200,
-   200
-  ],
-  "frame": [
-   198,
-   190
-  ],
-  "corners": [
-   [
-    1,
-    6
-   ],
-   [
-    199,
-    6
-   ],
-   [
-    199,
-    196
-   ],
-   [
-    1,
-    196
-   ]
-  ]
- },
+ 
  "four-mat-studio-04302004-fb87c02d": {
   "asset": "/assets/artwork/four-mat-studio-04302004-fb87c02d-0044c9b4cfbc.webp",
   "sourceSize": [

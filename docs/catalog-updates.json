@@ -33541,7 +33541,7 @@
         },
         {
           "title": "所蔵第1トラックの追加照合",
-          "text": "MusicBaseの曲順を基準に再走査。Nujabes『The Final View』を23:25のAudioTag照合で確認し、Jazzanova『Keep Falling』は24:00・24:30の弱い照合と23:44付近の音響変化を踏まえて分割候補を修正。第2トラックの13曲はRistoranteとの速度差およびMusicBrainzの曲時間を比較し、従来の分割を保持した。"
+          "text": "MusicBaseの曲順を基準に再走査。Nujabes『The Final View』を23:25のAudioTag照合で確認し、Jazzanova『Keep Falling』は24:00・24:30の弱い照合と23:44付近の音響変化を踏まえて分割候補を修正。第2トラックの13曲はRistoranteとの速度差およびMusicBrainzの曲時間を比較し、従来の分割を保持した。 33:25の速度補正抜粋からLisa Stansfield『Never, Never Gonna Give You Up』も複数の収録版候補を検出。曲名を補助的に照合できたが使用版は未確定。"
         }
       ],
       "listeningList": [
@@ -33677,8 +33677,8 @@
           "side": "1",
           "artist": "Lisa Stansfield",
           "title": "Never, Never Gonna Give You Up",
-          "searchEligible": false,
-          "entryNote": "32:55 頃（境界候補・資料候補）。MusicBase掲載順の候補。32:55〜33:05にテンポ変化、使用版未確定。"
+          "searchEligible": true,
+          "entryNote": "32:55 頃（境界候補・照合候補）。速度補正した33:25の抜粋をAudioTagで照合（同曲32%、24%、22%）。MusicBase掲載順と32:55〜33:05のテンポ変化も整合。使用版未確定。"
         },
         {
           "number": 16,
@@ -33810,7 +33810,7 @@
       "recordingChecked": true,
       "trackBasis": "所蔵録音・曲順資料照合／境界候補",
       "listingHeading": "収録曲・照合記録",
-      "listingNote": "全29項目。第1トラックはMusicBaseの掲載順を基準に曲名・境界を再照合（音響照合7、弱い照合1、資料候補7、未特定1）。第2トラックは所蔵Ristorante B面の連続一致とMusicBrainz等の曲順資料を照合。時刻は分割候補であり、クロスフェード境界と使用版は未確定のものがあります。"
+      "listingNote": "全29項目。第1トラックはMusicBaseの掲載順を基準に曲名・境界を再照合（音響照合7、弱い照合2、資料候補6、未特定1）。第2トラックは所蔵Ristorante B面の連続一致とMusicBrainz等の曲順資料を照合。時刻は分割候補であり、クロスフェード境界と使用版は未確定のものがあります。"
     },
     "instinct-rep-d91ef3b4": {
       "formats": [

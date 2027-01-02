@@ -5072,7 +5072,11 @@
         },
         {
           "title": "所蔵A面の音響照合",
-          "text": "所蔵リマスター（45分30秒）の12〜14秒抜粋をACRCloudで照合し、01:45 Das EFX「Mic Checka」、04:45 KRS-One「Step Into a World」、25:45 Public Enemy「Welcome to the Terrordome」、34:45 A Tribe Called Quest「Hot Sex」を確認。時刻は抜粋開始位置であり、曲の切替時刻ではありません。公式曲順の全曲・ボーナスブレイクの境界は引き続き検証します。B面は未所蔵。"
+          "text": "所蔵リマスター（45分30秒）の12〜14秒抜粋をACRCloudで照合し、01:45 Das EFX「Mic Checka」、04:45 KRS-One「Step Into a World」、25:45 Public Enemy「Welcome to the Terrordome」、34:45 A Tribe Called Quest「Hot Sex」を確認。時刻は抜粋開始位置であり、曲の切替時刻ではありません。公式曲順の全曲・ボーナスブレイクの境界は引き続き検証します。B面は未所蔵。 さらにA面の「Breaker 1/9」は所蔵の『Back On The Trail 1990-1992』同曲と00:20〜01:10の複数地点で時間軸とスペクトルが一致。曲名を確認しました。"
+        },
+        {
+          "title": "曲境界の再検証",
+          "text": "所蔵A面の21箇所の暫定境界を4・8・16秒窓の音響変化（音色・音高分布・アタック）で再走査。16箇所は旧位置から4秒以内の変化点があり、5箇所は再検証対象。曲順の根拠とは区別し、安易な再分割を避けています。"
         }
       ],
       "sources": [
@@ -33435,6 +33439,10 @@
         {
           "label": "Nujabes & Hydeout Productions Restoration Project ｜ Ristorante B面曲順",
           "url": "https://nujabesproject.blogspot.com/2015/10/2002-good-music-cuisine-ristorante.html"
+        },
+        {
+          "label": "MusicBrainz ｜ Ristoranteカセット版の曲目・時間",
+          "url": "https://musicbrainz.org/release/fff7fd8b-26ae-4b84-afa8-157fe69c7e5a"
         }
       ],
       "formats": [
@@ -33483,6 +33491,10 @@
         {
           "title": "所蔵音源同士の比較",
           "text": "所蔵の『Ristorante』B面（46:33）と本盤第2トラック（39:51）の20秒窓ごとのスペクトル照合で、本盤第2トラックの大部分で時系列一致を確認。速度差は約1.5%。別の『HydeOut Sound Lab』とは区別し、同一曲順の範囲に限って記載しました。第1トラックのMakedaは所蔵オリジナル盤と連続一致（04:50〜06:50の複数地点）。"
+        },
+        {
+          "title": "曲境界の再検証",
+          "text": "27箇所の暫定境界を4・8・16秒窓の音響変化で再走査。15箇所は旧位置から4秒以内の変化点があり、12箇所は複数候補を再検証対象としています。Ristoranteとの録音速度差を考慮し、カセット版の時間を直接流用していません。"
         }
       ],
       "listeningList": [
@@ -33537,8 +33549,8 @@
           "side": "1",
           "artist": "Shur-i-kan",
           "title": "The Dayz",
-          "searchEligible": false,
-          "entryNote": "16:47 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "searchEligible": true,
+          "entryNote": "16:47 頃（境界暫定）。所蔵『Keeper Of My Soul』の同曲と17分台を中心に連続音響一致。MusicBase掲載順にも一致。曲名確認、DJミックス境界は再検証中。"
         },
         {
           "number": 7,
@@ -34684,6 +34696,10 @@
         {
           "title": "B面4分45秒の有力候補",
           "text": "ACRCloudが「Tablakone」を検出。結果に表示されたJames Murphyは2007年のミックス盤の編者で、原曲はCity Of Womenの2000年盤『City Of Women I.』（Puu、PUU-18）A2。2001年の所蔵テープと年代整合。ただし同一音源・開始終了時刻は追加照合が必要なため確定曲として数えません。"
+        },
+        {
+          "title": "曲境界の再検証",
+          "text": "両面16箇所の暫定切替点を4・8・16秒窓で再走査。13箇所は旧位置から4秒以内の変化点、3箇所は追加検証対象。曲中の展開と曲間のミックスを区別するため、曲名・曲数は引き続き暫定です。"
         }
       ]
     },
@@ -35863,6 +35879,10 @@
         {
           "title": "所蔵テープの音響分析",
           "text": "A面7:44の約1:56で、テンポが約68から77 BPMへ変化。B面5:25は約3:14と3:51でテンポと音色が変化します。ACRCloudでは曲名を確定できず、アルバム『N° (Numéro)』の曲順をそのまま割り当てていません。ORICONの掲載曲目は現在7曲、別資料も7曲で一致。"
+        },
+        {
+          "title": "曲境界の再検証",
+          "text": "A面1箇所・B面2箇所の暫定切替点は、音色・音高分布・アタックの複数窓比較でも旧位置から2秒以内に強い変化点がありました。曲名は未確定で、曲数も確定と区別しています。"
         }
       ],
       "updated": "2027-01-02",

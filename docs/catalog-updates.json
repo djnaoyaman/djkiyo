@@ -32092,6 +32092,14 @@
         {
           "label": "DJ Naoyamanの所蔵写真（旧サイト）",
           "url": "https://web.archive.org/web/20210118031057/http://djkiyo.naoyaman.jp/creation-rockers-dj-kiyo-royalty-20/"
+        },
+        {
+          "label": "Riddim-ID ｜ Something On My Mind riddim（候補のリディム照合）",
+          "url": "https://riddim-id.com/riddims/1589/something-on-my-mind"
+        },
+        {
+          "label": "Roots Archives ｜ Turn And Fire収録 I Shall Be Released (Disco Dub)（候補盤）",
+          "url": "https://www.roots-archives.com/album/267?highlight_songs=3500%2C3501%2C3502%2C3503"
         }
       ],
       "formats": [
@@ -32126,7 +32134,7 @@
         "updated": "2027-01-01",
         "method": "所蔵音源の終盤と旧記事の記録を参照しました。"
       },
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "searchTerms": [
         "ワッキーズ"
       ],
@@ -32145,7 +32153,7 @@
           "artist": "Nora Dean",
           "title": "Barbwire",
           "searchEligible": true,
-          "entryNote": "01:40 頃から。区間後半にはCarlton & The Shoes「Happy Land」の候補もあります。"
+          "entryNote": "01:40 頃から。区間後半にはCarlton & The Shoes「Happy Land」の候補もあります。使用盤・境界は未確定。"
         },
         {
           "number": 3,
@@ -32158,9 +32166,9 @@
         {
           "number": 4,
           "displayNumber": 4,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 04",
-          "searchEligible": false,
+          "artist": "The Skatalites",
+          "title": "Whispering Dub",
+          "searchEligible": true,
           "entryNote": "07:57 頃から。"
         },
         {
@@ -32169,7 +32177,7 @@
           "artist": "The Techniques",
           "title": "Man of My Word",
           "searchEligible": true,
-          "entryNote": "10:26 頃から。曲名は前半の照合結果です。"
+          "entryNote": "10:26 頃から。曲名は前半の照合結果。"
         },
         {
           "number": 6,
@@ -32182,26 +32190,26 @@
         {
           "number": 7,
           "displayNumber": 7,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 07",
-          "searchEligible": false,
+          "artist": "The Wackies Rhythm Force",
+          "title": "Freedom Dub",
+          "searchEligible": true,
           "entryNote": "15:59 頃から。"
         },
         {
           "number": 8,
           "displayNumber": 8,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 08",
+          "artist": "Clive Field Marshall",
+          "title": "Ting-A-Ling-A-Ling",
           "searchEligible": false,
-          "entryNote": "18:24 頃から。"
+          "entryNote": "18:24 頃から。歌詞と掛け声、Wackies『Poor House Rockers』A6から推定。原盤との直接照合は未了"
         },
         {
           "number": 9,
           "displayNumber": 9,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 09",
+          "title": "Unknown09",
           "searchEligible": false,
-          "entryNote": "20:51 頃から。"
+          "entryNote": "21:11 頃から。"
         },
         {
           "number": 10,
@@ -32209,23 +32217,23 @@
           "artist": "The Wackies Rhythm Force",
           "title": "Undying Dub",
           "searchEligible": true,
-          "entryNote": "23:40 頃から。前半で「Undying Dub」を確認。"
+          "entryNote": "23:40 頃から。前半で曲名を照合。"
         },
         {
           "number": 11,
           "displayNumber": 11,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 11",
-          "searchEligible": false,
+          "artist": "Augustus Pablo",
+          "title": "Pablo in Moonlight City",
+          "searchEligible": true,
           "entryNote": "26:40 頃から。"
         },
         {
           "number": 12,
           "displayNumber": 12,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 12",
+          "title": "Unknown12",
           "searchEligible": false,
-          "entryNote": "31:23 頃から。"
+          "entryNote": "31:23 頃から。候補 Augustus Pablo – Nature Dub。32:17と33:43の声・楽器、盤情報より。原盤未照合"
         },
         {
           "number": 13,
@@ -32239,16 +32247,16 @@
           "number": 14,
           "displayNumber": 14,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 14",
+          "title": "Unknown14",
           "searchEligible": false,
-          "entryNote": "36:16 頃から。"
+          "entryNote": "35:47 頃から。候補 Joe Gibbs & The Professionals – Free the Children (1979)。Something on My Mind riddimとの類似。Riddim-ID / X-Ray Musicで盤情報を確認。原盤未照合"
         },
         {
           "number": 15,
           "displayNumber": 15,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 15",
-          "searchEligible": false,
+          "artist": "Joe Gibbs & The Professionals",
+          "title": "Idlers Rest",
+          "searchEligible": true,
           "entryNote": "37:55 頃から。"
         },
         {
@@ -32257,13 +32265,13 @@
           "artist": "Max Romeo",
           "title": "Fire Fi the Vatican",
           "searchEligible": true,
-          "entryNote": "40:17 頃から。ヴァチカンを名指すリフレインに、短い声が合いの手を入れる。使用盤は未確認。"
+          "entryNote": "40:17 頃から。使用盤は未確認。"
         },
         {
           "number": 17,
           "displayNumber": 17,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 17",
+          "title": "Unknown17",
           "searchEligible": false,
           "entryNote": "42:20 頃から。"
         },
@@ -32273,7 +32281,7 @@
           "artist": "Impact All Stars",
           "title": "Soulful Dub",
           "searchEligible": true,
-          "entryNote": "44:18 頃から。区間内で「Soulful Dub」を確認。"
+          "entryNote": "44:18 頃から。区間内で曲名を照合。"
         },
         {
           "number": 19,
@@ -32287,7 +32295,7 @@
           "number": 20,
           "displayNumber": 20,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 20",
+          "title": "Unknown20",
           "searchEligible": false,
           "entryNote": "49:40 頃から。"
         },
@@ -32295,17 +32303,17 @@
           "number": 21,
           "displayNumber": 21,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 21",
+          "title": "Unknown21",
           "searchEligible": false,
-          "entryNote": "52:40 頃から。"
+          "entryNote": "51:14 頃から。"
         },
         {
           "number": 22,
           "displayNumber": 22,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 22",
+          "title": "Unknown22",
           "searchEligible": false,
-          "entryNote": "55:12 頃から。"
+          "entryNote": "54:59 頃から。歌唱から I Shall Be Released のダブと推定。The Heptones – I Shall Be Released (Disco Dub) が候補（Roots Archives、1977年録音）。版・歌手は未確定"
         },
         {
           "number": 23,
@@ -32313,7 +32321,7 @@
           "artist": "Bob Marley & The Wailers",
           "title": "Time Will Tell",
           "searchEligible": true,
-          "entryNote": "59:04 頃から。"
+          "entryNote": "58:53 頃から。"
         },
         {
           "number": 24,
@@ -32335,18 +32343,19 @@
       "recordingChecked": true,
       "trackBasis": "TRACKLIST",
       "listingHeading": "所蔵音源の再生位置と曲目",
-      "listingNote": "各録音の頭からの目安です。未特定区間には複数の曲が含まれる場合があります。",
+      "listingNote": "所蔵の通し録音から分割位置を再検証しました。開始位置は各録音の頭からの目安で、クロスフェードや未特定区間の境界は暫定です。候補曲は確定曲と区別しています。",
       "artistRoster": [
         "Keith Hudson",
         "Nora Dean",
         "Scotty",
+        "The Skatalites",
         "The Techniques",
         "The Silvertones",
         "The Wackies Rhythm Force",
         "Augustus Pablo",
+        "Joe Gibbs & The Professionals",
         "Max Romeo",
         "Impact All Stars",
-        "Joe Gibbs & The Professionals",
         "Bob Marley & The Wailers",
         "Morgan Heritage"
       ]
@@ -32408,7 +32417,7 @@
           "sourceUrl": "https://ticro.com/blogs/info/oil-works-mollweidegrafix-interview"
         }
       ],
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "aliases": [
         "DREAMMATCH",
         "DADAISM",
@@ -32456,7 +32465,7 @@
           "number": 1,
           "displayNumber": 1,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 01",
+          "title": "Unknown01",
           "searchEligible": false,
           "entryNote": "00:00 頃から。",
           "side": "DJ KIYO"
@@ -32464,17 +32473,17 @@
         {
           "number": 2,
           "displayNumber": 2,
-          "artist": "Shellz Corleone",
-          "title": "All That (90s Baby)",
-          "searchEligible": true,
-          "entryNote": "02:14 頃から。",
+          "artist": "Unknown Artist",
+          "title": "Unknown02",
+          "searchEligible": false,
+          "entryNote": "02:14 頃から。旧登録 Shellz Corleone – All That (90s Baby) は2020年。2010年のミックスと年代不整合。スクラッチと声ネタ入りのインスト",
           "side": "DJ KIYO"
         },
         {
           "number": 3,
           "displayNumber": 3,
-          "artist": "De La Soul feat. B-Real & Jay Dee",
-          "title": "Peer Pressure",
+          "artist": "De La Soul",
+          "title": "Peer Pressure feat. B-Real & Jay Dee",
           "searchEligible": true,
           "entryNote": "03:45 頃から。",
           "side": "DJ KIYO"
@@ -32527,8 +32536,8 @@
         {
           "number": 9,
           "displayNumber": 9,
-          "artist": "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
-          "title": "Just Begun",
+          "artist": "Reflection Eternal",
+          "title": "Just Begun feat. Jay Electronica, J. Cole & Mos Def",
           "searchEligible": true,
           "entryNote": "24:50 頃から。",
           "side": "DJ KIYO"
@@ -32536,9 +32545,9 @@
         {
           "number": 10,
           "displayNumber": 1,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 01",
-          "searchEligible": false,
+          "artist": "breakthrough",
+          "title": "This Way Before feat. Maspyke",
+          "searchEligible": true,
           "entryNote": "00:00 頃から。",
           "side": "DJ MITSU THE BEATS"
         },
@@ -32546,9 +32555,9 @@
           "number": 11,
           "displayNumber": 2,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 02",
+          "title": "Unknown02",
           "searchEligible": false,
-          "entryNote": "03:19 頃から。",
+          "entryNote": "02:54 頃から。",
           "side": "DJ MITSU THE BEATS"
         },
         {
@@ -32557,15 +32566,15 @@
           "artist": "Pete Rock",
           "title": "Niggaz Know feat. J Dilla",
           "searchEligible": true,
-          "entryNote": "06:20 頃から。J DillaからPete Rockへマイクが渡る。",
+          "entryNote": "06:01 頃から。J DillaからPete Rockへマイクが渡る。",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 13,
           "displayNumber": 4,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 04",
-          "searchEligible": false,
+          "artist": "Ta'Raach",
+          "title": "Heaven",
+          "searchEligible": true,
           "entryNote": "08:17 頃から。",
           "side": "DJ MITSU THE BEATS"
         },
@@ -32575,16 +32584,16 @@
           "artist": "Gang Starr",
           "title": "Flip the Script (Instrumental)",
           "searchEligible": true,
-          "entryNote": "10:02 頃から。『FOUR-MAT STUDIO 05152003』17曲目と同じビート。ここではラップの入らない部分が続く。使用盤は未確認。",
+          "entryNote": "10:02 頃から。『FOUR-MAT STUDIO 05152003』17曲目と同じビート。使用盤は未確認。",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 15,
           "displayNumber": 6,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 06",
-          "searchEligible": false,
-          "entryNote": "12:06 頃から。",
+          "artist": "Grover Washington, Jr.",
+          "title": "Lock It in the Pocket (Live at the Bijou)",
+          "searchEligible": true,
+          "entryNote": "12:08 頃から。直前のGang Starr「Flip the Script」のサンプリング元。拍手とエレピの波形が一致",
           "side": "DJ MITSU THE BEATS"
         },
         {
@@ -32599,87 +32608,69 @@
         {
           "number": 17,
           "displayNumber": 8,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 08",
-          "searchEligible": false,
-          "entryNote": "18:22 頃から。",
+          "artist": "Blue Mitchell",
+          "title": "Melody to Thelma",
+          "searchEligible": true,
+          "entryNote": "18:08 頃から。旧08〜10前半を統合。連続演奏、原盤表記 Melody For Thelma",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 18,
           "displayNumber": 9,
-          "artist": "Blue Mitchell",
-          "title": "Melody to Thelma",
-          "searchEligible": true,
-          "entryNote": "20:41 頃から。",
+          "artist": "Unknown Artist",
+          "title": "Unknown09",
+          "searchEligible": false,
+          "entryNote": "23:31 頃から。候補 Gary Bartz – Winding Roads。DJ Mitsu the Beatsの別ミックス『28 Roses』との曲順比較。原盤未照合",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 19,
           "displayNumber": 10,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 10",
+          "title": "Unknown10",
           "searchEligible": false,
-          "entryNote": "22:02 頃から。",
+          "entryNote": "25:21 頃から。音響照合で DJ Mitsu the Beats『Library』Track 09 に一致。候補 Clive Hicks – Think Twice、曲名未確定",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 20,
           "displayNumber": 11,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 11",
+          "title": "Unknown11",
           "searchEligible": false,
-          "entryNote": "24:45 頃から。",
+          "entryNote": "26:56 頃から。旧12・13は同一ビート・位相を確認し統合",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 21,
           "displayNumber": 12,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 12",
-          "searchEligible": false,
-          "entryNote": "26:45 頃から。",
+          "artist": "The Procussions",
+          "title": "Divine Intervention (Instrumental Remix)",
+          "searchEligible": true,
+          "entryNote": "30:09 頃から。30:09〜33:14。音響照合2地点",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 22,
           "displayNumber": 13,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 13",
+          "title": "Unknown13",
           "searchEligible": false,
-          "entryNote": "28:51 頃から。",
+          "entryNote": "33:14 頃から。",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 23,
           "displayNumber": 14,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 14",
-          "searchEligible": false,
-          "entryNote": "30:24 頃から。",
+          "artist": "Yukihiro Fukutomi",
+          "title": "Is It … feat. Lori Fine (breakthrough Remix)",
+          "searchEligible": true,
+          "entryNote": "36:49 頃から。",
           "side": "DJ MITSU THE BEATS"
         },
         {
           "number": 24,
           "displayNumber": 15,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 15",
-          "searchEligible": false,
-          "entryNote": "33:37 頃から。",
-          "side": "DJ MITSU THE BEATS"
-        },
-        {
-          "number": 25,
-          "displayNumber": 16,
-          "artist": "Yukihiro Fukutomi",
-          "title": "Is It … feat. Lori Fine (breakthrough Remix)",
-          "searchEligible": true,
-          "entryNote": "36:48 頃から。",
-          "side": "DJ MITSU THE BEATS"
-        },
-        {
-          "number": 26,
-          "displayNumber": 17,
           "artist": "Up Hygh",
           "title": "Keep On feat. Phonte & Rapper Big Pooh",
           "searchEligible": true,
@@ -32687,8 +32678,8 @@
           "side": "DJ MITSU THE BEATS"
         },
         {
-          "number": 27,
-          "displayNumber": 18,
+          "number": 25,
+          "displayNumber": 16,
           "artist": "J Dilla",
           "title": "It’s Like That feat. Hodge Podge & Lacks",
           "searchEligible": true,
@@ -32699,20 +32690,23 @@
       "recordingChecked": true,
       "trackBasis": "TRACKLIST",
       "listingHeading": "所蔵音源の再生位置と曲目",
-      "listingNote": "各録音の頭からの目安です。未特定区間には複数の曲が含まれる場合があります。DJ KIYOのパートはepmdさんの聴き取りも参照しました。",
+      "listingNote": "所蔵の通し録音から分割位置を再検証しました。開始位置は各録音の頭からの目安で、クロスフェードや未特定区間の境界は暫定です。候補曲は確定曲と区別しています。 DJ KIYOのパートはepmdさんの聴き取りも参照しました。",
       "artistRoster": [
-        "Shellz Corleone",
-        "De La Soul feat. B-Real & Jay Dee",
+        "De La Soul",
         "The Cool Kids",
         "Stalley",
         "The Kid Daytona",
         "Sound Directions",
         "Pac Div",
-        "Reflection Eternal feat. Jay Electronica & J. Cole & Mos Def",
+        "Reflection Eternal",
+        "breakthrough",
         "Pete Rock",
+        "Ta'Raach",
         "Gang Starr",
+        "Grover Washington, Jr.",
         "Eumir Deodato",
         "Blue Mitchell",
+        "The Procussions",
         "Yukihiro Fukutomi",
         "Up Hygh",
         "J Dilla"
@@ -34918,10 +34912,10 @@
           "sourceUrl": "https://web.archive.org/web/20200930193500/http://djkiyo.naoyaman.jp/rotf-dj-kiyo-wdj-ackky-royalty-2003/"
         }
       ],
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "review": {
         "headline": "テープをひっくり返す前に",
-        "text": "「Fly Like an Eagle」で、時計がどうしたこうしたと歌っていたスティーヴ・ミラーがいなくなって、ギル・スコット・ヘロンが家に帰りたくないと歌いだす。そろそろテープをひっくり返そうとしていた手を引っ込めた。\n\n中野の「Return Of The Fat」。KIYOのテープを買ったつもりでいるから、A面のDJ ACKKYにはずいぶん失礼な聴き方をしている。ところがこの「Home Is Where the Hatred Is」が長い。三十分を少し回ったところでかかって、四十分を過ぎてもまだやっている。あのベースが戻ってくるたびに、もうひと回り付き合うことになる。\n\n裏返す。こちらの三十分過ぎには、さっきのように歌を頼りに帰れるところがない。三十六分を過ぎたあたりで、Boards of Canadaの「Alpha and Omega」。同じところを何度も回っているうちに、どこが一拍目だったか怪しくなってくる。そこへ四十二分過ぎ、Hrvatskiの「Epoxy」。古いメモに並んでいた二曲が、ようやくB面の端っこでつながった。\n\n二人の出番をカセットの表裏に分けてくれたおかげで、同じくらいテープを巻き取ったところで何がかかっているか、聴き比べて遊べる。こうなると、どっちを先に聴くかが、ちょっとした問題である。",
+        "text": "「Fly Like an Eagle」で、時計がどうしたこうしたと歌っていたスティーヴ・ミラーがいなくなって、ギル・スコット・ヘロンが家に帰りたくないと歌いだす。そろそろテープをひっくり返そうとしていた手を引っ込めた。\n\n中野の「Return Of The Fat」。KIYOのテープを買ったつもりでいるから、A面のDJ ACKKYにはずいぶん失礼な聴き方をしている。ところがこの「Home Is Where the Hatred Is」が長い。三十分を少し回ったところでかかって、四十分を過ぎてもまだやっている。あのベースが戻ってくるたびに、もうひと回り付き合うことになる。\n\n裏返す。こちらの三十分過ぎには、さっきのように歌を頼りに帰れるところがない。三十七分を過ぎたあたりで、Boards of Canadaの「Alpha and Omega」。同じところを何度も回っているうちに、どこが一拍目だったか怪しくなってくる。そこへ四十二分過ぎ、Hrvatskiの「Epoxy」。古いメモに並んでいた二曲が、ようやくB面の端っこでつながった。\n\n二人の出番をカセットの表裏に分けてくれたおかげで、同じくらいテープを巻き取ったところで何がかかっているか、聴き比べて遊べる。こうなると、どっちを先に聴くかが、ちょっとした問題である。",
         "related": [
           "primitivism-81a059dd",
           "heavysick-zero-10th-anniversary-live-mix-4b4ff86d"
@@ -34940,7 +34934,7 @@
             "url": "https://fatblog.jugem.jp/?month=201005"
           }
         ],
-        "updated": "2027-01-01",
+        "updated": "2027-01-02",
         "method": "所蔵テープ両面の録音と音響照合結果をもとに構成しました。"
       },
       "listeningList": [
@@ -34959,7 +34953,7 @@
           "artist": "The Irresistible Force",
           "title": "Nepalese Bliss (Jimpster Remix)",
           "searchEligible": true,
-          "entryNote": "06:44 頃から。",
+          "entryNote": "06:22 頃から。",
           "side": "A"
         },
         {
@@ -34974,24 +34968,15 @@
         {
           "number": 4,
           "displayNumber": 4,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 04",
-          "searchEligible": false,
-          "entryNote": "18:14 頃から。",
+          "artist": "Abstract Soul",
+          "title": "Sweet Soul",
+          "searchEligible": true,
+          "entryNote": "18:16 頃から。旧04・05は同一曲。テンポと演奏の継続性を確認",
           "side": "A"
         },
         {
           "number": 5,
           "displayNumber": 5,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 05",
-          "searchEligible": false,
-          "entryNote": "23:07 頃から。",
-          "side": "A"
-        },
-        {
-          "number": 6,
-          "displayNumber": 6,
           "artist": "Steve Miller Band",
           "title": "Fly Like an Eagle",
           "searchEligible": true,
@@ -34999,124 +34984,124 @@
           "side": "A"
         },
         {
+          "number": 6,
+          "displayNumber": 6,
+          "artist": "Gil Scott-Heron & Brian Jackson",
+          "title": "Home Is Where the Hatred Is (Live)",
+          "searchEligible": true,
+          "entryNote": "30:01 頃から。ライブ版。前曲の歌唱終了後から",
+          "side": "A"
+        },
+        {
           "number": 7,
           "displayNumber": 7,
-          "artist": "Gil Scott-Heron & Brian Jackson",
-          "title": "Home Is Where the Hatred Is",
+          "artist": "Herbie Hancock",
+          "title": "Chameleon",
           "searchEligible": true,
-          "entryNote": "29:43 頃から。",
+          "entryNote": "41:53 頃から。",
           "side": "A"
         },
         {
           "number": 8,
-          "displayNumber": 8,
+          "displayNumber": 1,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 08",
+          "title": "Unknown01",
           "searchEligible": false,
-          "entryNote": "41:56 頃から。",
-          "side": "A"
+          "entryNote": "00:00 頃から。冒頭部と5:20付近に変化。境界は暫定",
+          "side": "B"
         },
         {
           "number": 9,
-          "displayNumber": 1,
+          "displayNumber": 2,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 01",
+          "title": "Unknown02",
           "searchEligible": false,
-          "entryNote": "00:00 頃から。",
+          "entryNote": "05:20 頃から。旧06:50より前から楽器構成が変化。境界暫定",
           "side": "B"
         },
         {
           "number": 10,
-          "displayNumber": 2,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 02",
-          "searchEligible": false,
-          "entryNote": "06:50 頃から。",
+          "displayNumber": 3,
+          "artist": "Machinedrum",
+          "title": "Thanks Very Much (All Bitches & Wheels Proemix)",
+          "searchEligible": true,
+          "entryNote": "11:05 頃から。旧03・04を統合。12分台の声と音響照合、原盤尺と整合",
           "side": "B"
         },
         {
           "number": 11,
-          "displayNumber": 3,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 03",
-          "searchEligible": false,
-          "entryNote": "11:29 頃から。",
-          "side": "B"
-        },
-        {
-          "number": 12,
           "displayNumber": 4,
-          "artist": "Machinedrum",
-          "title": "Thanks Very Much (All Bitches & Wheels Proemix)",
-          "searchEligible": true,
-          "entryNote": "13:13 頃から。",
-          "side": "B"
-        },
-        {
-          "number": 13,
-          "displayNumber": 5,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 05",
+          "title": "Unknown04",
           "searchEligible": false,
           "entryNote": "15:02 頃から。",
           "side": "B"
         },
         {
-          "number": 14,
-          "displayNumber": 6,
+          "number": 12,
+          "displayNumber": 5,
           "artist": "Mr. Oizo",
           "title": "Bad Start",
           "searchEligible": true,
-          "entryNote": "17:49 頃から。",
+          "entryNote": "17:49 頃から。19:22付近まで",
+          "side": "B"
+        },
+        {
+          "number": 13,
+          "displayNumber": 6,
+          "artist": "Unknown Artist",
+          "title": "Unknown06",
+          "searchEligible": false,
+          "entryNote": "19:22 頃から。候補 LiveHuman – Alien Church Gospel。旧記事の曲順と音の変化。原盤未照合",
+          "side": "B"
+        },
+        {
+          "number": 14,
+          "displayNumber": 7,
+          "artist": "Latin Playboys",
+          "title": "Same Brown Earth",
+          "searchEligible": true,
+          "entryNote": "21:53 頃から。旧記事ではLatin Playboys名義。音響照合ではLos Lobos名義の同名曲が出たため、版は未確定。",
           "side": "B"
         },
         {
           "number": 15,
-          "displayNumber": 7,
+          "displayNumber": 8,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 07",
+          "title": "Unknown08",
           "searchEligible": false,
-          "entryNote": "21:53 頃から。旧記事ではLatin Playboys「Same Brown Earth」。音響照合ではLos Lobos名義で同じ曲名が出たため、使用盤を確認中です。",
+          "entryNote": "24:27 頃から。曲間クロスフェードあり。境界暫定",
           "side": "B"
         },
         {
           "number": 16,
-          "displayNumber": 8,
+          "displayNumber": 9,
           "artist": "Unknown Artist",
-          "title": "Unknown Track 08",
+          "title": "Unknown09",
           "searchEligible": false,
-          "entryNote": "24:07 頃から。",
+          "entryNote": "29:15 頃から。前曲との切替は仮。ドラムループの変化",
           "side": "B"
         },
         {
           "number": 17,
-          "displayNumber": 9,
-          "artist": "Unknown Artist",
-          "title": "Unknown Track 09",
-          "searchEligible": false,
-          "entryNote": "29:15 頃から。",
-          "side": "B"
-        },
-        {
-          "number": 18,
           "displayNumber": 10,
           "artist": "3 Head",
           "title": "Warning",
           "searchEligible": true,
-          "entryNote": "32:29 頃から。区間後半で「Warning」を確認。",
+          "entryNote": "32:29 頃から。区間後半で曲名を照合。",
           "side": "B"
         },
         {
-          "number": 19,
+          "number": 18,
           "displayNumber": 11,
           "artist": "Boards of Canada",
           "title": "Alpha and Omega",
           "searchEligible": true,
-          "entryNote": "35:28 頃から。",
+          "entryNote": "37:07 頃から。開始点は暫定。前曲のラップが旧35:28より後まで継続",
           "side": "B"
         },
         {
-          "number": 20,
+          "number": 19,
           "displayNumber": 12,
           "artist": "Hrvatski",
           "title": "Epoxy",
@@ -35125,7 +35110,7 @@
           "side": "B"
         },
         {
-          "number": 21,
+          "number": 20,
           "displayNumber": 13,
           "artist": "Manitoba",
           "title": "Tits and Ass: The Great Canadian Weekend",
@@ -35137,15 +35122,18 @@
       "recordingChecked": true,
       "trackBasis": "TRACKLIST",
       "listingHeading": "所蔵音源の再生位置と曲目",
-      "listingNote": "各録音の頭からの目安です。未特定区間には複数の曲が含まれる場合があります。A面はDJ ACKKY、B面はDJ KIYO。",
+      "listingNote": "所蔵の通し録音から分割位置を再検証しました。開始位置は各録音の頭からの目安で、クロスフェードや未特定区間の境界は暫定です。候補曲は確定曲と区別しています。 A面はDJ ACKKY、B面はDJ KIYO。",
       "artistRoster": [
         "Da Lata",
         "The Irresistible Force",
         "Ian O’Brien",
+        "Abstract Soul",
         "Steve Miller Band",
         "Gil Scott-Heron & Brian Jackson",
+        "Herbie Hancock",
         "Machinedrum",
         "Mr. Oizo",
+        "Latin Playboys",
         "3 Head",
         "Boards of Canada",
         "Hrvatski",

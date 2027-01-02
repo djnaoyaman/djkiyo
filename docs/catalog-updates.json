@@ -8818,6 +8818,20 @@
           "title": "Chord (Parts 1-2)",
           "note": "所蔵音源の2箇所でAHA Musicの照合結果が一致。dublabの『Freeways』（2001年）収録曲。",
           "searchEligible": true
+        },
+        {
+          "number": 13,
+          "before": [
+            "アーティスト未確認",
+            "トラック 13"
+          ],
+          "sources": [
+            "https://dosh.bandcamp.com/album/naoise-ep"
+          ],
+          "artist": "Dosh",
+          "title": "Epic Struggles",
+          "note": "所蔵音源の中盤と後半でAHA Musicの照合結果が一致。『Naoise EP』（2004年）収録曲。冒頭は別の照合結果が出たため、切替位置は未確認。",
+          "searchEligible": true
         }
       ],
       "review": {
@@ -13121,13 +13135,15 @@
         "updated": "2026-12-31",
         "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
       },
-      "updated": "2026-12-31",
+      "updated": "2027-01-02",
       "artistRoster": [
         "BudaMunk",
         "Fumitake Tamura",
         "MONO x MONKEY",
         "DJ Mitsu the Beats",
-        "EVISBEATS"
+        "EVISBEATS",
+        "ICHIRO_",
+        "Bugseed"
       ],
       "formats": [
         "CD"
@@ -13201,9 +13217,13 @@
         },
         {
           "number": 7,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown07",
-          "searchEligible": false
+          "artist": "ICHIRO_",
+          "title": "niji",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.amazon.fr/tracks/B0HQDFW4VR"
+          ],
+          "entryNote": "所蔵音源の異なる2箇所でAHA Musicの照合結果が一致。配信の曲名・名義とも照合。"
         },
         {
           "number": 8,
@@ -13223,15 +13243,23 @@
         },
         {
           "number": 10,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown10",
-          "searchEligible": false
+          "artist": "Bugseed",
+          "title": "Bugnus",
+          "searchEligible": true,
+          "creditSources": [
+            "https://cascaderecords.bandcamp.com/album/soundcraft"
+          ],
+          "entryNote": "所蔵音源の異なる2箇所でAHA Musicの照合結果が一致。『Soundcraft』（2012年）の収録情報と照合。"
         },
         {
           "number": 11,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown11",
-          "searchEligible": false
+          "artist": "Bugseed",
+          "title": "Echoes",
+          "searchEligible": true,
+          "creditSources": [
+            "https://cascaderecords.bandcamp.com/album/soundcraft"
+          ],
+          "entryNote": "所蔵音源の異なる2箇所でAHA Musicの照合結果が一致。『Soundcraft』（2012年）の収録情報と照合。"
         },
         {
           "number": 12,
@@ -14174,7 +14202,7 @@
         }
       ],
       "officialPhoto": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/5e3aca5dcf327f4e683a6aca/5b83aa721e6d742d0907.jpg/fit=cover,w=920,h=920",
-      "updated": "2026-12-31",
+      "updated": "2027-01-02",
       "artistRoster": [
         "5lack × Olive Oil",
         "Count Bass D",
@@ -14201,7 +14229,8 @@
         "KGE the Shadowmen & HIMUKI",
         "Majestic Two",
         "FREEZ",
-        "Olive Oil"
+        "Olive Oil",
+        "Himuki"
       ],
       "label": "ROYALTY PRODUCTION",
       "catalogNumber": "RYTMC-027",
@@ -14591,13 +14620,14 @@
         },
         {
           "number": 37,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown37",
-          "searchEligible": false,
+          "artist": "Himuki",
+          "title": "C.I.J",
+          "searchEligible": true,
           "creditSources": [
-            "https://www.qobuz.com/au-en/album/presenting-milt-buckner-milt-buckner/dfnh47f1llx4a"
+            "https://www.qobuz.com/au-en/album/presenting-milt-buckner-milt-buckner/dfnh47f1llx4a",
+            "https://www.wenod.com/?pid=63868084"
           ],
-          "entryNote": "候補はMilt Buckner「The Beast」。ビートの原盤は未確認。"
+          "entryNote": "所蔵音源の異なる2箇所でAHA Musicの照合結果が一致。2013年の収録情報と照合。以前のMilt Buckner「The Beast」はサンプル元の候補にとどまり、未確認。"
         },
         {
           "number": 38,
@@ -30385,7 +30415,8 @@
         "Illuzual",
         "Karriem Riggins",
         "Connie Hawkins",
-        "Gumar"
+        "Gumar",
+        "RLP"
       ],
       "label": "OILWORKS REC.",
       "recordingChecked": true,
@@ -30467,9 +30498,13 @@
         },
         {
           "number": 8,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown08",
-          "searchEligible": false
+          "artist": "RLP",
+          "title": "LLL",
+          "searchEligible": true,
+          "creditSources": [
+            "https://finestego.wordpress.com/monthly-mix/"
+          ],
+          "entryNote": "所蔵音源の異なる2箇所でAHA Musicの照合結果が一致。2011年の曲目資料と照合。"
         },
         {
           "number": 9,
@@ -35031,7 +35066,7 @@
         "updated": "2026-12-31",
         "method": "所蔵音源と原盤の曲目、発売時の資料をもとに執筆しました。曲番は所蔵盤に合わせています。"
       },
-      "updated": "2026-12-31",
+      "updated": "2027-01-02",
       "searchTerms": [
         "The Boot Conductor",
         "Blend Exclusive",
@@ -35045,7 +35080,8 @@
         "Koolade",
         "Peanut Butter Wolf",
         "Kankick",
-        "Group Home"
+        "Group Home",
+        "DJ Jazzy Jeff"
       ],
       "recordingChecked": true,
       "trackBasis": "TRACKLIST",
@@ -35151,13 +35187,14 @@
         },
         {
           "number": 8,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown08",
-          "searchEligible": false,
+          "artist": "DJ Jazzy Jeff",
+          "title": "Mystery Man feat. Planet Asia (DJ KIYO Blend)",
+          "searchEligible": true,
           "creditSources": [
-            "https://www.cribrecords.jp/product/6067"
+            "https://www.cribrecords.jp/product/6067",
+            "https://djjazzyjeffmusic.bandcamp.com/album/the-magnificent"
           ],
-          "entryNote": "ラップはPlanet Asia「Livin’ It Up」。1分57秒前後のフック、2分25秒付近のHi-Tekへの言及。2001年盤B4のアカペラと整合。伴奏は未特定。"
+          "entryNote": "ラップはPlanet Asia「Livin’ It Up」。1分57秒前後のフック、2分25秒付近のHi-Tekへの言及。2001年盤B4のアカペラと整合。伴奏はDJ Jazzy Jeff「Mystery Man」。所蔵音源の複数箇所でAHA Musicの照合結果が一致。曲名は伴奏とラップを示す整理用表記で、公式ブレンド名は未確認。"
         },
         {
           "number": 9,

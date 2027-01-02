@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,112件、同じ表記をまとめると3,962項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,115件、同じ表記をまとめると3,965項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -3747,6 +3747,9 @@ WENOD掲載のMIX CD版ジャケット
 - 8　Fumitake Tamura — Leo de virgo
 - 10　Bugseed — Bugnus
 - 11　Bugseed — Echoes
+- 20　Oto ILL a.k.a. Olive Oil — DOncarE
+- 21　OWL BEATS — See Joint
+- 22　Emufucka — Ryvius
 - 35　MONO x MONKEY — Clap!!
 - 36　DJ Mitsu the Beats — A Little Piano
 - 37　EVISBEATS — 祈り

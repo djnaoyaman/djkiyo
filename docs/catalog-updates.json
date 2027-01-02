@@ -4747,147 +4747,168 @@
             "side": "A",
             "displayNumber": 1,
             "artist": "Common Sense",
-            "title": "Breaker 1/9"
+            "title": "Breaker 1/9",
+            "entryNote": "00:00 頃（境界候補・曲名音響照合）。所蔵曲との連続音響一致。"
           },
           {
             "number": 2,
             "side": "A",
             "displayNumber": 2,
             "artist": "Das EFX",
-            "title": "Mic Checka"
+            "title": "Mic Checka",
+            "entryNote": "01:31 頃（境界候補・曲名音響照合）。所蔵曲と連続一致、ACRCloud 01:45。"
           },
           {
             "number": 3,
             "side": "A",
             "displayNumber": 3,
             "artist": "Funkmaster Flex",
-            "title": "Sad and Blue"
+            "title": "Sad and Blue",
+            "entryNote": "02:56 頃（境界候補・資料候補）。公式曲順の候補。個別音響照合未確定。"
           },
           {
             "number": 4,
             "side": "A",
             "displayNumber": 4,
             "artist": "KRS-One",
-            "title": "Step Into a World"
+            "title": "Step Into a World",
+            "entryNote": "04:29 頃（境界候補・曲名音響照合）。ACRCloud 04:45、所蔵曲と連続一致。"
           },
           {
             "number": 5,
             "side": "A",
             "displayNumber": 5,
             "artist": "Run-D.M.C.",
-            "title": "Come On Everybody"
+            "title": "Come On Everybody",
+            "entryNote": "06:13 頃（境界候補・照合候補）。速度補正した抜粋07:10をAudioTagで照合（14%）。公式曲順とテンポが整合。"
           },
           {
             "number": 6,
             "side": "A",
             "displayNumber": 6,
             "artist": "DABO",
-            "title": "Free Style"
+            "title": "Free Style",
+            "entryNote": "08:31 頃（境界候補・資料候補）。公式曲順のFreestyle。08:27〜08:38でテンポ変化。MCの個別照合は未確定。"
           },
           {
             "number": 7,
             "side": "A",
             "displayNumber": 7,
             "artist": "Eric B. & Rakim",
-            "title": "I Know You Got Soul"
+            "title": "I Know You Got Soul",
+            "entryNote": "11:16 頃（境界候補・曲名音響照合）。ACRCloud 11:30、所蔵曲と連続一致。"
           },
           {
             "number": 8,
             "side": "A",
             "displayNumber": 8,
             "artist": "EPMD",
-            "title": "The Big Payback"
+            "title": "The Big Payback",
+            "entryNote": "12:16 頃（境界候補・照合候補）。AudioTag 13:20（11%）と公式曲順が整合。使用版未確定。"
           },
           {
             "number": 9,
             "side": "A",
             "displayNumber": 9,
             "artist": "De'1",
-            "title": "Uneke"
+            "title": "Uneke",
+            "entryNote": "15:07 頃（境界候補・曲名音響照合）。所蔵曲と連続一致。"
           },
           {
             "number": 10,
             "side": "A",
             "displayNumber": 10,
             "artist": "Diamond & The Psychotic Neurotics",
-            "title": "What U Heard"
+            "title": "What U Heard",
+            "entryNote": "16:13 頃（境界候補・曲名音響照合）。所蔵曲と連続一致。"
           },
           {
             "number": 11,
             "side": "A",
             "displayNumber": 11,
             "artist": "Showbiz & A.G.",
-            "title": "Soul Clap"
+            "title": "Soul Clap",
+            "entryNote": "17:54 頃（境界候補・曲名音響照合）。所蔵曲と連続一致。"
           },
           {
             "number": 12,
             "side": "A",
             "displayNumber": 12,
             "artist": "Pete Rock & C.L. Smooth",
-            "title": "Good Life"
+            "title": "Good Life",
+            "entryNote": "19:24 頃（境界候補・曲名音響照合）。所蔵曲と連続一致。AudioTag 19:30も補助根拠。"
           },
           {
             "number": 13,
             "side": "A",
             "displayNumber": 13,
             "artist": "The Flip Squad",
-            "title": "Check Out the Style"
+            "title": "Check Out the Style",
+            "entryNote": "22:04 頃（境界候補・資料候補）。公式曲順の候補。テンポ変化あり、個別音響照合未確定。"
           },
           {
             "number": 14,
             "side": "A",
             "displayNumber": 14,
             "artist": "N.W.A",
-            "title": "100 Miles and Runnin'"
+            "title": "100 Miles and Runnin'",
+            "entryNote": "23:50 頃（境界候補・曲名音響照合）。所蔵曲と連続一致。"
           },
           {
             "number": 15,
             "side": "A",
             "displayNumber": 15,
             "artist": "Public Enemy",
-            "title": "Welcome to the Terrordome"
+            "title": "Welcome to the Terrordome",
+            "entryNote": "24:55 頃（境界候補・曲名音響照合）。ACRCloud 25:45。"
           },
           {
             "number": 16,
             "side": "A",
             "displayNumber": 16,
             "artist": "Nice & Smooth",
-            "title": "Return of the Hip Hop Freaks"
+            "title": "Return of the Hip Hop Freaks",
+            "entryNote": "27:12 頃（境界候補・資料候補）。公式曲順とテンポが整合。個別音響照合未確定。"
           },
           {
             "number": 17,
             "side": "A",
             "displayNumber": 17,
             "artist": "Organized Konfusion",
-            "title": "Walk Into the Sun"
+            "title": "Walk Into the Sun",
+            "entryNote": "29:53 頃（境界候補・照合候補）。速度補正した抜粋30:40をAudioTagで照合（21%）。29:53〜30:10のテンポ変化と公式曲順が整合。"
           },
           {
             "number": 18,
             "side": "A",
             "displayNumber": 18,
             "artist": "A Tribe Called Quest",
-            "title": "Hot Sex"
+            "title": "Hot Sex",
+            "entryNote": "33:27 頃（境界候補・曲名音響照合）。所蔵曲と連続一致。"
           },
           {
             "number": 19,
             "side": "A",
             "displayNumber": 19,
             "artist": "Souls of Mischief",
-            "title": "That's When Ya Lost"
+            "title": "That's When Ya Lost",
+            "entryNote": "36:46 頃（境界候補・曲名音響照合）。所蔵曲と複数箇所で一致。"
           },
           {
             "number": 20,
             "side": "A",
             "displayNumber": 20,
             "artist": "Naughty by Nature",
-            "title": "O.P.P."
+            "title": "O.P.P.",
+            "entryNote": "39:37 頃（境界候補・資料候補）。公式曲順の候補。所蔵2バージョンとは明瞭な一致なし。使用版未確定。"
           },
           {
             "number": 21,
             "side": "A",
             "displayNumber": 21,
             "artist": "Eric B. & Rakim",
-            "title": "Know the Ledge"
+            "title": "Know the Ledge",
+            "entryNote": "41:14 頃（境界候補・曲名音響照合）。所蔵曲の2バージョンと連続一致。"
           },
           {
             "number": 22,
@@ -5037,7 +5058,7 @@
             "title": "Let Me Turn You On"
           }
         ],
-        "note": "A面はDJ KIYO、B面はDJ HAZIME。所蔵音源はA面のみ。両面各21曲の曲順はRoyal Collectiveのカセット版に基づく。",
+        "note": "A面はDJ KIYO、B面はDJ HAZIME。所蔵音源はA面のみ。Royal Collective掲載の両面各21曲に加え、A面の曲目表外ブレイク1候補を併記。時刻は所蔵A面での分割候補であり、曲名照合と正確な切替時刻は区別しています。",
         "source": "https://royalcollective.stores.jp/items/5e43fa33c78a533971ed9472"
       },
       "review": {
@@ -5077,12 +5098,34 @@
         {
           "title": "曲境界の再検証",
           "text": "所蔵A面の21箇所の暫定境界を4・8・16秒窓の音響変化（音色・音高分布・アタック）で再走査。16箇所は旧位置から4秒以内の変化点があり、5箇所は再検証対象。曲順の根拠とは区別し、安易な再分割を避けています。"
+        },
+        {
+          "title": "公式曲順と分割候補の再照合",
+          "text": "旧20区間を公式21曲と曲目表外のブレイク候補1区間に再検討。所蔵A面45:30を22区間に分割した比較版を作成。曲名音響照合13、弱い照合3、資料候補6。I Know You Got Soulは11:16頃、Walk Into the Sunは29:53頃を新たな分割候補とした。曲名資料だけを根拠に境界を確定したとは扱わない。"
         }
       ],
       "sources": [
         {
           "label": "Discogsデータ ｜ カセットの両面曲目",
           "url": "https://disco.dog/release/34089199-high-school-high"
+        },
+        {
+          "label": "Mix Tape Troopers ｜ 曲目表外のボーナスブレイクの聴取記録",
+          "url": "https://mixtapetroopers.blog.fc2.com/blog-entry-804.html"
+        }
+      ],
+      "trackBasis": "公式曲順・所蔵A面の音響照合／境界候補",
+      "recordingExtras": [
+        {
+          "number": "bonus-break",
+          "side": "A",
+          "after": 11,
+          "artist": "H.E.A.L.",
+          "title": "Heal Yourself (Bonus Break)",
+          "searchEligible": false,
+          "identification": "曲目表外のブレイク候補。",
+          "entryNote": "19:11 頃（境界候補・資料候補）。Mix Tape Troopersの聴取記録にある曲目表外のブレイク。前後曲との切替から推定、個別照合未確定。",
+          "sourceUrl": "https://mixtapetroopers.blog.fc2.com/blog-entry-804.html"
         }
       ]
     },
@@ -33495,6 +33538,10 @@
         {
           "title": "曲境界の再検証",
           "text": "27箇所の暫定境界を4・8・16秒窓の音響変化で再走査。15箇所は旧位置から4秒以内の変化点があり、12箇所は複数候補を再検証対象としています。Ristoranteとの録音速度差を考慮し、カセット版の時間を直接流用していません。"
+        },
+        {
+          "title": "所蔵第1トラックの追加照合",
+          "text": "MusicBaseの曲順を基準に再走査。Nujabes『The Final View』を23:25のAudioTag照合で確認し、Jazzanova『Keep Falling』は24:00・24:30の弱い照合と23:44付近の音響変化を踏まえて分割候補を修正。第2トラックの13曲はRistoranteとの速度差およびMusicBrainzの曲時間を比較し、従来の分割を保持した。 33:25の速度補正抜粋からLisa Stansfield『Never, Never Gonna Give You Up』も複数の収録版候補を検出。曲名を補助的に照合できたが使用版は未確定。"
         }
       ],
       "listeningList": [
@@ -33505,7 +33552,7 @@
           "artist": "Donald Byrd",
           "title": "Kofi (The Angel Remix)",
           "searchEligible": false,
-          "entryNote": "00:00 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "entryNote": "00:00 頃（境界候補・資料候補）。MusicBase掲載順の候補。個別音響照合未確定。"
         },
         {
           "number": 2,
@@ -33514,7 +33561,7 @@
           "artist": "Les Nubians",
           "title": "Makeda",
           "searchEligible": true,
-          "entryNote": "04:46 頃（境界候補）。ACRCloud 05:30・所蔵原盤に連続一致。"
+          "entryNote": "04:46 頃（境界候補・曲名音響照合）。ACRCloud 05:30、所蔵原盤に連続一致。"
         },
         {
           "number": 3,
@@ -33523,7 +33570,7 @@
           "artist": "Guru",
           "title": "Plenty feat. Erykah Badu",
           "searchEligible": true,
-          "entryNote": "07:36 頃（境界候補）。ACRCloud 09:15。"
+          "entryNote": "07:36 頃（境界候補・曲名音響照合）。ACRCloud 09:15。"
         },
         {
           "number": 4,
@@ -33532,7 +33579,7 @@
           "artist": "Les Nubians",
           "title": "Sugar Cane",
           "searchEligible": true,
-          "entryNote": "10:58 頃（境界候補）。ACRCloud 11:30。"
+          "entryNote": "10:58 頃（境界候補・曲名音響照合）。ACRCloud 11:30。"
         },
         {
           "number": 5,
@@ -33541,7 +33588,7 @@
           "artist": "Nuyorican Soul",
           "title": "I Am the Black Gold of the Sun feat. Jocelyn Brown",
           "searchEligible": true,
-          "entryNote": "12:46 頃（境界候補）。ACRCloud 13:45・16:00。"
+          "entryNote": "12:46 頃（境界候補・曲名音響照合）。ACRCloud 13:45・16:00。"
         },
         {
           "number": 6,
@@ -33550,7 +33597,7 @@
           "artist": "Shur-i-kan",
           "title": "The Dayz",
           "searchEligible": true,
-          "entryNote": "16:47 頃（境界暫定）。所蔵『Keeper Of My Soul』の同曲と17分台を中心に連続音響一致。MusicBase掲載順にも一致。曲名確認、DJミックス境界は再検証中。"
+          "entryNote": "16:47 頃（境界候補・曲名音響照合）。所蔵『Keeper Of My Soul』の同曲と連続音響一致。"
         },
         {
           "number": 7,
@@ -33559,7 +33606,7 @@
           "artist": "Abdominal & DJ Fase",
           "title": "Vinyl Frontier",
           "searchEligible": false,
-          "entryNote": "18:19 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "entryNote": "18:19 頃（境界候補・資料候補）。MusicBase掲載順の候補。前後の曲は音響照合済み。"
         },
         {
           "number": 8,
@@ -33568,7 +33615,7 @@
           "artist": "DJ Krush",
           "title": "Danger of Love feat. Zap Mama",
           "searchEligible": true,
-          "entryNote": "18:57 頃（境界候補）。ACRCloud 20:30。"
+          "entryNote": "18:57 頃（境界候補・曲名音響照合）。ACRCloud 20:30。"
         },
         {
           "number": 9,
@@ -33576,8 +33623,8 @@
           "side": "1",
           "artist": "Nujabes",
           "title": "The Final View",
-          "searchEligible": false,
-          "entryNote": "23:18 頃（境界候補）。23:30の照合では元ネタが検出されたため曲自体の確定とは区別。"
+          "searchEligible": true,
+          "entryNote": "23:18 頃（境界候補・曲名音響照合）。AudioTag 23:25（60%）。曲名の照合に成功、クロスフェード境界は暫定。"
         },
         {
           "number": 10,
@@ -33585,8 +33632,8 @@
           "side": "1",
           "artist": "Jazzanova",
           "title": "Keep Falling",
-          "searchEligible": false,
-          "entryNote": "24:59 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "searchEligible": true,
+          "entryNote": "23:44 頃（境界候補・照合候補）。AudioTag 24:00（20%）、24:30（25%）。23:44付近に音響変化、使用版未確定。"
         },
         {
           "number": 11,
@@ -33595,7 +33642,7 @@
           "artist": "Deckwrecka",
           "title": "Inner City Folk feat. Roots Manuva, Skitz & Valerie Etienne",
           "searchEligible": false,
-          "entryNote": "26:37 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "entryNote": "26:37 頃（境界候補・資料候補）。MusicBase掲載順の候補。26:37付近に音響変化、個別照合未確定。"
         },
         {
           "number": 12,
@@ -33604,7 +33651,7 @@
           "artist": "Skitz",
           "title": "Fingerprints of the Gods",
           "searchEligible": false,
-          "entryNote": "27:41 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "entryNote": "27:44 頃（境界候補・資料候補）。MusicBase掲載順の候補。27:44付近に音響変化、個別照合未確定。"
         },
         {
           "number": 13,
@@ -33613,7 +33660,7 @@
           "artist": "Unknown Artist",
           "title": "Unknown13",
           "searchEligible": false,
-          "entryNote": "29:20 頃（境界候補）。未特定。"
+          "entryNote": "29:20 頃（境界候補・未特定）。MusicBaseでもUntitled／Unknown Artist。29:17〜29:30付近に音響変化、曲名未特定。"
         },
         {
           "number": 14,
@@ -33622,7 +33669,7 @@
           "artist": "Urban Species",
           "title": "Spiritual Love (CJ Mackintosh Eternal Remix)",
           "searchEligible": false,
-          "entryNote": "30:02 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "entryNote": "30:03 頃（境界候補・資料候補）。MusicBase掲載順の候補。30:03付近に音響変化、使用版未確定。"
         },
         {
           "number": 15,
@@ -33630,8 +33677,8 @@
           "side": "1",
           "artist": "Lisa Stansfield",
           "title": "Never, Never Gonna Give You Up",
-          "searchEligible": false,
-          "entryNote": "33:05 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "searchEligible": true,
+          "entryNote": "32:55 頃（境界候補・照合候補）。速度補正した33:25の抜粋をAudioTagで照合（同曲32%、24%、22%）。MusicBase掲載順と32:55〜33:05のテンポ変化も整合。使用版未確定。"
         },
         {
           "number": 16,
@@ -33640,7 +33687,7 @@
           "artist": "The Philadelphia Experiment",
           "title": "Ile Ife",
           "searchEligible": false,
-          "entryNote": "36:27 頃（境界候補）。MusicBase掲載順の候補、個別音響照合未確定。"
+          "entryNote": "36:23 頃（境界候補・資料候補）。MusicBase掲載順の候補。36:23付近にテンポ変化、個別音響照合未確定。"
         },
         {
           "number": 17,
@@ -33761,9 +33808,9 @@
         }
       ],
       "recordingChecked": true,
-      "trackBasis": "所蔵録音・曲順資料照合",
+      "trackBasis": "所蔵録音・曲順資料照合／境界候補",
       "listingHeading": "収録曲・照合記録",
-      "listingNote": "全29項目。第1トラックはMusicBase掲載曲順と音響解析の候補を併記（未確定曲を含む）。第2トラックは所蔵Ristorante B面の連続一致と曲順資料を照合。時刻は暫定開始点。クロスフェードの境界・ミックス版は未確定のものがあります。"
+      "listingNote": "全29項目。第1トラックはMusicBaseの掲載順を基準に曲名・境界を再照合（音響照合7、弱い照合2、資料候補6、未特定1）。第2トラックは所蔵Ristorante B面の連続一致とMusicBrainz等の曲順資料を照合。時刻は分割候補であり、クロスフェード境界と使用版は未確定のものがあります。"
     },
     "instinct-rep-d91ef3b4": {
       "formats": [

@@ -13143,7 +13143,10 @@
         "DJ Mitsu the Beats",
         "EVISBEATS",
         "ICHIRO_",
-        "Bugseed"
+        "Bugseed",
+        "Oto ILL a.k.a. Olive Oil",
+        "OWL BEATS",
+        "Emufucka"
       ],
       "formats": [
         "CD"
@@ -13311,21 +13314,36 @@
         },
         {
           "number": 20,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown20",
-          "searchEligible": false
+          "artist": "Oto ILL a.k.a. Olive Oil",
+          "title": "DOncarE",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.wenod.shop-pro.jp/?pid=39323253",
+            "https://ticro.com/products/o10000879"
+          ],
+          "entryNote": "所蔵音源の異なる2箇所でAHA Musicの曲名が一致。データベースの名義はアルバム名『AMA LIFE』だったため、2011年盤の9曲目の制作名義と表記に修正。"
         },
         {
           "number": 21,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown21",
-          "searchEligible": false
+          "artist": "OWL BEATS",
+          "title": "See Joint",
+          "searchEligible": true,
+          "creditSources": [
+            "https://www.wenod.com/?pid=40593475",
+            "https://www.wenod.com/?pid=42644941"
+          ],
+          "entryNote": "所蔵音源の異なる2箇所でAHA Musicの照合結果が一致。2012年の『? LIFE』2曲目、EP版の1曲目。"
         },
         {
           "number": 22,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown22",
-          "searchEligible": false
+          "artist": "Emufucka",
+          "title": "Ryvius",
+          "searchEligible": true,
+          "creditSources": [
+            "https://fremdtunes.com/category/live-music/",
+            "https://music.mts.ru/artist/1024377"
+          ],
+          "entryNote": "所蔵音源の異なる2箇所でAHA Musicの照合結果が一致。『Retrace』（2012年）の収録曲。配信のBonus表記は付記のため曲名から除外。"
         },
         {
           "number": 23,

@@ -33486,6 +33486,14 @@
         {
           "label": "MusicBrainz ｜ Ristoranteカセット版の曲目・時間",
           "url": "https://musicbrainz.org/release/fff7fd8b-26ae-4b84-afa8-157fe69c7e5a"
+        },
+        {
+          "label": "MusicBase ｜ HydeOut Sound Lab（別盤）の曲目",
+          "url": "https://musicbase.net/hydeout-sound-lab"
+        },
+        {
+          "label": "Nujabes & Hydeout Productions Restoration Project ｜ 別盤の曲順",
+          "url": "https://nujabesproject.blogspot.com/2026/"
         }
       ],
       "formats": [
@@ -33542,6 +33550,14 @@
         {
           "title": "所蔵第1トラックの追加照合",
           "text": "MusicBaseの曲順を基準に再走査。Nujabes『The Final View』を23:25のAudioTag照合で確認し、Jazzanova『Keep Falling』は24:00・24:30の弱い照合と23:44付近の音響変化を踏まえて分割候補を修正。第2トラックの13曲はRistoranteとの速度差およびMusicBrainzの曲時間を比較し、従来の分割を保持した。 33:25の速度補正抜粋からLisa Stansfield『Never, Never Gonna Give You Up』も複数の収録版候補を検出。曲名を補助的に照合できたが使用版は未確定。"
+        },
+        {
+          "title": "関連作品　HydeOut Sound Lab（別音源）",
+          "text": "2002年の別盤『HydeOut Sound Lab』はNujabes & DJ Ryowの名義。所蔵の通し録音は79分50秒。前半は『Ristorante』A面と多数の地点で連続一致（速度差約1.5%）。DJ KIYOは後半冒頭曲If I Was Your Micのリミキサーとして資料に記載されています。MusicBaseの公開曲目は前半13曲・後半22曲ですが、所蔵の『FAMILY』『Pleasure-Unplugged』との照合では同資料にないLyrics No Stress（40分台）とThe Levy Jive（51分台）に一致する音響も確認。AudioTagは41:20でPase Rock「Old Light (Inst.)」（84%）、41:45でFunky DL「Day By Day (Inst.)」（82%）、43:48でSubstantial「Remembering Dave」Instrumental／TV Version（100%）を検出。公開曲順は参考資料で、個別の曲境界と使用版は未確定です。"
+        },
+        {
+          "title": "別音源の照合曲",
+          "text": "Scott Air、Dust、Point to B、Crocodileleather T.I.E.、CIM、Luv(sic.)、Two Fisted Pianistics、Four Square、Make Way for the Originals、Get Some of This、Red Sunshine、Latitude、Don't Even Try It、Cold Water Music、Vem Para Ficar、Paradise、Beautiful Loveなどは、所蔵音源との比較で一致または候補を裏付ける音響を確認しました。"
         }
       ],
       "listeningList": [

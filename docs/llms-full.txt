@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,105件、同じ表記をまとめると3,955項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,112件、同じ表記をまとめると3,962項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -3502,6 +3502,7 @@ WENOD掲載のMIX CD版ジャケット
 - 33　Bugseed — blotting map remix
 - 35　KGE the Shadowmen & HIMUKI — PARTY & BULLSHIT (feat. BULDAWGS)
 - 36　KGE the Shadowmen & HIMUKI — PARTY & BULLSHIT (feat. BULDAWGS)
+- 37　Himuki — C.I.J
 - 38　Majestic Two — Daybreak (feat. Aruma)
 - 39　FREEZ — MICROPHONE 1
 - 40　Olive Oil — LOVE MY LIFE (feat. SNEEEZE & TAKE-T)
@@ -3742,7 +3743,10 @@ WENOD掲載のMIX CD版ジャケット
 収録曲（曲名とアーティストの記録があるもの）
 
 - 2　BudaMunk — Waterfall Meditation
+- 7　ICHIRO_ — niji
 - 8　Fumitake Tamura — Leo de virgo
+- 10　Bugseed — Bugnus
+- 11　Bugseed — Echoes
 - 35　MONO x MONKEY — Clap!!
 - 36　DJ Mitsu the Beats — A Little Piano
 - 37　EVISBEATS — 祈り
@@ -4047,6 +4051,7 @@ DJ KIYO ／ 2012.12.10 ／ CD
 - 3　Luisterwaar — Royal Flush
 - 4　Connie Hawkins — Closer to That Situation
 - 5　Gumar — Shift
+- 8　RLP — LLL
 - 11　Illuzual — QVE
 - 17　Karriem Riggins — Double Trouble
 
@@ -5408,6 +5413,7 @@ DJ Naoyamanの個別記事では2008年のノベルティ。3月12日は題名�
 - 10　Thievery Corporation — Sol Tapado
 - 11　Four Tet — Chiron
 - 12　Ammoncontact — Chord (Parts 1-2)
+- 13　Dosh — Epic Struggles
 - 14　DJ Mayonnaise — May Days
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/output-studio-03122008-7e0f15bb/#sources)
@@ -6011,6 +6017,7 @@ DJ KIYO ／ 2005.01.15 ／ CD-R
 収録曲（曲名とアーティストの記録があるもの）
 
 - 5　Koolade — Follow feat. Slum Village
+- 8　DJ Jazzy Jeff — Mystery Man feat. Planet Asia (DJ KIYO Blend)
 - 11　Peanut Butter Wolf — Rock Unorthodox feat. The High & Mighty, Mos Def & Mad Skillz
 - 12　Kankick — Pensive feat. Inspectah Deck
 - 15　Group Home — Up Against tha Wall feat. O.C.

@@ -2,7 +2,7 @@
 
 > MINA a.k.a DJ Naoyamanが編集する非公式のDJ KIYO作品アーカイブです。ミックステープ（Mix Tape）、Mix CD、配信作品、関連作品を収録しています。
 
-2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,079件、同じ表記をまとめると3,930項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
+2027-01-01 更新。掲載は206作品（ミックス188件、関連作品18件）。曲名・アーティスト索引は4,097件、同じ表記をまとめると3,947項目です。所蔵リストの3,862行には面ごとの録音や曲名未確認の記録も含まれます。
 
 ## 主なページ
 
@@ -6415,7 +6415,26 @@ Nujabes、DJ Ryow、DJ KIYOの名が並ぶCD版の資料年。タイトルの11�
 
 [音楽評「「Makeda」の次はErykah Badu」](https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/#review)
 
-曲別索引への掲載なし。
+収録曲（曲名とアーティストの記録があるもの）
+
+- 12　Les Nubians — Makeda
+- 13　Guru — Plenty feat. Erykah Badu
+- 14　Les Nubians — Sugar Cane
+- 15　Nuyorican Soul — I Am the Black Gold of the Sun feat. Jocelyn Brown
+- 18　DJ Krush — Danger of Love feat. Zap Mama
+- 21　Blackalicious — Make You Feel That Way
+- 22　DJ Spinna — Ladbroke Groove
+- 23　DJ Smash — Say Ow
+- 24　Major Force — Re-Return of the Original Art-Form (Cut Chemist Remix)
+- 25　Armand Van Helden — Full Moon feat. Common
+- 26　Jungle Brothers — Get Down (Bronx Dogs 12” Mix)
+- 27　Jamiroquai — Canned Heat (MVP Old Skool Hip Hop Mix)
+- 28　DJ Spinna — Rock
+- 29　The James Taylor Quartet — Killing Time
+- 210　Bugge Wesseltoft — Eve Nin (Future Remix)
+- 211　Guida De Palma — New Morning
+- 212　Nick Holder — Summer Daze
+- 213　Kathy Sledge — Another Star
 
 [掲載資料・出典](https://djnaoyaman.github.io/djkiyo/mixes/hydeout-sound-lab-11-30-sat-loop-d28ff5fe/#sources)
 

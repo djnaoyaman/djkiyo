@@ -8781,6 +8781,20 @@
           "artist": "Tommy Guerrero"
         },
         {
+          "number": 7,
+          "before": [
+            "アーティスト未確認",
+            "トラック 07"
+          ],
+          "sources": [
+            "https://www.cdjapan.co.jp/product/ESCA-8186"
+          ],
+          "artist": "LSK",
+          "title": "Cubanna Anna",
+          "note": "所蔵音源の2箇所でAHA Musicの照合結果が一致。『LSK』（2000年）1曲目。",
+          "searchEligible": true
+        },
+        {
           "number": 9,
           "before": [
             "Clunthy Hopkins",
@@ -8790,6 +8804,20 @@
             "https://music.amazon.com.au/tracks/B0C4JG15QS"
           ],
           "artist": "Clutchy Hopkins"
+        },
+        {
+          "number": 12,
+          "before": [
+            "アーティスト未確認",
+            "トラック 12"
+          ],
+          "sources": [
+            "https://dublab.bandcamp.com/track/chord-parts-1-2"
+          ],
+          "artist": "Ammoncontact",
+          "title": "Chord (Parts 1-2)",
+          "note": "所蔵音源の2箇所でAHA Musicの照合結果が一致。dublabの『Freeways』（2001年）収録曲。",
+          "searchEligible": true
         }
       ],
       "review": {
@@ -8825,7 +8853,7 @@
         "updated": "2026-12-17"
       },
       "synopsis": "DULO a.k.a DJ KIYO『Various Situation 1』と同じミックスです。黄色の地に水色の図案を配した2008年の配布盤で、旧記事の曲目にはFour Tet「Hands」の名が残っています。",
-      "updated": "2026-12-17",
+      "updated": "2027-01-02",
       "formats": [
         "CD"
       ],
@@ -30308,7 +30336,7 @@
       ]
     },
     "oilworks-technics-mix-2012-9e9a12ee": {
-      "updated": "2026-12-31",
+      "updated": "2027-01-02",
       "review": {
         "headline": "前売券で、もう一軒",
         "text": "OILWORKSの十周年の前売券を買うと、DJ KIYOのミックスCDが付いてくる。会場は西麻布のeleven。日取りは二〇一二年十二月二十九日。家でこの盤を何度もかけてしまって、当日までにはすっかり行った気になっていた人が、一人ぐらいいたんじゃないかと思う。\n\n手元の古いリストに、曲名まで書いてあったのは三曲目の「Royal Flush」ひとつだけ。作った人の名前はLuisterwaar。これだけ綴りを間違えやすそうな名前が、よくぞ一つ残ってくれた。\n\nところが、そこから辿り着いたレーベルは、SATURATE!だった。\n\n三月に出た『Illuminants』という九曲入りの四曲目。ひとつ前に「When I Flew My Vimana」がある。ちょっと題名が気になって、今度はそっちの三曲目にも戻りたくなる。こういうことをやっていると、二十二曲入りのミックスを一曲調べるたびに、聴かなきゃいけない曲が八曲ずつ増えていく。\n\nところでこの晩のために、KIYOはFREEZにシャウトを頼んでいる。OLIVE OILやRLP、HIMURO YOSHITERUの曲を選んで、自分でもリミックスを作り、遠くまでレコードを探しに出かけて、最後に知っている人の声を入れる。\n\n一枚の看板を背負ってどこまで遠出できるか。三曲目でもう、ずいぶん遠くまで来た。",
@@ -30355,7 +30383,9 @@
       "artistRoster": [
         "Luisterwaar",
         "Illuzual",
-        "Karriem Riggins"
+        "Karriem Riggins",
+        "Connie Hawkins",
+        "Gumar"
       ],
       "label": "OILWORKS REC.",
       "recordingChecked": true,
@@ -30404,15 +30434,24 @@
         },
         {
           "number": 4,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown04",
-          "searchEligible": false
+          "artist": "Connie Hawkins",
+          "title": "Closer to That Situation",
+          "searchEligible": true,
+          "creditSources": [
+            "https://music.apple.com/us/album/closer-to-that-situation/1693317205?i=1693317450"
+          ],
+          "entryNote": "所蔵音源の3箇所でAHA Musicの照合結果が一致。『Gem Drops』（Dropping Gems、2011年）10曲目。"
         },
         {
           "number": 5,
-          "artist": "Unknown Artist or Original Edit",
-          "title": "Unknown05",
-          "searchEligible": false
+          "artist": "Gumar",
+          "title": "Shift",
+          "searchEligible": true,
+          "creditSources": [
+            "https://droppinggems.bandcamp.com/track/shift",
+            "https://music.apple.com/us/album/closer-to-that-situation/1693317205?i=1693317450"
+          ],
+          "entryNote": "所蔵音源の2箇所でAHA Musicの照合結果が一致。『Gem Drops』（2011年）12曲目。"
         },
         {
           "number": 6,
